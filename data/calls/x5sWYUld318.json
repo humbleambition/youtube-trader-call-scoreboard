@@ -59,7 +59,10 @@
    "reason": "Indices at all-time highs but carried by a few megacaps; breadth, net new highs, A/D and liquidity are weak, so he is mostly in cash with small ~$10k positions until internals improve.",
    "conviction": "medium",
    "timestamp": "25:50",
-   "quote": "today in mid-October 2026, internals are weak. The market is not as strong as it has been"
+   "quote": "today in mid-October 2026, internals are weak. The market is not as strong as it has been",
+   "clarity": "vague",
+   "clarity_reason": "internals weak; mostly in cash, no directional call",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -97,7 +100,10 @@
    "reason": "Gold pulled back on rate hikes (tighter money = less printing); he took profits on a long futures swing. Long term the $4,000-4,200 zone is a consistent buyer area and money-supply growth makes gold a good long-term buy.",
    "conviction": "medium",
    "timestamp": "44:45",
-   "quote": "I think long-term is a great place to buy gold. You have this big buyers buy zone down here, 4,000-4,200"
+   "quote": "I think long-term is a great place to buy gold. You have this big buyers buy zone down here, 4,000-4,200",
+   "clarity": "vague",
+   "clarity_reason": "took profits; long-term buy zone 4,000-4,200, no short-term bearish forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -134,7 +140,10 @@
    "reason": "Cybersecurity (leading group) stage-two consolidation along the 50-day after a double; bought early on the pullback, breakout trigger was above 13.25.",
    "conviction": "medium",
    "timestamp": "18:00",
-   "quote": "I'm long from 12.06. It's currently about to set open at 14"
+   "quote": "I'm long from 12.06. It's currently about to set open at 14",
+   "clarity": "clear",
+   "clarity_reason": "long on stage-two breakout, about to open higher",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -169,7 +178,10 @@
    "reason": "Bought at the breakout point; cybersecurity is the strongest group across timeframes.",
    "conviction": "medium",
    "timestamp": "16:45",
-   "quote": "I bought Varonis right here at that breakout point"
+   "quote": "I bought Varonis right here at that breakout point",
+   "clarity": "clear",
+   "clarity_reason": "bought at the breakout point in strongest group",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -206,7 +218,10 @@
    "reason": "Photonics group; broke above 375 (Aug support / Sep resistance) out of a base after a decline and ran 380 to 450.",
    "conviction": "medium",
    "timestamp": "18:45",
-   "quote": "when it broke through, I bought and it's gone from 380 to 450 in just a couple of days"
+   "quote": "when it broke through, I bought and it's gone from 380 to 450 in just a couple of days",
+   "clarity": "unverifiable",
+   "clarity_reason": "recap of the run from 380 to 450",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -243,7 +258,10 @@
    "reason": "Huge run (75 to 330), 50% retracement, tight consolidation, broke out then pulled back to his buy point; wants it to hold and bounce.",
    "conviction": "low",
    "timestamp": "19:40",
-   "quote": "I like Marll now... I still have my stop right here at 246"
+   "quote": "I like Marll now... I still have my stop right here at 246",
+   "clarity": "unverifiable",
+   "clarity_reason": "ticker heard as 'Marll', instrument uncertain",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -278,7 +296,10 @@
    "reason": "Bought too early at 160, not leading; likely cutting it with a tight stop.",
    "conviction": "low",
    "timestamp": "20:50",
-   "quote": "I'm getting hammered on Corning... I'm probably going to cut out a Micron and Corning here"
+   "quote": "I'm getting hammered on Corning... I'm probably going to cut out a Micron and Corning here",
+   "clarity": "unverifiable",
+   "clarity_reason": "cutting a losing long; position report, no bearish forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -313,7 +334,10 @@
    "reason": "Broke out from a clean pattern but went flat and gapped down; will trim for a small loss if it doesn't work.",
    "conviction": "low",
    "timestamp": "22:00",
-   "quote": "if it doesn't work out, I'll trim it. I'll take a couple percent loss"
+   "quote": "if it doesn't work out, I'll trim it. I'll take a couple percent loss",
+   "clarity": "unverifiable",
+   "clarity_reason": "trim plan if it fails; no forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -348,7 +372,10 @@
    "reason": "Coming out then rolling, not performing; stop tightened to ~6% risk.",
    "conviction": "low",
    "timestamp": "21:15",
-   "quote": "it's not performing like I wanted to. So, my stop is tightened up here"
+   "quote": "it's not performing like I wanted to. So, my stop is tightened up here",
+   "clarity": "unverifiable",
+   "clarity_reason": "tightened stop; position report",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -385,7 +412,13 @@
    "reason": "Base re-tightening after a failed breakout head-fake on the 28th; hard to borrow / high short interest could fuel a squeeze. ~10% risk.",
    "conviction": "medium",
    "timestamp": "33:00",
-   "quote": "we'd have a buy stop in for 3,000 shares of AMC... If it does, we are long with a 10% risk"
+   "quote": "we'd have a buy stop in for 3,000 shares of AMC... If it does, we are long with a 10% risk",
+   "clarity": "clear",
+   "clarity_reason": "buy stop above Friday's high 3.01",
+   "trigger": {
+    "level": 3.01,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -420,7 +453,10 @@
    "reason": "Up ~35% in weeks on the Muse AI catalyst after 1.5 years of chop; expects consolidation to absorb supply then another run.",
    "conviction": "medium",
    "timestamp": "40:45",
-   "quote": "probably consolidate some, absorb all this supply... then it could set up and start another run"
+   "quote": "probably consolidate some, absorb all this supply... then it could set up and start another run",
+   "clarity": "vague",
+   "clarity_reason": "'probably consolidate some' then maybe run; no horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -458,7 +494,10 @@
    "reason": "Breakout consolidation shallowing; expects a quick push up.",
    "conviction": "medium",
    "timestamp": "41:45",
-   "quote": "TG Therapeutics looks really good. Really good"
+   "quote": "TG Therapeutics looks really good. Really good",
+   "clarity": "clear",
+   "clarity_reason": "'looks really good', expects a quick push up",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -530,7 +569,10 @@
    "reason": "Below its moving averages, rolling over hard, down 9% on the day.",
    "conviction": "medium",
    "timestamp": "1:05:20",
-   "quote": "ION Q looks very, very bad. Rolling over hard"
+   "quote": "ION Q looks very, very bad. Rolling over hard",
+   "clarity": "vague",
+   "clarity_reason": "describes rolling over, no forward call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -565,7 +607,10 @@
    "reason": "Failed to reach prior high and has been under the 200-day for 2-3 weeks; probably dead without a bounce to the 200.",
    "conviction": "medium",
    "timestamp": "1:02:20",
-   "quote": "I don't like Baker Hughes anymore"
+   "quote": "I don't like Baker Hughes anymore",
+   "clarity": "vague",
+   "clarity_reason": "'don't like it anymore', 'probably dead'; no horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -603,7 +648,10 @@
    "reason": "Heading into heavy overhead supply from buyers at 35-40; likely stalls at 37-38.",
    "conviction": "low",
    "timestamp": "1:01:45",
-   "quote": "it's likely going to at the minimum probably stall this 37 $38 range"
+   "quote": "it's likely going to at the minimum probably stall this 37 $38 range",
+   "clarity": "vague",
+   "clarity_reason": "likely stalls in 37-38 supply; no committed direction",
+   "trigger": null
   }
  ],
  "notes": "Live session Monday Oct 12, starting premarket and running through the open (market opened down ~0.25%). Mostly Wyckoff stage-analysis education plus position updates; no index levels, no CPI/OpEx comment. AMC levels spoken as '301/302/269' with '$31' once; interpreted as $3.01 trigger / $2.69 stop. 'Marll' ticker uncertain (MRVL guessed). Passing mentions skipped (GME, PLTR, BORE, IBRX, HIMS, SNDK, INTA, etc.)."

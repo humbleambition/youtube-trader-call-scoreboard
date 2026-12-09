@@ -1,0 +1,232 @@
+{
+ "video_id": "2_gYy-l7GPg",
+ "channel": "Verified Investing",
+ "title": "Oil Crashes 9%: Where Does It Stop?",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "metals",
+ "speaker": "Jake Sweeney",
+ "macro_themes": [
+  {
+   "theme": "Midterm results and Iran war",
+   "view": "New powers in Congress may try to end the US-Iran war earlier, easing oil."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil (WTI)",
+   "price_at_call": 87.23,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     87.23,
+     84.26,
+     84.37
+    ],
+    "resistance": [
+     93.6,
+     94
+    ],
+    "invalidation": null
+   },
+   "condition": "If oil breaks below the June trend line, support at 84.26-84.37; if it pushes up, retrace to 93.6-94.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke a key trend line on midterm results, bouncing at the 0.5 Fibonacci retrace; needs a confirmed close for a breakdown.",
+   "conviction": "medium",
+   "timestamp": "1:01",
+   "quote": "if we break below this, I could see support coming here around 8426 for a barrel of oil"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000,
+     4023
+    ],
+    "resistance": [
+     4036,
+     4098
+    ],
+    "invalidation": null
+   },
+   "condition": "If gold closes above the 4,036 trend line, next resistance is 4,098.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breaking out of a down-sloping trend line capping price since Aug 25; up 3.5% on the day.",
+   "conviction": "medium",
+   "timestamp": "3:59",
+   "quote": "So, should we continue on up later today or tomorrow, this will be the next resistance we have to take on for gold",
+   "clarity": "vague",
+   "clarity_reason": "Resistance levels if gold continues up; conditional framing",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     51,
+     52
+    ],
+    "resistance": [
+     53,
+     54.46,
+     57,
+     59.9
+    ],
+    "invalidation": null
+   },
+   "condition": "If silver gets above 53, next resistance 54.46, then trend line near 57-59.9.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off support after a lower low, up over 5%; sharper falls give sharper bounces.",
+   "conviction": "low",
+   "timestamp": "5:58",
+   "quote": "If we get up 53, there's this pivot shelf here... So that'll be the next key level of resistance",
+   "clarity": "vague",
+   "clarity_reason": "Levels to watch if silver gets above 53; no committed direction",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "PA",
+   "instrument_quoted": "Palladium spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     913.43
+    ],
+    "resistance": [
+     1050,
+     1089
+    ],
+    "invalidation": null
+   },
+   "condition": "Should palladium push up, 1050 then 1089 resistance; if gains are given up, support 913.43.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily time count due for a bounce off 16-month lows, up 8% today.",
+   "conviction": "low",
+   "timestamp": "8:08",
+   "quote": "Should we push up, this should get tested right at 1050",
+   "clarity": "vague",
+   "clarity_reason": "Gives both upside resistance and downside support; no preference",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "UNG",
+   "instrument_quoted": "UNG (nat gas ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     9.55,
+     9.95
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Testing a weak down-sloping trend line that could favor a move lower, but trying to bounce.",
+   "conviction": "low",
+   "timestamp": "9:58",
+   "quote": "this trend line is weak and could favor a move lower, but we are trying to bounce"
+  }
+ ],
+ "notes": "Date: 'midterm results are coming in today' and 'Monday ... yesterday ... today' resolves to Wed Nov 4, 2026 (election Nov 3). Oil short-term set to mixed: both breakdown and retrace scenarios given, though he says 'I'm sure we're going to stay below this level'."
+}

@@ -1,0 +1,117 @@
+{
+ "video_id": "64Cgz_IcUzQ",
+ "channel": "tastylive",
+ "title": "Brent Kochuba Doesn’t Think the Bottom Is In, and Two Stocks Tell Him Why",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Brent Kochuba (SpotGamma), with host Jamal",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma below 7,600",
+   "view": "Dealer positioning turns negative under ~7,590-7,600 on the S&P and accelerates down toward 7,350."
+  },
+  {
+   "theme": "AI trade stress",
+   "view": "CoreWeave and IREN making fresh lows is the red flag that the AI trade is not healthy despite the Nvidia bounce."
+  },
+  {
+   "theme": "Event risk then vol crush",
+   "view": "Risk stays high until Nvidia earnings, the Anthropic IPO and November OPEX/VIX expiration next week; after that, a holiday-week vol crush could fuel a rally into Thanksgiving."
+  },
+  {
+   "theme": "Rates and oil",
+   "view": "Rising yields toward 5.1% plus Iran rhetoric lifting oil is the worst mix for rotation out of tech."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX levels; E-mini down 33.5 intraday)",
+   "price_at_call": 7600,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7350,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7350
+    ],
+    "resistance": [
+     7600,
+     7700
+    ],
+    "invalidation": 7700
+   },
+   "condition": "",
+   "action": "short",
+   "entry": 7600,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Dead-cat bounce on short covering and vol selling; negative gamma below 7,600 accelerates toward 7,350, and the vol-crush fuel for a rally is used up. Last year's analogy: drop into Nvidia earnings/OPEX then rally into Thanksgiving.",
+   "conviction": "high",
+   "timestamp": "15:20",
+   "quote": "I think the S&P could lose another 2% to get down to that 7350 area, particularly into next Wednesday.",
+   "clarity": "clear",
+   "clarity_reason": "S&P could lose another 2% to 7,350 into next Wed; odds favor selloff",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 160,
+   "short_term": {
+    "bias": "bearish",
+    "target": 135,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150,
+     135
+    ],
+    "resistance": [
+     200
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Gamma map shows support at 150 was taken out and real dealer support only near 135; too much uncertainty after the CEO exit to call a low. Prefers selling rich March put volatility.",
+   "conviction": "medium",
+   "timestamp": "13:55",
+   "quote": "I wouldn't be surprised to now see the stock revisit lower lows into that 135-ish area based on this positioning",
+   "clarity": "vague",
+   "clarity_reason": "'wouldn't be surprised' to see 135",
+   "trigger": null
+  }
+ ],
+ "notes": "No date stated. Context pins Thursday 2026-11-12: Jensen's resignation news that morning with Nvidia hitting 150, 'not today but what about tomorrow' about Friday, and Nvidia earnings/OPEX 'next week'. Listing approx 2026-11-14. Host Jamal floated a conspiracy-driven 'this is the bottom' view, not recorded as a call."
+}

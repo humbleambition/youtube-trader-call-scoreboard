@@ -1,0 +1,280 @@
+{
+ "video_id": "VJO5coIqlyE",
+ "channel": "Geeks of Finance",
+ "title": "Traders Are Quietly Positioning For What's Next",
+ "video_date": "2026-11-23",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Anthony and Sean (Geeks of Finance)",
+ "macro_themes": [
+  {
+   "theme": "Relief rally after capitulation",
+   "view": "Big Nvidia-led gap up only repairs back to Thursday's levels; damage of recent weeks not fixed and the real test is 7,500-7,600 on SPX."
+  },
+  {
+   "theme": "Elevated volatility",
+   "view": "VIX in upper 20s with positive GEX is a mild red flag even after a 32% VIX crush."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7237,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7000
+    ],
+    "resistance": [
+     7300,
+     7500,
+     7548,
+     7600
+    ],
+    "invalidation": null
+   },
+   "condition": "Real decision comes at 7,500-7,600 where the downtrend line and 50-day EMA meet",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Largest weekly GEX at 7300, 7000 second; wide dispersion shows uncertainty; still 300 points below the 50-day EMA.",
+   "conviction": "low",
+   "timestamp": "1:30",
+   "quote": "the real decision is going to come up here around the 7,500 to 7,600 level"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     25,
+     20
+    ],
+    "resistance": [
+     27.74,
+     30,
+     35,
+     40
+    ],
+    "invalidation": null
+   },
+   "condition": "Closes below 25 open a retest of 20; a close above 30 risks a retest of 35 or 40",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX closed below its HMA (bullish for stocks) but net GEX rose vs Friday and there is a large GEX/flow concentration at the 30 strike.",
+   "conviction": "low",
+   "timestamp": "4:20",
+   "quote": "if we see the VIX with a close above 30... we might want to watch out for a retest of 35 or even 40"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 165.19,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 200,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     130
+    ],
+    "resistance": [
+     180,
+     194.68,
+     200,
+     240
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Flipped into positive gamma with heavy call flow 130-180; 200 strike gamma coincides with the 50-day EMA, though still below its 20-day SMA and downtrend line.",
+   "conviction": "low",
+   "timestamp": "5:40",
+   "quote": "it looks like NVIDIA has flipped into positive gamma exposure today with a potential target up here at this 200 strike"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": 700,
+   "short_term": {
+    "bias": "bullish",
+    "target": 800,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 800,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700,
+     676
+    ],
+    "resistance": [
+     750,
+     800
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Closed back above the 700 strike, its largest gamma exposure; they hold short 725 puts in a diagonal and expect consolidation around 700 with a move to 750-800.",
+   "conviction": "medium",
+   "timestamp": "6:30",
+   "quote": "closing above that level, I think there's a decent chance for Micron to trade between 7 and 800 in the coming week",
+   "clarity": "clear",
+   "clarity_reason": "after closing above 700, expects it to trade 700-800 in the coming week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "IWM",
+   "instrument_quoted": "IWM",
+   "price_at_call": 265.74,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     260
+    ],
+    "resistance": [
+     266.36,
+     270,
+     275,
+     290
+    ],
+    "invalidation": null
+   },
+   "condition": "Needs a daily close above 270, better 275, to have a shot higher",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Still strongly negative GEX though improved; closed just below the HMA; large call flow at 290.",
+   "conviction": "low",
+   "timestamp": "8:30",
+   "quote": "We need to see IWM capture 270 on a daily close. Even better would be capturing 275"
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": 597.91,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     550,
+     575,
+     580,
+     600
+    ],
+    "resistance": [
+     675,
+     700,
+     750
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Back in positive gamma but chart still bearish below the 50-day EMA; they like a put diagonal around 600 for premium with support near 550.",
+   "conviction": "low",
+   "timestamp": "9:40",
+   "quote": "Looking at the chart, however, things are still looking pretty bearish"
+  }
+ ],
+ "notes": "Host says next three sessions are Tuesday, Wednesday, Friday with Thursday closed for Thanksgiving, so recorded Monday 2026-11-23 after the close. MU price_at_call approximate ('getting back above 700')."
+}

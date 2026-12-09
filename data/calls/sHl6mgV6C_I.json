@@ -1,0 +1,509 @@
+{
+ "video_id": "sHl6mgV6C_I",
+ "channel": "Trade Brigade",
+ "title": "EMERGENCY UPDATE: Jensen Reinstated As CEO",
+ "video_date": "2026-11-23",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Trade Brigade host",
+ "macro_themes": [
+  {
+   "theme": "Still a downtrend",
+   "view": "The Jensen gap-up is bear-market violence; indices remain below declining 20/50/200-day averages and the 11/5 low, so it is too early to call a bottom (analog: April tariff-tantrum low took ~10 days to set a higher low)."
+  },
+  {
+   "theme": "Lack of leadership and Fed hikes",
+   "view": "No leadership in tech names that matter and a Fed hiking cycle are headwinds; risk-off sectors (healthcare, utilities, staples) led intraday."
+  },
+  {
+   "theme": "Nvidia catalysts exhausted",
+   "view": "Positive Nvidia news was priced in at the open; further headlines before Jensen's Dec 1-2 testimony are more likely negative."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     724.5,
+     700,
+     697.84
+    ],
+    "resistance": [
+     726.5,
+     733
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY gap-up stalls under the 11/5 low and declining moving averages; he wants failure patterns near 726-733 to short toward the 'unaffected' pre-news price and possibly the 697.84-700 monthly higher-low shelf.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "being overly optimistic about continued upside here is not... what I think is going to bear the most fruit in the next coming days. Instead... looking for failure patterns",
+   "clarity": "clear",
+   "clarity_reason": "Says upside optimism won't pay in coming days; looking to short failure patterns",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     647.25
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Shorts on a loss of 647.25 or a rejection at the daily 20 SMA",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ reclaimed the 11/5 low on Nvidia's weight but sits under overhead supply; he expects a lower high and another leg down before any durable uptrend.",
+   "conviction": "medium",
+   "timestamp": "19:00",
+   "quote": "I do believe before we go higher, we will go lower",
+   "clarity": "clear",
+   "clarity_reason": "States 'before we go higher, we will go lower' as his view",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     270.4
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fed headwinds; a rejection at the level would be a weekly bear-flag retest similar to QQQ.",
+   "conviction": "low",
+   "timestamp": "19:30",
+   "quote": "I do believe that this ultimately, you know, may look something along those lines... a rejection of that level would just be a bear flag retest",
+   "clarity": "vague",
+   "clarity_reason": "'May look something along those lines'; hedged analogy to QQQ",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     160,
+     135.9
+    ],
+    "resistance": [
+     171.5
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "The Jensen-back headline was priced in this morning; remaining headlines before the December testimony are more likely negative.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "I think we ran out of all the positive catalysts as of this morning at 8:30 or whenever the headline dropped",
+   "clarity": "vague",
+   "clarity_reason": "Says positive catalysts used up; direction inferred, no explicit call or horizon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     649
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Benefit of the doubt as long as MU stays above 649",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nice remount and gap closure; relative strength vs SanDisk, favored as the long side of a DRAM pair.",
+   "conviction": "low",
+   "timestamp": "36:30",
+   "quote": "I would have to give MU the benefit of the doubt if prices were able to stay over this 649",
+   "clarity": "vague",
+   "clarity_reason": "'Benefit of the doubt' if holds 649; relative pair-trade framing, hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SNDK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Relatively weak vs MU; short side of the DRAM pair.",
+   "conviction": "low",
+   "timestamp": "37:00",
+   "quote": "it's MU longs, SanDisk shorts more likely than not",
+   "clarity": "vague",
+   "clarity_reason": "Short leg of a relative pair, 'more likely than not'; no outright direction",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held the daily 200 SMA, relative strength vs Broadcom; long side of a pair, though not a compelling location yet.",
+   "conviction": "low",
+   "timestamp": "38:45",
+   "quote": "we probably want AMD long and AVGO short",
+   "clarity": "vague",
+   "clarity_reason": "Long leg of pair; says location not compelling for new trades",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AVGO",
+   "instrument_quoted": "AVGO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     301.6,
+     308.85
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Breakdown underneath 301.60",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Protracted downtrend well below the daily 200 SMA; short side of the AMD/AVGO pair on a break of consolidation.",
+   "conviction": "medium",
+   "timestamp": "35:00",
+   "quote": "I'm very interested in in Broadcom breaking down basically. Um, that would be underneath 301 60",
+   "clarity": "clear",
+   "clarity_reason": "Interested in Broadcom breaking down under 301.60 in protracted downtrend",
+   "trigger": {
+    "level": 301.6,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gap closed; may give a look-above-and-fail on the moving averages and fade as a lower high.",
+   "conviction": "low",
+   "timestamp": "36:00",
+   "quote": "maybe meta just comes in, gives a... look above and fail on the moving averages, rejects the overhead range and that's just a lower high",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe... there's some way' it fails; hedged scenario",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     154.25
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "As long as PLTR holds 154.25",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed breakdown with a clean remount and strong close; potential higher low with slight relative strength.",
+   "conviction": "low",
+   "timestamp": "42:45",
+   "quote": "I actually like this Palantir look quite a bit headed into tomorrow as a potential higher low",
+   "clarity": "vague",
+   "clarity_reason": "Likes potential higher low but says could be sideways or retest low",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TEAM",
+   "instrument_quoted": "TEAM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Inverted chart looks like a classic long, so the real chart is a short on a look-above-and-fail of the 8 EMA with more gap below.",
+   "conviction": "medium",
+   "timestamp": "1:02",
+   "quote": "So I think we could short TEAM",
+   "clarity": "clear",
+   "clarity_reason": "'TEAM looks like a short' as next-day setup with gap below",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AFRM",
+   "instrument_quoted": "AFRM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Inverted chart shows a first pullback over the 8 EMA, so likely a short on a look above and fail.",
+   "conviction": "low",
+   "timestamp": "1:14",
+   "quote": "That's probably a short. It's probably a short. Affirm short.",
+   "clarity": "clear",
+   "clarity_reason": "'That looks lower to me... Affirm short' as next-day setup",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from transcript: 'Today is Monday, November 23rd'; end-of-day routine at the close. Many scanner names (INTC, ORCL, PANW, TLN, RBLX, etc.) were watch-list mentions only and skipped. SpaceX and MSFT discussed as weak but without a clear call; skipped."
+}

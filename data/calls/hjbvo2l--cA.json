@@ -1,0 +1,57 @@
+{
+ "video_id": "hjbvo2l--cA",
+ "channel": "Verified Investing",
+ "title": "How To Get Paid To Sell A Stock You Already Own",
+ "video_date": "2026-10-28",
+ "date_source": "listing",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Jake Sweeney (Verified Investing), with Tabby Pierce",
+ "macro_themes": [
+  {
+   "theme": "Selling premium",
+   "view": "Covered calls at technical resistance get paid for a sale you'd make anyway; post-earnings IV crush makes premium cheap for sellers."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "SOFI",
+   "instrument_quoted": "SOFI shares / Jan 15 $18 call",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     18.51,
+     18.5
+    ],
+    "invalidation": null
+   },
+   "condition": "Covered call: sell the Jan 15 $18 call against 100 shares, expecting price to stay below the ~18-18.50 resistance.",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gap fill at 18.51 and a down-sloping trendline from the Feb 10 high meet at ~18-18.50, capping the post-earnings rip.",
+   "conviction": "low",
+   "timestamp": "9:55",
+   "quote": "$18 is the ceiling above and we get paid for a sale you would make anyway."
+  }
+ ],
+ "notes": "Educational options segment. No weekday stated; SoFi 'reported earnings just this morning', which other videos place on Tue Oct 27, but approx_date kept per spec. Strike stated as 17 then corrected to 18; premium quoted as $70, $138 and finally $95."
+}

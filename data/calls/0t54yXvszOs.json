@@ -1,0 +1,351 @@
+{
+ "video_id": "0t54yXvszOs",
+ "channel": "StockedUp",
+ "title": "Nvidia Is About To Surprise A LOT Of People…",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Mike and Tom (StockedUp)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia CEO resignation",
+   "view": "Jensen Huang's exit hit Nvidia and briefly sold off the market; banks are slashing price targets."
+  },
+  {
+   "theme": "US-Iran conflict",
+   "view": "The conflict is not set to end soon, which keeps energy supply constrained and supports energy stocks."
+  },
+  {
+   "theme": "Inflation and rates",
+   "view": "Inflation will stay a priority into the Dec 9 rate decision; Fed speakers are floating hikes, which hurts long Treasuries."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "The S&P enters a historically strong Black Friday window and the 200-day streak historically leads to gains, though Nasdaq rebounds of this kind have often been followed by another dip."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     755,
+     753,
+     744
+    ],
+    "resistance": [
+     762,
+     763,
+     768,
+     770
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPY breaks above 762-763, a move to 768-770; if it breaks below 753, a sell-off to 744.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY double-topped at the 762-763 range; levels either side define the next move in a choppy market.",
+   "conviction": "low",
+   "timestamp": "5:40",
+   "quote": "If the SPY is able to break past that, I think it would be a good sign and we could see a jump up to around 768 to 770."
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "The US-Iran conflict is not ending soon and supply is constrained, so energy companies should do well; XLE is rebounding after a sell-off.",
+   "conviction": "medium",
+   "timestamp": "9:50",
+   "quote": "I think that is the perfect environment for energy companies ... energy companies are set to do quite well.",
+   "clarity": "vague",
+   "clarity_reason": "Energy 'set to do well' on macro thesis, no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "VG",
+   "instrument_quoted": "VG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Venture Global exports cheap North American natural gas and has longer-term growth potential in a supply-constrained market.",
+   "conviction": "medium",
+   "timestamp": "10:15",
+   "quote": "I think they have a lot of growth potential in a longer term sense"
+  },
+  {
+   "group": "stocks",
+   "ticker": "CAT",
+   "instrument_quoted": "CAT",
+   "price_at_call": 550,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 700,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Caterpillar is about 50% off its highs and starting to rebound with AI infrastructure names; a gap fill would take it to test $700.",
+   "conviction": "medium",
+   "timestamp": "11:30",
+   "quote": "I still like Cat over the next couple of weeks, the couple of months ... it will simply come up and test $700.",
+   "clarity": "vague",
+   "clarity_reason": "Weeks-to-months horizon for a $700 test",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     600
+    ],
+    "invalidation": null
+   },
+   "condition": "needs to break $600 tomorrow",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "AMD has been skyrocketing; it is on the radar for quick scalps if it breaks $600.",
+   "conviction": "low",
+   "timestamp": "11:58",
+   "quote": "AMD, a competitor to Nvidia, is on my radar as well for quicker scalps, but it really needs to break $600 tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "Scalp long only if AMD breaks $600 tomorrow",
+   "trigger": {
+    "level": 600.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Rising inflation, the ongoing Iran conflict and hawkish Fed talk ahead of Dec 9 keep pressure on long-term Treasuries.",
+   "conviction": "medium",
+   "timestamp": "12:30",
+   "quote": "So TLT is on the downside radar, not only in a short-term sense, but also in a medium-term sense as well.",
+   "clarity": "clear",
+   "clarity_reason": "TLT on downside radar short term",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ADBE",
+   "instrument_quoted": "ADBE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 259,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     220,
+     230
+    ],
+    "resistance": [
+     258,
+     260,
+     270,
+     295
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Adobe touched its repeatedly held 220-230 support; past bounces from there ran 3-5 days to 258-260.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "I wouldn't be surprised if it got up to at least that 258 to 260 range, if not even higher than that, towards 270",
+   "clarity": "clear",
+   "clarity_reason": "Watching a continued short-term swing bounce to 258-260",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ALKS",
+   "instrument_quoted": "ALKS",
+   "price_at_call": 47,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "A $525k bet on Dec 18 50-strike calls plus an uptrend that broke its downtrend, mimicking the June run.",
+   "conviction": "low",
+   "timestamp": "17:40",
+   "quote": "I think it has some good potential for the next couple of weeks.",
+   "clarity": "vague",
+   "clarity_reason": "'Good potential' over a couple of weeks; options-flow idea",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from context: host says PPI comes out 'tomorrow ... to end the week' (Friday), so recorded Thursday Nov 12 after close; also existing home sales released 'today'. SPY call is two-sided with no preference (mixed). VG has no short-term view. TLT kept as its own ticker (long Treasury ETF)."
+}

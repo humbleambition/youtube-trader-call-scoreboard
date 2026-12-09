@@ -1,0 +1,109 @@
+{
+ "video_id": "AtEyrDxfrWY",
+ "channel": "Meet Kevin",
+ "title": "This Crash is Exceptional.",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "VIX spike",
+   "view": "VIX rose 69% intraday, the third-largest in 36 years; such flush-outs (fund blowups) have usually been followed by higher S&P one week to one month later."
+  },
+  {
+   "theme": "Data center fears overdone",
+   "view": "86% of 2027 data center construction is already vertical; Texas moratorium talk targets new approvals and would not bite until 2028-2030."
+  },
+  {
+   "theme": "Fed hold odds rising",
+   "view": "December hold odds jumped to 33%; falling 2-year yields signal less chance of another hike."
+  },
+  {
+   "theme": "Valuation compression",
+   "view": "Tech forward multiples compressed 45%, the most in a decade."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Historic VIX spikes from forced liquidations are usually buy-the-dip moments; TS Lombard says post-midterm selloffs rarely last.",
+   "conviction": "medium",
+   "timestamp": "19:40",
+   "quote": "This is the most extreme valuation compression seen in a decade. Which, in my opinion, just means baby, baby, buy the dip.",
+   "clarity": "clear",
+   "clarity_reason": "\"buy the dip\" after record valuation compression",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOXL",
+   "instrument_quoted": "SOXL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     39.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Sitting at the bottom of his fib retracement floor near 39.5; an Iran deal could spark it, but he warns of vol crush and avoids 3x products.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "Honestly, it could go straight up from here.",
+   "clarity": "vague",
+   "clarity_reason": "\"it could go straight up\"; won't trade it himself",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says CPI on the 10th is \"5 days away\" and jobs report is tomorrow = Thu Nov 5 after close (approx_date Nov 8). Nasdaq-100 closed down over 6%."
+}

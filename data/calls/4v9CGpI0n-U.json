@@ -1,0 +1,401 @@
+{
+ "video_id": "4v9CGpI0n-U",
+ "channel": "Verified Investing",
+ "title": "NVDA Scandal Triggers Buy Signal, Markets Rally, Bitcoin Breaking Down, Gold And Silver Bounce",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Nvidia scandal is a buying opportunity",
+   "view": "The CEO affair story causes a short-term drop in a stock already down 25% at a low forward P/E; news cycle will move on before strong earnings."
+  },
+  {
+   "theme": "Iran strike calculus",
+   "view": "Trump likely held off striking Iran after the midterms because markets had fallen; oil resuming its decline."
+  },
+  {
+   "theme": "Unconfirmed S&P breakdown",
+   "view": "S&P broke an underbelly trend line without confirmation, so it is 50/50 between a real breakdown and a retail fake-out."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 175.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     175,
+     165
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 175,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Short-term scandal drop into descending trend line support, secondary support near 165; expects buyers will not change plans.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "my guess is this is a bounce opportunity both as a day trade and a swing trade on Nvidia.",
+   "clarity": "clear",
+   "clarity_reason": "Own guess of a bounce as day and swing trade",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A confirming lower close sends it to 7,000; climbing back above the broken line negates the breakdown",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the trend line but lacks his confirmation signal (a second lower close), so odds are about 50/50.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "right now it's 50/50. Is it a breakdown? Is it not?"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     488
+    ],
+    "invalidation": null
+   },
+   "condition": "Day-trade short at the 488 gap fill",
+   "action": "short",
+   "entry": 488,
+   "stop": null,
+   "method": "technical",
+   "reason": "Climbing as the Nvidia alternative; gap fill about $20 above.",
+   "conviction": "medium",
+   "timestamp": "7:50",
+   "quote": "there's a gap fill around 488. ... I would look for a potential day trade short on that one.",
+   "clarity": "clear",
+   "clarity_reason": "Day-trade short at the 488 gap fill",
+   "trigger": {
+    "level": 488,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRVL",
+   "instrument_quoted": "MRVL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 200,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     140,
+     125
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down ~50% in a week and a half, tagged the bottom of a descending parallel channel; he is long.",
+   "conviction": "medium",
+   "timestamp": "8:10",
+   "quote": "We should see a massive bounce when this finally bounces. The question I guess is is does it bounce off the parallel here or does it come down to 125 first",
+   "clarity": "vague",
+   "clarity_reason": "Bounce timing open; may drop to 125 first",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 600,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     550,
+     600
+    ],
+    "invalidation": null
+   },
+   "condition": "If it returns to the ~550 line, expects a break above toward 600",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fourth test of the high and this time closed above, weakening the line.",
+   "conviction": "medium",
+   "timestamp": "8:50",
+   "quote": "if it comes back up to this line again, this line which is around 550, my guess is it will break above and continue up towards 600.",
+   "clarity": "clear",
+   "clarity_reason": "If it returns to 550 expects break toward 600",
+   "trigger": {
+    "level": 550,
+    "side": "above"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Retested the 1980/2011 breakout zone below $50 where he bought; possible bull flag.",
+   "conviction": "medium",
+   "timestamp": "10:40",
+   "quote": "we could be starting to form a little bull flag here on silver."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 4120,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4350,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3875
+    ],
+    "resistance": [
+     4150,
+     4350
+    ],
+    "invalidation": null
+   },
+   "condition": "Taking out 4,150 opens a move to about 4,350",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced from about 3,875 to 4,120 but stuck in a sideways chop zone; he is a gold bull.",
+   "conviction": "medium",
+   "timestamp": "11:30",
+   "quote": "If you can take out this 4150 level, it opens the door to a move up to about 4350.",
+   "clarity": "clear",
+   "clarity_reason": "Taking out 4150 opens 4350",
+   "trigger": {
+    "level": 4150,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the wedge pattern; Monday relief selling after no weekend strike on Iran.",
+   "conviction": "medium",
+   "timestamp": "12:40",
+   "quote": "for the most part, I would rather be short than long on oil in the near term.",
+   "clarity": "clear",
+   "clarity_reason": "Rather be short than long near term",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 67000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     71700,
+     67000
+    ],
+    "resistance": [
+     75000,
+     75500
+    ],
+    "invalidation": null
+   },
+   "condition": "Needs to recapture 75,000-75,500 by end of day; a break of ~71,700 targets 67,000",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lost 75,500 support even while tech rallies.",
+   "conviction": "medium",
+   "timestamp": "13:40",
+   "quote": "If it breaks, we're going back to 67,000 on the chart of Bitcoin.",
+   "clarity": "clear",
+   "clarity_reason": "Break of ~71,700 targets 67,000",
+   "trigger": {
+    "level": 71700,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "\"Happy Monday\" after the weekend Nvidia scandal = Mon Nov 9 (approx_date Nov 8). Interprets \"717\" as 71,700 and \"755\" as 75,500."
+}

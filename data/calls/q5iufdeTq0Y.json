@@ -1,0 +1,66 @@
+{
+ "video_id": "q5iufdeTq0Y",
+ "channel": "ShadowTrader",
+ "title": "Should you buy gold at $4,000?",
+ "video_date": "2026-10-27",
+ "date_source": "listing",
+ "recorded_when": "premarket",
+ "video_type": "metals",
+ "speaker": "Peter Reznicek, ShadowTrader",
+ "macro_themes": [
+  {
+   "theme": "Fed and gold",
+   "view": "Gold needs expectations of lower rates to rally; he sees cuts possibly in 2027 but not 2026, so a dovish shift at Wednesday's FOMC is what gold waits for."
+  }
+ ],
+ "calls": [
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold futures chart",
+   "price_at_call": 4000,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4250,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000,
+     3989.1
+    ],
+    "resistance": [
+     4080,
+     4250
+    ],
+    "invalidation": null
+   },
+   "condition": "Buy only on a daily close above the downtrend line (~4080, back inside the old balance area); then expect at least a rotation to the top of balance ~4250.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Young 3-day balance at the key 4,000 level after a look below; no emotional reversal or downtrend break yet, so wait for the trendline break, which could make it a look-below-and-fail.",
+   "conviction": "medium",
+   "timestamp": "0:05",
+   "quote": "When you have a daily bar closing above this line, that is going to be the buy point in gold.",
+   "clarity": "clear",
+   "clarity_reason": "buy on close above trendline ~4,080, rotate to ~4,250",
+   "trigger": {
+    "level": 4080,
+    "side": "above"
+   }
+  }
+ ],
+ "notes": "'Good morning' and FOMC 'Wednesday of this week' (Oct 28) imply a Monday/Tuesday premarket recording, but no recording date stated; approx_date kept. Until the trigger he sees risk the consolidation drags on; he admits his earlier 'gold trade for rest of 2026' call was wrong. Trigger 4080 is the approximate trendline/balance-low level."
+}

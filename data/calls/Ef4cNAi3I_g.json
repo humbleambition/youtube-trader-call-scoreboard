@@ -57,7 +57,10 @@
    "reason": "Nasdaq has broken down to key levels; overvalued; expects 5-6% more downside short-term and 40-60% long-term.",
    "conviction": "high",
    "timestamp": "0:00",
-   "quote": "I think the Nasdaq is actually broken down... I don't think they will hold."
+   "quote": "I think the Nasdaq is actually broken down... I don't think they will hold.",
+   "clarity": "clear",
+   "clarity_reason": "Says Nasdaq has broken down, won't hold, and sees 5-6% more downside short term.",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -94,7 +97,10 @@
    "reason": "S&P only index holding up (consolidating) but expects it to break down; he is short S&P futures and would sell 7,800.",
    "conviction": "medium",
    "timestamp": "0:02",
-   "quote": "I would certainly be a seller in the S&P at 7,800."
+   "quote": "I would certainly be a seller in the S&P at 7,800.",
+   "clarity": "clear",
+   "clarity_reason": "Expects markets including the S&P to fall apart with more selling pressure; short S&P futures.",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -129,7 +135,10 @@
    "reason": "Russell has also broken down despite a rally today.",
    "conviction": "low",
    "timestamp": "0:01",
-   "quote": "Russell's also broken down."
+   "quote": "Russell's also broken down.",
+   "clarity": "clear",
+   "clarity_reason": "Says Russell has broken down and expects markets to fall apart near term.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -166,7 +175,10 @@
    "reason": "Bond market wants higher rates; futures bounce was a dead-cat bounce; short 10-year note futures, seller at 106 (futures price).",
    "conviction": "high",
    "timestamp": "0:03",
-   "quote": "I think the tens are going to 6%... I think there's a good chance to get there before the end of the year."
+   "quote": "I think the tens are going to 6%... I think there's a good chance to get there before the end of the year.",
+   "clarity": "vague",
+   "clarity_reason": "Tens to 6% 'before the end of the year'; longer horizon.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -203,7 +215,10 @@
    "reason": "Short bond futures; seller of the 30s at 107 in futures (bearish bond price = bullish yield).",
    "conviction": "medium",
    "timestamp": "0:03",
-   "quote": "I'm a seller of the tens at 106 in the futures... of the 30s at 107."
+   "quote": "I'm a seller of the tens at 106 in the futures... of the 30s at 107.",
+   "clarity": "vague",
+   "clarity_reason": "A sell level on bond futures (107), not a stated short-term yield move.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -240,7 +255,10 @@
    "reason": "Pricing in higher rates; held 4,000; trader would still short a rally, sees ~$130 more downside before a bottom, but buying physical long-term.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "I'd say 130 bucks on gold before we come to the bottom... I'm willing to average in because I think they're going to go higher."
+   "quote": "I'd say 130 bucks on gold before we come to the bottom... I'm willing to average in because I think they're going to go higher.",
+   "clarity": "vague",
+   "clarity_reason": "'I'd say' ~$130 more downside as a trader while buying long-term; no time frame.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -275,7 +293,10 @@
    "reason": "Silver down 50% from high; maybe ~$10 more downside, but accumulating physical as an investor.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "probably about 10 bucks more on silver if we're not at a bottom. But I have no problem as an investor buying some silver"
+   "quote": "probably about 10 bucks more on silver if we're not at a bottom. But I have no problem as an investor buying some silver",
+   "clarity": "vague",
+   "clarity_reason": "'Probably about 10 bucks more... if we're not at a bottom'; hedged.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -310,7 +331,10 @@
    "reason": "Favourite bullish chart; looks solid and strong despite pullback.",
    "conviction": "medium",
    "timestamp": "0:08",
-   "quote": "I think that Crowd is looking pretty bullish."
+   "quote": "I think that Crowd is looking pretty bullish.",
+   "clarity": "vague",
+   "clarity_reason": "Chart 'looking pretty bullish'; no time frame or committed move.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -345,7 +369,10 @@
    "reason": "Overbought and turning over the top.",
    "conviction": "medium",
    "timestamp": "0:08",
-   "quote": "Apple to me looks a little bit overbought and I'd like to be a seller"
+   "quote": "Apple to me looks a little bit overbought and I'd like to be a seller",
+   "clarity": "vague",
+   "clarity_reason": "'Looks a little bit overbought', would like to sell; no committed expectation.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -380,7 +407,10 @@
    "reason": "Named among really bearish charts.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "some charts that are are really uh bearish as as you look at the like uh Coin"
+   "quote": "some charts that are are really uh bearish as as you look at the like uh Coin",
+   "clarity": "vague",
+   "clarity_reason": "Named among bearish-looking charts; no forecast stated.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -415,7 +445,10 @@
    "reason": "Chart looks awful despite +$7 today.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "Monster look although it was up today seven bucks, it looks pretty awful."
+   "quote": "Monster look although it was up today seven bucks, it looks pretty awful.",
+   "clarity": "vague",
+   "clarity_reason": "Chart 'looks pretty awful'; no forecast stated.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -450,7 +483,10 @@
    "reason": "Chart looks awful.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "SMCI looks pretty awful as well."
+   "quote": "SMCI looks pretty awful as well.",
+   "clarity": "vague",
+   "clarity_reason": "Chart 'looks pretty awful'; no forecast stated.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -485,7 +521,10 @@
    "reason": "Smaller tech names like this break first before the big ones.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "the point with the stock like INOQ and some of these is these are the ones that typically break first"
+   "quote": "the point with the stock like INOQ and some of these is these are the ones that typically break first",
+   "clarity": "vague",
+   "clarity_reason": "General point that small tech names break first; no specific call.",
+   "trigger": null
   }
  ],
  "notes": "Date: host says Meta/Tesla report tomorrow; no explicit date, used listing. Gold ~$130 and silver ~$10 further downside stated as distances, not levels, so targets null. \"INOQ\" assumed to be IONQ. TNX price_at_call 5.1 is yield; 106/107 resistance are note/bond futures prices."

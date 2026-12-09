@@ -1,0 +1,278 @@
+{
+ "video_id": "jn2_H8W7KiU",
+ "channel": "Geeks of Finance",
+ "title": "The VIX Is Trying to Tell Us Something",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma",
+   "view": "Indices are in negative gamma across the board, with the largest GEX still higher (SPX 7,500); range 7,000-8,000 for most of 2026."
+  },
+  {
+   "theme": "Rising VIX lows",
+   "view": "VIX has made rising lows since October and closed 23.30, not in favor of bulls."
+  },
+  {
+   "theme": "Bitcoin as risk barometer",
+   "view": "Bitcoin retesting the 60k multi-year pivot is a crucial tell for risk assets."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7417.12,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7400,
+     7350,
+     7300,
+     7000
+    ],
+    "resistance": [
+     7500,
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPX declines below 7,400, look to 7,350 and 7,300 support",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Price below turning moving averages, negative gamma and rising VIX; weakness of the last two sessions could bring a retest of the Nov 5 low with 7,350/7,300 next support below 7,400.",
+   "conviction": "low",
+   "timestamp": "1:00",
+   "quote": "We could be seeing another retest of that low coming here, especially the weakness over the previous two trading sessions",
+   "clarity": "vague",
+   "clarity_reason": "\"could be seeing another retest of that low\"; hedged",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 23.3,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     18
+    ],
+    "resistance": [
+     22,
+     25
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX respecting a rising-lows uptrend since October, closing above the 22 GEX strike.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "with the VIX closing today at 23.30, volatility is certainly not in favor of market bulls at this point.",
+   "clarity": "vague",
+   "clarity_reason": "says volatility doesn't favor bulls; VIX direction inferred, not stated",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": 65000,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     60000,
+     20000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If 60,000 fails, little support until 20,000",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "60k has been a key pivot for five or six years; if it fails there is little support until 20k.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "especially if that 60,000 level fails. There's really not a whole lot of support that we see until you get all the way down to 20,000."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     350,
+     346,
+     339.36
+    ],
+    "resistance": [
+     360,
+     380
+    ],
+    "invalidation": null
+   },
+   "condition": "Will roll short puts if Apple holds above 350",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Strong uptrend and holiday seasonality with positive GEX up to 380; expects a test of 346-348 support but continuation into year end; holding diagonal spread.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "We think this is going to continue running strong into the end of the year."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": 518.11,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     516.27
+    ],
+    "resistance": [
+     550,
+     575
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Pulled back into 50-day EMA support with large GEX at 550/575 above; good risk/reward to enter diagonals and call debit spreads.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "as we've seen Microsoft pull back into this support area we actually like this from a risk reward standpoint of entering a new position",
+   "clarity": "clear",
+   "clarity_reason": "likes entering new bullish positions at 50-day EMA support now",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150
+    ],
+    "resistance": [
+     200
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Holding December OTM call debit spread; waiting for earnings tomorrow before adding; further downside could be capitulation.",
+   "conviction": "low",
+   "timestamp": "6:00",
+   "quote": "We're going to sit on our hands until earnings before we make any decisions as to what to do next"
+  }
+ ],
+ "notes": "Date: 'NVIDIA reporting earnings tomorrow', VIX expiration Wednesday, Anthropic IPO and November OPEX Friday, so Monday Nov 16 after the close. SPX close quoted as '74 17 12' = 7,417.12; QQQ closed 661.82. Bitcoin price 'mid 60,000s' approximated as 65000."
+}

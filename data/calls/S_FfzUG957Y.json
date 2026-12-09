@@ -77,7 +77,10 @@
    "reason": "Opened a small short position intraday.",
    "conviction": "low",
    "timestamp": "0:01",
-   "quote": "I just opened up a small short position on MSTR."
+   "quote": "I just opened up a small short position on MSTR.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report (small short), no view stated",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -112,7 +115,10 @@
    "reason": "Earnings risk; not a great deal at ~700 but holds long-term from a lower cost basis.",
    "conviction": "low",
    "timestamp": "0:04",
-   "quote": "Do I think that Meta is an incredibly good deal long-term at these levels? No. Am I invested in Meta long-term? Yes."
+   "quote": "Do I think that Meta is an incredibly good deal long-term at these levels? No. Am I invested in Meta long-term? Yes.",
+   "clarity": "vague",
+   "clarity_reason": "Long-term value comment, no short-term direction",
+   "trigger": null
   },
   {
    "group": "stocks",

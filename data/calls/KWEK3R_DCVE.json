@@ -1,0 +1,225 @@
+{
+ "video_id": "KWEK3R_DCVE",
+ "channel": "tastylive",
+ "title": "Why a Cboe Floor Veteran Isn't Panicking About This Drop",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Todd \"Bubba\" Horwitz (guest) with Chris (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Bear market rallies",
+   "view": "Bear markets produce vicious, fast rallies that are selling opportunities; the selloff so far is orderly (VIX ~20, light volume)."
+  },
+  {
+   "theme": "AI off-balance-sheet debt",
+   "view": "Trillions in off-balance-sheet AI debt are starting to show up in earnings reports."
+  },
+  {
+   "theme": "Rates higher",
+   "view": "Inflation is massive; the Fed skipped a hike only because of the election; he expects at least one more hike and the 10-year well over 5%, maybe 6% by year-end."
+  },
+  {
+   "theme": "Oil fear premium",
+   "view": "Crude futures curve in backwardation signals a fear trade; he expects a big selloff regardless of Iran."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     28000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Another 3-4% down to ~3 standard deviations, then a sharp oversold bounce that should be sold; 28,000 is a potential short-term buy.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down ~3% at ~2 standard deviations from the mean; bear-market behavior; AI debt concerns.",
+   "conviction": "medium",
+   "timestamp": "0:40",
+   "quote": "I still think we're going much lower and I want to look to sell into the strength, not be a buyer of the dip."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7600
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "7,600 is a possible short-term buy play; any rally should be sold.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Same bear-market view as the Nasdaq; expects a rip-your-face-off rally in the next day or so that should be sold.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "I think you're looking at probably uh 7,600 in the uh S&P as a possible play here."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield (he sells 10-year and 30-year bond futures)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 6,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bond bounce is a short squeeze in a bear market; massive inflation and expected Fed hikes push yields well over 5%, possibly 6% by year-end.",
+   "conviction": "high",
+   "timestamp": "4:50",
+   "quote": "I think the bond market is a strong sell here. The futures, I think interest rates are going back well over 5%.",
+   "clarity": "clear",
+   "clarity_reason": "Calls bonds a strong sell; rates back well over 5%",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     104,
+     105,
+     120
+    ],
+    "invalidation": null
+   },
+   "condition": "Something crazy over the weekend in Iran could push it higher.",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Backwardation shows a fear premium (crude ~$20 cheaper a year out); lower highs from 120 to 104-105; refiners should resume refining.",
+   "conviction": "high",
+   "timestamp": "6:00",
+   "quote": "I'm short the crude market, and I'm willing to sell more. I believe that you're going to see a much bigger sell-off, no matter what happens in Iran.",
+   "clarity": "clear",
+   "clarity_reason": "Short crude and adding; expects a much bigger selloff",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold futures",
+   "price_at_call": 3906,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3600,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Broke 4,000; rising rates and margin-call selling; 3,600 now in play, though he'd sell put spreads rather than catch the knife.",
+   "conviction": "low",
+   "timestamp": "8:30",
+   "quote": "we are in 3600 is now in play going to the downside as I look at it.",
+   "clarity": "vague",
+   "clarity_reason": "Says 3,600 in play but would sell put spreads; mixed",
+   "trigger": null
+  }
+ ],
+ "notes": "'Heading into the weekend', 'back to it on Monday', Fed held 'on Wednesday', VIX compared to 'last Friday' -> Friday Oct 30, 2026. TNX bias is in yield terms (bullish = yields up = short bond futures, quoted ~107.18)."
+}

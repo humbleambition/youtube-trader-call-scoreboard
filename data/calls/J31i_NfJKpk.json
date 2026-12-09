@@ -1,0 +1,185 @@
+{
+ "video_id": "J31i_NfJKpk",
+ "channel": "Figuring Out Money",
+ "title": "The Noise Is Getting Louder",
+ "video_date": "2026-11-14",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Follow-through day",
+   "view": "The Nasdaq's follow-through day still stands; rebuild exposure gradually (~30%) in strong, consolidating names unless the rally-attempt low is breached."
+  },
+  {
+   "theme": "Bear strong regime",
+   "view": "S&P below the gamma flip and a declining Nasdaq 10-day MA keep volatility two-way and elevated."
+  },
+  {
+   "theme": "Dollar strength",
+   "view": "Dollar breaking higher pressures gold; bonds may offer a bounce trade if the dollar consolidates."
+  },
+  {
+   "theme": "2018 analog for yields",
+   "view": "Yields track the 2018 pattern that peaked and then collapsed into year-end along with stocks."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX / SPY expected moves",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7405,
+     7491
+    ],
+    "resistance": [
+     7631,
+     7705
+    ],
+    "invalidation": null
+   },
+   "condition": "Wants a recovery above a rising 5-day MA and the gamma flip before adding exposure",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Three sideways days around the weekly expected move after a follow-through day; distribution days and negative gamma argue for caution. Weekly SPX expected range ~7405-7705 (SPY 740-769).",
+   "conviction": "medium",
+   "timestamp": "19:20",
+   "quote": "I would personally like to see us back above a rising 5-day moving average, above gamma, above the gamma flip line"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Fast three-session push higher; still following the 2018 analog in which yields made a final high then collapsed.",
+   "conviction": "low",
+   "timestamp": "8:55",
+   "quote": "That's a pretty fast and furious move in just three sessions. So to see this thing consolidate or pull back in the near term makes some sense to me.",
+   "clarity": "vague",
+   "clarity_reason": "consolidate or pull back 'makes some sense', soft",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XHB",
+   "instrument_quoted": "Homebuilders ETF (XHB)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the market pushes higher and rates die down, homebuilders can retest their highs",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ran from 92 to ~108 since October on falling yields and is now pulling back; negatively correlated with yields.",
+   "conviction": "low",
+   "timestamp": "16:20",
+   "quote": "if we're going to get a push higher, they can easily come retest these highs and potentially go higher",
+   "clarity": "vague",
+   "clarity_reason": "condition with no price level, 'can' retest highs",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "UNH",
+   "instrument_quoted": "UnitedHealth Group",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     425
+    ],
+    "invalidation": null
+   },
+   "condition": "Main pivot ~425; a break of it would be the entry",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Cup-type pattern with volume drying up; not fully ready.",
+   "conviction": "medium",
+   "timestamp": "20:05",
+   "quote": "if it can set back up through and around this area could be a nice pop to back up to this upside"
+  }
+ ],
+ "notes": "Host states 'It is a Saturday, November 14th', so 2026-11-14 from transcript. Other watch-list names (Unity, Teladoc, GEN, Graphic Packaging) mentioned as setups without views; Bitcoin covered as a Saylor-to-Schiff sell signal already taken (position report)."
+}

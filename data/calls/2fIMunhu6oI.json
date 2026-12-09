@@ -1,0 +1,396 @@
+{
+ "video_id": "2fIMunhu6oI",
+ "channel": "Meet Kevin",
+ "title": "The Historic Stock Market REBOUND.",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Buy the dip",
+   "view": "Last Thursday's AI liquidation was overdone; he is 'bullish out of my mind' (9/10) and buying, echoing Morgan Stanley's buy-the-drop call."
+  },
+  {
+   "theme": "CPI decides December hike",
+   "view": "Market prices ~84% odds of a December hike; tomorrow's CPI (and Friday's PPI) set it, while falling 5-year inflation expectations argue for holding."
+  },
+  {
+   "theme": "AI capex intact",
+   "view": "Midterm regulation may push out some 2028 projects but demand drives capex; Microsoft is reshuffling partners, not cutting."
+  },
+  {
+   "theme": "Copper",
+   "view": "Not bearish like Citi; bullish from late Q1 2027 once it is clear how little the Democratic Congress can do."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 675,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     675,
+     650
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bounced right at the key 675 line after buying the dip at 650; Nasdaq 100 at 18.4x earnings, lowest since 2020; still expects all-time highs by Black Friday.",
+   "conviction": "medium",
+   "timestamp": "73:00",
+   "quote": "That's basically a bounce right at 675. That is bullish.",
+   "clarity": "clear",
+   "clarity_reason": "calls the bounce at 675 bullish and expects new highs soon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 173,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "CEO scandal is overblown; trades at about a 5 PEG.",
+   "conviction": "medium",
+   "timestamp": "72:00",
+   "quote": "Is Nvidia cheap now? Nvidia is dirt freaking cheap. Uh and no, I I think the Nvidia stuff is overblown."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     452
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy around 452",
+   "action": "buy",
+   "entry": 452,
+   "stop": null,
+   "method": "technical",
+   "reason": "The 452 line has repeatedly produced pops.",
+   "conviction": "medium",
+   "timestamp": "4:20",
+   "quote": "Anytime you get around 452, I'm a believer that you buy AMD and you get a nice pop off of this line pretty regularly.",
+   "clarity": "clear",
+   "clarity_reason": "buy AMD around the 452 line for a pop",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Memory names plowed through their 200-day; bearish since summer but now cheap enough to buy as a basket.",
+   "conviction": "medium",
+   "timestamp": "10:40",
+   "quote": "I think we're getting to the point where it makes sense to start buying them. like they've gotten cheap."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SNDK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Prefers NAND (SanDisk, Seagate) as NAND shortage should exceed memory ramp; collapse overblown.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "I actually like Seagate and SanDisk a little bit more than memory because I feel like NAND flash is going to be in shortage"
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Part of the storage/memory basket below the 200-day.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "I'll pick up a little Seagate and Micron, SanDisk, SK Hanks."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AVGO",
+   "instrument_quoted": "AVGO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     355
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Extremely cheap (about 6 PEG); wants it to recapture 355; prefers it to Google.",
+   "conviction": "medium",
+   "timestamp": "19:10",
+   "quote": "I just find them extremely cheap. Uh and I think like I think they're a buy"
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Would rather own Broadcom than Google.",
+   "conviction": "medium",
+   "timestamp": "84:40",
+   "quote": "I do not own Google. I embarrish Google."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SPACEX",
+   "instrument_quoted": "SpaceX (ticker not stated)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     132
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 132,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "132 recaptured; great buying entry given returns on investment.",
+   "conviction": "medium",
+   "timestamp": "84:20",
+   "quote": "I maintain 132 for SpaceX is a great buying entry point for SpaceX."
+  },
+  {
+   "group": "metals",
+   "ticker": "HG",
+   "instrument_quoted": "copper futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Copper down ~8% from September peak; wait for clarity on Democratic Congress in Q1 2027.",
+   "conviction": "medium",
+   "timestamp": "89:20",
+   "quote": "I'm actually bullish copper starting Q1, end of Q1 of next year"
+  }
+ ],
+ "notes": "Host says \"Today is November 9th\" (Monday). Answers yes to still expecting all-time highs by Black Friday (index not specified). Long livestream with ads; owns AMZN, META, MSFT, NVDA, SpaceX."
+}

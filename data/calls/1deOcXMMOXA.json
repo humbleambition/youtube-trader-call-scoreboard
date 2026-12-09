@@ -1,0 +1,184 @@
+{
+ "video_id": "1deOcXMMOXA",
+ "channel": "Geeks of Finance",
+ "title": "Options Traders Are Quietly Positioning for What's Next",
+ "video_date": "2026-11-08",
+ "date_source": "estimated",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma",
+   "view": "Strongly negative gamma exposure cuts both ways: it can fuel a fast squeeze higher or feedback selling."
+  },
+  {
+   "theme": "Elevated volatility",
+   "view": "VIX holding 25-28; the March-April high-vol regime lasted five to six weeks."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7376,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7350,
+     7300
+    ],
+    "resistance": [
+     7500
+    ],
+    "invalidation": null
+   },
+   "condition": "Risk down to 7,300 first; snapback of 150-200 points possible within one or two sessions",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "SPX at the bottom of the weekly gamma exposure range with GEX at -1.4B, extreme negative positioning often precedes a mean reversion bounce.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "the potential for a quick snapback move of 150 to 200 points could come within one or two trading sessions.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'potential... could come' snapback, with risk lower first",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 650,
+   "short_term": {
+    "bias": "bullish",
+    "target": 700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "GEX concentrated to the upside, dropping off below Thursday lows; a retest of 700 would still not repair the breakdown.",
+   "conviction": "medium",
+   "timestamp": "5:20",
+   "quote": "it is how the options market is currently positioned, at least for some sort of mean reversion play in the coming trading sessions.",
+   "clarity": "vague",
+   "clarity_reason": "Describes options positioning, not his own committed call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     400,
+     350
+    ],
+    "resistance": [
+     500
+    ],
+    "invalidation": null
+   },
+   "condition": "Break below 400 could mean a swift move to 350; a squeeze could reach 500",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Retesting the May earnings gap at 400 in strongly negative gamma, which can whipsaw both ways.",
+   "conviction": "medium",
+   "timestamp": "6:30",
+   "quote": "if Thursday's lows at 400 break, we could see a swift 50-point move to the downside down to the 350 level."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": 689.42,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     800,
+     900
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Down nearly 30% from 1,000; negative gamma rolled off and flow bet on a mean reversion bounce at 600/800 strikes.",
+   "conviction": "medium",
+   "timestamp": "7:50",
+   "quote": "Traders coming in betting on a mean reversion bounce."
+  }
+ ],
+ "notes": "Weekend video after the Thursday selloff and Friday close (SPX 7,376); no date stated. Reports a rolled short SPX 7350 put position."
+}

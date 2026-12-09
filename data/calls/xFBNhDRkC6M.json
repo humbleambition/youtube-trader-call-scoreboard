@@ -1,0 +1,100 @@
+{
+ "video_id": "xFBNhDRkC6M",
+ "channel": "tastylive",
+ "title": "Cem Karsan Called for a 25 to 40% Decline, and He Still Does",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Cem Karsan (guest) with Jamal Chandler",
+ "macro_themes": [
+  {
+   "theme": "Post-midterm risk window",
+   "view": "Still calls a 25-40% decline between November and June, most likely around December or January OpEx; bad news (Nvidia/Huang, Microsoft hack, hot CPI) is not coincidence but incentives after the midterms."
+  },
+  {
+   "theme": "Flows vs macro",
+   "view": "Vanna/charm and vol-compression flows are a massive headwind to a crash until December OpEx, peaking Dec 7-18; a ~10% one-week drop would be needed to activate put open interest."
+  },
+  {
+   "theme": "Fed as Kabuki theater",
+   "view": "A December hike is about credibility before a large new QE (~$10T in 6-9 months); any hikes will be unwound within six months."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Macro and administration incentives point to a 25-40% decline by June, most likely starting around Dec/Jan OpEx, while positive dealer flows keep the market choppy and supported near term.",
+   "conviction": "high",
+   "timestamp": "4:40",
+   "quote": "We said you know from November till June there is going to be a 25 to 40% decline. I've said that vocally."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX / S&P implied vol",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Vol compression and charm/vanna flows dominate into December OpEx; owns Jan-Mar vega and cheap tail puts for the eventual break.",
+   "conviction": "medium",
+   "timestamp": "18:10",
+   "quote": "So I'm saying I think vol compression is here. It's dominant.",
+   "clarity": "clear",
+   "clarity_reason": "Says vol compression is here and dominant into December OpEx",
+   "trigger": null
+  }
+ ],
+ "notes": "Date pinned: host says 'coming in hot on this Monday', Nvidia earnings 'this week', and November expiration 'this Friday' -> Monday Nov 16, 2026. Transcript spells him 'Jim Karzan/Carzon' and 'Kai Wealth'; he is Cem Karsan of Kai Wealth."
+}

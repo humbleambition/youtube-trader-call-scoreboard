@@ -52,7 +52,13 @@
    "reason": "Trend line at 81k breaking; high yields drawing money away. Long-term target 175k in 1-2 years.",
    "conviction": "medium",
    "timestamp": "0:03",
-   "quote": "81,000 a daily close below. It opens up the door to retest this low pivot at 75,500."
+   "quote": "81,000 a daily close below. It opens up the door to retest this low pivot at 75,500.",
+   "clarity": "clear",
+   "clarity_reason": "Near term coming down; daily close below 81,000 opens 75,500",
+   "trigger": {
+    "level": 81000,
+    "side": "below"
+   }
   },
   {
    "group": "crypto",
@@ -89,7 +95,10 @@
    "reason": "Key break line lost; main accumulation below 2,000.",
    "conviction": "medium",
    "timestamp": "0:12",
-   "quote": "this is where majority of my buy is going to be sitting... anything below 2,000"
+   "quote": "this is where majority of my buy is going to be sitting... anything below 2,000",
+   "clarity": "vague",
+   "clarity_reason": "Names buy levels below 2,000; no committed direction",
+   "trigger": null
   }
  ],
  "notes": ""

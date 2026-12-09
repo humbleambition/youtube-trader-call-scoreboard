@@ -1,0 +1,143 @@
+{
+ "video_id": "sGO3umQhb4U",
+ "channel": "Arete Trading",
+ "title": "PREMARKET LIVE: The Trading Floor | Key Levels + Stocks to Watch",
+ "video_date": "2026-11-19",
+ "date_source": "estimated",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Tariff shock",
+   "view": "New tariff threats this morning on a low-liquidity week make it hard to commit capital; markets may wait until after Thanksgiving."
+  },
+  {
+   "theme": "Fragile AI trade",
+   "view": "Investment banks see the AI trade as dependent on one person; lack of follow-through after Nvidia's record gap up is troubling."
+  },
+  {
+   "theme": "Bottoming process",
+   "view": "Backfilling after the gap is normal bottoming behaviour, but taking out the recent low would mean 'the market is busted'."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     635,
+     607
+    ],
+    "resistance": [
+     640.5,
+     660
+    ],
+    "invalidation": null
+   },
+   "condition": "needs a close over 660 to confirm a bottom; a break of 607 implies a ~7.5% measured move toward 560",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "NQ 4h RSI back to neutral and rolling over; QQQ rejecting the 50% of the tariff bar; thinks a bottom is being carved out but cautious.",
+   "conviction": "medium",
+   "timestamp": "9:00",
+   "quote": "I'd be watching 640 50 up here. If I can't get through that, you have a problem."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "ES broke its flag after rejecting Monday's high; watching the tariff bar and the Nvidia-news bar; if the recent low goes, he expects much lower.",
+   "conviction": "medium",
+   "timestamp": "20:40",
+   "quote": "If you take out this low, if we take that low out, we're busted. The market is busted."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     600
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gapping below his swing stop and below the Nvidia-news bar; yesterday's low acting as resistance; put wall left at 600.",
+   "conviction": "medium",
+   "timestamp": "14:50",
+   "quote": "So nothing that's happening right now for for Micron is good.",
+   "clarity": "vague",
+   "clarity_reason": "Premarket description of weak action, no stated forecast",
+   "trigger": null
+  }
+ ],
+ "notes": "No date stated. Clues conflict: Nvidia earnings gap-up already happened, Anthropic ('Ant') already trading, 'usually a light week' and 'after Thanksgiving' could suggest Thanksgiving week; no single day is pinned, so listing date used. The 607 / 560 measured-move levels follow his Anthropic remarks and are attributed to QQQ with low confidence. Skipped his Anthropic short (ticker not given; 'if you can't get over 83, you're done') and Dell (undecided)."
+}

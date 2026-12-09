@@ -55,7 +55,10 @@
    "reason": "Series of tight high-momentum bull flags pausing at the 5-day MA; all trends up; long S&P via strategy.",
    "conviction": "high",
    "timestamp": "0:01",
-   "quote": "over the next week or so. We are expecting stocks to move higher."
+   "quote": "over the next week or so. We are expecting stocks to move higher.",
+   "clarity": "clear",
+   "clarity_reason": "'over the next week or so we are expecting stocks to move higher'",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -90,7 +93,10 @@
    "reason": "Long Nasdaq (QLD up ~45%); trend up, expecting continuation.",
    "conviction": "high",
    "timestamp": "0:01",
-   "quote": "the play is still long equities. We are long both the S&P 500 and the NASDAQ"
+   "quote": "the play is still long equities. We are long both the S&P 500 and the NASDAQ",
+   "clarity": "clear",
+   "clarity_reason": "Long Nasdaq and expecting stocks higher over the next week",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -125,7 +131,10 @@
    "reason": "Completed 100% measured move, choppy with bearish bars; expects a temporary pause/drift lower before the strong uptrend resumes.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "we're going to see yields potentially drift sideways or lower just temporarily"
+   "quote": "we're going to see yields potentially drift sideways or lower just temporarily",
+   "clarity": "clear",
+   "clarity_reason": "'over the next week... expecting yields to fade'; drift lower temporarily",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -160,7 +169,10 @@
    "reason": "Dollar breaking higher; all trend timeframes up; expects it to hold or drift sideways, not betting on a falling dollar.",
    "conviction": "low",
    "timestamp": "0:01",
-   "quote": "we are not betting on uh falling the dollar"
+   "quote": "we are not betting on uh falling the dollar",
+   "clarity": "vague",
+   "clarity_reason": "Dollar 'hold its ground or drift sideways' while noting it is breaking higher; mixed",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -195,7 +207,10 @@
    "reason": "Counter-trend bounce into resistance and the 50-day MA/overbought zone getting sold; downtrend. (Stacked-chart outlook says gold could drift sideways or higher, so mixed.)",
    "conviction": "low",
    "timestamp": "0:02",
-   "quote": "this is a counter trend rally... if the trend is down, it is likely to get sold into."
+   "quote": "this is a counter trend rally... if the trend is down, it is likely to get sold into.",
+   "clarity": "vague",
+   "clarity_reason": "Outlook says gold sideways or higher, chart comment says bounce gets sold; contradictory",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -230,7 +245,10 @@
    "reason": "Bounce into resistance being sold; moving averages sloping down; money flowing away from precious metals.",
    "conviction": "medium",
    "timestamp": "0:03",
-   "quote": "all the moving averages pretty much are sloping down, telling us that the the tide is going down."
+   "quote": "all the moving averages pretty much are sloping down, telling us that the the tide is going down.",
+   "clarity": "vague",
+   "clarity_reason": "Describes downtrend and selling into resistance; no explicit forecast or horizon",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -265,7 +283,10 @@
    "reason": "Oversold flush completed an ABC correction that shook out stops; trends higher; next measured move ~95k.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "we are looking for this to eventually find a bid and head on up to about 95,000"
+   "quote": "we are looking for this to eventually find a bid and head on up to about 95,000",
+   "clarity": "vague",
+   "clarity_reason": "'eventually' to 95k, also flags possible bear flag; hedged, no horizon",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -304,7 +325,10 @@
    "reason": "Up 1.8%, basing in an upward channel; reaction high toward prior highs/measured move 110-120, 115 the sweet spot.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "price is gunning for 110 120 somewhere in that range 115 obviously probably be that sweet spot"
+   "quote": "price is gunning for 110 120 somewhere in that range 115 obviously probably be that sweet spot",
+   "clarity": "vague",
+   "clarity_reason": "110-120 is a distant 'overall' target; 'could be a base'; no short-term horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -339,7 +363,10 @@
    "reason": "Energy stocks trending up with oil and wars.",
    "conviction": "low",
    "timestamp": "0:06",
-   "quote": "probably energy stocks continue to hold up"
+   "quote": "probably energy stocks continue to hold up",
+   "clarity": "vague",
+   "clarity_reason": "'probably continue to hold up'; soft, no horizon",
+   "trigger": null
   }
  ],
  "notes": "Host states 'Monday, October 12th' (Canadian Thanksgiving). Gold quoted 'around 186' in transcript, unit unclear (likely truncated futures price), so price_at_call left null. Gold bias is mixed: intraday says counter-trend rally being sold, while the weekly stacked-chart outlook says sideways or higher; recorded bearish short-term per the more specific chart talk. GDX/miners down ~1%, no call."

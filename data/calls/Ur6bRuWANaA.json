@@ -47,7 +47,10 @@
    "reason": "QQQ has dropped below key levels to its trendline; XLK uptrend already broken and semis/DRAM rolling over.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "If you break trend, you're probably going to go here, somewhere at least to the middle of the balance area if not lower."
+   "quote": "If you break trend, you're probably going to go here, somewhere at least to the middle of the balance area if not lower.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on a trend break with no price level",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -82,7 +85,10 @@
    "reason": "SPY holding up better than the Qs; more neutral than bullish.",
    "conviction": "low",
    "timestamp": "0:00",
-   "quote": "Spy, I would say looks a little bit more bullish. Maybe not more bullish, more neutral."
+   "quote": "Spy, I would say looks a little bit more bullish. Maybe not more bullish, more neutral.",
+   "clarity": "vague",
+   "clarity_reason": "SPY 'more neutral'; description, no forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -117,7 +123,10 @@
    "reason": "Strong downside momentum into the trendline; break looks imminent.",
    "conviction": "medium",
    "timestamp": "1:00",
-   "quote": "you haven't broken trend yet in the semis, but it's imminent"
+   "quote": "you haven't broken trend yet in the semis, but it's imminent",
+   "clarity": "clear",
+   "clarity_reason": "Trend break 'imminent... looks like it's going to happen' for next couple sessions",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -152,7 +161,10 @@
    "reason": "Big rollover with all trends broken; expects a move down to prior lows.",
    "conviction": "medium",
    "timestamp": "2:00",
-   "quote": "I believe it could easily go lower because you're going to probably come down to this these prior lows"
+   "quote": "I believe it could easily go lower because you're going to probably come down to this these prior lows",
+   "clarity": "clear",
+   "clarity_reason": "Expects memory stocks down to prior lows: 'this is where the DRAM stocks are going to go'",
+   "trigger": null
   }
  ],
  "notes": "Date not stated ('Good morning'); listing date kept. DRAM recorded as a group label (no specific ticker quoted). No numeric levels given."

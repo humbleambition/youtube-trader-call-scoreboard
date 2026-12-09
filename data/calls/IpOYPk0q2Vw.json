@@ -1,0 +1,100 @@
+{
+ "video_id": "IpOYPk0q2Vw",
+ "channel": "tastylive",
+ "title": "Cem Karsan Warned This Was Coming. He Says the Unwind Is Just Starting.",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "macro_interview",
+ "speaker": "Cem Karsan",
+ "macro_themes": [
+  {
+   "theme": "Hedge fund deleveraging",
+   "view": "Record degrossing by long/short equity hedge funds (7.8% of books in October) is a positioning unwind that usually doesn't stop after four weeks."
+  },
+  {
+   "theme": "AI debt crowding out Treasuries",
+   "view": "AI debt through 2027 equals 29% of new Treasury notes and bonds, pushing the long end higher and breaking hyperscaler CDS; unsustainable without government intervention."
+  },
+  {
+   "theme": "Vanna and charm flows",
+   "view": "Structural Nov-Dec flows after vol expansion are positive, especially around the open, but they are just flows to be faded or sold into."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Nasdaq 100 down 10% into correction on vol compression-driven dispersion and record hedge fund deleveraging; macro AI-debt causes.",
+   "conviction": "high",
+   "timestamp": "2:00",
+   "quote": "I think it'll continue for some time. Once this stuff starts going, it can be a, you know, a freight train ... I would expect more pain"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (market generally)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "With no news tomorrow and the event passing, positive vanna/charm flows should support the market, though stuck funds may sell into it.",
+   "conviction": "low",
+   "timestamp": "7:05",
+   "quote": "we don't have any news tomorrow. I would still expect some support to this market oddly",
+   "clarity": "clear",
+   "clarity_reason": "Expects support for the market tomorrow with no news",
+   "trigger": null
+  }
+ ],
+ "notes": "Clip; date from 'the midterm elections ... begins tomorrow' and Monday-after-weekend morning rally = Mon Nov 2, 2026. Palantir earnings out during the segment (after the close). Host (Jim?) also cites November seasonality."
+}

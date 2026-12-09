@@ -1,0 +1,93 @@
+{
+ "video_id": "geRB9FT1ZdA",
+ "channel": "Ricky Gutierrez",
+ "title": "The Truth About The Market Crash: What You Need To Know Now",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Rate-hike fears",
+   "view": "Hawkish Goolsbee comments and a BofA call for three more hikes (Dec, Jan, Mar), with the 10-year above 5.1%, flipped a cool-PPI rally into a selloff."
+  },
+  {
+   "theme": "Patience on dip buying",
+   "view": "Do not buy the dip just because it is oversold; wait for support and a confirmed reversal."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 675.42,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "buy only after support holds and a reversal is confirmed",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oversold setup testing support but no reversal confirmation yet; believes markets eventually recover.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "we're not shorting at these what I view to be oversold levels."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "after confirmation of a reversal",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Has alerts to buy the dip on Nvidia (down ~3.6%) once a reversal is confirmed; not early.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "I could buy the dip on NVIDIA."
+  }
+ ],
+ "notes": "Date: PPI released that morning, \"de-risking going into the weekend\" (Friday), and Nvidia earnings \"Tuesday the 17th\" next week -> Friday 2026-11-13. Micron called \"really weak lately\" in passing (not recorded)."
+}

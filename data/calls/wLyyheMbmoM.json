@@ -55,7 +55,13 @@
    "reason": "Small-cap cyber stock (~$800M, >7% ADR) after a 107% run, forming shallowing consolidations like a coiled spring with institutional buying.",
    "conviction": "medium",
    "timestamp": "4:30",
-   "quote": "if we trigger at 13 and a quarter, I'll be long RPD with a stop at 1190"
+   "quote": "if we trigger at 13 and a quarter, I'll be long RPD with a stop at 1190",
+   "clarity": "clear",
+   "clarity_reason": "buy stop at 13.25 above prior day high",
+   "trigger": {
+    "level": 13.25,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -92,7 +98,10 @@
    "reason": "Top group, mid-cap with strong earnings/sales growth; tight consolidation after a 140% move with a shakeout and return to highs.",
    "conviction": "high",
    "timestamp": "8:00",
-   "quote": "I'm going to take this trade 10 days out of 10"
+   "quote": "I'm going to take this trade 10 days out of 10",
+   "clarity": "clear",
+   "clarity_reason": "'take this trade 10 days out of 10'",
+   "trigger": null
   },
   {
    "group": "stocks",

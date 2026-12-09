@@ -1,0 +1,650 @@
+{
+ "video_id": "WLttJjAWNng",
+ "channel": "HJTrades",
+ "title": "THIS IS A MAKE OR BREAK SPOT FOR THE NASDAQ!",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "HJTrades host",
+ "macro_themes": [
+  {
+   "theme": "200-day reclaim",
+   "view": "Two daily closes back above the 200-day; a weekly close above it has historically marked the end of corrections, so odds favour a move back toward highs."
+  },
+  {
+   "theme": "Nvidia after Jensen",
+   "view": "Jensen's ouster did emotional damage; expects a dead-cat bounce to the 190-205 area and a stall, with weekly RSI oversold."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     679.83,
+     667.05,
+     661.14
+    ],
+    "resistance": [
+     695.25,
+     702.81,
+     711.62,
+     727.95,
+     762.86
+    ],
+    "invalidation": 679.83
+   },
+   "condition": "Losing today's low 679.83 puts QQQ back under the 200-day and invalidates the push",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Second daily close above the 200-day after a 7.5% bounce off last week's low; rejected at the daily 21 EMA twice but a weekly close above the 200-day signals a run to the 762.86 highs.",
+   "conviction": "medium",
+   "timestamp": "0:55",
+   "quote": "I don't think it makes sense to do that. I think it makes sense to push tomorrow/next week. I do.",
+   "clarity": "clear",
+   "clarity_reason": "States he expects QQQ to push tomorrow/next week",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     753.67,
+     749.6,
+     744.86,
+     741.03
+    ],
+    "resistance": [
+     760.4,
+     763.04,
+     765.97,
+     769.23
+    ],
+    "invalidation": 750
+   },
+   "condition": "As long as SPY isn't slammed 1-2% tomorrow it closes above the 200-day; losing today's low means a retest near 750",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off the 200-day and back through the weekly 21 EMA, but stalled at the daily 21 EMA four times; 'a hot mess', moves with QQQ.",
+   "conviction": "low",
+   "timestamp": "27:30",
+   "quote": "as long as they don't slap these things silly tomorrow, I'm telling you we actually will close above the 200 day moving average",
+   "clarity": "clear",
+   "clarity_reason": "'I'm telling you' SPY closes above the 200-day tomorrow",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 305,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 315,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     294.4,
+     290.47
+    ],
+    "resistance": [
+     299.25,
+     305,
+     315
+    ],
+    "invalidation": 290.47
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breaking out of a 1.5-2 week base with weekly RSI at 32.8, a level that preceded 10-20% two-week moves; money rotating from Nvidia.",
+   "conviction": "high",
+   "timestamp": "9:40",
+   "quote": "I'm looking for that move over the coming week slash next week on the next weekly candle there just to push into 305 to 315.",
+   "clarity": "clear",
+   "clarity_reason": "Looking for push to 305-315 over the coming week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 190,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     190,
+     204,
+     205
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gapped down 13% on Jensen's exit, bid ~11% off the open on huge volume; expects structure to build and a bounce into the 190-205 area (200-day at 204) before stalling; weekly RSI oversold.",
+   "conviction": "medium",
+   "timestamp": "15:55",
+   "quote": "We're still going to be looking for this 190 area to be retested. 190 to 205."
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 414.23,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 432.86,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     401.22,
+     414.23,
+     432.86,
+     450
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bullish engulfing and second close above the 200-day after a failed breakdown; Tesla-SpaceX merger talk.",
+   "conviction": "medium",
+   "timestamp": "15:55",
+   "quote": "I'm pretty sure within a few sessions we're going to see this thing move to 41423.",
+   "clarity": "clear",
+   "clarity_reason": "'Pretty sure within a few sessions' moves to 414.23",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 370,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     351.73
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New all-time high; dips should keep being bought, ideally a dip early next week to retest ~351.73.",
+   "conviction": "medium",
+   "timestamp": "16:55",
+   "quote": "I am looking for further upside. I'm looking for 370 plus here on Apple over these next one to two weeks.",
+   "clarity": "clear",
+   "clarity_reason": "Looking for 370+ over next one to two weeks",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 691.52,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     647.69,
+     691.52
+    ],
+    "invalidation": null
+   },
+   "condition": "If QQQ flies back toward highs, a break above 647.69 targets 691.52",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Back under the 200-day, consolidating; needs to clear the daily 21 EMA.",
+   "conviction": "low",
+   "timestamp": "19:25",
+   "quote": "Meta is going to break above 64769 and uh we have ourselves a nice move up to 69152 from there",
+   "clarity": "vague",
+   "clarity_reason": "Contingent on QQQ rallying back to highs; consolidating for now",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 255,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     265.34,
+     255
+    ],
+    "resistance": [
+     275.34,
+     287.2
+    ],
+    "invalidation": null
+   },
+   "condition": "Break of 265.34 sends it to ~255; above 275.34 targets all-time highs at 287.20",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gap-up green-to-red week with sellers at the highs; possible local top.",
+   "conviction": "low",
+   "timestamp": "20:30",
+   "quote": "I still will not be surprised if you have a local top being put in here on Amazon and you're going to stall out over the coming weeks",
+   "clarity": "vague",
+   "clarity_reason": "'Would not be surprised' local top over coming weeks; levels both ways",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TXN",
+   "instrument_quoted": "TXN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     315
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 315 it is poised for all-time highs, especially if QQQ moves",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Strongest chip name, dropped only 25% and has been basing for 1-1.5 months.",
+   "conviction": "low",
+   "timestamp": "24:50",
+   "quote": "Above 315, this thing's poised for all-time highs. If QQQ starts going, this thing's going to go.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on QQQ moving; all-time-high target with no horizon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     530,
+     535
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Heavy buying volume, 11% from all-time highs; 4-hour RSI overbought so a dip to the 21 EMA (~530-535) is likely and should be bought.",
+   "conviction": "medium",
+   "timestamp": "26:45",
+   "quote": "I think AMD is going to be the first chip stock to push back into all-time highs... But uh expect a dip."
+  },
+  {
+   "group": "stocks",
+   "ticker": "JNJ",
+   "instrument_quoted": "JNJ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     290
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Kept trekking higher to 286.08.",
+   "conviction": "low",
+   "timestamp": "27:55",
+   "quote": "I'm thinking this thing if it's not going to make a big move through 290 tomorrow, I'm I'm watching for a move on this name next week.",
+   "clarity": "clear",
+   "clarity_reason": "Expects a move through 290 tomorrow or next week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "DELL",
+   "instrument_quoted": "DELL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 420,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     384.69,
+     416
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bid ~46 points off the 200-day instead of breaking down.",
+   "conviction": "low",
+   "timestamp": "31:35",
+   "quote": "if market once starts snapping back... I'm I'm still thinking 400 to 420 could be that next stop here on Dell",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on market snapping back; 'could be' next stop",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NET",
+   "instrument_quoted": "Cloudflare",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 370.35,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     337,
+     370.35
+    ],
+    "invalidation": null
+   },
+   "condition": "Break above 337 targets the 370.35 all-time high",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Clean retest of breakout and bounce off the 200-day, back above the daily 21 EMA with the cloud green.",
+   "conviction": "medium",
+   "timestamp": "32:30",
+   "quote": "I have to assume this thing wants to push... Break above 337. You got 370 35 current all-time high.",
+   "clarity": "clear",
+   "clarity_reason": "'Have to assume this thing wants to push' over next sessions; breakout above 337",
+   "trigger": {
+    "level": 337,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "'AMU' (likely Micron)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 990,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     858,
+     990
+    ],
+    "invalidation": null
+   },
+   "condition": "Get through 858 and the next level is 990",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Inside week, second close above the 200-day; AI trade starting to come back.",
+   "conviction": "low",
+   "timestamp": "33:55",
+   "quote": "Get through 858, you got 990. Okay. AI AI trades starting to come back.",
+   "clarity": "vague",
+   "clarity_reason": "Level map only (get through 858 then 990), no stated expectation",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TGT",
+   "instrument_quoted": "Target",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If it gaps down on earnings, look to buy the dip",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Aggressive year-long uptrend; prior earnings gap-downs were bought.",
+   "conviction": "medium",
+   "timestamp": "34:45",
+   "quote": "We see a dip off earnings. I'm going to expect that, you know, it probably is going to be bought there and I'm going to I'm going to look for a buy on it."
+  }
+ ],
+ "notes": "Host says 'they let Jensen go today' with Nvidia gapping down 13%, and 'one more day' to end of week, so Thursday 2026-11-12 from transcript (listing approx 2026-11-14). 'AMU' likely MU. Amazon downside levels transcribed as 655/55, read as 255. Microsoft and Shopify mentioned as wait-and-see."
+}

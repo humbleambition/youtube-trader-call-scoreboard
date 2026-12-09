@@ -1,0 +1,106 @@
+{
+ "video_id": "96IWbcHftyM",
+ "channel": "Meet Kevin",
+ "title": "The Economy JUST Flipped.",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Strong jobs report",
+   "view": "Payrolls 165k with prior revised up to 60k, unemployment 4.1%, wages +0.4%; labor market is recovering."
+  },
+  {
+   "theme": "Leverage-driven selloff",
+   "view": "Yesterday's selloff was mostly leveraged ETFs and hedge fund liquidations; 86% of 2027 data center construction is already vertical."
+  },
+  {
+   "theme": "December hike",
+   "view": "Odds of a December hike rose to 74%; fine as long as the 10-year stays below 4.9%."
+  },
+  {
+   "theme": "Iran deal",
+   "view": "Reports the US and Iran are moving closer to a breakthrough."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "stock market",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "An Iran deal sends it straight up",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Strong economic data and forced-liquidation selloff create a buy-the-dip opportunity.",
+   "conviction": "medium",
+   "timestamp": "10:50",
+   "quote": "I still maintain we get an Iran deal and we're going straight up. We might be going straight up even without an Iran deal here.",
+   "clarity": "vague",
+   "clarity_reason": "\"straight up\" tied to an Iran deal (no price level); \"might\" without one",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4.9
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Yields rose about 6bp on the jobs data; below 4.9 the top in yields holds.",
+   "conviction": "medium",
+   "timestamp": "8:30",
+   "quote": "As long as we're [snorts] still sitting below 4.9 we still got that top and yields in that's really good."
+  }
+ ],
+ "notes": "Jobs report day, the day after the big selloff (likely Fri Nov 6); no weekday or date stated, listing kept. Date from review: Reacts to the labor report that 'just came out' (October household survey, unemployment rate): jobs report Fri Nov 6 (EVENTS)."
+}

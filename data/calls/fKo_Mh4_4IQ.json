@@ -1,0 +1,62 @@
+{
+ "video_id": "fKo_Mh4_4IQ",
+ "channel": "tastylive",
+ "title": "Michael Burry Didn’t Say He Likes Nvidia, He Said You Will",
+ "video_date": "2026-11-18",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "deep_dive_stock",
+ "speaker": "tastylive host (Options Math Check)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia scandal",
+   "view": "Burry thinks the CEO scandal doesn't hurt the business and the market will see it as a trade soon, though he is not a long-term holder."
+  },
+  {
+   "theme": "Options pricing",
+   "view": "Elevated implied volatility after the drop prices in extra risk beyond earnings; ~44 IV is long-run fair value."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 177,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     165
+    ],
+    "resistance": [
+     243
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Down 30% from the October high near 243 after the scandal, IV elevated; host sold a put spread to buy a Jan 2028 call spread when fear was high.",
+   "conviction": "medium",
+   "timestamp": "7:10",
+   "quote": "I actually sold a put spread to buy uh a longer term call spread again in the Jan 2028 cycle."
+  }
+ ],
+ "notes": "No date or weekday stated for the recording; transcript treats Nvidia earnings (Tue Nov 17) as still ahead and Burry's Nov 10 post as recent, so the recording is likely Nov 11-16 and the listing estimate (Nov 18) is probably 1-3 days late. Burry's own view (not tempted long-term, still holding bearish NVDA/SMH bets) is reported, not the host's call. Short-term 'could jump back toward 220-230 within a month' was hedged, so no short-term bias recorded."
+}

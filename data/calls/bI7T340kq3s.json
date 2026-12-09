@@ -1,0 +1,140 @@
+{
+ "video_id": "bI7T340kq3s",
+ "channel": "tastylive",
+ "title": "Cem Karsan Says the Fed Is Just Putting On a Show, Here's the Endgame",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "macro_interview",
+ "speaker": "Cem Karsan (Kai Volatility), with Ilya Spivak on tastylive",
+ "macro_themes": [
+  {
+   "theme": "Fed is putting on a show",
+   "view": "Hawkish talk is about credibility; nothing changed since Jackson Hole and the Fed will not hike in December either."
+  },
+  {
+   "theme": "Endgame is Fed debt buying",
+   "view": "With everyone refinancing and hyperscaler cash spent on capex, the long end only comes down through a recession/slowdown and Fed purchases of debt, and both will happen."
+  },
+  {
+   "theme": "Supportive flows into January",
+   "view": "Post-midterm Nov-Dec flows, high skew and vol compression should support the market, with a January top the best case before it gives out."
+  },
+  {
+   "theme": "Midterm risk",
+   "view": "A likely Democratic sweep and a 'let it burn' tone from the administration raise the odds of weakness creeping in earlier."
+  },
+  {
+   "theme": "QRA matters",
+   "view": "Next week's quarterly refunding announcement may matter more than this Fed meeting."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Seasonal flows, high skew and a well-supplied wall of worry should hold the market up post-election with vol compression; after the January expiration it gives out under its own weight as capex momentum and liquidity fade.",
+   "conviction": "medium",
+   "timestamp": "0:16",
+   "quote": "highest probability of this top that I've been talking about, January expiration, after that December expiration. And I think you have a period of of vol compression post post um the election"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Expects vol compression in the post-midterm window; even a decline would likely come with vol marked down.",
+   "conviction": "medium",
+   "timestamp": "0:09",
+   "quote": "in the meantime, vol compression uh is is is king."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TYX",
+   "instrument_quoted": "long-end Treasury yields",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Nobody is left to buy US debt, so the long end ultimately comes down via a recession/market drop and Fed debt purchases, both of which he expects.",
+   "conviction": "medium",
+   "timestamp": "0:03",
+   "quote": "the two ways that this long end of the curve ultimately comes down. Two ways... One, we get a recession or a massive slowdown... Two, guess what? Fed buys debt. And both are going to happen."
+  }
+ ],
+ "notes": "Speaker transcribed as 'Jim Carson'; it is Cem Karsan per title. Fed-day after-hours show ('even though it's a Wednesday', midterms next week, MSFT/GOOGL earnings) -> Wed Oct 28, 2026. Also says the Fed will not raise in December (rates view, no instrument)."
+}

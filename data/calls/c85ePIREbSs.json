@@ -59,7 +59,10 @@
    "reason": "Trending market grinding higher; the only thing holding it back was oil, which is now easing as tankers route around Iran.",
    "conviction": "high",
    "timestamp": "0:03",
-   "quote": "it's my belief you're in a trending market. The only thing that's really been holding the market back has been oil."
+   "quote": "it's my belief you're in a trending market. The only thing that's really been holding the market back has been oil.",
+   "clarity": "clear",
+   "clarity_reason": "Trending market, expects it to keep grinding higher",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -129,7 +132,10 @@
    "reason": "Crude peaked mid-September; shipping is working around Iran, so he sees the oil spike as over unless a new macro event hits.",
    "conviction": "medium",
    "timestamp": "0:08",
-   "quote": "I don't know how you're going to look at a crude oil chart right now and think it's going, you know, higher."
+   "quote": "I don't know how you're going to look at a crude oil chart right now and think it's going, you know, higher.",
+   "clarity": "clear",
+   "clarity_reason": "Sees crude going lower, not higher",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -164,7 +170,10 @@
    "reason": "Accumulation (more buying days than selling days), capacity demand and strong news; Taiwan benefits from falling oil. Started buying the day before.",
    "conviction": "high",
    "timestamp": "0:09",
-   "quote": "TSM I like a lot. I started picking at it yesterday."
+   "quote": "TSM I like a lot. I started picking at it yesterday.",
+   "clarity": "clear",
+   "clarity_reason": "Likes it a lot and started buying",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -201,7 +210,10 @@
    "reason": "Breadth of the semiconductor index looks fantastic, though 600 is an enormous call wall overhead.",
    "conviction": "low",
    "timestamp": "0:11",
-   "quote": "the socks is at that 600 and that's an enormous call wall... but the breath of the socks looks freaking fantastic."
+   "quote": "the socks is at that 600 and that's an enormous call wall... but the breath of the socks looks freaking fantastic.",
+   "clarity": "vague",
+   "clarity_reason": "Breadth good but enormous call wall overhead",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -241,7 +253,10 @@
    "reason": "Range-bound between 1700 and 1800 with put wall at 1650; owns it and expects it to take time (maybe another earnings) as NAND prices keep rising.",
    "conviction": "medium",
    "timestamp": "0:12",
-   "quote": "you're really wedged in between 1,800 and 17, you know, 1700 in my opinion... I like SanDisk."
+   "quote": "you're really wedged in between 1,800 and 17, you know, 1700 in my opinion... I like SanDisk.",
+   "clarity": "clear",
+   "clarity_reason": "Expects SanDisk to stay wedged 1700-1800, no breakdown",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -319,7 +334,10 @@
    "reason": "September sales far above estimates; expects gap fill, then a cup-and-handle grind that takes out the highs once the convertible offering is priced.",
    "conviction": "medium",
    "timestamp": "0:15",
-   "quote": "as long as I don't break, you know, 23 and a quarter, you're probably okay there... you probably take out the highs."
+   "quote": "as long as I don't break, you know, 23 and a quarter, you're probably okay there... you probably take out the highs.",
+   "clarity": "vague",
+   "clarity_reason": "Hypothetical ('if I was interested') multi-step path with no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -354,7 +372,10 @@
    "reason": "Acting fantastic since blowout earnings, trending; sold near 505 on rebalance worries, may rebuy on a pullback.",
    "conviction": "medium",
    "timestamp": "0:33",
-   "quote": "it looks to me like you're heading right for those devil horns. You're probably getting back to that 550."
+   "quote": "it looks to me like you're heading right for those devil horns. You're probably getting back to that 550.",
+   "clarity": "clear",
+   "clarity_reason": "'Probably getting back to 550, that's where it's going'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -494,7 +515,10 @@
    "reason": "Riding under a big downtrend line; wait for a breakout confirmed by RSI/MACD first.",
    "conviction": "low",
    "timestamp": "0:27",
-   "quote": "I wouldn't be in a hurry. I'd wait and see like make sure that they hold"
+   "quote": "I wouldn't be in a hurry. I'd wait and see like make sure that they hold",
+   "clarity": "vague",
+   "clarity_reason": "Wait and see; no direction",
+   "trigger": null
   }
  ],
  "notes": "Date from listing (no explicit date; 'Happy October', TSMC numbers 'Thursday'). 'Get into the fives' (0:10) refers to an EWT/EWY/TSM chart, unclear which, so not used as a target. QQQ walls quoted as '54' and '47' (truncated) left out. STX discussion (hit 900, push back to 75, Toshiba bidding war) is garbled/inconsistent, so excluded. Passing mentions skipped: nuclear names (BWXT, LEU, CEG: not rushing in), NLST, TXG, PENG (possible earnings play), AMZN, steel."

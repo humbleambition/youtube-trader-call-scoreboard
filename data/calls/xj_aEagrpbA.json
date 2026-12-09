@@ -1,0 +1,234 @@
+{
+ "video_id": "xj_aEagrpbA",
+ "channel": "Geeks of Finance",
+ "title": "Something Just Broke In The Stock Market",
+ "video_date": "2026-11-22",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Liquidation event",
+   "view": "S&P fell 3.69% Friday to 6,910.79, ~600 points under its 50-day EMA, with record negative delta-weighted SPX options flow; a mean-reversion move looks due."
+  },
+  {
+   "theme": "Vol spike overdone",
+   "view": "VIX up 36.59% to 39.53 near the 40 gamma strike; rare spikes rarely last, setting up a possible vol collapse into year end."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX (futures up ~2% Sunday evening)",
+   "price_at_call": 6910.79,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7000
+    ],
+    "resistance": [
+     7100,
+     7560.89
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Extreme gap below the 50-day EMA after a liquidation-style selloff and record negative options flow; futures already up ~2% Sunday toward ~7,100, and a retracement/mean reversion feels due.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "it certainly feels like a retracement or a mean reversion move is due after the big sell off last week.",
+   "clarity": "clear",
+   "clarity_reason": "Says a retracement/mean reversion move is due",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 39.53,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     40
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX spiked to the 35/40 gamma levels; such spikes rarely last, so a vol collapse into year end is possible.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "it does present interesting opportunities now that we've had this enormous spike with the potential of a vol collapse here in the coming weeks into year end.",
+   "clarity": "vague",
+   "clarity_reason": "'Potential' vol collapse in coming weeks into year end",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 610.04,
+   "short_term": {
+    "bias": "bullish",
+    "target": 669.28,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     600
+    ],
+    "resistance": [
+     669.28
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ fell 5.43% to levels last seen at end-2025 with heavy trading just above 600; expects support there and a possible bounce into rolling-over moving averages near 669.28.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "we are expecting some support and a potential bounce into these moving averages which are now rolling over. So at least a retest potentially of this level up here at 669 28.",
+   "clarity": "clear",
+   "clarity_reason": "Expecting support and a bounce toward 669.28",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     417,
+     420
+    ],
+    "resistance": [
+     500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Down 13.31% Friday into the 50-week MA, which has marked bottoms before; largest remaining GEX at the 500 strike; selloff looks way overdone.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "this sell off on Friday for AMD was way overdone and we are expecting a bounce even if just temporary, but it is a tradable opportunity",
+   "clarity": "clear",
+   "clarity_reason": "Selloff way overdone; expecting a bounce next week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": 342.95,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     340.77
+    ],
+    "resistance": [
+     355,
+     360
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Still above its 50-day EMA (340.77) in an uptrend with positive Nov-Dec seasonality and GEX between 340 and 360; holding short 355 puts in a diagonal.",
+   "conviction": "medium",
+   "timestamp": "7:00",
+   "quote": "a bounce off of this 50-day EMA could see those short puts in profit within a few trading sessions... We think overall Apple continues the positive trajectory",
+   "clarity": "vague",
+   "clarity_reason": "Bounce 'could' put puts in profit; longer-term trajectory view",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: 'as of the time of this recording on Sunday evening' after Friday's selloff, so Sunday Nov 22."
+}

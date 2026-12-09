@@ -1,0 +1,150 @@
+{
+ "video_id": "3pvuWu4RR4o",
+ "channel": "Figuring Out Money",
+ "title": "October Left an Important Message",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Monthly bearish engulfing on QQQ",
+   "view": "First monthly bearish engulfing since 2021 is context to keep in mind, not enough to go all short."
+  },
+  {
+   "theme": "Negative gamma regime",
+   "view": "SPX below the ~7685 gamma flip with VIX curve near backwardation means bigger swings; wait for the trend to improve."
+  },
+  {
+   "theme": "Defensive rotation",
+   "view": "Consumer staples flight to safety (XLP vs SPX rate of change) has not been bullish for the market; beware oversized staples if tech rotation returns after midterms."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "Rest of Q4 is typically bullish."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX / SPY",
+   "price_at_call": 7525,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7500,
+     7425,
+     7413
+    ],
+    "resistance": [
+     7653,
+     7685,
+     7750
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Negative gamma below the 7685 flip and weakening weekly MACD, but extended from 10/20-day averages where bounces are common and Q4 tends to be bullish.",
+   "conviction": "medium",
+   "timestamp": "14:05",
+   "quote": "it doesn't necessarily mean that we can't bounce and rip by any means, but... you want to wait for the market to prove itself"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (spot/futures chart)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold extended after a big down candle; last similar candle led to consolidation and a bounce.",
+   "conviction": "low",
+   "timestamp": "12:55",
+   "quote": "it is getting rather extended in my opinion... So, maybe see a bounce here in gold in the near future.",
+   "clarity": "vague",
+   "clarity_reason": "\"maybe see a bounce\" in the near future; hedged",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver (spot/futures chart)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver hit hard like gold; same bounce expectation applied.",
+   "conviction": "low",
+   "timestamp": "13:05",
+   "quote": "So, maybe see a bounce here in gold in the near future. Same thing with goes with silver.",
+   "clarity": "vague",
+   "clarity_reason": "\"same thing goes with silver\" off a hedged maybe-bounce",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says 'It is October 30th' (Friday). SPY levels spoken in SPX-like units (e.g. weekly expected move '773 up / 739 down' for SPY, SPX monthly 7920/7239); ES key levels given in SPX units. Staples trades (PG, KDP, CPB, CLX) are recaps / profit-taking, not recorded. Oil: 'we'll see' only."
+}

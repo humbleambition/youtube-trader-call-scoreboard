@@ -1,0 +1,179 @@
+{
+ "video_id": "AcAe9-LeHFY",
+ "channel": "Verified Investing",
+ "title": "Bitcoin At X Marks The Spot: $75K Or $100K Next?",
+ "video_date": "2026-10-30",
+ "date_source": "listing",
+ "recorded_when": "intraday",
+ "video_type": "crypto_daily",
+ "speaker": "Lawton Ho (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Crypto follows stocks",
+   "view": "Bitcoin leads crypto and needs a stock-market recovery to push higher."
+  }
+ ],
+ "calls": [
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": 80000,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75000,
+     70000
+    ],
+    "resistance": [
+     85000
+    ],
+    "invalidation": null
+   },
+   "condition": "Bearish if BTC is rejected at the 'X marks the spot' zone (H&S neckline retest); a break up through the inverse H&S neckline and 85K opens ~100K",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "A head-and-shoulders on a rising neckline (measured move below 70K) and an inverse H&S (measured move ~107K) intersect at current price.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "On a retrace, you could look to potentially short. And I think that is fine to do... you could see a fall down here. Down to maybe the 75k region.",
+   "clarity": "vague",
+   "clarity_reason": "Could short; patterns fighting both ways",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "ETH",
+   "instrument_quoted": "ETH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     2000
+    ],
+    "resistance": [
+     2700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke down from a head and shoulders (measured move ~$2,000) but could break a falling trendline toward $2,700.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "the measured move takes it down to about 2K... if you're looking for a potential bullish case here... maybe you see a move up closer to that $2,700 level."
+  },
+  {
+   "group": "crypto",
+   "ticker": "SUI",
+   "instrument_quoted": "SUI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     1.15
+    ],
+    "invalidation": null
+   },
+   "condition": "If SUI breaks above its falling channel and Bitcoin pushes higher",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Testing the top of a down-sloping parallel channel.",
+   "conviction": "low",
+   "timestamp": "6:00",
+   "quote": "If we can break up out of this, I can see this going closer to this uh 115 level.",
+   "clarity": "vague",
+   "clarity_reason": "Breakout conditional on BTC, no level",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "XRP",
+   "instrument_quoted": "XRP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If XRP breaks out of its downtrend channel, depending on Bitcoin",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Testing the top of a down-sloping channel.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "we're testing this down sloping trend line at the top of this parallel, right, means that we're looking to break up and out of this downtrend",
+   "clarity": "vague",
+   "clarity_reason": "Looking to break out, depends on Bitcoin",
+   "trigger": null
+  }
+ ],
+ "notes": "No date or weekday stated (Google's poor earnings referenced as recent); listing date kept. BTC price_at_call approx 80,000 (back above 'sub-80'). SUI target heard as '115', presumably $1.15."
+}

@@ -1,0 +1,181 @@
+{
+ "video_id": "CzoRcf9hi5s",
+ "channel": "Click Capital",
+ "title": "This Shouldn't Be Happening...",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Click Capital host",
+ "macro_themes": [
+  {
+   "theme": "AI bull market vs sentiment",
+   "view": "AI fundamentals and compute demand are the strongest ever while sentiment is very bearish; many AI stocks are already in deep bear markets and valuations are the cheapest of this cycle."
+  },
+  {
+   "theme": "Fed hikes",
+   "view": "A December Fed hike is basically locked in with more hikes likely, but markets can withstand it if earnings hold."
+  },
+  {
+   "theme": "Volatility bottoming",
+   "view": "VIX term structure back in contango suggests the market could be close to a bottom."
+  },
+  {
+   "theme": "Australian housing",
+   "view": "Aussie home prices are falling at a record pace and could drop 10-20%."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     151
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "The 151 open may have been the low; fair value about 259 and forward P/E of 10, though the China/legal story keeps the stock volatile.",
+   "conviction": "medium",
+   "timestamp": "7:10",
+   "quote": "I do think we may have seen the low there yesterday morning when it opened up at 151, significantly undervalued."
+  },
+  {
+   "group": "stocks",
+   "ticker": "TTWO",
+   "instrument_quoted": "TTWO",
+   "price_at_call": 227,
+   "short_term": {
+    "bias": "bullish",
+    "target": 250,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     250
+    ],
+    "invalidation": null
+   },
+   "condition": "if the GTA VI launch goes smoothly",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Run-up into next Thursday's GTA VI launch with bullish options flow; he took some profits and would ride the rest toward 250 resistance.",
+   "conviction": "medium",
+   "timestamp": "21:20",
+   "quote": "I think if all goes well, smoothly, no problems, we could easily see Take-Two rip up to this resistance zone around 250.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on a smooth GTA VI launch, no price level; 'could'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Significantly undervalued and of national importance for reshoring chip production.",
+   "conviction": "low",
+   "timestamp": "20:20",
+   "quote": "I still believe Intel's one of the best setups here, significantly undervalued ... So keep an eye on Intel next week as well.",
+   "clarity": "vague",
+   "clarity_reason": "Valuation view and 'keep an eye on', no short-term direction",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Record compute demand, the cheapest Nasdaq forward P/E of the bull market, elevated bearish sentiment and VIX contango point to a nearby bottom in a raging bull market.",
+   "conviction": "medium",
+   "timestamp": "27:20",
+   "quote": "So just looking at the VIX market, there is good signs that we could be close to a bottom here."
+  }
+ ],
+ "notes": "Host states 'this Friday the 13th' and he returns 'Friday after close'; Nasdaq weekly close referenced, so Nov 13 after the close. Mentions bullish flow in BABA and NBIS and gold possibly finding support only in passing."
+}

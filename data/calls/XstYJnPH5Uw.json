@@ -1,0 +1,93 @@
+{
+ "video_id": "XstYJnPH5Uw",
+ "channel": "Ricky Gutierrez",
+ "title": "Is This the Bottom? Live Stock Market Crash Analysis",
+ "video_date": "2026-11-06",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Democrats vs AI build-out",
+   "view": "Post-midterm fears that Democrats will regulate or slow AI and data centers are driving the tech sell-off; he does not expect an outright ban."
+  },
+  {
+   "theme": "Diversification",
+   "view": "Dow and defensive names at highs while Nasdaq has its worst day of 2026 show the value of a balanced portfolio."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Worst Nasdaq day of 2026 on AI-regulation fears; says it can get worse and no reversal is confirmed, but could be an overreaction and long-term markets are more bullish than bearish.",
+   "conviction": "low",
+   "timestamp": "12:00",
+   "quote": "There is no confirmation of a reversal. There is no recovery confirmed. It does look pretty bad right now, but it always does at first."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": 660,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 660,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Bought about $175k of Micron under $660 as a long-term dip buy; business still growing, plans to sell part on any recovery.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "I bought like $175,000 worth of Micron stock this morning as it went sub 660 per share."
+  }
+ ],
+ "notes": "No date or weekday stated. Content (Nasdaq -5.7%, worst day of 2026, day after the midterms \"celebration\", Texas governor result) matches the Nov 5, 2026 crash day; listing date kept per rule."
+}

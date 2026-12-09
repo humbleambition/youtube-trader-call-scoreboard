@@ -1,0 +1,351 @@
+{
+ "video_id": "tJnXzSalr_o",
+ "channel": "TheTechnicalTraders",
+ "title": "My Adaptive Compounding Strategy Analysis - SPY, QQQ, Gold, Silver, Miners, Uranium, Bitcoin",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Chris Vermeulen (TheTechnicalTraders)",
+ "macro_themes": [
+  {
+   "theme": "Tech selling / rotation",
+   "view": "Money rotating out of tech into dividend stocks; tech oversold and due a 1-3 day bounce while dividends pull back."
+  },
+  {
+   "theme": "Long-term yields",
+   "view": "Yields turned a 40-year corner and should keep rising long term."
+  },
+  {
+   "theme": "Bear-market risk",
+   "view": "Strategy is in cash; a major bear market could crush stocks, metals, uranium before a big reinvestment opportunity."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / XLK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Tech oversold after two days of panic selling; fear typically takes 1-3 days to work out, then a bounce.",
+   "conviction": "low",
+   "timestamp": "2:41",
+   "quote": "overall, I think it's a little done and ready for a bit of a bounce. We could see technology have a bit of a bounce",
+   "clarity": "clear",
+   "clarity_reason": "Own view: tech done and ready for a bounce after 1-3 day fear",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPY/weekly chart)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "ACS strategy exited a couple of weeks ago and the market is selling off; long-term weekly trend still up.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "right now, we just have to stand aside, let the market melt down and reset"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Topping pattern with distribution on OBV; possible head and shoulders with price at/through the neckline.",
+   "conviction": "low",
+   "timestamp": "1:44",
+   "quote": "it's looking like it might wants to want to move lower. You could argue this is a very ugly potential head and shoulders",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'might want to move lower'; same video expects tech bounce",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "40-year downtrend in yields has turned; expects yields to keep rising long term despite the pullback today.",
+   "conviction": "medium",
+   "timestamp": "7:45",
+   "quote": "I am still anticipating the long-term the yields to continue to move higher"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (long-term chart)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bear market has started for gold, silver and miners; will wait for a bottom and a new buy signal, still values metals long term.",
+   "conviction": "low",
+   "timestamp": "8:35",
+   "quote": "the bear market has started for gold, silver, and miners, and we need to let them work themselves out"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver (long-term chart)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Grouped with gold: bear market phase, stand aside until it bottoms and turns up.",
+   "conviction": "low",
+   "timestamp": "8:35",
+   "quote": "the bear market has started for gold, silver, and miners"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if the stock market and tech find a bottom in the next couple of days",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Short-term downtrend (5-day below 20-day) after the Binance hack, but expects a relief bounce in sync with a tech bounce in the next couple of days.",
+   "conviction": "low",
+   "timestamp": "12:50",
+   "quote": "If the stock market and technology though does find a bottom in the next couple days, which is what I'm expecting... we'll probably see the relief bounce in Bitcoin",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on tech finding a bottom, no price level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "URA",
+   "instrument_quoted": "uranium stocks (unspecified)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Uranium stocks entered a bearish environment months ago, down ~46% with more unwinding possible; believes in the sector long term.",
+   "conviction": "medium",
+   "timestamp": "14:30",
+   "quote": "right now trend is clearly down, it is in a bearish environment and we need to be very cautious"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if IWM drifts sideways and the 150-day rolls over",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Short-term moving averages below the 150-day; sideways drift could form a bear flag pointing much lower.",
+   "conviction": "low",
+   "timestamp": "15:40",
+   "quote": "This could become a bear flag that points to much lower pricing"
+  }
+ ],
+ "notes": "Speaker name not stated in transcript; channel host assumed. Contradictory near-term: tech bounce expected while SMH might go lower. Oil -7.5% and defence strength were recaps only."
+}

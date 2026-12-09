@@ -1,0 +1,218 @@
+{
+ "video_id": "EwluhkzF55Q",
+ "channel": "Geeks of Finance",
+ "title": "The Stock Market Is Setting Up For Its Next Move",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma",
+   "view": "SPX and QQQ closed in negative gamma two sessions in a row, raising the risk of accelerated dealer selling below key strikes."
+  },
+  {
+   "theme": "Vol selling",
+   "view": "Elevated implied volatility benefits premium-selling strategies if vol spikes are managed."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7550,
+     7500
+    ],
+    "resistance": [
+     7650
+    ],
+    "invalidation": null
+   },
+   "condition": "Want Friday's lows near 7550 to hold heading into tomorrow; negative GEX 7500-7600.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "SPX sold off from just above 7650 back to Friday's lows and closed in negative gamma for a second day.",
+   "conviction": "low",
+   "timestamp": "0:00",
+   "quote": "This 7550 level seems to be a fairly important level that the market is retesting and we want to see these lows from Friday hold"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 681.13,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     680
+    ],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "Below 680 dealer selling could accelerate; positive late flows could give a mean-reversion bounce to retest 700.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "QQQ rejected 700 twice and sits in growing negative gamma at 680, but late-session flows turned positive.",
+   "conviction": "low",
+   "timestamp": "0:01",
+   "quote": "Perhaps tomorrow we could also see a bounce back up and retest that 700 strike. So, at this point anything is possible."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": 279.16,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     275,
+     270
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If IWM breaks below Friday's lows they roll short puts down to 275.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Largest gamma concentration at the 280 strike; their IWM income structure targets a pin near 280.",
+   "conviction": "low",
+   "timestamp": "0:04",
+   "quote": "as long as we're somewhere in this zone in the next day or two, we're looking pretty solid.",
+   "clarity": "vague",
+   "clarity_reason": "Income-position comment ('looking solid'), not a forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     320,
+     334.43
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Would re-enter after the earnings dust settles, near the 320 support zone.",
+   "action": "watch",
+   "entry": 320,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Apple sold into its 50-day EMA (334.43) and slipped after earnings; the 320 zone is major support back to June and where GEX rolls off.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "retesting this important level down here to the 320 zone I think could be an interesting area to re-enter a position in Apple."
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR",
+   "price_at_call": 178.62,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     165
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Possible continuation lower to the 165 pivot; good risk-reward entry if it gets into the 160s.",
+   "action": "watch",
+   "entry": 165,
+   "stop": null,
+   "method": "technical",
+   "reason": "PLTR fell ~40 points in 3 weeks to its 50-day EMA and traded ~173 after hours; 165 has been a pivot since May-June.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "this actually looks like a pretty decent entry level from a risk-reward standpoint. If we can get just a little further down here into the 160s."
+  }
+ ],
+ "notes": "Host says 'continue into Tuesday' and refers to Friday's lows; Apple and Palantir reported after the bell -> Monday Nov 2, 2026."
+}

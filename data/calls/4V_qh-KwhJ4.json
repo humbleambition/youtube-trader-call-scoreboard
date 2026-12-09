@@ -59,7 +59,10 @@
    "reason": "Only 0.5-1% off a new all-time high; double top resolving into a cup-and-handle breakout; bearish sentiment is fuel.",
    "conviction": "high",
    "timestamp": "2:00",
-   "quote": "So I re I remain with a bullish bias on the S&P 500."
+   "quote": "So I re I remain with a bullish bias on the S&P 500.",
+   "clarity": "clear",
+   "clarity_reason": "'I remain with a bullish bias on the S&P 500'",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -100,7 +103,13 @@
    "reason": "Daily topping tail at a 20-year high (5.365% high, ~5.286% close); with a weekly tail, >80% chance of further downside in coming days and weeks.",
    "conviction": "high",
    "timestamp": "7:00",
-   "quote": "Probably over 80% chance that yields will have more further downside in the coming days and weeks."
+   "quote": "Probably over 80% chance that yields will have more further downside in the coming days and weeks.",
+   "clarity": "clear",
+   "clarity_reason": "If the weekly topping tail forms (sell-off to ~5.27%), >80% chance yields fall further in coming days",
+   "trigger": {
+    "level": 5.27,
+    "side": "below"
+   }
   },
   {
    "group": "rates_fx_energy",
@@ -176,7 +185,13 @@
    "reason": "Five straight up days into a multi-touch resistance trend line; took half profits, holding half for a bigger breakout.",
    "conviction": "medium",
    "timestamp": "14:30",
-   "quote": "If we can break above this 318, 319 area, we then easily test 333"
+   "quote": "If we can break above this 318, 319 area, we then easily test 333",
+   "clarity": "clear",
+   "clarity_reason": "Break above 3.18-3.19 'easily' tests 3.33",
+   "trigger": {
+    "level": 3.19,
+    "side": "above"
+   }
   },
   {
    "group": "metals",
@@ -291,7 +306,10 @@
    "reason": "Price between his two key levels; not in a swing trade either way.",
    "conviction": "medium",
    "timestamp": "16:30",
-   "quote": "If we break this probability spikes that we will go to 95 to 97,000. If we break below 81,000... a move down to where? To …"
+   "quote": "If we break this probability spikes that we will go to 95 to 97,000. If we break below 81,000... a move down to where? To …",
+   "clarity": "vague",
+   "clarity_reason": "Two-sided levels, no position either way",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -328,7 +346,10 @@
    "reason": "Still trading within a parallel channel.",
    "conviction": "low",
    "timestamp": "13:30",
-   "quote": "If it surges up, there will be some resistance around $400. That's going to be a breakout line"
+   "quote": "If it surges up, there will be some resistance around $400. That's going to be a breakout line",
+   "clarity": "vague",
+   "clarity_reason": "Two-sided channel; just watching",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -365,7 +386,10 @@
    "reason": "Strong preliminary revenue but stock slightly down; gap fill would be a high-probability intraday scalp.",
    "conviction": "low",
    "timestamp": "4:45",
-   "quote": "if we were to fill this gap today at 459, I actually would consider a day trade scalp."
+   "quote": "if we were to fill this gap today at 459, I actually would consider a day trade scalp.",
+   "clarity": "vague",
+   "clarity_reason": "Would only 'consider' a scalp if the 459 gap fills",
+   "trigger": null
   }
  ],
  "notes": "Date: references 'the Fed minutes' yesterday and 'on Tuesday' oil test, i.e. Thursday 2026-10-08 (matches listing). Natural-gas levels quoted as '318, 319' and '333' interpreted as $3.18-3.19 and $3.33 (NG is not in the canonical list; ticker 'NG'). Oil '8875' = $88.75. TNX price_at_call is approximate (~5.29-5.30%, yesterday's close 5.286%). PEP earnings discussed but no call."

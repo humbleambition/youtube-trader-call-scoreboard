@@ -1,0 +1,315 @@
+{
+ "video_id": "WMz75C17qRA",
+ "channel": "StockedUp",
+ "title": "Something HUGE Is About To Happen In AI…",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Tom and Mike (StockedUp)",
+ "macro_themes": [
+  {
+   "theme": "Hot CPI and Waller",
+   "view": "October CPI +0.4% and Waller saying 50bp should be considered in December; 10-year back above 5% and 100% odds of a December hike."
+  },
+  {
+   "theme": "Iran and oil",
+   "view": "Trump sees positive momentum toward ending the war but keeps the blockade; US oil below $85 for the first time since August."
+  },
+  {
+   "theme": "Nvidia scandal",
+   "view": "Class action lawsuit and Commerce approvals of chip sales to questionable Chinese firms; Nvidia down 31% in a month."
+  },
+  {
+   "theme": "Seasonality and divided Congress",
+   "view": "With Democrats controlling both chambers the S&P was higher six months later in all 11 prior cases (avg +16.5%)."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     744,
+     727.5
+    ],
+    "resistance": [
+     755,
+     755.5,
+     758,
+     760,
+     762.5,
+     770
+    ],
+    "invalidation": null
+   },
+   "condition": "Break of 744 tomorrow opens 727.50; break above 755-755.50 opens 758-770",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "744 support tested again after the CPI pullback with clear resistance at 755-755.50 and a GEX call wall at 760; he wants a move out of the short-term range.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "if that breaks down tomorrow, I think that we could see the spy start to fall back towards recent lows around 727.50."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     683.65
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "QQQ dropped 6%+ and failed to recover the day's high (683.65) within three sessions; in 15 of 17 such cases it fell further over the next 10 trading days.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "it's looking like that pattern might repeat as QQQ failed to reach 683.65 by today's close. In 15 of 17 cases, QQQ experienced further declines",
+   "clarity": "vague",
+   "clarity_reason": "historical stats over 10 days, not the speaker's own call",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Hot CPI spiked long yields; fears could grow into the December 9 rate decision after a big bounce from lows.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "TLT is on my downside radar. It has bounced quite a bit from recent lows as well and today's momentum is definitely getting some attention.",
+   "clarity": "vague",
+   "clarity_reason": "\"on my downside radar\", \"a chance we might see\" fears grow",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     747
+    ],
+    "invalidation": null
+   },
+   "condition": "Wait for a rejection and a break of the short-term uptrend from the recent low",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Dead-cat-bounce pattern after a big drop with Nvidia still weak; 747 resistance.",
+   "conviction": "medium",
+   "timestamp": "0:13",
+   "quote": "I think MU is setting up in a very good dead cat bounce style of pattern here.",
+   "clarity": "vague",
+   "clarity_reason": "waits for a rejection and trend-line break; no level, over a week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Popped this morning and has done well since Nvidia's problems began.",
+   "conviction": "low",
+   "timestamp": "0:13",
+   "quote": "So I will be watching AMD to the upside as well",
+   "clarity": "vague",
+   "clarity_reason": "\"watching AMD to the upside as well\"; no stated expectation",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VG",
+   "instrument_quoted": "VG",
+   "price_at_call": 11,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     11
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "US LNG exporter that benefits from global energy supply disruption, near the low end of its range after strong earnings growth.",
+   "conviction": "low",
+   "timestamp": "0:14",
+   "quote": "I think it has growth potential not only in a medium-term sense where if supply globally still stays tight"
+  },
+  {
+   "group": "stocks",
+   "ticker": "DIS",
+   "instrument_quoted": "DIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 124.5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     120,
+     121,
+     124,
+     125
+    ],
+    "invalidation": null
+   },
+   "condition": "Break of the 120-121 recent high",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held near its recent high on a choppy day; Disney-Adobe generative AI partnership; prior pops reached 124-125.",
+   "conviction": "medium",
+   "timestamp": "0:16",
+   "quote": "I am still watching for that recent high around 120 to 121 to break... I think that's going to be the main target that I have over the next couple of weeks",
+   "clarity": "clear",
+   "clarity_reason": "break of the 120-121 high targets 124-125",
+   "trigger": {
+    "level": 121.0,
+    "side": "above"
+   }
+  }
+ ],
+ "notes": "Gas average 'fell to $3.97 on November 10th', CPI today, 'all clear for tomorrow' with existing home sales Thursday and PPI Friday -> Tue Nov 10, 2026, after the close. SGMT big-money options trade is flow commentary, not recorded."
+}

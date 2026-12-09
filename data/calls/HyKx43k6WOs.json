@@ -1,0 +1,245 @@
+{
+ "video_id": "HyKx43k6WOs",
+ "channel": "StockedUp",
+ "title": "Get Ready For Tomorrow: This Week Is About To Be Wild",
+ "video_date": "2026-11-08",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Mike and co-host)",
+ "macro_themes": [
+  {
+   "theme": "Iran escalation",
+   "view": "Iran is rebuilding missile bases, tankers hit mines in Hormuz and the US struck Iranian targets, even as a nuclear proposal via Qatar is reviewed."
+  },
+  {
+   "theme": "Concentration risk",
+   "view": "The top 10 stocks are 39% of the S&P 500 vs 25% at the 1999 peak, mostly tech."
+  },
+  {
+   "theme": "Downtrend worry",
+   "view": "After Thursday's 4.36% S&P crash, QQQ's rare inside day historically preceded further declines in four of five cases."
+  },
+  {
+   "theme": "Post-midterm rotation",
+   "view": "Democratic wins could help solar names and Chinese stocks (KWEB) as capital rotates."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 730,
+   "short_term": {
+    "bias": "bearish",
+    "target": 720,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     727.5,
+     725,
+     724,
+     720,
+     703.46
+    ],
+    "resistance": [
+     742,
+     744
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPY breaks under Friday's low of 727.50, expect another flush toward 724-725 and 720; a break above 742-744 could extend the relief bounce a couple of days",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Still worried the downtrend from midweek continues; Friday's relief bounce was testing its uptrend after hours; 703.46 would mark a 10% correction.",
+   "conviction": "medium",
+   "timestamp": "4:45",
+   "quote": "If we see the spy dropping down towards 727.50, and we start to see it break under that, I think that we could see another flush",
+   "clarity": "clear",
+   "clarity_reason": "break under 727.50 brings another flush toward 720",
+   "trigger": {
+    "level": 727.5,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "UMAC",
+   "instrument_quoted": "UMAC",
+   "price_at_call": 12,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     10
+    ],
+    "resistance": [
+     12
+    ],
+    "invalidation": null
+   },
+   "condition": "Breakout past the $12 consolidation",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 70% from highs, bouncing off a critical $10 support (also psychological) and consolidating at $12; a drone parts supplier less tied to AI for a short-term relief pop.",
+   "conviction": "low",
+   "timestamp": "10:15",
+   "quote": "It's more of a short-term play specifically for another pop tomorrow. And I really like the fact that it's consolidating right at $12 per share.",
+   "clarity": "clear",
+   "clarity_reason": "short-term play for another pop on a breakout past 12",
+   "trigger": {
+    "level": 12.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "SPXS",
+   "instrument_quoted": "SPXS (3x inverse S&P)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the market keeps selling off this week",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "The 3x inverse S&P ETF jumped 13% on Thursday and would do well if selling continues.",
+   "conviction": "low",
+   "timestamp": "11:45",
+   "quote": "If the market keeps selling off this week, uh SPXS will be close on the radar as it has the potential to perform extremely well.",
+   "clarity": "vague",
+   "clarity_reason": "only if the market keeps selling off; no price level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "RUN",
+   "instrument_quoted": "RUN",
+   "price_at_call": 10.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     10.7
+    ],
+    "invalidation": null
+   },
+   "condition": "Breakout past last week's $10.70 high",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Home solar name with a 30% short float, far below highs, negatively correlated to SPY, and could benefit from the Democratic midterm wins.",
+   "conviction": "low",
+   "timestamp": "12:45",
+   "quote": "If I see this stock break out past its $10.70 high of last week... I will be looking for another continuation here.",
+   "clarity": "clear",
+   "clarity_reason": "breakout past 10.70 looks for continuation",
+   "trigger": {
+    "level": 10.7,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "KWEB",
+   "instrument_quoted": "KWEB",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Up 10%+ in a week after Chinese authorities cut the rate funding buybacks; far from all-time highs and midterm results could push capital into Chinese stocks.",
+   "conviction": "low",
+   "timestamp": "13:45",
+   "quote": "it's another group of the market close on the radar in an upside sense. Not only in a short-term sense, but also... medium to longer-term",
+   "clarity": "vague",
+   "clarity_reason": "on the radar, mainly a medium to longer-term idea",
+   "trigger": null
+  }
+ ],
+ "notes": "Weekend video ('last Thursday' crash, Trump post 'this morning', 'let's crush it in the market tomorrow'); likely Sun Nov 8, 2026 but no date or weekday stated, so listing date kept. SPY price_at_call approximate (~730, near Friday's 727.50 low). CCJ big-money call spread is reported flow, not the hosts' call. RUN price approximate. Date from review: Weekend video ('this morning' Trump post, strikes 'on Saturday'), 'crush it in the market tomorrow', midterms 'last week', 'last Thursday' crash, this week Tuesday inflation data and Friday PPI (CPI Nov 10, PPI Nov 13): Sunday Nov 8."
+}

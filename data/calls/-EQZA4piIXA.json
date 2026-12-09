@@ -1,0 +1,223 @@
+{
+ "video_id": "-EQZA4piIXA",
+ "channel": "A1 Trading",
+ "title": "Get Ready for Tomorrows Move...",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "A1 Trading hosts (two forex segment presenters)",
+ "macro_themes": [
+  {
+   "theme": "NZD seasonal strength",
+   "view": "NZD tends to be bullish into November-December (tourism, risk appetite, Santa rally) and a National Party election win would add to it."
+  },
+  {
+   "theme": "Euro weakness",
+   "view": "Euro is the weakest major given French fiscal and political stress."
+  },
+  {
+   "theme": "BoE hikes overpriced",
+   "view": "Markets price ~five BoE hikes through April 2027, which the presenter doubts; UK budget is a growth concern for the pound."
+  },
+  {
+   "theme": "Central bank week",
+   "view": "Fed, BoC, RBNZ and UK budget this week make it a wait-for-the-news week rather than one to open new positions."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "AUDNZD",
+   "instrument_quoted": "AUD/NZD spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Annual and Nov-Dec seasonality bearish AUDNZD, NZD strength, pair near the 10-year seasonal peak; stop above a big round number.",
+   "conviction": "medium",
+   "timestamp": "4:04",
+   "quote": "Aussie NZD is not bad because it's still has the room to go down... we may have just started the the push lower.",
+   "clarity": "vague",
+   "clarity_reason": "Seasonal Nov-Dec thesis; says may have just started lower, only considering a setup",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURUSD",
+   "instrument_quoted": "EUR/USD spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 1.1,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     1.108
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the current low and 1.108 break, expect a move toward (not quite) 1.10.",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Holding a short since early September; bearish euro on France/Europe; price looks set to break the range low and 1.108 toward 1.10.",
+   "conviction": "medium",
+   "timestamp": "14:20",
+   "quote": "we are starting to look like we're going to break this low... if we do end up breaking... below this 1.108 level",
+   "clarity": "clear",
+   "clarity_reason": "Expects a move toward 1.10 if the low and 1.108 break",
+   "trigger": {
+    "level": 1.108,
+    "side": "below"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURNZD",
+   "instrument_quoted": "EUR/NZD spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Short entered on a 50% fib pullback in a bearish trend; bearish euro plus NZD November seasonality.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "Euro New Zealand is really doing well... November is very bearish for Euro NZD.",
+   "clarity": "vague",
+   "clarity_reason": "Position doing well plus a month-long seasonal view; no near-term forecast",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURGBP",
+   "instrument_quoted": "EUR/GBP spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Wants to short on a pullback into the 38.2-61.8% fib zone, possibly triggered by the UK budget.",
+   "conviction": "low",
+   "timestamp": "15:40",
+   "quote": "I'm still looking to go short on Euro pound. The thing is... it's very tricky to get an entry."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURJPY",
+   "instrument_quoted": "EUR/JPY spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Holding shorts in EURJPY and CHFJPY (long yen), roughly at entry.",
+   "conviction": "low",
+   "timestamp": "12:50",
+   "quote": "I'm still short on Swiss yen, short Euroyen... It's pretty much at the entry, though.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report, roughly at entry, no view stated",
+   "trigger": null
+  }
+ ],
+ "notes": "Forex-only segment. AUDNZD stop given as \"above 1 1.25\" (garbled; likely 1.125 or 1.25), so left out. Presenter also mentioned a closed small NQ day-trade long (recap, not recorded). Date: \"tomorrow we have the Fed\" and \"enjoying my Tuesday\" -> Tue Oct 27."
+}

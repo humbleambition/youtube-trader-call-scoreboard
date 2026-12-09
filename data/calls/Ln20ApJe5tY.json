@@ -1,0 +1,190 @@
+{
+ "video_id": "Ln20ApJe5tY",
+ "channel": "Arete Trading",
+ "title": "Anthropic’s IPO ‘Success’ Is Hiding a Market Disaster",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Anthropic IPO distrust",
+   "view": "Anthropic priced at 83 and opened at 114 but could not be shorted in size; once the market realized that around 11:48, traders stopped trusting prices and the Nasdaq reversed from +1.5% to -4.77%."
+  },
+  {
+   "theme": "No capitulation yet",
+   "view": "Breadth (S5FI broke 50, NDFI at 39) and VIX have not reached washout levels (~20 breadth, VIX mid-30s), so more pain is likely before a bottom."
+  },
+  {
+   "theme": "Industrial weakness",
+   "view": "Copper imploding, steel weak, Empire and Philly manufacturing collapsing."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ (inferred)",
+   "price_at_call": 642,
+   "short_term": {
+    "bias": "bearish",
+    "target": 633,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     660
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rallied to lure retail, rejected at 660 and imploded; textbook pattern of gap down, gap fill, further breakdown with nothing redeeming on the chart.",
+   "conviction": "high",
+   "timestamp": "0:07",
+   "quote": "Where do I think we're going? Yeah, I think that 633 is a lock",
+   "clarity": "clear",
+   "clarity_reason": "Says 633 is a lock; nothing redeeming on chart",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 143,
+   "short_term": {
+    "bias": "bearish",
+    "target": 140,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     145
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the 145 put wall; a large put wall/wick near 140 is the magnet; short stock and 150 puts.",
+   "conviction": "high",
+   "timestamp": "0:09",
+   "quote": "I think you're heading back to that 140 level ... I would watch that tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "Thinks NVDA heads back to 140; watch tomorrow; short",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOXX",
+   "instrument_quoted": "SOX semiconductor index/ETF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 130,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 123,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     140
+    ],
+    "invalidation": null
+   },
+   "condition": "needs to get back above the broken 140 put wall to change the picture",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Took out a high, rejected and broke down again; looks set to undercut the 130 low and reach ~123 to flush everyone out.",
+   "conviction": "medium",
+   "timestamp": "0:10",
+   "quote": "It looks to me like we're setting up to undercut that low, which is 130, and then go from there",
+   "clarity": "clear",
+   "clarity_reason": "Looks set to undercut the 130 low; nothing redeeming",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANT",
+   "instrument_quoted": "Anthropic (ANT)",
+   "price_at_call": 93,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     93
+    ],
+    "resistance": [
+     95.47,
+     102
+    ],
+    "invalidation": null
+   },
+   "condition": "would only consider buying above 102 / the VWAP",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "IPO priced without short pressure; traded below its day VWAP almost all session with point of control at 95.47; reminds him of COIN and RIVN IPO busts.",
+   "conviction": "medium",
+   "timestamp": "0:02",
+   "quote": "I'm foaming at the mouth to do it ... I could be dead wrong, but at least let the market be the market",
+   "clarity": "clear",
+   "clarity_reason": "Eager to short; calls it a dumpster fire, would only buy above 102",
+   "trigger": null
+  }
+ ],
+ "notes": "Anthropic IPO day (priced 83, opened 114), \"watch for tomorrow\", Saturday deep dive coming: Thu Nov 19, 2026. The 660/642/633 index levels are not labeled; read as QQQ given its ~600 level after Friday's further 6% drop in other videos."
+}

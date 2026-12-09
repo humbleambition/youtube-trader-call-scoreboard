@@ -47,7 +47,10 @@
    "reason": "Inverse head-and-shoulders on SPY in jeopardy after OpenAI news drop.",
    "conviction": "low",
    "timestamp": "0:01",
-   "quote": "the inverse head and shoulders pattern is in jeopardy of breaking down"
+   "quote": "the inverse head and shoulders pattern is in jeopardy of breaking down",
+   "clarity": "vague",
+   "clarity_reason": "Pattern 'in jeopardy' but still monitoring; no commitment",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -119,7 +122,10 @@
    "reason": "Still a bearish consolidation; more downside unless yields fall.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "Still in a bearish consolidation that does imply we could see more downside"
+   "quote": "Still in a bearish consolidation that does imply we could see more downside",
+   "clarity": "vague",
+   "clarity_reason": "'Could see more downside unless' yields fall; hedged",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -157,7 +163,10 @@
    "reason": "Bear flag breaking; head-and-shoulders measured move to 53.26, buy zone 50-53.",
    "conviction": "medium",
    "timestamp": "0:09",
-   "quote": "targeted measured move down here at $53.26"
+   "quote": "targeted measured move down here at $53.26",
+   "clarity": "clear",
+   "clarity_reason": "Bear flag breaking; anticipates move to ~53 sooner rather than later",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -194,7 +203,10 @@
    "reason": "Inside-bar bull flag intact while above 80,837.",
    "conviction": "medium",
    "timestamp": "0:10",
-   "quote": "bull flag is still on. Bull flag is off once we close underneath that candle... $80,837"
+   "quote": "bull flag is still on. Bull flag is off once we close underneath that candle... $80,837",
+   "clarity": "vague",
+   "clarity_reason": "'Could be the start' of a drop but bull flag still on; two-sided",
+   "trigger": null
   }
  ],
  "notes": ""

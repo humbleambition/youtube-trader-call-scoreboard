@@ -1,0 +1,565 @@
+{
+ "video_id": "G3Qw0F1vUW4",
+ "channel": "Verified Investing",
+ "title": "ANT IPO Reversal Shakes Markets: S&P Pierces Key Support",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dosick (Verified Investing, Trading the Close)",
+ "macro_themes": [
+  {
+   "theme": "Anthropic IPO sold off",
+   "view": "ANT opened at $111.50, made one up candle and bear-flagged lower, dragging tech and the market down."
+  },
+  {
+   "theme": "Monthly topping tail",
+   "view": "Last month's S&P monthly topping tail keeps sellers in charge."
+  },
+  {
+   "theme": "Discounted quality",
+   "view": "Oversold daily RSIs in quality names and metals are chances to average in for the long term."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 715.87,
+   "short_term": {
+    "bias": "bearish",
+    "target": 711.9,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 675,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     711.9,
+     700,
+     696
+    ],
+    "resistance": [
+     718.99,
+     740
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed through 718.99 support with a rising-wedge breakdown targeting ~675 and an active monthly topping tail; RSI 31.6.",
+   "conviction": "medium",
+   "timestamp": "4:55",
+   "quote": "711 is the next spot to to test for support and then basically the $700 pierce range. We could be headed down on the spiders.",
+   "clarity": "vague",
+   "clarity_reason": "'if continued selling', 'could be headed down'",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 625.31,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     644.44,
+     625.31
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If QQQ closes tomorrow under today's low of 644.44, odds rise of a move to 625.31",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed under the Nov 5 red candle and a trend line; confirmation needs a close below today's low.",
+   "conviction": "medium",
+   "timestamp": "7:40",
+   "quote": "We need to close tomorrow underneath the low candle of today, which is going to be at 644 and 44 cents. That would then increase probabilities of further downside to 62531.",
+   "clarity": "clear",
+   "clarity_reason": "close under 644.44 raises odds of 625.31",
+   "trigger": {
+    "level": 644.44,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 510,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     427.94
+    ],
+    "resistance": [
+     510
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "RSI has hugged 30 since Oct 16, so a technical bounce toward 510 or sideways consolidation is due; 427.94 is the next support if semis follow the indices lower.",
+   "conviction": "low",
+   "timestamp": "8:55",
+   "quote": "We should see some sort of technical bounce.",
+   "clarity": "clear",
+   "clarity_reason": "'we should see some sort of technical bounce'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3600,
+     3500,
+     3496
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Three-hit trend line failed; pit stops at 3,600 then the April 2025 level near 3,500; RSI 26.4 is a buying opportunity for the long term.",
+   "conviction": "medium",
+   "timestamp": "9:55",
+   "quote": "gold may be headed for $3,500 with near-term pit stops right here at 3,600",
+   "clarity": "vague",
+   "clarity_reason": "'may be headed' for 3,500",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 5.01,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     5.01
+    ],
+    "resistance": [
+     5.157
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Yield retesting pivots; support near 5.01% then a bounce back to 5.157% with a December hike likely.",
+   "conviction": "low",
+   "timestamp": "11:05",
+   "quote": "We very well could be headed there tomorrow before we start bouncing up and then retesting this 5.157",
+   "clarity": "vague",
+   "clarity_reason": "'very well could be headed there' then bounce",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver",
+   "price_at_call": 43.21,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     39.47,
+     30
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "RSI ~24; silver at 2011 prices despite dollar debasement; long-term buying zone under 40 down to 30.",
+   "conviction": "medium",
+   "timestamp": "13:55",
+   "quote": "I don't mind picking some up for the long haul in this range all the way down to potentially $30."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 37000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     60000,
+     38546,
+     37500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Losing a three-day daily bottoming tail; head-and-shoulders never negated, measured move ~$37,500; RSI 19 could give a bounce from 60k to the channel bottom first.",
+   "conviction": "medium",
+   "timestamp": "15:10",
+   "quote": "the overall direction for this move on Bitcoin currently still sits at $37,000 on the chart"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "Natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3.43,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3.43,
+     3.2
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 3.2,
+   "stop": null,
+   "method": "technical",
+   "reason": "Overbought after the rally, down 3%; expects more downside to 3.43 and would buy the rising trend line near 3.20.",
+   "conviction": "medium",
+   "timestamp": "16:50",
+   "quote": "I don't see that lasting. I see Nat Gas coming down a little bit further. First area of near term support, $3.43.",
+   "clarity": "clear",
+   "clarity_reason": "sees nat gas coming down further to 3.43",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANT",
+   "instrument_quoted": "ANT (Anthropic)",
+   "price_at_call": 93,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     83
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Opened $111.50, doji then bear flag all day; profit-taking out of the gate and weaker after hours. Not stepping up as a bull; waits for patterns.",
+   "conviction": "medium",
+   "timestamp": "17:20",
+   "quote": "this looks like it wants to go lower and after hours, it's doing exactly that",
+   "clarity": "clear",
+   "clarity_reason": "'looks like it wants to go lower'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "WSM",
+   "instrument_quoted": "Williams-Sonoma",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 200,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     214.47,
+     200
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A break of 214.47 opens more downside toward the ~$200 trend line, where he would buy for a bounce",
+   "action": "buy",
+   "entry": 200,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 15% on a double earnings miss after a weekly topping tail; long-term rising trend line near 200.",
+   "conviction": "medium",
+   "timestamp": "18:50",
+   "quote": "that area is the line in the sand to go through to have more downward movement on WSM, $214.47",
+   "clarity": "clear",
+   "clarity_reason": "break of 214.47 opens more downside",
+   "trigger": {
+    "level": 214.47,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "Meta",
+   "price_at_call": 588.42,
+   "short_term": {
+    "bias": "bearish",
+    "target": 530.16,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     530.16
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A daily close under the low pivot kick-starts selling to the 530.16 channel bottom, where he would buy",
+   "action": "buy",
+   "entry": 530.16,
+   "stop": null,
+   "method": "technical",
+   "reason": "Sideways action since late October is one big erratic bear flag; RSI ~37.",
+   "conviction": "medium",
+   "timestamp": "20:00",
+   "quote": "putting in a daily close under this low pivot kick starts more of that selling to the downside... right at $530.16",
+   "clarity": "vague",
+   "clarity_reason": "close under an unnamed pivot; no level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "Google",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 300,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     274.54,
+     272.11,
+     255,
+     242.91
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Close under 272.11 could kick-start selling toward 255, but RSI at 30 makes a fast drop to 242.91 unlikely",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Testing the 50% Fib and low range pivots after a failed May breakout; sees a retest of $300 once tech recovers; good long-term average-in level.",
+   "conviction": "medium",
+   "timestamp": "21:30",
+   "quote": "I still see Google retesting the $300 mark, but not right now, guys."
+  },
+  {
+   "group": "stocks",
+   "ticker": "FSLR",
+   "instrument_quoted": "First Solar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 166,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     166,
+     171
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Hit a long-term rising trend line from July 2022 with RSI falling from 70 to 30; gap fill at 166-171.",
+   "conviction": "medium",
+   "timestamp": "24:00",
+   "quote": "We should be bouncing up at least into this 166 potentially 171 range right where this gap fill is located.",
+   "clarity": "clear",
+   "clarity_reason": "'should be bouncing up at least into 166'",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says Anthropic IPO'd 'today', so Thursday 2026-11-19 from transcript (listing approx same). ANT price_at_call ~93 inferred from 'only $10 up from' the $83 IPO price."
+}

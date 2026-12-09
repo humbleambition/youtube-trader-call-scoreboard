@@ -1,0 +1,62 @@
+{
+ "video_id": "K4mlsKF5oRY",
+ "channel": "tastylive",
+ "title": "What 40 Years of Data Say After a 13% Nasdaq Drop",
+ "video_date": "2026-11-07",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "13% Nasdaq correction study",
+   "view": "After a 13% drop in 22 sessions (47 cases since 1986), one-week returns average +1.47% but one-month only +0.37%; 57% saw another 5% drop and 40% another 10% within a month."
+  },
+  {
+   "theme": "Crisis or not",
+   "view": "39 of 47 signals came during crises; if this is a crisis, bounces are not durable. Not washout yet since ~40% of S&P stocks are still overbought."
+  },
+  {
+   "theme": "Long-end yields near 5%",
+   "view": "10- and 30-year yields flirting with 5% add pressure on financing the AI build-out."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Historical study shows higher odds of further 5-10% declines within a month after a 13% correction; funds shutting down; buyer-beware market.",
+   "conviction": "medium",
+   "timestamp": "14:10",
+   "quote": "the selling may not be done And you should not be surprised if we see more liquidations along the way."
+  }
+ ],
+ "notes": "Recorded intraday on the day the Nasdaq was down ~5.8% and S&P ~4% (the Thursday crash, which other videos date to Nov 5, 2026); he refers back to 'Friday' but never names today's date or weekday, so listing date (Nov 7) kept. ES short iron condor (7270/7275 and 7975/8000, 42 DTE) is a position report, not a directional call."
+}

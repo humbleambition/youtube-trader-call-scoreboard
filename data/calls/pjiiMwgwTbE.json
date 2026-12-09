@@ -1,0 +1,64 @@
+{
+ "video_id": "pjiiMwgwTbE",
+ "channel": "tastylive",
+ "title": "The Bottom Isn’t In Yet, and the Analyst Count Proves It",
+ "video_date": "2026-11-16",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "deep_dive_stock",
+ "speaker": "tastylive host (Options Math Check)",
+ "macro_themes": [
+  {
+   "theme": "Analyst capitulation",
+   "view": "Only 7 of ~62 analysts have downgraded Nvidia and even they see 25-35% upside, so by Cramer's rule the bottom isn't in."
+  },
+  {
+   "theme": "Nvidia as AI central bank",
+   "view": "Nvidia funds much of the AI ecosystem and is close to too-big-to-fail; the Fed is likely briefed in case stimulus is needed."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA options",
+   "price_at_call": 165,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150,
+     141
+    ],
+    "resistance": [
+     189,
+     250
+    ],
+    "invalidation": null
+   },
+   "condition": "Trade profits if NVDA stays above ~165 at expiry",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Options price a $15 move into earnings (Nov 18 expiry) and $24 by year-end; he put on a 'super bull' trade selling the 165/150 put spread to finance the 250/300 call spread, which wins as long as the stock stays above the put spread.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "I sold the 165 150 put spread that finances buying the 250 300 call spread. And this is not one where it has to get up to 250 to win."
+  }
+ ],
+ "notes": "Date ambiguous: Jensen resigned 'Thursday', downgrades came 'this week' with NVDA touching ~148 'on Thursday', and earnings are 'Tuesday' (Nov 17), so recording is between Fri Nov 13 and Sun Nov 15, but no single day is pinned; listing date kept. Bias for NVDA comes from the position he describes (bullish structure) rather than a stated short-term forecast."
+}

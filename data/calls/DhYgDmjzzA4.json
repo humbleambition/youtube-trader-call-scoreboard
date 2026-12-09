@@ -1,0 +1,159 @@
+{
+ "video_id": "DhYgDmjzzA4",
+ "channel": "tastylive",
+ "title": "Brent Kochuba Says the Trade That Usually Pins the Market Didn't Show Up",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Brent Kochuba (SpotGamma)",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma regime",
+   "view": "S&P is in negative gamma below the 7600 risk pivot, so bounces can be transient; sell rips until it is reclaimed."
+  },
+  {
+   "theme": "Vol contraction around the election",
+   "view": "Expect implied vol to contract around the midterms regardless of outcome; a Democratic sweep is largely priced."
+  },
+  {
+   "theme": "Flattening VIX term structure",
+   "view": "A flat VIX curve near 20-21 is a staging area where risk is building and a first 2% down day in 102 sessions could come."
+  },
+  {
+   "theme": "Hyperscaler debt as the tell",
+   "view": "Oracle, CoreWeave and Meta holding their bounce is the signal for whether risk-off returns."
+  },
+  {
+   "theme": "Bullish institutional call flow",
+   "view": "Large QQQ, SOXL, TSM, SPY and AMD call positions were added, cutting against his near-term downside view."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7400
+    ],
+    "resistance": [
+     7600,
+     7700,
+     7750,
+     7800
+    ],
+    "invalidation": 7600
+   },
+   "condition": "Bearish while below the 7600 risk pivot; a move back over 7600 stops him out and opens 7700 (hedged with 7700/7750 call flies)",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Negative gamma across all strikes ex-0DTE builds down to the 7400 put wall, no 0DTE condor flow to dampen moves, and fixed-strike vols barely lower.",
+   "conviction": "medium",
+   "timestamp": "10:30",
+   "quote": "as long as we are churning under this 7600 level. I favor us moving down to ultimately test that level.",
+   "clarity": "clear",
+   "clarity_reason": "Favors a move down to the 7400 put wall while below 7600",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": 485,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     525,
+     550
+    ],
+    "invalidation": null
+   },
+   "condition": "Assuming earnings are okay and the market rallies",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Calls are unloved (low call skew) into earnings with a ~7.5% implied move to ~525 and 550 as the big resistance; structured as a 550 call calendar (sell this week, buy Nov 11).",
+   "conviction": "low",
+   "timestamp": "22:00",
+   "quote": "If the move is just, let's say, in the seven to 10% upside range for AMD, then this could be a really nice trade.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on earnings being okay and the market rallying",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "IBIT / Bitcoin puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Bitcoin implied vol is cheap (IV rank 13) and a large 2028 IBIT 30/20 put spread traded; if risk-off returns Bitcoin could be hit harder than equities, so he likes puts as hedges.",
+   "conviction": "low",
+   "timestamp": "16:30",
+   "quote": "the argument here is that there if there is riskoff sentiment, Bitcoin would potentially get hit more than equities.",
+   "clarity": "vague",
+   "clarity_reason": "Hedge idea conditional on risk-off sentiment",
+   "trigger": null
+  }
+ ],
+ "notes": "Host states 'Today is Tuesday, November 3rd. It's 11:00 a.m.' (election day). Listing date (Nov 4) was a day late."
+}

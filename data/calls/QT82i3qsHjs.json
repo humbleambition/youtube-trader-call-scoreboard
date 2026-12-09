@@ -1,0 +1,270 @@
+{
+ "video_id": "QT82i3qsHjs",
+ "channel": "StockedUp",
+ "title": "Tomorrow Will Be Crazy: $1.7 Trillion Wiped Out",
+ "video_date": "2026-11-01",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Mike and co-host)",
+ "macro_themes": [
+  {
+   "theme": "Iran strike risk after midterms",
+   "view": "The US is preparing a short, intense campaign against Iran after the Nov 3 midterms while Hormuz tanker attacks continue."
+  },
+  {
+   "theme": "Hedge fund deleveraging",
+   "view": "Biggest hedge fund de-grossing since 2016 data began; AI stocks fell 13% in October while S&P ex-AI hit a record."
+  },
+  {
+   "theme": "Bullish seasonality",
+   "view": "November is the strongest month since 1950 and the S&P has been higher 6 months after every midterm."
+  },
+  {
+   "theme": "Anthropic junk rating",
+   "view": "An expected BB rating after its IPO would restrict who can fund its AI build-out."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY (and SPXS 3x inverse)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     750,
+     748,
+     745
+    ],
+    "resistance": [
+     760
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPY breaks below 750 (Friday's low), bearish with put options; above 760 before turning bullish again",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY broke below recent lows and its uptrend from the March-April lows with lower highs forming; 750 bounced Friday but a break opens puts and SPXS.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "I want to see that low of day Friday and critical support at $750 break to the downside. I think that would be a great sign for bears",
+   "clarity": "clear",
+   "clarity_reason": "break of 750 a great sign for bears",
+   "trigger": {
+    "level": 750.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "UVXY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Stronger if SPY breaks under 750",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "VIX broke out above 22 toward 24 Friday and UVXY ran 17% intraday; would benefit further if SPY breaks 750.",
+   "conviction": "medium",
+   "timestamp": "0:08",
+   "quote": "some setups and predictions for tomorrow and with my first one, I'm looking at UVXY and SPXS to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "UVXY to the upside tomorrow",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Energy companies beating on profits amid Middle East supply disruption, Hormuz attacks and Ukrainian strikes on Russian refineries; broke past its recent high.",
+   "conviction": "medium",
+   "timestamp": "0:10",
+   "quote": "XLE is on my bullish radar for as long as this disruption appears to continue.",
+   "clarity": "vague",
+   "clarity_reason": "bullish radar while the disruption lasts; no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     183
+    ],
+    "resistance": [
+     190,
+     192
+    ],
+    "invalidation": null
+   },
+   "condition": "If PLTR breaks Friday's low around 183, continuation lower (pre-earnings play only)",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the 192 and 190 supports out of a large wedge with confirmation Friday; watching for continuation ahead of Monday-night earnings.",
+   "conviction": "medium",
+   "timestamp": "0:11",
+   "quote": "if it breaks the low of day Friday around 183, I will keep watching it down.",
+   "clarity": "clear",
+   "clarity_reason": "break of Friday's low near 183 for continuation lower",
+   "trigger": {
+    "level": 183.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "VGK",
+   "instrument_quoted": "VGK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "European markets in a downtrend longer than the S&P with fiscal instability in France, Germany and the UK; broke under a big uptrend with a short-term double top.",
+   "conviction": "medium",
+   "timestamp": "0:12",
+   "quote": "VGK is on the downside radar, but this is also a trade that will likely play out over the course of multiple weeks in multiple months."
+  },
+  {
+   "group": "stocks",
+   "ticker": "BA",
+   "instrument_quoted": "BA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 195,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": 155,
+   "method": "options_flow",
+   "reason": "$3.3M of Sep 2027 195 calls bought while Boeing bounces off the bottom of a long-term wedge; stop near 155-160 for roughly 2:1 reward to 195.",
+   "conviction": "low",
+   "timestamp": "0:15",
+   "quote": "I do like this play quite a bit. It's high risk, it's high reward, but I do think it has a lot of potential"
+  }
+ ],
+ "notes": "Weekend preview for Monday's session (mentions Trump's Halloween party, talks in Qatar on Saturday, and Apple/Palantir reporting Monday); no explicit date, so approx_date 2026-11-01 kept. Two hosts; SPXS upside folded into the ES bearish call. Date from review: Weekend preview after Trump's Halloween party and Saturday Qatar talks; 'predictions for tomorrow' with Apple/Palantir Monday, midterms Tuesday => Sun Nov 1"
+}

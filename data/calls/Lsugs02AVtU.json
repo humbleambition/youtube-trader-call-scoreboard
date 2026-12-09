@@ -1,0 +1,67 @@
+{
+ "video_id": "Lsugs02AVtU",
+ "channel": "tastylive",
+ "title": "How Mike Butler Is Trading The Market Crash With a Super Bull",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Mike Butler (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "VIX backwardation",
+   "view": "Front VIX futures in backwardation price in turbulence and open the door to further downside; he sizes down and prefers defined risk."
+  },
+  {
+   "theme": "Weak mega-cap earnings",
+   "view": "Amazon, Intel and Microsoft results were weak, with Microsoft reversing its initial rally."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7600,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7400,
+     7390
+    ],
+    "resistance": [
+     7920,
+     7935
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPX drops to 7,400 he rolls the short put spread to December.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "After a ~135-150 point single-day selloff and a vol spike, he put on a November 'Super Bull' (short 7400/7390 put spread financing a 7920/7935 call spread) to catch a bounce.",
+   "conviction": "medium",
+   "timestamp": "3:50",
+   "quote": "This is certainly a delta trade at the end of the day. So, we're looking for that reversal to the upside 7700 7800.",
+   "clarity": "clear",
+   "clarity_reason": "Looking for a reversal up to 7700-7800 by next Friday",
+   "trigger": null
+  }
+ ],
+ "notes": "He speaks of a rally 'on Monday' and evaluates 'next Friday', after the Amazon/Intel earnings selloff -> Friday Oct 30, 2026. MES/MNQ straddles and Intel straddle are position management, not calls."
+}

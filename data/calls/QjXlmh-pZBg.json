@@ -56,7 +56,10 @@
    "reason": "Debt worries, heavy volume, RSI just below 30 (can stay oversold for weeks); sitting on April 2025 pivot support.",
    "conviction": "medium",
    "timestamp": "0:01",
-   "quote": "when momentum breaks below the 30 into over sold territory, it can stay in this range for weeks. Not an instant snapback"
+   "quote": "when momentum breaks below the 30 into over sold territory, it can stay in this range for weeks. Not an instant snapback",
+   "clarity": "vague",
+   "clarity_reason": "Oversold can persist; support levels only",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -95,7 +98,10 @@
    "reason": "Down 11% to a gap fill; trendline support near 179-180 and 0.618 Fib near 160.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "I would start watching price if it got down to about here, about 164 to 160"
+   "quote": "I would start watching price if it got down to about here, about 164 to 160",
+   "clarity": "vague",
+   "clarity_reason": "Buy levels to watch; no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -135,7 +141,13 @@
    "reason": "Round-number and candle-high support at $30, trendline from June 2024 below.",
    "conviction": "low",
    "timestamp": "0:06",
-   "quote": "if we break this 30 dollar level, I could see IREN going just a little bit lower to 2925, 2940"
+   "quote": "if we break this 30 dollar level, I could see IREN going just a little bit lower to 2925, 2940",
+   "clarity": "clear",
+   "clarity_reason": "If $30 breaks, sees a move to 29.25-29.40",
+   "trigger": {
+    "level": 30,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -176,7 +188,10 @@
    "reason": "Testing ascending trendline from May 2026; expects a bounce at the 469-470 shelf, 425 gap fill a great long.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "425 uh, would be a great long level on a day or swing trade"
+   "quote": "425 uh, would be a great long level on a day or swing trade",
+   "clarity": "vague",
+   "clarity_reason": "Expects a bounce at a shelf 'if we trend lower'; bias not stated",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -218,7 +233,10 @@
    "reason": "Broke above two trendlines, setting new support at 111-112; would short a sharp run into the 119 gap fill.",
    "conviction": "medium",
    "timestamp": "0:10",
-   "quote": "I'm I'm pretty bullish on Walmart as we're continuing to kind of set new near-term support"
+   "quote": "I'm I'm pretty bullish on Walmart as we're continuing to kind of set new near-term support",
+   "clarity": "clear",
+   "clarity_reason": "'Pretty bullish on Walmart' as it sets new support",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -257,7 +275,10 @@
    "reason": "Broke out of a steep down-sloping trendline, retested and confirmed.",
    "conviction": "medium",
    "timestamp": "0:11",
-   "quote": "finally broke above it, confirmed, retraced to it and confirmed, and now breaking out to the upside"
+   "quote": "finally broke above it, confirmed, retraced to it and confirmed, and now breaking out to the upside",
+   "clarity": "vague",
+   "clarity_reason": "Describes today's breakout; forward direction inferred",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -298,7 +319,10 @@
    "reason": "Up 4%; ascending trendline from April 2026 plus pivot top form a short zone.",
    "conviction": "low",
    "timestamp": "0:12",
-   "quote": "in that few dollars zone, could favor a short on Eli Lilly"
+   "quote": "in that few dollars zone, could favor a short on Eli Lilly",
+   "clarity": "vague",
+   "clarity_reason": "Names a short zone; bullish direction inferred",
+   "trigger": null
   }
  ],
  "notes": "No date in transcript ('good afternoon', about 2 hours before close). WMT target 119 is the gap fill he'd short into. LLY support spoken as '111 33 95', read as 1133.95. No current prices stated for these stocks."

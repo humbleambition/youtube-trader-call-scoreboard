@@ -1,0 +1,149 @@
+{
+ "video_id": "5g7RQ0tv3OA",
+ "channel": "Sean Foo",
+ "title": "Bloodbath: $2.2 TRILLION Wiped Out in Minutes - This Happens Next",
+ "video_date": "2026-11-07",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Sean Foo",
+ "macro_themes": [
+  {
+   "theme": "Data center freeze",
+   "view": "Democratic control of Texas, Virginia and Congress threatens up to 45% of planned US data center expansion, hitting chips, memory and lenders."
+  },
+  {
+   "theme": "AI bubble pop",
+   "view": "Rising yields were the slow leak and the election the pin; the administration hyped the bubble."
+  },
+  {
+   "theme": "Global contagion",
+   "view": "Korea and Taiwan chip markets crash; record margin debt in Taiwan and $20T of foreign holdings in US stocks could force more selling."
+  },
+  {
+   "theme": "China benefits",
+   "view": "A US slowdown gives Chinese AI models time to pull ahead."
+  },
+  {
+   "theme": "Iran escalation risk",
+   "view": "Hotter inflation and higher yields from an Iran escalation could make things worse."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Margin calls and foreign selling could cause another wave of forced liquidation after a $2-3T drop.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "So, today's drop might not be the end of the collapse. If speculators get liquidated, the market could get rug pulled again.",
+   "clarity": "vague",
+   "clarity_reason": "'might not be the end', 'could' - hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOX",
+   "instrument_quoted": "US semiconductor stocks",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Semiconductor index down over 35% from its June high; if data centers stall, chip demand evaporates.",
+   "conviction": "medium",
+   "timestamp": "1:30",
+   "quote": "Now, US chip stocks are done.",
+   "clarity": "vague",
+   "clarity_reason": "'chip stocks are done' with no short-term horizon; mostly recap of crash",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "KOSPI",
+   "instrument_quoted": "KOSPI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Down nearly 9% with Samsung and SK Hynix down over 10% as their biggest customer slows.",
+   "conviction": "medium",
+   "timestamp": "9:50",
+   "quote": "Now the KOSPI has crashed nearly 9%. It's probably going to get worse.",
+   "clarity": "clear",
+   "clarity_reason": "'probably going to get worse' right after a 9% crash",
+   "trigger": null
+  }
+ ],
+ "notes": "S&P down 3% within an hour of the open after the midterms (likely Thu Nov 5); no date stated, listing kept."
+}

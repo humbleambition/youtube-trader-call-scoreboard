@@ -56,7 +56,10 @@
    "reason": "Gapped above descending trendline, held it on the selloff; options flow suggests positioning for a move higher toward double top at ATH.",
    "conviction": "medium",
    "timestamp": "2:30",
-   "quote": "this now puts in play next week double top of the SPYders getting to this level at 779.37"
+   "quote": "this now puts in play next week double top of the SPYders getting to this level at 779.37",
+   "clarity": "clear",
+   "clarity_reason": "Puts the 779.37 double top in play next week; big money positioned higher",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -97,7 +100,10 @@
    "reason": "Gapped above horizontal and down-sloping trendlines; polarity flip makes 725-722 support.",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "I want to see confirmation above the 74587 level and that could also give us a play to break the 750"
+   "quote": "I want to see confirmation above the 74587 level and that could also give us a play to break the 750",
+   "clarity": "vague",
+   "clarity_reason": "Wants confirmation above 745.87 that \"could\" give a play at 750; hedged",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -178,7 +184,10 @@
    "reason": "Hovering at 0.5 Fib ~93 amid US-Iran truce talks; indecision; resistance 99.45 and long-term downtrend line ~104-105.",
    "conviction": "low",
    "timestamp": "8:30",
-   "quote": "It's kind of more indecision"
+   "quote": "It's kind of more indecision",
+   "clarity": "vague",
+   "clarity_reason": "Explicitly calls it indecision",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -218,7 +227,10 @@
    "reason": "Capped by 4,402 pivot and a descending trendline (~4,300 Monday); holding 4,240 low pivot.",
    "conviction": "low",
    "timestamp": "10:30",
-   "quote": "This is the main resistance level gold has to take down"
+   "quote": "This is the main resistance level gold has to take down",
+   "clarity": "vague",
+   "clarity_reason": "Only names resistance, no direction",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -258,7 +270,10 @@
    "reason": "Rallied 7-8% Monday, now retesting; trendline flipped to resistance; next resistance 87,395.",
    "conviction": "low",
    "timestamp": "12:00",
-   "quote": "Next major resistance level I have for Bitcoin is this 87,395 level"
+   "quote": "Next major resistance level I have for Bitcoin is this 87,395 level",
+   "clarity": "vague",
+   "clarity_reason": "Only names resistance and support, no direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -299,7 +314,13 @@
    "reason": "Sharp 12-17% move up into all-time-high double top favors a pullback.",
    "conviction": "medium",
    "timestamp": "13:45",
-   "quote": "this is a great setup for a short here"
+   "quote": "this is a great setup for a short here",
+   "clarity": "clear",
+   "clarity_reason": "Short setup into the 796.25 double top; probabilities favor a pullback",
+   "trigger": {
+    "level": 796.25,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -337,7 +358,10 @@
    "reason": "Up-sloping channel with third touch; expects $600 next week and channel could carry to 650-700.",
    "conviction": "medium",
    "timestamp": "14:45",
-   "quote": "this could take Dell upwards to 650 700"
+   "quote": "this could take Dell upwards to 650 700",
+   "clarity": "clear",
+   "clarity_reason": "Thinks Dell hits $600 next week",
+   "trigger": null
   }
  ],
  "notes": "Host says 'happy Friday' and 'last Friday the 18th' -> Friday 2026-09-25, recorded into the close. Dell medium target 700 is top of 650-700 range given."

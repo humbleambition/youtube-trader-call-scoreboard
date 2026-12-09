@@ -1,0 +1,286 @@
+{
+ "video_id": "IYrGBkLUbgU",
+ "channel": "David Lin",
+ "title": "Liquidation Event: How Bad Will It Get? | Mike McGlone",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Mike McGlone (Bloomberg Intelligence), host David Lin",
+ "macro_themes": [
+  {
+   "theme": "Post-midterm liquidation cascade",
+   "view": "Bitcoin losing $80k and copper breaking $6.40 signal a selling cascade into year-end that is only just starting."
+  },
+  {
+   "theme": "Don't fight the Fed",
+   "view": "With the Fed still priced to hike, stocks are the one force that must keep rising; a further reversion would flip the Fed to 50 bp cuts."
+  },
+  {
+   "theme": "Post-inflation deflation",
+   "view": "Oil surpluses and stock reversion should push CPI toward zero next year and oil toward $50."
+  },
+  {
+   "theme": "Treasuries over gold for safety",
+   "view": "Gold is at a four-decade high versus Treasuries; duration (Treasuries) is the safe haven, metals and crypto are for trading only."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / stock market",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the stock market keeps trickling down into year-end, the cascade accelerates into next year.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Market cap to GDP at a 100-year high, Fed hiking, crypto and copper leading lower; a 50% retracement of the rally since 2022 is typical.",
+   "conviction": "medium",
+   "timestamp": "13:40",
+   "quote": "I'm biased towards more cascade risk into the year end"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": 75000,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 10000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     80000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Failure to hold $80k is the leading-indicator break; still stands by his call that it drops back to 10,000.",
+   "conviction": "medium",
+   "timestamp": "7:10",
+   "quote": "Now we're at 75,000 in Bitcoin. I still think it has a lot of room to go lower."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "WTI crude",
+   "price_at_call": 90,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 50,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     100
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "US/Canada surpluses near 9 million bpd, double the cost of production; energy crisis seen as temporary.",
+   "conviction": "high",
+   "timestamp": "9:45",
+   "quote": "My view is by this time next year, we'll be talking about $50 oil."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold spot",
+   "price_at_call": 4000,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Expects a bounce off $4,000 support but sees the parabolic Q1 peak lasting for years, like oil after 2008; Treasuries are the better haven.",
+   "conviction": "medium",
+   "timestamp": "29:20",
+   "quote": "I fully expect to bounce from these levels, but these are now tradable markets. They're for trading, not for investing."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver spot",
+   "price_at_call": 50,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Pumped from 120 to 50; parabolic highs last decades and it should range.",
+   "conviction": "medium",
+   "timestamp": "11:30",
+   "quote": "Parabolic rallies. Then you enter more abundant ranges forever."
+  },
+  {
+   "group": "metals",
+   "ticker": "HG",
+   "instrument_quoted": "US copper (per pound)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     6.4
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Broke support near 6.40 after the midterms; record CME inventories and peaking open interest that always falls in November.",
+   "conviction": "medium",
+   "timestamp": "24:00",
+   "quote": "it just broke through good support it's an accident that's been waiting to happen"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US Treasury yields",
+   "price_at_call": 4.86,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Expects disinflation and Fed cuts; 5-year at 5.15% was the signal to own duration (bearish yields = bullish Treasuries).",
+   "conviction": "medium",
+   "timestamp": "29:10",
+   "quote": "the play for safety are good old US Treasuries."
+  }
+ ],
+ "notes": "Host states 'Friday, November 6th'. Bias for TNX is for yields (bullish Treasuries). No short-term calls, so no trust labels."
+}

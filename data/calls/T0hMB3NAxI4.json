@@ -1,0 +1,245 @@
+{
+ "video_id": "T0hMB3NAxI4",
+ "channel": "Geeks of Finance",
+ "title": "Dealer Hedging Could Reverse at This Level",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Anthony and Sean (Geeks of Finance)",
+ "macro_themes": [
+  {
+   "theme": "Range-bound S&P",
+   "view": "S&P sandwiched between large GEX at 7,000 and 8,000 since May; dealer buying between 7,400 and 7,500."
+  },
+  {
+   "theme": "VIX at a decision point",
+   "view": "Three red VIX candles; a daily close below 18 with negative GEX would raise odds of a meaningful reversal higher in indices."
+  },
+  {
+   "theme": "Selling premium in high vol",
+   "view": "Elevated volatility widens break-even ranges for short premium portfolios."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7521.11,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7400,
+     7500,
+     7000
+    ],
+    "resistance": [
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Barely negative GEX with dealer buying clusters at 7,400-7,500 and an 8,000 ceiling; their SPX premium-selling portfolio profits in a 175-point range and they'd add call credit spreads on any pop.",
+   "conviction": "low",
+   "timestamp": "0:01",
+   "quote": "The market is basically been sandwiched between this zone since the May time period. And so if you think about it, we really haven't gone anywhere in 6 months.",
+   "clarity": "vague",
+   "clarity_reason": "Describes a 6-month range; neutral bias inferred",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 20,
+   "short_term": {
+    "bias": "bearish",
+    "target": 18,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     18,
+     17
+    ],
+    "resistance": [
+     25
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Three red candles toward the 50 EMA near 18 within a series of higher lows; GEX allows 17 but not much lower yet, and option flow was positive for the VIX today.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "it really does look like a test of this all important 18 area is on the horizon. And I really do think this will be a big decision for the market.",
+   "clarity": "clear",
+   "clarity_reason": "Says a test of 18 on the VIX looks to be on the horizon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     600
+    ],
+    "resistance": [
+     650,
+     657
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": 600,
+   "method": "options_flow",
+   "reason": "Support at 600 with bullish flows at 700, but the 20/50-day MAs at 650-657 meet a pivot zone; a diagonal profits between 605 and 683 over 10 sessions.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "So, we're kind of sandwiched in this zone. And so we actually put on a diagonal position in Meta today",
+   "clarity": "clear",
+   "clarity_reason": "Expects META pinned between 600 support and 650 resistance",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     450,
+     400
+    ],
+    "resistance": [
+     500,
+     550
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Negative GEX for some time with all technical indicators pointing lower amid Nvidia turmoil; 450 negative GEX clusters may support a bounce attempt.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "the technical picture doesn't look any better. We see all of the indicators on my chart pointing lower.",
+   "clarity": "vague",
+   "clarity_reason": "Describes indicators pointing lower; no committed forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NOW",
+   "instrument_quoted": "NOW",
+   "price_at_call": 99.59,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 147,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     100,
+     95,
+     90
+    ],
+    "resistance": [
+     150
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down ~40% deep in negative gamma where squeezes and mean reversion happen; valuation model says fair value 147 so below 100 is a steal, though 90 is possible.",
+   "conviction": "medium",
+   "timestamp": "0:11",
+   "quote": "both from a long-term perspective and a short-term perspective, Service Now below 100 looks like a steal of a deal. We could see some further downside.",
+   "clarity": "vague",
+   "clarity_reason": "Calls it a steal but says further downside possible",
+   "trigger": null
+  }
+ ],
+ "notes": "CPI day ('following the morning's CPI report'), S&P closed 7,521.11; no date/weekday stated, listing kept. Date from review: 'following the morning's CPI report' = CPI release day Tue Nov 10"
+}

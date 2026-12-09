@@ -1,0 +1,179 @@
+{
+ "video_id": "hx9qS1ze1EM",
+ "channel": "Arete Trading",
+ "title": "The AI Trade Just Cracked. Here’s What Comes Next!",
+ "video_date": "2026-10-31",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "AI capex trade cracking",
+   "view": "OpenAI cutting its raise and valuation plus Intel's negative sequential guidance are the first fundamental crack in the AI trade, driving multiple compression in semis and hyperscalers."
+  },
+  {
+   "theme": "Rotation to value / cash flow",
+   "view": "Money is rotating defensively into value, homebuilders, regional banks, energy and cash-flow/dividend names; growth vs value down ~11% since Oct 8."
+  },
+  {
+   "theme": "Oil and inflation",
+   "view": "Oil is not going down, so inflation is not going away and the Fed may eventually have to hike; the 10-year falls only because investors are buying stability."
+  },
+  {
+   "theme": "No capitulation yet",
+   "view": "VIX/VXN and NYSE new lows show no panic yet; a bottom needs a VIX in the 30s and AMD earnings are the first test."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NDX / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     27500
+    ],
+    "resistance": [
+     714,
+     715
+    ],
+    "invalidation": null
+   },
+   "condition": "Bounce possible Monday/Tuesday if AMD has good numbers; watch whether a rally back to QQQ 714-715 rolls over; NDX must hold ~27,500 on the weekly.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Weekly RSI divergence on the failed breakout and negative rate of change since Oct 12 give a bearish bias; fundamentals (AI funding, Intel guide) are deteriorating.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "at this specific time in price, we have a negative bias or a bearish bias on the market. And we've had it since October 12th."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD shares",
+   "price_at_call": 500,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 350,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If AMD's earnings (Tuesday) show growth slowing like Intel's, he sees it heading to ~350.",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Trading ~50x earnings into Tuesday's earnings; the market treats Intel's guide as a CPU-wide problem, and he already shorted AMD.",
+   "conviction": "medium",
+   "timestamp": "0:38",
+   "quote": "You're looking at like I think you're heading to 350. I think that if this does something similar, that's what's going to happen.",
+   "clarity": "vague",
+   "clarity_reason": "350 only if earnings resemble Intel's; condition has no price level",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil (via ERX, XOM, CVX)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil is at highs since the war began and he holds ERX; energy names like Exxon and Chevron look fantastic.",
+   "conviction": "medium",
+   "timestamp": "0:40",
+   "quote": "Oil's not going down, which means inflation's not going anywhere"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Small caps look to have bottomed on a big put wall and support with an inside bar, but weekly rate of change is still below zero.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "you're negative and you're trying to point up, but you're not over the zero line. So you're not out of the woods here on the weekly."
+  }
+ ],
+ "notes": "Saturday deep dive ('this is why I like Saturdays'); Friday Oct 30 trades (SanDisk 1200/1150 puts, Micron, Marvell, Tesla, Intel puts) are recaps, not forecasts, so they are not recorded as calls. QQQ 714-715 level read as QQQ units."
+}

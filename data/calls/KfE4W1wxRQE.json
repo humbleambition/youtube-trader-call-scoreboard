@@ -1,0 +1,58 @@
+{
+ "video_id": "KfE4W1wxRQE",
+ "channel": "tastylive",
+ "title": "Jermal Chandler Walks His Entire Portfolio Live",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Jermal Chandler (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Volatility coming in",
+   "view": "VIX at 18.30 in strong contango signals a non-fearful environment; elevated tech implied vols were ripe to come in, favoring short-vol positions."
+  },
+  {
+   "theme": "AI financing fears fading",
+   "view": "CoreWeave's guidance lifted the market despite circular-financing and debt worries."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "E-mini S&P futures / SPX options",
+   "price_at_call": 7650,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "His book is structured like a long strangle: index longs (SPX super bull, NDX call butterfly, MNQ) offset short calls in AMD, MRVL, GLW and DELL, so he profits on a big move either way.",
+   "conviction": "low",
+   "timestamp": "10:20",
+   "quote": "My whole book is like a long strangle in a way if you think about that. So, if we go higher, I'm going to make money on these certain things"
+  }
+ ],
+ "notes": "Host says it's the Veterans Day holiday with the bond market closed, so Wednesday Nov 11, intraday. Video is a portfolio walk-through of positions with no directional forecast; ES recorded as mixed. NDX: says he does not expect 30,000 in the next couple of days."
+}

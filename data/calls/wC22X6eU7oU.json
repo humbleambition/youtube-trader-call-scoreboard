@@ -1,0 +1,210 @@
+{
+ "video_id": "wC22X6eU7oU",
+ "channel": "TheTechnicalTraders",
+ "title": "Typical Price Action in Stocks, Yields, Bonds, and Metals. Don't let the news or emotions take over.",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris Vermeulen (TheTechnicalTraders)",
+ "macro_themes": [
+  {
+   "theme": "Post-election rotation",
+   "view": "After the Democratic win, money rotates from tech into the Dow and small caps; Nasdaq fading."
+  },
+  {
+   "theme": "Dollar ABC correction",
+   "view": "Dollar falling as expected in an ABC correction, giving gold, silver and miners a bear-market bounce."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Big lower wick flush similar to prior reversals; markets historically go higher after midterms, and small caps could lead.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "that is what we need to find out is if this market is going to rip to the upside or not. And the odds are it is going to, based on what happens after midterms.",
+   "clarity": "vague",
+   "clarity_reason": "'Need to find out' if it rips; odds-based, take it one bar at a time",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "dollar index",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Expected ABC correction back toward the lower end of its rising channel.",
+   "conviction": "medium",
+   "timestamp": "2:30",
+   "quote": "looking for an ABC correction for the dollar to eventually kind of get back down to trade sideways or lower to the lower end of its range",
+   "clarity": "vague",
+   "clarity_reason": "ABC correction 'eventually', no short horizon",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bouncing off a cluster of Fibonacci levels as the dollar falls, but still a bounce within a downtrend.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "we could see this bounce and potentially drift up and and sideways for a while, but it is still a bounce within a downtrend",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'could see this bounce... drift sideways', bounce within downtrend",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 39,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     39,
+     36
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the downtrend continues, down to ~39 then 36.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Up 4% off a 0.618 retracement, typical bounce within a downtrend.",
+   "conviction": "medium",
+   "timestamp": "3:45",
+   "quote": "this is typically a bounce, and then we can come all the way down to this lower 39, all the way down to 36"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Selling every time it reaches the upper resistance zone, but expected to drift higher slowly with waves of volatility.",
+   "conviction": "medium",
+   "timestamp": "4:15",
+   "quote": "we're expecting more or less oil to continue to drift and work its way higher, but it is going to take its sweet time"
+  }
+ ],
+ "notes": "Host opens \"Good morning traders. It's Wednesday, November 4th\"; Nasdaq \"fading as we speak\", so intraday. Speaker assumed to be Chris Vermeulen (channel host); not named in transcript."
+}

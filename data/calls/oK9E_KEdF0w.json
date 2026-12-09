@@ -1,0 +1,615 @@
+{
+ "video_id": "oK9E_KEdF0w",
+ "channel": "Trade Brigade",
+ "title": "black monday",
+ "video_date": "2026-11-21",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Matt (Trade Brigade)",
+ "macro_themes": [
+  {
+   "theme": "Drawn-out bear market",
+   "view": "After three steeper, shorter bull legs and a failed double top, he expects 6-12 months of sideways-to-slightly-lower action rather than a V-shaped recovery."
+  },
+  {
+   "theme": "No catalyst, no leadership",
+   "view": "Jensen will not return, the SEC accounting probe adds risk, the Fed is hiking and only staples lead; semis/financials/software are broken."
+  },
+  {
+   "theme": "Capitulation means counter-trend bounce first",
+   "view": "Volume, internals, IV rank 100 and a 4+ standard deviation extension below the 50-day argue against new shorts at the lows; expect a counter-trend bounce then short the lower high."
+  },
+  {
+   "theme": "Fundamentals cheap",
+   "view": "Earnings estimates rose and tech valuations are the lowest since 2020, so long-term investors may find value."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY (and ES futures)",
+   "price_at_call": 697,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     658.94
+    ],
+    "resistance": [
+     697.84,
+     720.68,
+     725,
+     733
+    ],
+    "invalidation": null
+   },
+   "condition": "counter-trend bounce, then short a lower high under 725-733; ES over 7,000 is a bullish signal",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Capitulation volume, excess low on market profile, extreme extension and IV rank 100 favor a counter-trend bounce early in the week inside a broken weekly trend.",
+   "conviction": "medium",
+   "timestamp": "0:42",
+   "quote": "This would be a good counter trend signal, which once again is why I think that this is probably higher into the early stages of this week.",
+   "clarity": "clear",
+   "clarity_reason": "'probably higher into the early stages of this week'",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ (and NQ futures)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     647,
+     670
+    ],
+    "invalidation": null
+   },
+   "condition": "NQ over 25,500 enters the upper distribution",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Entered bear market (-20.7%) below the daily 200; looking for a counter-trend retest of the 647 breakdown, then lower highs under 670.",
+   "conviction": "low",
+   "timestamp": "0:38",
+   "quote": "I'd be looking for counter trends and trying to get it ultimately back up for a retest in this neighborhood for the weekly retest of that 647 area.",
+   "clarity": "clear",
+   "clarity_reason": "looking for a counter-trend bounce to retest the 647 breakdown",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     250
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke a rounded top/inverse cup and handle; counter-trend off the tariff-gap anchored VWAP just below is reasonable; Fed outlook weighs.",
+   "conviction": "low",
+   "timestamp": "0:44",
+   "quote": "Counter trend off of that would make reasonable sense in my view.",
+   "clarity": "vague",
+   "clarity_reason": "counter-trend 'would make reasonable sense'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     120.25,
+     118,
+     109,
+     99,
+     90,
+     87
+    ],
+    "resistance": [
+     148.8,
+     166
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "At the weekly 200 SMA after a ~50% drop; cannot short this extended; key inflection points are the Jensen-out low 148.80 and weekly cliff 166.",
+   "conviction": "medium",
+   "timestamp": "1:14",
+   "quote": "I am looking for longs on NVIDIA into the early stages of this week.",
+   "clarity": "clear",
+   "clarity_reason": "'looking for longs on NVIDIA into the early stages of this week'",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC (via proxy chart)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Overshot and swept prior lows, closing the week with an extended hammer.",
+   "conviction": "medium",
+   "timestamp": "1:02",
+   "quote": "I would be looking for a Bitcoin countertrend move here in the long direction",
+   "clarity": "clear",
+   "clarity_reason": "looking for a Bitcoin counter-trend move long",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSTR",
+   "instrument_quoted": "MSTR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "best on a gap down that fails the overnight low or goes red to green through the prior close",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down ~33% from its 20-day MA; his data set on parabolic counter-trend bounces; take ~20% and leave.",
+   "conviction": "medium",
+   "timestamp": "1:03",
+   "quote": "So MSTR is probably my top focus as a parabolic bounce headed into early next week.",
+   "clarity": "clear",
+   "clarity_reason": "top focus for a parabolic bounce into early next week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PANW",
+   "instrument_quoted": "PANW",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if the market goes counter-trend and it holds a higher low",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Relative strength after a well-received earnings gap and no new low on Friday; cyber in demand given headlines.",
+   "conviction": "low",
+   "timestamp": "1:24",
+   "quote": "So if the market goes counter trend, you know, something like that is pretty attractive on something like PANW",
+   "clarity": "vague",
+   "clarity_reason": "attractive only 'if the market goes counter trend', no level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "LRCX",
+   "instrument_quoted": "LRCX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "look below and fail of the prior low, then red to green",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Possible clean double bottom for a counter-trend trade.",
+   "conviction": "low",
+   "timestamp": "1:23",
+   "quote": "Like if this goes red to green, that's a clean double bottom that you could counter trend trade as an idea.",
+   "clarity": "vague",
+   "clarity_reason": "setup idea if it goes red to green, no level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ALAB",
+   "instrument_quoted": "ALAB (Astera Labs)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "look below and fail, red to green",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Same look-below-and-fail double-bottom setup as LRCX without overshooting.",
+   "conviction": "low",
+   "timestamp": "1:24",
+   "quote": "LAM research, A Lab will be the ones that I'll be watching for.",
+   "clarity": "vague",
+   "clarity_reason": "'will be watching for' setup",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lost the 50-day; expects a rally into declining moving averages to short as a backside lower high.",
+   "conviction": "low",
+   "timestamp": "1:15",
+   "quote": "I would look for this thing to rally back up into some declining moving averages and and there's a short somewhere in this neighborhood"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     253
+    ],
+    "invalidation": null
+   },
+   "condition": "red to green or a remount of 253 for counter-trend longs; rejection at the MA stack is a short",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed Friday by taking out lows and the 50-day.",
+   "conviction": "low",
+   "timestamp": "1:15",
+   "quote": "Maybe a remount of five uh sorry, 253 gets you longs"
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     610
+    ],
+    "invalidation": null
+   },
+   "condition": "capitulatory bounce toward the range low; short under 610",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed to hold its low or remount the range high.",
+   "conviction": "low",
+   "timestamp": "1:17",
+   "quote": "you look to short it under 610, as close as possible, but under 610."
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     370
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Looks heavy through lows; counter-trend moves likely but lower highs below 370 and the 50 SMA keep pressure on.",
+   "conviction": "low",
+   "timestamp": "1:18",
+   "quote": "So, counter trend moves for sure, right? And that's fine, but lower highs sub 370 sub 50 SMA are going to keep the pressure on."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     472
+    ],
+    "invalidation": null
+   },
+   "condition": "tactical longs vs gap failure; shorts vs the short-report low; squeeze over 472",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Muddy Waters short report; at the daily 200.",
+   "conviction": "low",
+   "timestamp": "1:19",
+   "quote": "That would be a heck of a squeeze over that 472."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     330
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if it loses the 50 SMA more aggressively, a date with 330",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Acting like the bond of the market; likely sideways.",
+   "conviction": "low",
+   "timestamp": "1:15",
+   "quote": "I think you see a date with this 330 low from back over here."
+  }
+ ],
+ "notes": "Date: weekend show (\"this is why we do a Saturday update\") after Friday Nov 20 (SEC probe, Anthropic down 20%) -> Saturday 2026-11-21. SPY ~697 is the Friday after-hours print he cites. Minor ideas (IONQ, VSCO, SAIL, NTSK, PLTR, GOOGL \"can't short, wouldn't long\") not recorded."
+}

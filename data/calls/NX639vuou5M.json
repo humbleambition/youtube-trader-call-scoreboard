@@ -1,0 +1,257 @@
+{
+ "video_id": "NX639vuou5M",
+ "channel": "StockedUp",
+ "title": "Tomorrow Will Be CRAZY (Major Market Test)",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Tom and Mike (StockedUp)",
+ "macro_themes": [
+  {
+   "theme": "Fed decision day risk",
+   "view": "S&P has fallen on the last six Fed decision days, so another decline on Oct 28 wouldn't be unusual, though seasonality around the midterms is strongly bullish."
+  },
+  {
+   "theme": "Short ETF volume / margin debt",
+   "view": "Record short-ETF volume and slowing margin-debt growth (historically near peaks) signal rising caution even with SPX near highs."
+  },
+  {
+   "theme": "Volatility compression",
+   "view": "Narrow 50-day SPX range is mean-reverting, so bigger moves and higher volatility are likely ahead."
+  },
+  {
+   "theme": "Middle East / oil",
+   "view": "Hormuz declared unsafe and a reported Houthi strike on a Saudi refinery keep oil risk elevated; Europe looks more exposed."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 770,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     768,
+     760
+    ],
+    "resistance": [
+     771
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY double-topped near 771 in an emerging uptrend; host watches for a Fed-driven fake-out below the trendline, a break of 768 targeting ~760, or a break above 771 to ride higher.",
+   "conviction": "low",
+   "timestamp": "0:05",
+   "quote": "if we see the spy even hold above 768 tomorrow, I think that that would be a good sign. But, if we break under it, I'll definitely be watching for recent lows to test closer to 760"
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 430,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     430
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke above $400 and out of its 2026 downtrend channel; Tesla tends to trend for days to weeks once it turns up.",
+   "conviction": "medium",
+   "timestamp": "0:08",
+   "quote": "I will be watching it for another continuation higher tomorrow. I honestly wouldn't be surprised if Tesla came up to retest critical resistance around 430",
+   "clarity": "clear",
+   "clarity_reason": "\"watching it for another continuation higher tomorrow\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PL",
+   "instrument_quoted": "PL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "13% short float, ~70% off highs, momentum turning and space sector strong; high-risk/high-reward bounce idea if the market holds.",
+   "conviction": "low",
+   "timestamp": "0:09",
+   "quote": "I like the potential risk-reward with this stock right now as it's showing signs of its momentum changing",
+   "clarity": "vague",
+   "clarity_reason": "\"on my radar\" for risk-reward; no direction for a time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "BA",
+   "instrument_quoted": "BA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell >10% on a Q3 loss and lowered guidance; Boeing trends for days to weeks, but it is near the lower edge of a long-term wedge from 2020, so a bounce is also possible.",
+   "conviction": "low",
+   "timestamp": "0:11",
+   "quote": "I'm really going to be watching Boeing for another downside move tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "\"watching Boeing for another downside move tomorrow\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "VGK",
+   "instrument_quoted": "VGK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "European stocks weaker than US, instability in France/UK (~36% of the fund), oil shock exposure and a break under a key uptrend.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "VGK is on my downside radar. ... I'm not necessarily expecting this to fall tomorrow. Uh this is more of a broader macro trade"
+  },
+  {
+   "group": "stocks",
+   "ticker": "TENB",
+   "instrument_quoted": "TENB Jan 21 2028 50 calls",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$1.22M bought in long-dated 50-strike LEAP calls; cybersecurity names strong in 2026 and the stock is still below its $60+ high.",
+   "conviction": "low",
+   "timestamp": "0:14",
+   "quote": "if cybersecurity continues higher here, TENB could end up well above $50"
+  }
+ ],
+ "notes": "Date from 'Fed decision ... tomorrow' and 'October 28th ... tomorrow' (Fed day Oct 28), so recorded Oct 27 after the close. Kalshi bet against a Republican sweep is a political trade, not recorded."
+}

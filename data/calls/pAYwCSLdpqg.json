@@ -67,7 +67,10 @@
    "reason": "Still above neutral zone, ~2% off ATH despite 20+ year high yields, $90 oil and midterms.",
    "conviction": "medium",
    "timestamp": "0:03",
-   "quote": "We're still above the bullish zone. So the neutral zone here, we remain above it. That keeps me bullish on the S&P."
+   "quote": "We're still above the bullish zone. So the neutral zone here, we remain above it. That keeps me bullish on the S&P.",
+   "clarity": "clear",
+   "clarity_reason": "Above the neutral zone, \"keeps me bullish\"",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -104,7 +107,13 @@
    "reason": "Equal-weight S&P ~7% off highs; former pivot, unfilled gap and 50% Fib retrace align at ~204.70-205; should outperform mega caps.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "if we get a little bit more weakness basically to 205, this would be the level to pick up the equal weight."
+   "quote": "if we get a little bit more weakness basically to 205, this would be the level to pick up the equal weight.",
+   "clarity": "clear",
+   "clarity_reason": "Buy level at ~205 where multiple factors align",
+   "trigger": {
+    "level": 205,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -139,7 +148,10 @@
    "reason": "Window undressing into quarter end at multi-factor support; expects new-quarter snapback, though earnings tonight probably bad.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "I'm looking to potentially, you know, for a Nike bounce, which is at major multi-factor support."
+   "quote": "I'm looking to potentially, you know, for a Nike bounce, which is at major multi-factor support.",
+   "clarity": "vague",
+   "clarity_reason": "\"Potentially\" a bounce, with earnings tonight likely bad; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -174,7 +186,10 @@
    "reason": "Bought at parallel trend line after window undressing; ~10% premarket bounce (592 -> ~640), sold premarket.",
    "conviction": "medium",
    "timestamp": "0:09",
-   "quote": "I bought this in smart money stocks and ETFs. We actually just sold it pre-market."
+   "quote": "I bought this in smart money stocks and ETFs. We actually just sold it pre-market.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report: bought and already sold premarket",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -211,7 +226,10 @@
    "reason": "Beat and raised but CEO unsure on new supply timing; efficiency (Google Argon model) and new fabs will create a memory glut, margins collapse to 10-20%.",
    "conviction": "medium",
    "timestamp": "0:12",
-   "quote": "Micron probably eventually within a year and a half is down to $300 a share."
+   "quote": "Micron probably eventually within a year and a half is down to $300 a share.",
+   "clarity": "vague",
+   "clarity_reason": "View is a 1-1.5 year memory glut; no short-term direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -248,7 +266,10 @@
    "reason": "Horizontal and ascending trend lines merge at 8.95 with RSI below 20 (~80% bounce odds historically).",
    "conviction": "medium",
    "timestamp": "0:12",
-   "quote": "this would be a very interesting opportunity for us as swing traders on AGNC Investment Corporation."
+   "quote": "this would be a very interesting opportunity for us as swing traders on AGNC Investment Corporation.",
+   "clarity": "vague",
+   "clarity_reason": "\"Interesting opportunity\"; no committed direction",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -359,7 +380,10 @@
    "reason": "Holding short-term support; seasonality and European deficit; re-long around 2.90 average.",
    "conviction": "medium",
    "timestamp": "0:17",
-   "quote": "I am long nat gas again after being long here, dumping on the pop, I'm re-long in this lower vicinity."
+   "quote": "I am long nat gas again after being long here, dumping on the pop, I'm re-long in this lower vicinity.",
+   "clarity": "clear",
+   "clarity_reason": "Re-long nat gas and still likes it",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -394,7 +418,10 @@
    "reason": "Flat for 1-2 weeks: bull flag or micro bear flag unclear; rising BTC dominance suggests BTC stalls/slightly lower while altcoins could pull back hard.",
    "conviction": "low",
    "timestamp": "0:17",
-   "quote": "this could tell us that Bitcoin is going to stall or go slightly lower, but all coins could have a major pullback."
+   "quote": "this could tell us that Bitcoin is going to stall or go slightly lower, but all coins could have a major pullback.",
+   "clarity": "vague",
+   "clarity_reason": "\"Could\" stall or go slightly lower; bull flag vs bear flag unclear",
+   "trigger": null
   }
  ],
  "notes": "Date implied: jobless claims today, NFP 'tomorrow', Nike earnings after the bell today, Micron reported last night -> Thursday 2026-10-01 (listing approx agrees). Yields mentioned without a directional call. GOOGL 'Argon' model mentioned as news only."

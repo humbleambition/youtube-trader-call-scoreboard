@@ -1,0 +1,392 @@
+{
+ "video_id": "BpHnskvRm_I",
+ "channel": "Verified Investing",
+ "title": "S&P Confirms Break, NVDA May Not Save AI Collapse, Precious Metals Flush But I Bought $800K Silver",
+ "video_date": "2026-11-17",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "S&P trend line break",
+   "view": "S&P confirmed a major trend line break; probabilities favor 7,000 before 8,000 with 7,500 as resistance and a possible early-December selloff."
+  },
+  {
+   "theme": "Nvidia earnings",
+   "view": "Phenomenal earnings and guidance but a muted rally because of investigations and the CEO question."
+  },
+  {
+   "theme": "Holiday seasonality",
+   "view": "Thanksgiving week tends to be neutral to bullish as institutions step aside."
+  },
+  {
+   "theme": "Metals flush",
+   "view": "Gold and silver flushing as hot-money holders exit with a rising dollar and 5% yields; he bought $800K of SLV near $45."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 7000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7500,
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Confirmed trend line break shades probabilities lower with 7,500 resistance, but holiday-week seasonality suggests a near-term float up.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "even as with my negative bias on the S&P, it still tells me near-term float up potentially on the back of these numbers.",
+   "clarity": "vague",
+   "clarity_reason": "Potential near-term float despite negative bias",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100 futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq 100 closed back above a trend line in the last hour after Nvidia, signaling a bounce today; data-center names oversold.",
+   "conviction": "low",
+   "timestamp": "0:04",
+   "quote": "the rally back above that technical level was signaling bounce today. And that's what we are looking at at least at this point in the day.",
+   "clarity": "vague",
+   "clarity_reason": "Describes the bounce already under way, no forward commitment",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 160,
+   "short_term": {
+    "bias": "bullish",
+    "target": 170,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     164,
+     170
+    ],
+    "invalidation": null
+   },
+   "condition": "If Nvidia gets above 164",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Strong earnings; spiked to 164 resistance after hours and was rejected; a break above makes 170 likely within days.",
+   "conviction": "medium",
+   "timestamp": "0:05",
+   "quote": "If it gets above 164, 170 should be a lock in terms of probably either by Friday or even early next week",
+   "clarity": "clear",
+   "clarity_reason": "Above 164, 170 a lock by Friday or early next week",
+   "trigger": {
+    "level": 164,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "BABA",
+   "instrument_quoted": "BABA",
+   "price_at_call": 86,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     86
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the Trump-Xi meeting produces something positive",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "At a 2022 ascending trend line and a descending trend line confluence after a near-50% drawdown; China names could get a relief rally.",
+   "conviction": "low",
+   "timestamp": "0:11",
+   "quote": "if there can be a handshake, something positive out of this result, then these stocks could be set to bounce next week.",
+   "clarity": "vague",
+   "clarity_reason": "Condition on Trump-Xi outcome, no price level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "FSLR",
+   "instrument_quoted": "FSLR",
+   "price_at_call": 150,
+   "short_term": {
+    "bias": "bullish",
+    "target": 170,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150
+    ],
+    "resistance": [
+     169,
+     170
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "At the 0.618 Fibonacci retrace and an ascending trend line after a drop from 215; due for a snapback.",
+   "conviction": "medium",
+   "timestamp": "0:12",
+   "quote": "We should be due for a snapback. I would expect a bounce back to this low here at minimum around 169 to 170 on First Solar.",
+   "clarity": "clear",
+   "clarity_reason": "Expects snapback to 169-170 within days to a week",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3700,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold flushing ~$70-100; new trend line support near 3,700 but the 3,500 shelf still looms.",
+   "conviction": "medium",
+   "timestamp": "0:13",
+   "quote": "I do want to be a clear that 3,700 is some support, but that level at 3500 is still looming large."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver / SLV",
+   "price_at_call": 45,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     45
+    ],
+    "resistance": [
+     50
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver hit his $45 level with a panic flush, V-bottom and pseudo inverse head and shoulders intraday; bought $800K SLV, may trim above 50.",
+   "conviction": "medium",
+   "timestamp": "0:15",
+   "quote": "I did go out and this morning I did buy $800,000 in SLV... I loved the flush today because the flush was almost panic driven.",
+   "clarity": "vague",
+   "clarity_reason": "Position bought; no short-term direction stated, admits may be wrong",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 70,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil ignores Middle East escalation; data center capex slowdown and hurt consumers mean less demand.",
+   "conviction": "medium",
+   "timestamp": "0:17",
+   "quote": "I still think oil's going lower, probably into the $70 a barrel range.",
+   "clarity": "vague",
+   "clarity_reason": "Macro thesis lower to $70, no time frame",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     62000
+    ],
+    "resistance": [],
+    "invalidation": 62000
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding the ~62,000 pivot low; a lower low would make the recent higher high a bull trap.",
+   "conviction": "low",
+   "timestamp": "0:18",
+   "quote": "it's still holding this pivot low around 62,000... the key for Bitcoin now... is this low."
+  }
+ ],
+ "notes": "Nvidia earnings 'yesterday after the bell' and Thanksgiving 'next week' point to Wed Nov 18 or Thu Nov 19, 2026, but no date/weekday stated for today; listing date kept. Day-trade short levels on TGT (170), TJX (145) and LOW gap fill (198.3) not recorded as calls."
+}

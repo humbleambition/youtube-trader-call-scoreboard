@@ -1,0 +1,467 @@
+{
+ "video_id": "HJ1cPGdoPRs",
+ "channel": "Verified Investing",
+ "title": "Oil Drops As Stocks Look To Rally, Elon's Neocloud Warning, S&P Key Levels, Gold, Silver & Bitcoin",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Huge week",
+   "view": "Fed Wednesday, PCE Thursday and megacap earnings make this the most important week for the foreseeable future."
+  },
+  {
+   "theme": "Oil and growth",
+   "view": "High oil for longer is the main threat to growth and the S&P; a pullback in oil lifts stocks."
+  },
+  {
+   "theme": "Yields",
+   "view": "Markets prefer quiet yields: a spike implies debt/inflation problems, a collapse implies recession."
+  },
+  {
+   "theme": "Long-term bear",
+   "view": "Mid-to-long-term bearish on US debt growth and global money supply, but follows near-term charts."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7475
+    ],
+    "resistance": [],
+    "invalidation": 7475
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Still inside a bull flag within the uptrend, only ~2.75% off all-time highs despite oil near $100 and midterm uncertainty; breaking 7475 negates the flag. Mid-to-long-term bear on debt and money supply.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "the probabilities right now are stacking for a near-term upside move",
+   "clarity": "clear",
+   "clarity_reason": "Probabilities stack for near-term upside",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "WTI spot",
+   "price_at_call": 101.5,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oil hit a trend line that has produced a pullback every time; weekend escalation fears faded, so shorts' emotional buying unwinds.",
+   "conviction": "low",
+   "timestamp": "0:01",
+   "quote": "every time we've hit this trendline, we've seen a pullback in oil, and that's exactly what's happening today",
+   "clarity": "vague",
+   "clarity_reason": "Describes today's pullback at trendline; no forward call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWZ",
+   "instrument_quoted": "EWZ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     28
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Swing long if EWZ comes down to the ~28 trend line",
+   "action": "buy",
+   "entry": 28,
+   "stop": null,
+   "method": "technical",
+   "reason": "Brazil ETF collapsed after Lula won the election; long-standing trend line through pivot highs that broke out and retested sits near 28.",
+   "conviction": "medium",
+   "timestamp": "0:09",
+   "quote": "If we can come down to this 28-ish area, that looks amazingly good as a swing trade long position",
+   "clarity": "clear",
+   "clarity_reason": "Swing long if it comes down to ~28",
+   "trigger": {
+    "level": 28,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "PBR",
+   "instrument_quoted": "PBR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     20
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Day-trade long at $20",
+   "action": "buy",
+   "entry": 20,
+   "stop": null,
+   "method": "technical",
+   "reason": "Petrobras retraced the entire election-hope gap and more; $20 is a strong day-trading level.",
+   "conviction": "low",
+   "timestamp": "0:10",
+   "quote": "look at this $20 level today. I will be looking to day trade it here at $20",
+   "clarity": "clear",
+   "clarity_reason": "Day-trade long at $20",
+   "trigger": {
+    "level": 20,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": 51.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     51.5,
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Coming into the 0.886 Fibonacci retrace near 51.50 after Elon Musk's negative neocloud comments; extreme negative emotion is often time to accumulate.",
+   "conviction": "low",
+   "timestamp": "0:11",
+   "quote": "5150 to $50 is starting to look attractive",
+   "clarity": "vague",
+   "clarity_reason": "Starting to look attractive",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A confirmed close below the ascending trend line breaks the uptrend and points to a bear market in AI names",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Tagged a key ascending trend line Friday and is bouncing; a break would signal the AI top is in.",
+   "conviction": "medium",
+   "timestamp": "0:12",
+   "quote": "Do we get a close with confirmation below this line? Watch that closely in the coming day or days, folks."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4200
+    ],
+    "invalidation": null
+   },
+   "condition": "Unless gold takes out the ~4,200 trend line, 3,500 remains possible",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold bouncing off major technical support; question is whether it bear-flags or rallies to the ascending trend line near 4,200.",
+   "conviction": "medium",
+   "timestamp": "0:14",
+   "quote": "I think it's probably due for a near-term rally, but again, unless it can really take out this trend line to the upside around 4200, I got to think 3500",
+   "clarity": "clear",
+   "clarity_reason": "Thinks it's due for a near-term rally",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": 53.75,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Friday's major support breaks, silver goes to $50",
+   "action": "buy",
+   "entry": 50,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver pierced and held major support Friday; a break targets $50, where he plans to accumulate heavily.",
+   "conviction": "medium",
+   "timestamp": "0:14",
+   "quote": "Will it break? If it breaks, say hello to $50 an ounce",
+   "clarity": "vague",
+   "clarity_reason": "Break of unspecified support targets $50",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Extremely oversold after the gap down, due for at least a 50% retrace; data centers building their own gas power could drive a bigger breakout.",
+   "conviction": "medium",
+   "timestamp": "0:15",
+   "quote": "It is extremely, I repeat, extremely oversold. So again, I'm in the camp that it is due for a bounce.",
+   "clarity": "clear",
+   "clarity_reason": "In the camp that it's due for a bounce",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     81000
+    ],
+    "invalidation": null
+   },
+   "condition": "If Bitcoin can't get back above 81,000 today, the breakdown is confirmed toward 75,500",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke below the key 81,000 level over the weekend; failure to reclaim it with institutional volume Monday confirms the breakdown.",
+   "conviction": "medium",
+   "timestamp": "0:17",
+   "quote": "if we can't get back above 81 today ... I would then say, 'Okay, we have now broken. We're headed to 75,500.'",
+   "clarity": "clear",
+   "clarity_reason": "Failure to reclaim 81k today confirms breakdown to 75,500",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "VIX climbing but entering a range where it has generally pulled back.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "we're now getting into a range on the VIX where we've generally seen a pullback",
+   "clarity": "vague",
+   "clarity_reason": "Range where it has generally pulled back",
+   "trigger": null
+  }
+ ],
+ "notes": "'Monday morning edition' with Fed on Wednesday; resolves to 2026-10-26. S&P invalidation said as 'this 75 level', read as 7475 (earlier stated 7475). Silver line says 'hello to $50 an ounce on gold' — clearly meant silver."
+}

@@ -1,0 +1,237 @@
+{
+ "video_id": "fjxhYEJTZ4A",
+ "channel": "Verified Investing",
+ "title": "Silver Bottoming? Key Levels for Oil, Nat Gas, Gold, and Silver",
+ "video_date": "2026-11-18",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "metals",
+ "speaker": "Drew Dosick (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Dollar overbought",
+   "view": "DXY's rally since Nov 10 is overbought on RSI; a pullback would help precious metals."
+  },
+  {
+   "theme": "Oil bias higher",
+   "view": "Two inverse head-and-shoulders patterns keep oil's probabilities to the upside."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil (WTI)",
+   "price_at_call": 86.9,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 116,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     86.9,
+     84.61,
+     82.21
+    ],
+    "resistance": [
+     98.77,
+     100
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding the 86.90 support and declining trend line with two inverse head-and-shoulders patterns (target 116).",
+   "conviction": "medium",
+   "timestamp": "2:00",
+   "quote": "still holding two separate inverse head and shoulders patterns on the charts, uh implying that the probabilities are on the side of US oil going higher",
+   "clarity": "clear",
+   "clarity_reason": "Bouncing off trendline, probabilities favor oil higher near term toward ~98-100",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": 4.49,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3.15,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3.25,
+     3.15
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 3.15,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rejected from overhead channel resistance; El Niño winter means less demand; would buy at 3.15-3.25.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "I do see we could be coming down uh here pretty soon.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'we could be coming down pretty soon'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "DXY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 102.86,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     102.86
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Straight-up rally since Nov 10 through 102.86 resistance leaves RSI overbought; due a technical pullback to retest 102.86.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "we are right there at the overbought level on the RSI. So we should be due for a technical pullback, one that could take us down here to 102.86",
+   "clarity": "clear",
+   "clarity_reason": "RSI overbought, due a technical pullback to 102.86",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3697,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3697,
+     3600,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Even with a dollar dip he sees gold reaching declining trend-line support near 3,697 by Dec 3, with a 3,500-3,697 buy zone as weekly RSI nears oversold.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "I can see a scenario where price plunges down into that range providing a buying opportunity",
+   "clarity": "vague",
+   "clarity_reason": "'I can see a scenario' with a multi-week horizon",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": 47.57,
+   "short_term": {
+    "bias": "bullish",
+    "target": 59.34,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     33
+    ],
+    "resistance": [
+     48.15,
+     49.85
+    ],
+    "invalidation": null
+   },
+   "condition": "close above the 48.15 trend line",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Positive RSI divergence suggests a near-term bottom; above 48.15 is near-term positive with 49.85 next and a 59.34 target. Long term a buyer under 50, possibly down to 32-33.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "Anything above 48.15 will close above that trend line and that would be near term positive on silver.",
+   "clarity": "clear",
+   "clarity_reason": "Close above 48.15 trendline is near-term positive",
+   "trigger": {
+    "level": 48.15,
+    "side": "above"
+   }
+  }
+ ],
+ "notes": "No date or weekday stated ('today' DXY reversing after a rally since Nov 10); listing date used."
+}

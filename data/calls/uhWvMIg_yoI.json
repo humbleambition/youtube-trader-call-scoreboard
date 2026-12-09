@@ -1,0 +1,228 @@
+{
+ "video_id": "uhWvMIg_yoI",
+ "channel": "Geeks of Finance",
+ "title": "The Market Is Hiding Something Important",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Choppy October",
+   "view": "S&P is back where October started, chopping around 7,700; tech weakness after Google/Microsoft earnings."
+  },
+  {
+   "theme": "Risk-on weakness",
+   "view": "Bitcoin's weakness and the AI-infrastructure pullback reflect fearful investors."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7722,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7700
+    ],
+    "resistance": [
+     7725,
+     7750,
+     7800
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Two-week gamma exposure keeps skewing higher (7725/7750/7800) despite choppy October; bounced off negative GEX at 7700 with 0DTE bullish flows.",
+   "conviction": "low",
+   "timestamp": "0:40",
+   "quote": "You can see the GEX data continues to skew higher despite the choppiness recently.",
+   "clarity": "vague",
+   "clarity_reason": "GEX skew description; direction inferred",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "700 must hold; with some positive momentum it could offer support and a contrarian reversal.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "QQQ back in strongly negative gamma (-1.4B net GEX), fairly extreme territory that often precedes contrarian reversals.",
+   "conviction": "low",
+   "timestamp": "1:50",
+   "quote": "that 700 level is going to be a crucial level for bulls to hold and it could offer some support if we can get a little bit of positive momentum"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": 284.01,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     285,
+     290
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Rally from 270 continuing with rare positively skewed GEX up to 285/290; expects potentially lower small-cap volatility in November.",
+   "conviction": "low",
+   "timestamp": "2:30",
+   "quote": "flipping back into positive gamma exposure, we're actually seeing a fairly nice bullish run",
+   "clarity": "vague",
+   "clarity_reason": "Describes the current run; no forward commitment",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": 80000,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80000
+    ],
+    "resistance": [
+     90000
+    ],
+    "invalidation": null
+   },
+   "condition": "If positive momentum appears, a speculative bounce off 80,000 with today's low as the stop.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Shallow pullback from 87,000 to the 50-day EMA looked like capitulation; GEX concentrated at 80,000 with positive GEX up to 90,000.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "If we can get a little bit of positive momentum, we can use the lows from today as a potential stop-loss expecting a speculative bounce",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on momentum appearing, speculative",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": 225,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     225,
+     220
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "After-hours drop to ~225 lands in a cluster of negative GEX at a level that has repeatedly marked pivots and 10-20% rallies; expects consolidation then mean reversion into late November.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "This looks like a very interesting spot for Amazon to potentially find a floor here around the mid 220s.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'potentially find a floor'",
+   "trigger": null
+  }
+ ],
+ "notes": "'Tomorrow's the last trading session in October' dates this Thu Oct 29 after the close. Apple discussed (momentum, 350 GEX resistance, earnings) without a direction."
+}

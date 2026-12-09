@@ -59,7 +59,10 @@
    "reason": "SPY has gone nowhere for 6 sessions; expects CPI tomorrow could break it either way.",
    "conviction": "low",
    "timestamp": "0:00",
-   "quote": "the spider has spent the past 6 trading days doing absolutely nothing"
+   "quote": "the spider has spent the past 6 trading days doing absolutely nothing",
+   "clarity": "vague",
+   "clarity_reason": "says SPY has done nothing; CPI could break it either way",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -94,7 +97,10 @@
    "reason": "Fib resistance held; opened strong and sank to lows of the day.",
    "conviction": "low",
    "timestamp": "2:00",
-   "quote": "the fibs that I've laid down here yesterday seemed to do a pretty decent job, though, cuz that was resistance right there"
+   "quote": "the fibs that I've laid down here yesterday seemed to do a pretty decent job, though, cuz that was resistance right there",
+   "clarity": "vague",
+   "clarity_reason": "recap of fib resistance holding",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -129,7 +135,10 @@
    "reason": "Island reversal near lifetime highs signalled the top; tech slowly falling apart over 6 days.",
    "conviction": "medium",
    "timestamp": "10:00",
-   "quote": "The island reversal pattern I pointed out has been exceptionally helpful in signaling uh what began here"
+   "quote": "The island reversal pattern I pointed out has been exceptionally helpful in signaling uh what began here",
+   "clarity": "vague",
+   "clarity_reason": "describes tech falling apart, no forward call",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -164,7 +173,10 @@
    "reason": "Short IWM with stop at red line; next meaningful support below.",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "IWM is down. I'm short IWM. I have uh got to stop right there at that red line."
+   "quote": "IWM is down. I'm short IWM. I have uh got to stop right there at that red line.",
+   "clarity": "vague",
+   "clarity_reason": "ongoing short with stop, no explicit expectation",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -341,7 +353,10 @@
    "reason": "GLD has been hitting its head on a red resistance line for weeks; more likely to sink hard than break out. No position.",
    "conviction": "medium",
    "timestamp": "12:00",
-   "quote": "it seems to me far more likely that we're going to sink hard instead of suddenly burst forth above that line"
+   "quote": "it seems to me far more likely that we're going to sink hard instead of suddenly burst forth above that line",
+   "clarity": "clear",
+   "clarity_reason": "'far more likely we're going to sink hard'",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -376,7 +391,10 @@
    "reason": "Miners weaker than gold and capped by own red line; likely to sink.",
    "conviction": "medium",
    "timestamp": "13:00",
-   "quote": "it is far more likely, I believe, that we're going to sink somewhere in this zone"
+   "quote": "it is far more likely, I believe, that we're going to sink somewhere in this zone",
+   "clarity": "clear",
+   "clarity_reason": "'far more likely we're going to sink'",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -411,7 +429,10 @@
    "reason": "SLV down 1.5%; next major test is the low for the year.",
    "conviction": "medium",
    "timestamp": "13:30",
-   "quote": "the next major test of that will be that green line, which is the low for the year"
+   "quote": "the next major test of that will be that green line, which is the low for the year",
+   "clarity": "vague",
+   "clarity_reason": "names next test level, no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -446,7 +467,10 @@
    "reason": "Metals and mining ETF looks vulnerable to continued weakness.",
    "conviction": "low",
    "timestamp": "14:00",
-   "quote": "XME ... also looks very vulnerable to continued weakness"
+   "quote": "XME ... also looks very vulnerable to continued weakness",
+   "clarity": "vague",
+   "clarity_reason": "'looks vulnerable', hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -483,7 +507,10 @@
    "reason": "Covered short after sharp fall; would re-short near ~3.4 pink zone.",
    "conviction": "low",
    "timestamp": "14:30",
-   "quote": "Don't be surprised if this just keeps plunging."
+   "quote": "Don't be surprised if this just keeps plunging.",
+   "clarity": "vague",
+   "clarity_reason": "'don't be surprised if', after covering short",
+   "trigger": null
   },
   {
    "group": "stocks",

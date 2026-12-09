@@ -1,0 +1,294 @@
+{
+ "video_id": "3lTNzsnRtMw",
+ "channel": "Arete Trading",
+ "title": "The Move Nobody’s Ready For (Election Night/AMD Earnings)",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Consumer CPU decline",
+   "view": "Intel and AMD both confirmed the PC/consumer CPU market is in double-digit decline; data center must outrun it."
+  },
+  {
+   "theme": "Midterm election night",
+   "view": "A Democratic sweep could raise worries about data-center build-outs; he doubts it brings peace, so oil selling is overdone."
+  },
+  {
+   "theme": "Value vs growth rotation",
+   "view": "The pendulum has swung too far to value; money may start returning to beaten-up growth names as a bottom is carved out."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "PC revenue guided down double digits, CPU ~60% of revenue; analysts picked apart the guide in Q&A and the stock dropped.",
+   "conviction": "low",
+   "timestamp": "9:05",
+   "quote": "I have puts. Candidly, they right now will be wallpaper, but we'll see what happens tomorrow",
+   "clarity": "vague",
+   "clarity_reason": "holds puts but 'we'll see what happens tomorrow'; no stated view",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOX",
+   "instrument_quoted": "SOX / semiconductors",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     460,
+     461
+    ],
+    "resistance": [],
+    "invalidation": 461
+   },
+   "condition": "If SOX takes out the 461 low tomorrow, 'you're going to have a problem'.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Breadth divergence on his indicator suggests exhaustion; doesn't think fundamentals justify new lows; would go long semis on another undercut.",
+   "conviction": "low",
+   "timestamp": "16:55",
+   "quote": "Do I personally think you see more selling in semis because of what happened today? I would say no",
+   "clarity": "vague",
+   "clarity_reason": "says no more selling in semis; 'no more selling' is not a call for higher, direction inferred",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "unclear (680 put wall, likely SPY)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     680
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Longs don't want to see the 680 put wall break tomorrow.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Market unable to break the 680 put wall; only a weak ~2% bounce amid midterm jitters, though he doesn't think the market deserves to be this low.",
+   "conviction": "low",
+   "timestamp": "13:30",
+   "quote": "So, you don't want to break that, right? Things that you don't want to have happen tomorrow if you're long"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     850
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Being bought from the closes; 850 put wall should draw dip buyers; no hurry to chase.",
+   "conviction": "low",
+   "timestamp": "17:15",
+   "quote": "anything around here, I do think that you're going to start getting dip buyers on some of these names"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMCI",
+   "instrument_quoted": "SMCI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Crushed earnings with a huge short position; grinding higher after hours, possible squeeze that could help Dell.",
+   "conviction": "low",
+   "timestamp": "9:55",
+   "quote": "this name continues to grind and it's grinding after hours. Maybe they squeeze them",
+   "clarity": "vague",
+   "clarity_reason": "'maybe they squeeze them'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "AMD's call solidified Intel's consumer CPU problems.",
+   "conviction": "low",
+   "timestamp": "8:35",
+   "quote": "If you look at Intel, it's dying like the pig that it is. It just can't get out of its own way",
+   "clarity": "vague",
+   "clarity_reason": "'dying like the pig it is', characterization with no time frame",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Does not believe a Democratic sweep brings peace, so heavy oil selling is not justified.",
+   "conviction": "low",
+   "timestamp": "18:20",
+   "quote": "we're getting a lot of selling in oil, and I don't believe that either",
+   "clarity": "vague",
+   "clarity_reason": "disbelieves oil selling; bullish direction inferred",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from 'with midterms tonight' = election day Tue Nov 3, 2026; recorded after AMD's after-hours call. Index levels (680 put wall, '480Q', '475') are garbled in the transcript; instrument unclear. AMD price not stated."
+}

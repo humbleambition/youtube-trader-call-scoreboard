@@ -1,0 +1,78 @@
+{
+ "video_id": "Fh12k6MOr-8",
+ "channel": "tastylive",
+ "title": "Brent Kochuba Says Nothing Has Been Cleared Yet",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Brent Kochuba (SpotGamma, on tastylive)",
+ "macro_themes": [
+  {
+   "theme": "No risk-clearing event yet",
+   "view": "After the post-midterm whipsaw, vol spasms keep moving the market; stability needs a clearing event (OPEX, an Iran deal, AI stabilizing)."
+  },
+  {
+   "theme": "Rates jump despite oil crash",
+   "view": "Oil fell ~10% but yields jumped toward 5%, threatening the rate-sensitive rotation trade into equal-weight/defensives."
+  },
+  {
+   "theme": "Implied vol now below realized",
+   "view": "After Monday's vol crush, options are no longer cheap, so there is less vol to crush to fuel rallies."
+  },
+  {
+   "theme": "OPEX/Thanksgiving rally window",
+   "view": "Nvidia (11/17), VIX expiration (11/18) and OPEX (11/20) could clear puts and fuel a rally into Thanksgiving/Black Friday."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7300,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7500,
+     7400,
+     7300
+    ],
+    "resistance": [
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "If the S&P moves under 7,500, the negative-gamma zone targets ~7,300 as a low into next week",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Negative gamma below 7,700 lets volatility expand; slope dies out near 7,300; ideal path is a dip to 7,300 into Nvidia earnings then a sharp rally through Black Friday after OPEX.",
+   "conviction": "medium",
+   "timestamp": "7:30",
+   "quote": "that uncertainty, I think, really starts to reinvoke if you move under 7500. And our target there is 7,300.",
+   "clarity": "clear",
+   "clarity_reason": "Under 7,500 targets ~7,300 into next week",
+   "trigger": {
+    "level": 7500.0,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Context pins Tue Nov 10: Wednesday post-midterm rally and Thursday crash \"last\" week, \"yesterday\" the 2-3% vol-crush rally (Mon Nov 9), CoreWeave \"is going to report tonight\" (Drew Dosick on Nov 11 says it reported yesterday), rates spiking \"since this morning\" (CPI day), and Nvidia 11/17 / OPEX 11/20 \"next week\". Levels in SPX points."
+}

@@ -1,0 +1,64 @@
+{
+ "video_id": "b4AhhV6hcj8",
+ "channel": "tastylive",
+ "title": "Jermal Chandler Explains the Super Bull Trade and Why He Didn’t Place I",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Jermal Chandler",
+ "macro_themes": [
+  {
+   "theme": "Weak Fridays / end-of-month flows",
+   "view": "Five straight weak Fridays; month-end flows tend to follow the month's direction, so a negative November could see more selling into the 30th."
+  },
+  {
+   "theme": "Event-heavy week ahead",
+   "view": "Nvidia earnings (Tue 17th, reaction Wed 18th), Anthropic on the 19th and November expiration make him avoid putting the trade into that week."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX (options), E-mini quoted for intraday move",
+   "price_at_call": 7550,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 7650,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7350,
+     7400
+    ],
+    "resistance": [
+     7650,
+     7675
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Plays the 7350-7650 two-week range with a risk-defined SPX \"super bull\" (short 7400/7380 put spread, long 7650/7675 call spread) for Nov 23 expiry; thinks a strong, possibly violent move back to 7650 is possible after the event week.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "I think there's reason to think that we could possibly get to that level again."
+  }
+ ],
+ "notes": "Date: \"the election... was literally 10 days ago\" (Nov 3 -> Nov 13) and it is a Friday with Nvidia earnings \"next week... Tuesday the 17th\" -> Friday 2026-11-13. Short-term is mixed: he expects today to end lower (\"unless we're going to get some news, we're going to end lower\") but sets up a bullish trade for after next week. price_at_call ~7550 inferred from \"7750... a full 200 points from here\"."
+}

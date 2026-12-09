@@ -1,0 +1,63 @@
+{
+ "video_id": "c9bViicjfcM",
+ "channel": "Figuring Out Money",
+ "title": "This Only Happens In Big Moments...",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Capitulation signals",
+   "view": "Backwardation, back-month/front-month vol and correlation spikes look like a near-capitulatory move that can bring rip-your-face rallies, though not necessarily a bottom."
+  },
+  {
+   "theme": "Two-sided volatility",
+   "view": "Huge down days cluster with huge up days; expected moves are very wide (SPX $135 for one day), so shrink position size."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX / SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7300
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Would prefer a quick capitulation into tomorrow's lower daily expected move, but thinks a drive back up toward the weekly expected move is more likely, possibly lackluster; 7,300 gamma wall below.",
+   "conviction": "low",
+   "timestamp": "12:00",
+   "quote": "I would think that we're probably going to get some sort of drive back up into here and it could be kind of a lackluster type setup",
+   "clarity": "clear",
+   "clarity_reason": "\"I would think we're probably going to get some sort of drive back up\" next session",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says \"It's Thursday, November 5th\". Nasdaq 100 -6.49%, tech -8%. Jobs data tomorrow."
+}

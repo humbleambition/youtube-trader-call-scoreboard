@@ -1,0 +1,388 @@
+{
+ "video_id": "8qdNWcivbHw",
+ "channel": "Verified Investing",
+ "title": "Oil Drops On Renewed Talks, Midterms On Tap, Binance Recovers, Tech Steadies, Gold & Silver",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Pro Trader Firepower panel (Nick Valdez, Tabby Pierce, Drew, Gareth Soloway, Lawton, Jake Sweeney)",
+ "macro_themes": [
+  {
+   "theme": "Iran-Qatar deal hopes",
+   "view": "Oil falling on hopes of a ceasefire/Hormuz deal is easing pressure on stocks."
+  },
+  {
+   "theme": "VIX hedging, not panic",
+   "view": "VIX spiked above 23 Friday but closed at 19, so traders are hedging rather than panicking."
+  },
+  {
+   "theme": "Jobs week",
+   "view": "Non-farm payrolls Friday plus ADP and JOLTS this week are the key macro events after the midterms."
+  },
+  {
+   "theme": "Binance contained",
+   "view": "Binance resuming withdrawals after recovering ~95% of stolen assets limits contagion."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "WTI crude oil futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 116,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 148,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     103
+    ],
+    "invalidation": null
+   },
+   "condition": "Inverse head-and-shoulders already triggered from the lower range (target 116); a break of the higher declining trendline near 103 opens 148.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Drew: triggered inverse head-and-shoulders from the lower range points to $116; larger pattern above ~103 targets $148.",
+   "conviction": "medium",
+   "timestamp": "3:05",
+   "quote": "We've already triggered the inverse head and shoulders pattern from this lower range of oil. That should push price to $116 a barrel. So, we're actually favoring a move up.",
+   "clarity": "clear",
+   "clarity_reason": "Triggered inverse H&S, favoring a move up",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     683.69
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Drew: QQQ held the 0.382 retrace at 683.69 and falling oil is lifting the Nasdaq.",
+   "conviction": "low",
+   "timestamp": "3:45",
+   "quote": "Currently, that's the line in the sand for support on the Nasdaq, and we'll see if we can continue a march up with oil easing",
+   "clarity": "vague",
+   "clarity_reason": "We'll see if it continues",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     750,
+     749
+    ],
+    "resistance": [
+     761,
+     769,
+     770
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Jake: relief bounce must reclaim Friday high ~761 and the 769-770 call wall; failure opens 749-750.",
+   "conviction": "medium",
+   "timestamp": "10:20",
+   "quote": "If this relief doesn't have any legs, if we continue to the downside, well, the next level support is this pivot top here at about 749 750."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver spot",
+   "price_at_call": 50,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gareth: silver flushed and retested the $50 1980/2011-high breakout level, a capitulation zone; he bought physical below 50.",
+   "conviction": "medium",
+   "timestamp": "6:05",
+   "quote": "do I think this is the bottom on silver? I'm unsure if it's the exact bottom... we're finally getting into some grounding support",
+   "clarity": "vague",
+   "clarity_reason": "Unsure if it's the bottom",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BNB",
+   "instrument_quoted": "BNB/USD spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nick: head-and-shoulders target down to the June pivot top; price bouncing on the neckline.",
+   "conviction": "low",
+   "timestamp": "12:45",
+   "quote": "Is that going to be able to hold this level of support or are we going to start seeing that further breakdown",
+   "clarity": "vague",
+   "clarity_reason": "Asks hold or break; no preference",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC/USD spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nick: possible head-and-shoulders; losing 75k would bring out the bears.",
+   "conviction": "medium",
+   "timestamp": "13:10",
+   "quote": "Are we going to form this right shoulder or are we going to just continue to bounce higher? If we do break down, all eyes on the 75K level."
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META shares",
+   "price_at_call": 615,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     550
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If selling continues this week into ~$550 (bottom of rising channel), look for a near-term bounce.",
+   "action": "watch",
+   "entry": 550,
+   "stop": null,
+   "method": "technical",
+   "reason": "Drew: $95B capital raise pressured the stock from 760 to ~615; gap fill possible today, channel bottom at 550.",
+   "conviction": "medium",
+   "timestamp": "14:55",
+   "quote": "Should we see continued selling this week into that area, that should be a great spot for a near-term bounce."
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC shares",
+   "price_at_call": 65.76,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Jake: up-sloping trendline plus large gap fill (multi-factor support) after a 30% drop; swing level near $50 if it breaks down.",
+   "conviction": "medium",
+   "timestamp": "17:30",
+   "quote": "this trend line pierce with a gap fill in the chart, that is where I'm looking to go long on Intel today.",
+   "clarity": "clear",
+   "clarity_reason": "Looking to go long Intel today at trendline/gap zone",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CCJ",
+   "instrument_quoted": "CCJ shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     73
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy on a retrace into ~$73 (0.618 fib plus descending trendline).",
+   "action": "buy",
+   "entry": 73,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gareth: flag after a big move up, retracing into a 0.618 Fibonacci and descending trendline confluence near $73.",
+   "conviction": "high",
+   "timestamp": "20:05",
+   "quote": "Both of those join forces right around $73... Cameco looks like a buy to me. This is my trade setup of the day.",
+   "clarity": "clear",
+   "clarity_reason": "Buy on retrace into ~$73",
+   "trigger": {
+    "level": 73,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "'The midterms are tomorrow' (election Nov 3) dates this to Monday Nov 2, 2026, premarket. Several presenters; speaker noted in each reason. Solana: would buy near the $90 trendline on Bitcoin weakness (price ~93-94); Apple: gap-fill 315.34 support and 365-370 resistance into earnings; both levels only, not recorded."
+}

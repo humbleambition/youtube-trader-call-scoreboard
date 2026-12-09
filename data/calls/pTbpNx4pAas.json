@@ -1,0 +1,544 @@
+{
+ "video_id": "pTbpNx4pAas",
+ "channel": "Verified Investing",
+ "title": "Semiconductor Surge Drives Markets as AI Memory Earnings Take Center Stage",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dawson (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Fed tomorrow",
+   "view": "No hike expected tomorrow but >70% odds for December; he expects Warsh to say they will wait for more jobs and inflation data."
+  },
+  {
+   "theme": "Semis as the barometer",
+   "view": "SMH bounced from oversold at long-term channel support and is the gauge for whether the market bounces or sells."
+  },
+  {
+   "theme": "Oil upside risk",
+   "view": "Middle East news flow matters; a breakout in US oil would trigger a large bullish pattern."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY / S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Two-day rally recaptured the inclining trendline from the June low after nearly breaking down; FOMC volatility ahead.",
+   "conviction": "low",
+   "timestamp": "1:15",
+   "quote": "near-term potential breakdown, saved itself"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq (index points)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     26554
+    ],
+    "invalidation": null
+   },
+   "condition": "Above ~26,554 opens more bullish near-term action to retest the broken inclining trendline.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounce failed to clear the declining trendline from the June 1 high; earnings this week decide it.",
+   "conviction": "low",
+   "timestamp": "2:55",
+   "quote": "That's the key level the bulls need to be watching, 26,554 points. We get back above that, now we can start talking about more bullish near-term price action"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 568.04,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     568.04
+    ],
+    "invalidation": null
+   },
+   "condition": "May retrace over the next couple of days before attacking the channel midpoint.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oversold RSI bounce from the bottom of a parallel channel dating to April 2025 plus a breakout-retrace trendline; three-candle upward move.",
+   "conviction": "medium",
+   "timestamp": "5:10",
+   "quote": "Wouldn't be surprised if we had any sort of retracing over the next couple days before we then try to attack the 50% area of the parallel channel."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bear flag forming on top of former resistance turned support.",
+   "conviction": "low",
+   "timestamp": "5:45",
+   "quote": "A drop right into that consolidation likely should yield some sideways chop.",
+   "clarity": "clear",
+   "clarity_reason": "Likely sideways chop",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4104,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000,
+     3950,
+     3900
+    ],
+    "resistance": [
+     4104
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Buyers stepped in below 4,000/3,950 as he expected; near-term bounce targets the 4,104 former support.",
+   "conviction": "medium",
+   "timestamp": "7:00",
+   "quote": "This is at least the near-term bounce that we're seeing on gold. Where's its destination near-term? 4104.",
+   "clarity": "clear",
+   "clarity_reason": "Near-term bounce destination 4104",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 59.1,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     53.26,
+     50
+    ],
+    "resistance": [
+     59.1
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lower wicks at the 53.26 head-and-shoulders measured target, RSI 34, after a stair-step decline; near-term technical bounce.",
+   "conviction": "medium",
+   "timestamp": "8:20",
+   "quote": "This is just starting to shape up like a great near-term bounce opportunity, one that uh I would capitalize on for a short swing trade.",
+   "clarity": "clear",
+   "clarity_reason": "Near-term bounce, would take a short swing long",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": 86700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80588,
+     75000
+    ],
+    "resistance": [
+     86700,
+     90000
+    ],
+    "invalidation": null
+   },
+   "condition": "Above ~80,500-80,588 bulls aim for 86,700 then ~90,000; failure there opens 75,000.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closing on or near a key support trendline without follow-through either way; weekly break above 80,580 horizontal.",
+   "conviction": "low",
+   "timestamp": "9:45",
+   "quote": "that's why it's so critical for Bitcoin over the next several days, get above 80,500... If it fails here, 75,000 is the next level of support"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 148.5,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     103.49
+    ],
+    "invalidation": null
+   },
+   "condition": "A push above the declining trendline at 103.49 triggers a larger inverse head and shoulders toward $148-149.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Large head-and-shoulders-type pattern on US oil; breaking 103.49 triggers it.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "We start pushing above this declining trend line at 103.49, guys, that triggers this larger head and shoulders pattern... almost to $150 a barrel",
+   "clarity": "clear",
+   "clarity_reason": "Push above 103.49 triggers move toward 148",
+   "trigger": {
+    "level": 103.49,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     3.19
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Cradled bottom with a double layer of support; needs to clear declining trendline resistance near 3.19.",
+   "conviction": "low",
+   "timestamp": "11:50",
+   "quote": "Nice bounce near term, we'll see if it continues into tomorrow.",
+   "clarity": "vague",
+   "clarity_reason": "We'll see if it continues",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "BA",
+   "instrument_quoted": "BA",
+   "price_at_call": 167.9,
+   "short_term": {
+    "bias": "bearish",
+    "target": 157.47,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 189,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     160,
+     157.47
+    ],
+    "resistance": [
+     189
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Earnings drop heading to the bottom of the COVID-low parallel channel near 157.47; weekly RSI below 30 means a bounce is due after, at minimum back to 189.",
+   "conviction": "medium",
+   "timestamp": "13:30",
+   "quote": "ultimately the destination I see with this big sell candle, we're coming down here to 157.47",
+   "clarity": "clear",
+   "clarity_reason": "Destination 157.47",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOFI",
+   "instrument_quoted": "SOFI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 19.23,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     19.23
+    ],
+    "invalidation": null
+   },
+   "condition": "If momentum continues.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Earnings beat bounced off the bottom of a parallel and hit a gap fill; next resistance 19.23.",
+   "conviction": "low",
+   "timestamp": "15:00",
+   "quote": "I see if this momentum continues, the next major level of resistance on SoFi is up here at $19.23",
+   "clarity": "vague",
+   "clarity_reason": "Only if momentum continues",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     304.63,
+     305.46
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If earnings spur selling, 304-305 should provide a bounce for days.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke an inclining trendline; bottom of the Nov 2024 parallel and a gap fill sit at 304.63-305.46.",
+   "conviction": "low",
+   "timestamp": "16:10",
+   "quote": "305 to 304 should be a boatload of support for Google to not only provide a bounce intraday, but likely could even provide a bounce for several days"
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": 623.8,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     579.03,
+     521.24
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If after-hours selling continues: 579.03 gap fill, then 521.24 (78.6% retrace).",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down after earnings, cradling last week's pivot lows; may recover by tomorrow.",
+   "conviction": "low",
+   "timestamp": "16:50",
+   "quote": "anything can happen in these after hours including a recovery for STX"
+  }
+ ],
+ "notes": "Date: FOMC 'tomorrow at 2:30' and 'yesterday on Monday', so Tuesday Oct 27, after the close."
+}

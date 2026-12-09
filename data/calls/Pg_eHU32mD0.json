@@ -1,0 +1,214 @@
+{
+ "video_id": "Pg_eHU32mD0",
+ "channel": "tastylive",
+ "title": "Tim Knight Says the Dow Is Suddenly the Odd One Out",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (tastylive) with hosts",
+ "macro_themes": [
+  {
+   "theme": "Election day positioning",
+   "view": "Indices have room to rally toward well-established chop rectangles that should act as resistance; tomorrow's reaction in bonds, gold, crypto and equities will be eye-opening."
+  },
+  {
+   "theme": "Dow as odd one out",
+   "view": "The Dow, a refuge from AI names, is down while ES/NQ/RTY are up and is forming a possible reversal top."
+  },
+  {
+   "theme": "Bond buyback ending",
+   "view": "Treasury's juiced bond buyback ends on voting day, which should help bonds sell off (IEF short)."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Multi-week lows set overnight; room to rally to the chop rectangle which he expects to act as resistance.",
+   "conviction": "low",
+   "timestamp": "0:50",
+   "quote": "we could very easily rally back up to this rectangle... what I'm looking for now is... this rectangle being respected as um as a resistance zone"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "YM",
+   "instrument_quoted": "YM futures / DIA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A hard cut below the rectangle and trendline would complete a reversal top.",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Former channel resistance turned support is giving way while other indices rise; near-complete topping pattern.",
+   "conviction": "medium",
+   "timestamp": "5:50",
+   "quote": "there's the possibility, it's not done yet, but there's a chance that this pattern could complete to the downside.",
+   "clarity": "vague",
+   "clarity_reason": "'Possibility... a chance' the pattern completes",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Still beneath a monster right-triangle top; shorted gold yesterday.",
+   "conviction": "medium",
+   "timestamp": "3:50",
+   "quote": "from a turning perspective, gold looks super vulnerable in this pattern.",
+   "clarity": "clear",
+   "clarity_reason": "Shorted gold; 'looks super vulnerable'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "IEF (short)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bonds turning away from a price gap and overhead supply; bond buyback program ends today. Bias is for yields (short bonds).",
+   "conviction": "medium",
+   "timestamp": "7:40",
+   "quote": "the item that I'm short and it's my biggest position is finally doing some good things is the IEF.",
+   "clarity": "vague",
+   "clarity_reason": "Position report on short IEF",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell hard out of weeks of activity after earnings, down 2.4%.",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "This is damaged goods at this point because we have fallen hard away from the past few weeks of activity.",
+   "clarity": "vague",
+   "clarity_reason": "'Damaged goods' with no horizon",
+   "trigger": null
+  }
+ ],
+ "notes": "'This very final election day': Tuesday Nov 3, 2026. NQ discussed as having room to recover below resistance (no committed view). SHOP short covered for profit; PLTR, SPACEX, AXON, GEO flagged as politically charged watch names. Co-host is long gold options (opposite view)."
+}

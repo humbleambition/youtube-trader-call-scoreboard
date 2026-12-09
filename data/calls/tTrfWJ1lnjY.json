@@ -59,7 +59,10 @@
    "reason": "Nasdaq down ~70-80bp, closed below the Thursday 'OpenAI bar'; broad semiconductor selling and rotation out of tech.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "this close is somewhat troubling because we're lower than this bar on Thursday, which we'll now refer to as the open AI bar"
+   "quote": "this close is somewhat troubling because we're lower than this bar on Thursday, which we'll now refer to as the open AI bar",
+   "clarity": "vague",
+   "clarity_reason": "Close 'somewhat troubling', with CPI/ASML reversal caveat",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -94,7 +97,10 @@
    "reason": "S&P (down ~6-9bp) should outperform Nasdaq on relative basis per breadth ratio, but relative not absolute; both can fall.",
    "conviction": "low",
    "timestamp": "0:01",
-   "quote": "When the S&P outperforms, it's relative. It's not absolute. So, it does not mean that the S&P is going to go up."
+   "quote": "When the S&P outperforms, it's relative. It's not absolute. So, it does not mean that the S&P is going to go up.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Explains relative breadth; explicitly not a directional forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -129,7 +135,10 @@
    "reason": "Proprietary indicator gave a sell signal on semis; every AI-semi name down, rising wedges breaking.",
    "conviction": "medium",
    "timestamp": "0:02",
-   "quote": "So you have a sell signal on semiconductors"
+   "quote": "So you have a sell signal on semiconductors",
+   "clarity": "clear",
+   "clarity_reason": "Proprietary indicator gave a sell signal on semis",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -166,7 +175,10 @@
    "reason": "Shorted off the open; bounced off 980 put wall then trended down; sitting on 55 MA in a breaking rising wedge.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "980 is your new put wall... So watch 980 there."
+   "quote": "980 is your new put wall... So watch 980 there.",
+   "clarity": "vague",
+   "clarity_reason": "Recap of a short trade; just 'watch 980'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -203,7 +215,10 @@
    "reason": "Fell to the 1500 put wall at close, broke the 55 MA; rising wedge ending.",
    "conviction": "low",
    "timestamp": "0:05",
-   "quote": "SanDisk, 1500 was your put wall and you went right to it at the end of the day"
+   "quote": "SanDisk, 1500 was your put wall and you went right to it at the end of the day",
+   "clarity": "vague",
+   "clarity_reason": "Recap of move to put wall; just 'watch this level'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -238,7 +253,10 @@
    "reason": "Closed below 55 MA, trendline broke; trendline-low target ~140; SK Hynix failed to hold 165.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "you could get back down to like this 140 which would be absolute carnage for people"
+   "quote": "you could get back down to like this 140 which would be absolute carnage for people",
+   "clarity": "vague",
+   "clarity_reason": "'Could get back down to 140'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -273,7 +291,10 @@
    "reason": "Trying to hold the 22-day MA, may drop to the 55-day MA and be defended there.",
    "conviction": "low",
    "timestamp": "0:06",
-   "quote": "Nvidia's try and hold on to the 22. Maybe we can come down to the 55"
+   "quote": "Nvidia's try and hold on to the 22. Maybe we can come down to the 55",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe we can come down to the 55'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -310,7 +331,10 @@
    "reason": "Undercut 600 after a negative divergence and top.",
    "conviction": "medium",
    "timestamp": "0:14",
-   "quote": "AMD coming down, undercutting 600, is it dead? Well, I mean, here's your negative divergence and here's your top."
+   "quote": "AMD coming down, undercutting 600, is it dead? Well, I mean, here's your negative divergence and here's your top.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap/teaching point on a top already formed",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -345,7 +369,10 @@
    "reason": "Pattern setting up to break down while defensives outperform.",
    "conviction": "medium",
    "timestamp": "0:11",
-   "quote": "it's pretty clear that we're setting up to break"
+   "quote": "it's pretty clear that we're setting up to break",
+   "clarity": "clear",
+   "clarity_reason": "'Pretty clear that we're setting up to break'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -380,7 +407,10 @@
    "reason": "Defensive rotation: staples, utilities, value and yield names being bought; doesn't see why it stops.",
    "conviction": "medium",
    "timestamp": "0:10",
-   "quote": "here's XLP and XLP is absolutely ripping... the utilities are ripping"
+   "quote": "here's XLP and XLP is absolutely ripping... the utilities are ripping",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap: staples and utilities ripping today",
+   "trigger": null
   }
  ],
  "notes": "Listing date Oct 13 but host says 'today' with Columbus Day references -> Monday Oct 12 after close. 'start breaking like 515' in CPI context is ambiguous (possibly a yield level) and was not recorded. 'DRAM, 55 put wall' (below put wall) not recorded: ticker unclear. Also mentions Dell long trade at 65-RSI level, CIEN bought earlier, short CRWV-like 'CBRS' (garbled)."

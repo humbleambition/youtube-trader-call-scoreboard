@@ -1,0 +1,102 @@
+{
+ "video_id": "HI1KcB_wgxY",
+ "channel": "tastylive",
+ "title": "The VIX Jumped From 17 to 28 in Two Hours. Here's What Usually Happens Next.",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive host (Q&A segment)",
+ "macro_themes": [
+  {
+   "theme": "Volatility mean reversion",
+   "view": "VIX spikes rarely persist; vol wants to live at the low end of its range, so elevated vol is an opportunity for premium sellers."
+  },
+  {
+   "theme": "Backwardation is temporary",
+   "view": "Spot VIX (~24.5) above VIX futures (~23) signals chaos that usually resolves quickly back to contango."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 24.5,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "After jumping from ~17 to 28 in two hours, VIX is in backwardation, which historically reverts quickly as vol contracts back toward its average.",
+   "conviction": "medium",
+   "timestamp": "0:45",
+   "quote": "positioning yourself to benefit from volatility contraction, to benefit from the VIX not wanting to stay at 28 or even 24 and a half",
+   "clarity": "clear",
+   "clarity_reason": "Expects VIX not to stay at 28; vol contraction",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7370,
+     7360
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Suggests a ~42-day 7370/7360 SPX put credit spread to take the bullish stance on the bounce after the huge drop; backwardation hints it isn't a bad time to be long.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "I don't know that I don't know that this is the worst time in the world to be long. Let's just say that.",
+   "clarity": "vague",
+   "clarity_reason": "'Not the worst time in the world to be long' is hedged",
+   "trigger": null
+  }
+ ],
+ "notes": "Live during the Nov 5 selloff (VIX 17 to 28 in two hours, the day after the post-election vol crush) but no date or weekday stated, so listing date (Nov 6) kept. Date from review: VIX crushed 'yesterday', the morning after election night (Wed Nov 4), and spiking 'today': Thu Nov 5."
+}

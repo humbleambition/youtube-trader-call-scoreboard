@@ -55,7 +55,10 @@
    "reason": "Rejected at the 50-day EMA with a liquidation magnet near 81.5k (possible near-term lower lows); a 50/200 golden cross historically ends the bear market, so 58k is the bottom.",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "this is suggesting 58K is the bottom for Bitcoin"
+   "quote": "this is suggesting 58K is the bottom for Bitcoin",
+   "clarity": "vague",
+   "clarity_reason": "Says 58k was the bottom (long-term); near-term lower lows only \"might\" happen",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -90,7 +93,10 @@
    "reason": "Still respecting the floor of a 4h bull flag; chopping inside its range.",
    "conviction": "low",
    "timestamp": "8:00",
-   "quote": "ETH's still chopping within its range"
+   "quote": "ETH's still chopping within its range",
+   "clarity": "vague",
+   "clarity_reason": "Describes range chop, no committed direction",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -125,7 +131,10 @@
    "reason": "Holding the June 15 wick-high level; a flat 12h RSI near oversold has preceded pumps (one was 14%) the last three times.",
    "conviction": "low",
    "timestamp": "9:00",
-   "quote": "XRP is repeating a pattern that's led to a little bit of pumps"
+   "quote": "XRP is repeating a pattern that's led to a little bit of pumps",
+   "clarity": "vague",
+   "clarity_reason": "Pattern \"has led to\" pumps before; direction implied, not committed",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -164,7 +173,10 @@
    "reason": "Long at about break-even and expecting a pop, but a possible head-and-shoulders could take it below $1,000.",
    "conviction": "low",
    "timestamp": "17:00",
-   "quote": "with this head and shoulder pattern, I I easily see Zcash going below $1,000"
+   "quote": "with this head and shoulder pattern, I I easily see Zcash going below $1,000",
+   "clarity": "vague",
+   "clarity_reason": "Long and expecting a pop, but also says H&S could take it below 1,000; mixed",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -201,7 +213,10 @@
    "reason": "Rising parallel channels usually resolve lower; watching the 10.80 level.",
    "conviction": "low",
    "timestamp": "12:00",
-   "quote": "the probabilities dictate that the downside is going to be more likely than the upside"
+   "quote": "the probabilities dictate that the downside is going to be more likely than the upside",
+   "clarity": "vague",
+   "clarity_reason": "General probabilities of rising channels; no horizon",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -236,7 +251,10 @@
    "reason": "The 4h support line held on Sunday's retest; likes a bounce from support.",
    "conviction": "low",
    "timestamp": "13:00",
-   "quote": "I could definitely see Solana coming down and bouncing off of that range"
+   "quote": "I could definitely see Solana coming down and bouncing off of that range",
+   "clarity": "vague",
+   "clarity_reason": "\"Could definitely see\" a dip and bounce; hedged",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -273,7 +291,13 @@
    "reason": "The descending trend line from Sep 25 lines up with the 0.382 retrace as resistance.",
    "conviction": "low",
    "timestamp": "15:00",
-   "quote": "I'm looking to short Morpheus right around the 262 target"
+   "quote": "I'm looking to short Morpheus right around the 262 target",
+   "clarity": "clear",
+   "clarity_reason": "Short if it keeps pumping into 2.62 resistance",
+   "trigger": {
+    "level": 2.62,
+    "side": "above"
+   }
   }
  ],
  "notes": "Date taken as Mon 2026-10-19 (\"Sunday afternoon\" = yesterday). ZEC is mixed: he is long but describes a bearish head-and-shoulders. MOR short level \"262\" read as $2.62 (units unclear). NEAR (short on a breakdown/retest) and ADA (past 0.211 trade) skipped as minor."

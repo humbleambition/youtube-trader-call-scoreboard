@@ -1,0 +1,222 @@
+{
+ "video_id": "wbzKXSQATvE",
+ "channel": "Verified Investing",
+ "title": "Inflation Keeps Surging, Markets Sell Hard As Concerns Grow Over Stagflation, Gold, Silver, Bitcoin",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Hot CPI",
+   "view": "October CPI and core came in hotter than expected month over month; inflation is entrenched as producers pass on 10 months of high oil costs."
+  },
+  {
+   "theme": "Fed hikes",
+   "view": "Hot CPI ices a December hike (Waller floated 50bp) and raises the question of more hikes in 2027; dollar and 10y yield (4.958%) up."
+  },
+  {
+   "theme": "Confirmation signal",
+   "view": "Last Thursday's S&P trend-line break never confirmed and was reclaimed; a confirmed break carries ~75% odds of a real breakdown."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "~80-point drop on the CPI print after a big rally; S&P has recaptured its key trend line but could come back down and confirm a break in a few days.",
+   "conviction": "low",
+   "timestamp": "2:15",
+   "quote": "Basically, we have to wonder how much of yesterday's big rally are we going to negate?"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3875,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If 3,875 breaks, potential 3,500 target.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "More likely rate hikes and a climbing dollar after hot CPI should push gold back down after its bounce.",
+   "conviction": "medium",
+   "timestamp": "9:45",
+   "quote": "as soon as those rate hikes start looking more obvious or more likely and the dollar begins to climb, gold is going to come back in",
+   "clarity": "vague",
+   "clarity_reason": "Gold falls back once rate hikes look likely; condition with no level or time",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50,
+     45
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Inside the 1980-2011 resistance-turned-support zone; low end near $45 may still be tested; accumulating long term below 50, adding every $5 lower.",
+   "conviction": "medium",
+   "timestamp": "10:30",
+   "quote": "below 50 to me, as you guys know, I started to accumulate long-term holdings in silver and I'll add about every $5 down"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 72000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     72000,
+     67000
+    ],
+    "resistance": [
+     75500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed below 75,500, retested it and is dropping again; opens the door to a trend-line support just below 72,000 and worst case 67,000.",
+   "conviction": "medium",
+   "timestamp": "11:45",
+   "quote": "Today right back down it goes and it opens the door not only to 67,000... just below 72,000 where I would expect some sort of support to come out if Bitcoin flushes",
+   "clarity": "clear",
+   "clarity_reason": "Dropping again, opens the door to support just below 72,000",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SanDisk",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     775,
+     735
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Took profit on last week's oversold long after a huge bounce; would rebuy at major technical support 735-775.",
+   "conviction": "medium",
+   "timestamp": "8:45",
+   "quote": "This zone is likely to be major technical support. So I already have my buy level if SanDisk comes in enough here."
+  }
+ ],
+ "notes": "No date or weekday stated. Recorded the morning of the October CPI release, with PPI \"in a couple days\" and the Fed meeting Dec 9; this points to CPI day (Tue Nov 10, 2026) rather than the Nov 9 listing, but listing date kept per spec. Oil $84.57; ON (interest near 31.75) and Nat Gas (315 breakout) mentioned without firm calls. Date set from context (CPI/ADP/jobs/election references)."
+}

@@ -1,0 +1,287 @@
+{
+ "video_id": "jOqOMrNN83Q",
+ "channel": "tastylive",
+ "title": "The AI Trade Is Back, but Stocks Hit the Same Wall. What’s Next?",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Ilya Spivak (Macro Money host)",
+ "macro_themes": [
+  {
+   "theme": "AI-led rally",
+   "view": "CoreWeave earnings revived the AI trade but indices stall at former support-turned-resistance; looks more like a violent bear-market retracement."
+  },
+  {
+   "theme": "Inflation and Fed hikes",
+   "view": "Hot CPI pushed markets to fully price a December hike and ~50bp more next year; core services inflation rising since July as the Hormuz oil shock filters through."
+  },
+  {
+   "theme": "Growth fragility",
+   "view": "Q3 growth powered by data-center investment while consumption lags; if consumers retrench and the AI capex boom slows, the economy has no backstop, forcing a rethink of hike expectations."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rally ran into former support turned resistance from the post-midterm week with fading momentum and lower highs/lower lows; holds S&P put verticals.",
+   "conviction": "medium",
+   "timestamp": "19:55",
+   "quote": "Still short both the Nasdaq and the S&P through put verticals... looking for those trends to recouple after this most recent retracement.",
+   "clarity": "clear",
+   "clarity_reason": "Still short via put verticals, expects downtrend to resume",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Back at the post-midterm starting line, retesting broken levels as resistance with intraday exhaustion; holds Nasdaq put verticals.",
+   "conviction": "medium",
+   "timestamp": "2:40",
+   "quote": "perhaps starting to paint the price action here less like a rally taking hold once again and more like a violent retracement within a decline",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'perhaps' looks more like a retracement",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding a support shelf from mid-May with positive RSI divergence on intraday charts, trying to carve out a bounce.",
+   "conviction": "medium",
+   "timestamp": "3:50",
+   "quote": "Positive RSI divergence here suggesting uh that these lows may be uh going to find their way to roll into some kind of a bottom.",
+   "clarity": "vague",
+   "clarity_reason": "Lows 'may' roll into 'some kind of' bottom",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "bond market / TLT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Long bonds via TLT call verticals expecting yields to fall as growth concerns force a rethink of rate hikes; chart said to be holding a stair-step shelf.",
+   "conviction": "medium",
+   "timestamp": "20:00",
+   "quote": "still long the bonds via TLT call verticals, looking for those trends to recouple after this most recent retracement"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gold refused to break key levels after hot CPI; a possible head-and-shoulders bottom is live; growth worries should unwind hike expectations.",
+   "conviction": "medium",
+   "timestamp": "19:00",
+   "quote": "I'm going to stick with the long side of gold.",
+   "clarity": "clear",
+   "clarity_reason": "Sticking with the long side of gold",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Weaker after CPI but no follow-through lower; bottoming attempt intact; same macro thesis as gold.",
+   "conviction": "medium",
+   "timestamp": "19:05",
+   "quote": "I'm going to stick with the long side of silver",
+   "clarity": "clear",
+   "clarity_reason": "Sticking with the long side of silver",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "AUD, GBP, EUR, CAD vs USD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Long AUD and GBP, flipped short EUR after a support break and short CAD; on both sides of the dollar.",
+   "conviction": "medium",
+   "timestamp": "19:30",
+   "quote": "So we're just going to have to be on both sides of this trade for now."
+  }
+ ],
+ "notes": "Date pinned: US bond market closed for Veterans Day, CPI 'earlier in the week', PPI 'Friday' -> Wednesday Nov 11, 2026. Speaker not named in transcript; Macro Money host assumed to be Ilya Spivak. The bond chart 'launch pad for the next move higher' is ambiguous between yields and bonds, so no short-term TNX bias recorded."
+}

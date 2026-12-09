@@ -65,7 +65,10 @@
    "reason": "Double top at the Aug 13 all-time high suggests a pullback today if yields rise, but still in bullish zone; 8000 is a confluence of two long-term trend lines (from 2024 highs and the COVID low).",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "I'm going to remain bullish on this market... My upside target remains around 8,000 on the S&P 500"
+   "quote": "I'm going to remain bullish on this market... My upside target remains around 8,000 on the S&P 500",
+   "clarity": "vague",
+   "clarity_reason": "Remains bullish overall; pullback today only \"may\" happen if yields rise",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -141,7 +144,13 @@
    "reason": "Gold is below its major support line as yields and the dollar rise; long-term holder who would buy physical at 3,500.",
    "conviction": "medium",
    "timestamp": "12:30",
-   "quote": "If it breaks 4,100, we're likely headed to 3950... 3500 is still that level"
+   "quote": "If it breaks 4,100, we're likely headed to 3950... 3500 is still that level",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks 4,100, likely headed to 3,950",
+   "trigger": {
+    "level": 4100,
+    "side": "below"
+   }
   },
   {
    "group": "metals",
@@ -179,7 +188,10 @@
    "reason": "Silver sitting on its trend line; 'return to the scene of the crime' back to the $50 breakout level would be the major buy opportunity.",
    "conviction": "medium",
    "timestamp": "13:30",
-   "quote": "That would dictate a drop to $55... there's a retrace to the scene of the crime... right around $50"
+   "quote": "That would dictate a drop to $55... there's a retrace to the scene of the crime... right around $50",
+   "clarity": "vague",
+   "clarity_reason": "Drop to 55 hinges on a trend line break with no stated level",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -217,7 +229,10 @@
    "reason": "Bull flag consolidation intact above 81k; he personally suspects a bigger pullback but defers to the chart.",
    "conviction": "medium",
    "timestamp": "15:30",
-   "quote": "As long as we hold 81, neutral to bullish bias has to be maintained on a probability factor."
+   "quote": "As long as we hold 81, neutral to bullish bias has to be maintained on a probability factor.",
+   "clarity": "vague",
+   "clarity_reason": "\"Neutral to bullish\" while 81k holds, personally suspects a pullback; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -255,7 +270,13 @@
    "reason": "Parallel channel line off major ascending trend gives a shortable level around 440-445.",
    "conviction": "low",
    "timestamp": "16:45",
-   "quote": "This gives me a shortable level on PaloAlto right around 440 to 445."
+   "quote": "This gives me a shortable level on PaloAlto right around 440 to 445.",
+   "clarity": "clear",
+   "clarity_reason": "Shortable level at 440-445: short conditional on reaching it",
+   "trigger": {
+    "level": 440,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -292,7 +313,10 @@
    "reason": "Key gap fill level; intraday day-trade only (direction implied long off the gap fill).",
    "conviction": "low",
    "timestamp": "17:00",
-   "quote": "There is a key gap fill quickly approaching on BAC at around 5237... I would day trade that today."
+   "quote": "There is a key gap fill quickly approaching on BAC at around 5237... I would day trade that today.",
+   "clarity": "vague",
+   "clarity_reason": "Would day trade a gap fill at 52.37; direction inferred, not stated",
+   "trigger": null
   },
   {
    "group": "stocks",

@@ -1,0 +1,135 @@
+{
+ "video_id": "JZZkObQK39c",
+ "channel": "tastylive",
+ "title": "Ben Sturgill Expects Short Term Pain and Is Positioned for 2028",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Ben Sturgill (Smart Data Trading Group), on tastylive",
+ "macro_themes": [
+  {
+   "theme": "December hike",
+   "view": "After the hot CPI a December rate hike looks like a foregone conclusion (25-50 bp odds); good PPI and lower oil could later allow a hold."
+  },
+  {
+   "theme": "Leadership shock vs fundamentals",
+   "view": "Nvidia's CEO loss brings short-term uncertainty, but AI demand fundamentals should right the ship long term."
+  },
+  {
+   "theme": "Choppy until clarity",
+   "view": "Expects more clarity by end of month or December; a 2018-style midterm flip eventually let markets find footing."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA options (Jun 2027/Jun 2028 calendars)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Defined-risk long-dated calendar spreads; expects a bounce once clarity arrives as business demand remains strong, despite earnings, all-hands and Capitol Hill catalysts.",
+   "conviction": "medium",
+   "timestamp": "2:30",
+   "quote": "I think we'll see that that bounce eventually once kind of all the clarity comes through"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Possible market-share shift from Nvidia; sector demand will be massive though politically volatile.",
+   "conviction": "low",
+   "timestamp": "1:50",
+   "quote": "I'm looking at at AMD as a name that we might see some of that money shift over to"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX (super bear 7550/7530)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Host's SPX put spread put on two days earlier after hot CPI; market turning down 70 points, he holds it for a while.",
+   "conviction": "low",
+   "timestamp": "11:50",
+   "quote": "I do have an SPX super bear... So I'm going to hold on to this for a while.",
+   "clarity": "unverifiable",
+   "clarity_reason": "position report (holding an SPX put spread), no forward view stated",
+   "trigger": null
+  }
+ ],
+ "notes": "PPI \"this morning\", weekly review \"as of Thursday's close\", all-hands Wednesday the 18th and earnings next week: Friday 2026-11-13 (listing approx 11-15). ES call is the tastylive host, not the guest."
+}

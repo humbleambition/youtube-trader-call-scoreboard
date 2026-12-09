@@ -1,0 +1,97 @@
+{
+ "video_id": "14B34f7HWpA",
+ "channel": "tastylive",
+ "title": "The Signal That Warned in 2000 and 2008 Hasn't Fired Yet",
+ "video_date": "2026-11-05",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Chris Bretcher (guest)",
+ "macro_themes": [
+  {
+   "theme": "Blue sweep vs AI",
+   "view": "Prediction-market odds of a Democratic sweep are inversely tracking AI stocks; higher odds mean more regulation fears."
+  },
+  {
+   "theme": "Consumer wealth effect",
+   "view": "An AI selloff could hit discretionary spending names and banks as people feel poorer."
+  },
+  {
+   "theme": "Trend line breaks",
+   "view": "Defined trend line breaks usually travel at least to the 200-day (weekly 50) rather than stopping at the break."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES / S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "S&P is about 280 points above its 200-day while the Nasdaq is at it; trend line break should carry the S&P toward the 200-day if leaders get hit.",
+   "conviction": "medium",
+   "timestamp": "4:40",
+   "quote": "the S&P is 280 points ahead of where I think it should be"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq at its 200-day and within about 1,000 points of major support, so no 20-30% air pocket, but weekly picture is a topping formation; ATR trailing stop not crossed.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "So now really in the grand scheme of things, it's a topping formation in my opinion."
+  }
+ ],
+ "notes": "Recorded before the Nov 3 midterm (prediction-market blue sweep odds 73-78%, ES up 31 on the day), so actual date is likely Nov 2 or earlier; no date stated, listing date kept. TLT put flow is a recap."
+}

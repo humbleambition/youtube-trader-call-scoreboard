@@ -1,0 +1,235 @@
+{
+ "video_id": "TRJsO7NLBp4",
+ "channel": "StockedUp",
+ "title": "The AI Bubble Just Popped: $3 Trillion WIPED OUT",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Tom and Mike (StockedUp)",
+ "macro_themes": [
+  {
+   "theme": "Post-midterm fake-out",
+   "view": "Like 2018, a pre-election drop, a post-midterm pop, then renewed selling; $3T wiped out and VIX +70% in a day."
+  },
+  {
+   "theme": "AI regulation fears",
+   "view": "Democratic calls for an AI super-intelligence ban and a Texas data-center permit freeze are hitting AI and leveraged growth stocks."
+  },
+  {
+   "theme": "Positioning reset",
+   "view": "Hedge funds cut leverage the most in a decade and CTAs are at their lowest exposure since March."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 700,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     744,
+     700
+    ],
+    "resistance": [
+     760,
+     762.5
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke under the channel low and ~744 recent low after a fake-out above 760-762.50; tends to revisit the prior peak at ~700.",
+   "conviction": "medium",
+   "timestamp": "7:00",
+   "quote": "I would not be surprised if it got closer to $700 over the next few weeks and I think today surprised a lot of people.",
+   "clarity": "vague",
+   "clarity_reason": "toward 700 \"over the next few weeks\"; longer horizon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVTS",
+   "instrument_quoted": "NVTS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7.45
+    ],
+    "resistance": [
+     7.9,
+     8
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke its multi-month uptrend and the 7.90-8 support; AI growth names in double-top/lower-high mode.",
+   "conviction": "medium",
+   "timestamp": "11:10",
+   "quote": "I'm going to keep watching for it to continue lower tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "\"keep watching for it to continue lower tomorrow\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breaking under major trends with AI growth weakness.",
+   "conviction": "low",
+   "timestamp": "12:00",
+   "quote": "I do think that Navitas and Nebius could continue to play out great.",
+   "clarity": "vague",
+   "clarity_reason": "\"could continue to play out\"; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "RUN",
+   "instrument_quoted": "RUN",
+   "price_at_call": 10.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": 12,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 14,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     11,
+     12,
+     13,
+     14
+    ],
+    "invalidation": null
+   },
+   "condition": "If it breaks out past 11 tomorrow, 12 then 13-14 over the next couple of weeks.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong earnings, 30% short float, negative correlation to SPY, Democrats favorable to solar.",
+   "conviction": "medium",
+   "timestamp": "14:50",
+   "quote": "I think if it breaks out past 11 tomorrow, it could get to 12 if not even 13 or $14 over the next couple of weeks.",
+   "clarity": "clear",
+   "clarity_reason": "breakout past 11 tomorrow could reach 12",
+   "trigger": {
+    "level": 11.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "PDD",
+   "instrument_quoted": "PDD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 100,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     100
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$2.57M buy of Jan 2029 80-strike calls; short-term uptrend forming, far off highs, earnings mid-November.",
+   "conviction": "medium",
+   "timestamp": "17:40",
+   "quote": "I think it would be really nice to see it at least get up to $100."
+  }
+ ],
+ "notes": "'Just two days after the midterm elections' with NFP tomorrow: Thursday Nov 5, 2026. SPXS/UVXY mentioned as crash hedges; Tesla/SpaceX merger prediction-market bet is not a price call. RUN price approximated from 'just past $10, almost hitting 11'."
+}

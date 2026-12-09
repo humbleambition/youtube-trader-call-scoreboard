@@ -61,7 +61,10 @@
    "reason": "Chip stocks recovering after Fed comments; Broadcom bounced off 355.",
    "conviction": "medium",
    "timestamp": "11:00",
-   "quote": "Look at that bounce off of 355 for Broadcom. I think that's a great entry, actually."
+   "quote": "Look at that bounce off of 355 for Broadcom. I think that's a great entry, actually.",
+   "clarity": "clear",
+   "clarity_reason": "Bounce off 355 and says it is a great entry",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -98,7 +101,10 @@
    "reason": "Nvidia bounced from 227 as Fed commentary supported chips.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "Nvidia 227 bounced back, pretty fantastic."
+   "quote": "Nvidia 227 bounced back, pretty fantastic.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap: Nvidia bounced off 227",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -135,7 +141,10 @@
    "reason": "Fed officials' dovish comments keep supporting the market above the 735 level.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "the Fed seems right now keen on propping this market up."
+   "quote": "the Fed seems right now keen on propping this market up.",
+   "clarity": "vague",
+   "clarity_reason": "Fed propping the market up; direction inferred",
+   "trigger": null
   }
  ],
  "notes": "No date stated; mentions CPI 'tomorrow'. The '735 line' instrument is ambiguous (spoken alongside Nasdaq); recorded as ES/SPY, low conviction. AVGO/NVDA levels are bounce points."

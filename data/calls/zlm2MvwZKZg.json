@@ -1,0 +1,470 @@
+{
+ "video_id": "zlm2MvwZKZg",
+ "channel": "tastylive",
+ "title": "Tim Knight Is Shorting Everything Again, and One Trade Is Up 30%",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Tim Knight",
+ "macro_themes": [
+  {
+   "theme": "Hot CPI",
+   "view": "A 0.4% vs 0.3% CPI print was enough to hit markets; real-world inflation is far higher than official numbers."
+  },
+  {
+   "theme": "AI rests on Anthropic",
+   "view": "If the Anthropic IPO is limp, the whole AI space (semis, hyperscalers) melts; if it sets the world on fire, he is wrong."
+  },
+  {
+   "theme": "Big tops everywhere",
+   "view": "Many charts show large topping patterns that could fall for months or years, not just hours."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY turned tail from the prior high level after hot CPI; still short with a stop just above the day's high, and took profit on Friday-expiry puts he expects to gain more.",
+   "conviction": "high",
+   "timestamp": "0:50",
+   "quote": "I'm highly confident they'll be worth a lot more later this week.",
+   "clarity": "clear",
+   "clarity_reason": "'highly confident' puts worth more later this week",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "IEF (March $92 puts)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bonds finally turning south hard after hot CPI; holds IEF March 92 puts as a leveraged way to play a slow decline that could take months.",
+   "conviction": "medium",
+   "timestamp": "3:30",
+   "quote": "I like to hold on to them for a good long while. So we'll see if this is the start of something bigger."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     500
+    ],
+    "invalidation": 500
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Monday's rally reintroduced prices bears like; SMH looks very vulnerable, the Thursday recovery is all semis should get; bought January 500 puts with a stop near 500.",
+   "conviction": "high",
+   "timestamp": "9:00",
+   "quote": "SMH looks very vulnerable, which is why today I started gobbling up January puts, $500 strike",
+   "clarity": "vague",
+   "clarity_reason": "bought January puts; longer horizon",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Unfilled gap from Wednesday plus a 1.5-year trend line broken since Thursday are barriers the bears need to hold; covered his QQQ short today.",
+   "conviction": "low",
+   "timestamp": "21:45",
+   "quote": "this gap is unfilled and I don't think it's going to get filled.",
+   "clarity": "vague",
+   "clarity_reason": "gap not filling is not a direction; covered short",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLC",
+   "instrument_quoted": "XLC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New short entered against a clean stop.",
+   "conviction": "low",
+   "timestamp": "5:20",
+   "quote": "here's a new short for me, XLC. It's up a little bit today, but I think it's got a nice clean stop right there.",
+   "clarity": "unverifiable",
+   "clarity_reason": "new short entered, no view stated",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XBI",
+   "instrument_quoted": "XBI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Head-and-shoulders top completes only on a break below the neckline",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "About 90% of a head-and-shoulders top; tiny short position.",
+   "conviction": "low",
+   "timestamp": "5:35",
+   "quote": "It has the makings of what could be a cute little head shoulders top. It is not complete.",
+   "clarity": "vague",
+   "clarity_reason": "pattern 'could' be H&S, not complete",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "APP",
+   "instrument_quoted": "APP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Explosive rally into a clean gap; he shorted it after hesitating yesterday.",
+   "conviction": "medium",
+   "timestamp": "11:40",
+   "quote": "It had this explosive rally higher, this insane rally, and I just could not help myself. So, I'm short AppLovin",
+   "clarity": "unverifiable",
+   "clarity_reason": "position report on a short",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "LEN",
+   "instrument_quoted": "LEN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rising rates hurt homebuilders; huge topping pattern from ~$180 to ~$80 that could keep falling toward single digits over years.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "nowhere is it written that it will be a $10 stock within the next couple of years."
+  },
+  {
+   "group": "stocks",
+   "ticker": "RIVN",
+   "instrument_quoted": "RIVN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Very broken chart, morphing from Tesla contender toward Lucid; first-ever short.",
+   "conviction": "medium",
+   "timestamp": "12:45",
+   "quote": "I just think this is change is morphed from a promising contender against Tesla into heading toward Lucidville."
+  },
+  {
+   "group": "stocks",
+   "ticker": "GLW",
+   "instrument_quoted": "GLW",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "One of the prettiest topping patterns; big tops that could go down for months or years.",
+   "conviction": "medium",
+   "timestamp": "14:40",
+   "quote": "There are lots and lots of really good looking bearish patterns that have the potential to go down for many many months"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Energy at the bottom of its range and quiet, while the Iran situation is far from resolved.",
+   "conviction": "medium",
+   "timestamp": "18:55",
+   "quote": "I do think that um that the the oil sector, the energy sector is a pretty interesting buy right now."
+  },
+  {
+   "group": "stocks",
+   "ticker": "UFO",
+   "instrument_quoted": "UFO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Space ETF (largest component SpaceX) looks like a domed top below important resistance.",
+   "conviction": "low",
+   "timestamp": "19:45",
+   "quote": "The space sector seems that is poised to fall from these levels.",
+   "clarity": "clear",
+   "clarity_reason": "'poised to fall from these levels'",
+   "trigger": null
+  }
+ ],
+ "notes": "Puts expire \"this Friday, Friday the 13th\" with \"three days left\", CPI out today and Monday's rally \"yesterday\" pin Tuesday Nov 10 (listing estimate Nov 11). Many other short positions named briefly (EEM, PANW, SHOP, ASTS, AXTI, BE, COIN, MU, SATS, PL, MARA) were not recorded as separate calls. Gold: \"will take a lot of healing\", no clear call."
+}

@@ -1,0 +1,184 @@
+{
+ "video_id": "ixaqr8w2DC4",
+ "channel": "Geeks of Finance",
+ "title": "This Stock Market Could Get Crazy This Week",
+ "video_date": "2026-11-15",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Gamma range into November OpEx",
+   "view": "SPX gamma concentrations at 7,500 (support) and 7,700 (resistance) frame the range into Friday Nov 20 OpEx."
+  },
+  {
+   "theme": "VIX below 20",
+   "view": "VIX closed at 18.94 with negative gamma in VIX options; staying below 20 favors bullish S&P momentum."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7561.98,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7500
+    ],
+    "resistance": [
+     7600,
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "better odds while VIX stays below 20",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Price back in the middle of a 15-minute channel since the Nov 5 lows, futures opening above 7,600 Sunday night, VIX vol collapse with vol sellers in control.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "We're looking for some further upside heading into Monday",
+   "clarity": "clear",
+   "clarity_reason": "looking for further upside into Monday",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PANW",
+   "instrument_quoted": "PANW",
+   "price_at_call": 322.1,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     300
+    ],
+    "resistance": [
+     350
+    ],
+    "invalidation": null
+   },
+   "condition": "after earnings, if momentum returns, OTM call debit spreads",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "AI-infrastructure selloff into earnings near major support above 300 where buyers keep stepping in; expects 300-350 consolidation.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "I think anywhere between the 300 and the 350 zone looks like an area of potential consolidation."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 162.82,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 200,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     140
+    ],
+    "resistance": [
+     200
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Lows look in after trading below 150 on the ouster news; big positive GEX at 200 is the next target on a mean reversion, though earnings add uncertainty.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "It looks to us like the lows are put in here.... we think ultimately that's the next target once we get some sort of mean reversion move."
+  },
+  {
+   "group": "stocks",
+   "ticker": "WMT",
+   "instrument_quoted": "WMT",
+   "price_at_call": 128,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 135,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     126.6
+    ],
+    "resistance": [
+     135,
+     140
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Broke its downtrend with moving averages turning up and riding the 10-day SMA; positive GEX skew to 140 suggests a retest of the 135 double top into the holidays.",
+   "conviction": "low",
+   "timestamp": "0:08",
+   "quote": "The gamma exposure data is suggesting that the potential of a retest of that 135 level could be in the cards here heading into this holiday season."
+  }
+ ],
+ "notes": "Date: \"futures have opened up here Sunday evening\", Friday close 7,561.98 and OpEx \"Friday, November 20th\" -> Sunday 2026-11-15."
+}

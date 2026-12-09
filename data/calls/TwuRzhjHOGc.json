@@ -67,7 +67,10 @@
    "reason": "Range-bound below 775 resistance and ~780 ATH with rising yields and geopolitics; support levels 768/762/756, then ~750.",
    "conviction": "low",
    "timestamp": "5:30",
-   "quote": "SPY's at 772, with the first major resistance around 775"
+   "quote": "SPY's at 772, with the first major resistance around 775",
+   "clarity": "vague",
+   "clarity_reason": "Only lays out resistance and support levels; no committed direction",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -176,7 +179,13 @@
    "reason": "Momentum breakout setup for next session.",
    "conviction": "low",
    "timestamp": "11:15",
-   "quote": "potential breakout tomorrow past 7550"
+   "quote": "potential breakout tomorrow past 7550",
+   "clarity": "clear",
+   "clarity_reason": "Breakout setup for tomorrow if it clears 75.50",
+   "trigger": {
+    "level": 75.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -213,7 +222,13 @@
    "reason": "Momentum breakout setup for next session.",
    "conviction": "low",
    "timestamp": "11:20",
-   "quote": "Coinbase, ticker symbol COIN, with a potential breakout past 197"
+   "quote": "Coinbase, ticker symbol COIN, with a potential breakout past 197",
+   "clarity": "clear",
+   "clarity_reason": "Breakout setup for tomorrow if it clears 197",
+   "trigger": {
+    "level": 197,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -250,7 +265,13 @@
    "reason": "Momentum breakdown setup for next session.",
    "conviction": "low",
    "timestamp": "11:25",
-   "quote": "CrowdStrike, ticker symbol CRWD, for a potential breakdown past 25140"
+   "quote": "CrowdStrike, ticker symbol CRWD, for a potential breakdown past 25140",
+   "clarity": "clear",
+   "clarity_reason": "Breakdown setup for tomorrow if it loses 251.40",
+   "trigger": {
+    "level": 251.4,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",

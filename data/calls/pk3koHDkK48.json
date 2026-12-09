@@ -1,0 +1,279 @@
+{
+ "video_id": "pk3koHDkK48",
+ "channel": "Arete Trading",
+ "title": "Wall Street Bled Stocks Today. Nvidia Trapped Shorts Tonight!",
+ "video_date": "2026-11-18",
+ "date_source": "estimated",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Nvidia earnings could not have gone better",
+   "view": "Revenue and data-center beats, commitments up to 390B from 279B and a bigger buyback; Jensen is not returning but the call should stabilize semis."
+  },
+  {
+   "theme": "Short squeeze setup",
+   "view": "VIX/VXN failed to make higher highs as the Q's made a lower low; shorts are trapped and a squeeze is likely, though it may roll over after a few days."
+  },
+  {
+   "theme": "Event risk",
+   "view": "Anthropic IPO, VIX expiration and the Putin-Xi-Trump meeting this week."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     150,
+     158
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Blowout quarter at ~11x earnings; closed puts at the put wall and bought a Dec 154/170 call spread financed by selling 138 puts; institutions will struggle not to buy.",
+   "conviction": "high",
+   "timestamp": "12:20",
+   "quote": "I think it's going to be very difficult for people, specifically institutions, to stay out of this and not buy NVIDIA after this call",
+   "clarity": "clear",
+   "clarity_reason": "institutions will have to buy NVDA after the call",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 680,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     680,
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Undercut the November low by pennies while VXN made no higher high; bought QQQ Nov 20 680 calls expecting a short squeeze into the 680 gap.",
+   "conviction": "medium",
+   "timestamp": "6:50",
+   "quote": "I think the first thing you're going to do is squeeze the living be Jesus out of the shorts",
+   "clarity": "clear",
+   "clarity_reason": "expects a short squeeze; bought 680 calls",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWY",
+   "instrument_quoted": "EWY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 150,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     142.64,
+     150
+    ],
+    "invalidation": null
+   },
+   "condition": "If EWY gets over 142.64, it can challenge 150",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "South Korea's reaction tonight is the first follow-through test of the Nvidia call.",
+   "conviction": "low",
+   "timestamp": "8:10",
+   "quote": "If you can get over 14264, then you can start challenging 150",
+   "clarity": "clear",
+   "clarity_reason": "over 142.64 it can challenge 150",
+   "trigger": {
+    "level": 142.64,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 865.5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     850,
+     865.5
+    ],
+    "invalidation": null
+   },
+   "condition": "If MU closes over 850, watch 865.50",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bought MU as the after-hours rally started; rejecting slightly at ~850 after a big fast move.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "if you're closing over that 8:50 ... then you're going to want to watch 8:65.50",
+   "clarity": "clear",
+   "clarity_reason": "close over 850 then watch 865.50; long",
+   "trigger": {
+    "level": 850.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 60,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     55,
+     60
+    ],
+    "invalidation": null
+   },
+   "condition": "If CoreWeave gets over 55, the 60 call wall is next",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Neo-clouds rallying on raised Nvidia commitments; 55 is the key level and the call wall sits at 60.",
+   "conviction": "low",
+   "timestamp": "11:40",
+   "quote": "If you can get over the 55 level, that's huge. The call walls up here now at 60",
+   "clarity": "clear",
+   "clarity_reason": "over 55 is huge, call wall at 60",
+   "trigger": {
+    "level": 55.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "BE",
+   "instrument_quoted": "BE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Nvidia's growth commentary plus a massive short position in Bloom Energy sets up a squeeze.",
+   "conviction": "low",
+   "timestamp": "12:45",
+   "quote": "names like BE are going to be monsters because they're talking about the growth, massive short position in this",
+   "clarity": "clear",
+   "clarity_reason": "\"names like BE are going to be monsters\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded about an hour after Nvidia's earnings call; no date stated. Levels transcribed as '8:50'/'8:65.50' read as MU 850/865.50; a '115' put-wall level and '17:50' level refer to unclear names and were not recorded."
+}

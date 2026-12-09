@@ -91,7 +91,10 @@
    "reason": "IWM at the low end of its range with largest gamma at 280 and positive flows; rolled short 285 puts expecting mean reversion to 285.",
    "conviction": "medium",
    "timestamp": "1:00",
-   "quote": "We think, again, a mean reversion move potentially up to that 285 level could be in the works here."
+   "quote": "We think, again, a mean reversion move potentially up to that 285 level could be in the works here.",
+   "clarity": "vague",
+   "clarity_reason": "Mean reversion to 285 'potentially... could be in the works'; hedged",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -210,7 +213,10 @@
    "reason": "Strongly positive net GEX up to 360, held 15 EMA and weekly HMA; holds a 325/320 put credit spread; rotates into Mag 7 on weak days.",
    "conviction": "medium",
    "timestamp": "7:00",
-   "quote": "combined with the GEX picture, we think the odds favor higher prices."
+   "quote": "combined with the GEX picture, we think the odds favor higher prices.",
+   "clarity": "clear",
+   "clarity_reason": "'We think the odds favor higher prices'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -250,7 +256,10 @@
    "reason": "Rallied 2.69% after earnings; big gamma at 1,100 growing up to 1,300 and MAs pointing up; holds 1050/1040 put credit spread (Oct 16).",
    "conviction": "medium",
    "timestamp": "8:00",
-   "quote": "still has some potential bullish momentum to the upside."
+   "quote": "still has some potential bullish momentum to the upside.",
+   "clarity": "vague",
+   "clarity_reason": "'Still has some potential bullish momentum'; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -287,7 +296,10 @@
    "reason": "Rising channel of higher lows since late July, stacked rising MAs, largest positive GEX at 300 and positive flows.",
    "conviction": "medium",
    "timestamp": "10:00",
-   "quote": "This also looks poised for higher prices following Micron earnings"
+   "quote": "This also looks poised for higher prices following Micron earnings",
+   "clarity": "clear",
+   "clarity_reason": "'Looks poised for higher prices' after Micron earnings",
+   "trigger": null
   }
  ],
  "notes": "Date: 'Micron reporting earnings last night' (Micron reported Wed 9/30 after close per xjZq2CNL8Qg) -> Thu 2026-10-01; listing said 10-02. Note Meet Kevin's Oct 1 stream showed MU down ~3% intraday, so the +2.69% close is a reversal or a date mismatch. PANW target given as the 400-450 zone; 450 recorded."

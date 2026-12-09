@@ -1,0 +1,62 @@
+{
+ "video_id": "ujAnHu5ipUk",
+ "channel": "tastylive",
+ "title": "You Can Now Get 7% From Bonds, So Why Own Stocks?",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive host",
+ "macro_themes": [
+  {
+   "theme": "Bonds vs stocks",
+   "view": "7% bond yields are attractive, but historically stocks still did well when the 10-year was above 5%."
+  },
+  {
+   "theme": "Midterms",
+   "view": "S&P tends to be positive 1, 3 and 6 months after midterm elections."
+  },
+  {
+   "theme": "Breadth",
+   "view": "Recovery to over 50% of S&P stocks above their 50-day MA is a market-strength sign; VIX futures still in contango."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7770,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "VIX futures in contango, breadth recovering and post-midterm seasonality positive; options show slight put skew into Nov 6 but no directional call for the week.",
+   "conviction": "low",
+   "timestamp": "4:50",
+   "quote": "there's a lot more strength across the breadth of the market, and I think that is going to likely help keep this market afloat"
+  }
+ ],
+ "notes": "Date: host says it is Wednesday, 21 minutes before the Fed decision, with the midterms 'next week, November 3rd' -> Wed Oct 28 (5 days from the listing estimate, but the Fed-day and Nov 3 context pin it). Short-term left as none: he asks viewers whether SPX goes up or down 100 points by Nov 6."
+}

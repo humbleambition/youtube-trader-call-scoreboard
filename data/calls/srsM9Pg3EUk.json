@@ -1,0 +1,335 @@
+{
+ "video_id": "srsM9Pg3EUk",
+ "channel": "tastylive",
+ "title": "Danielle Shay's Butterfly Trade on the Strongest Sector Right Now",
+ "video_date": "2026-10-27",
+ "date_source": "listing",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Danielle Shay (Simpler Trading, on tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Mag 7 earnings week",
+   "view": "Microsoft and Amazon earnings Wednesday-Thursday are the key events; hopes they gap up like last quarter."
+  },
+  {
+   "theme": "Trade relative strength",
+   "view": "Prefers strong, trending sectors like cybersecurity over beaten-down semis, using at-the-money call butterflies with the short strike at the target."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 30000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     30000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broke below the daily 50 SMA, but an extended put/call ratio last week and Mag 7 earnings support a bounce into resistance near 30,000.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "with the put call ratio so extended last week, I think that we're going to continue bouncing up into these areas of resistance... about the 30,000 price point",
+   "clarity": "clear",
+   "clarity_reason": "\"I think we're going to continue bouncing up\" toward 30,000",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 575,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     575
+    ],
+    "invalidation": null
+   },
+   "condition": "Bounce off the daily 200 SMA; put credit spreads at the 200 SMA or butterflies to the 50 SMA (~575).",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held the 200 SMA, one of the best bounce spots, but semis have reacted poorly to earnings (LRCX).",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "I like this idea decently... I don't know that it's my favorite idea.",
+   "clarity": "vague",
+   "clarity_reason": "\"I like this idea decently... not my favorite\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 225,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     210,
+     215
+    ],
+    "resistance": [
+     225
+    ],
+    "invalidation": null
+   },
+   "condition": "Most interested only on a break above the 50 SMA.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Solid at 210-215 support; considered a bullish butterfly to 225 but not ready.",
+   "conviction": "low",
+   "timestamp": "5:20",
+   "quote": "I'm just not quite ready to put a trade on it."
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSM",
+   "instrument_quoted": "TSM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     434,
+     435
+    ],
+    "invalidation": null
+   },
+   "condition": "A break above the 50 SMA at ~434-435, especially on high volume, back toward the previous high.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding support; breaking the 50 SMA is where she thinks it would really take off.",
+   "conviction": "medium",
+   "timestamp": "6:40",
+   "quote": "If we get a break, especially on high volume, I would love to buy a bullish butterfly",
+   "clarity": "clear",
+   "clarity_reason": "break above the 50 SMA at 434-435 would take off",
+   "trigger": {
+    "level": 435.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWD",
+   "instrument_quoted": "CRWD (monthly 260/280/300 call butterfly)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 280,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     280
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Relative-strength cybersecurity name broke above its 50 SMA with a momentum shift; continuation trade to the prior-high zone at 280 before Dec 1 earnings.",
+   "conviction": "medium",
+   "timestamp": "9:20",
+   "quote": "I'm going to place a continuation trade in this relative strength area of the market to target the 280 price zone"
+  },
+  {
+   "group": "stocks",
+   "ticker": "HACK",
+   "instrument_quoted": "HACK (long calls)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Cybersecurity in a bullish trend at highs; bought calls Friday but won't add at the high.",
+   "conviction": "medium",
+   "timestamp": "8:10",
+   "quote": "I love the cybersecurity space."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Chart looks great; gapped up after earnings last quarter; she was long into earnings and exited.",
+   "conviction": "low",
+   "timestamp": "1:50",
+   "quote": "ideally, we'll get another move like that again",
+   "clarity": "vague",
+   "clarity_reason": "\"ideally we'll get another move like that\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Long consolidation above the daily 200 SMA; earnings can be a bullish catalyst as with past gaps.",
+   "conviction": "low",
+   "timestamp": "2:10",
+   "quote": "earnings, of course, can be a positive bullish catalyst",
+   "clarity": "vague",
+   "clarity_reason": "\"earnings can be a positive catalyst\"",
+   "trigger": null
+  }
+ ],
+ "notes": "No date stated for today; mentions buying HACK calls 'on Friday' and earnings 'as we get into Wednesday and then Thursday', suggesting Monday Oct 26, but approx_date kept."
+}

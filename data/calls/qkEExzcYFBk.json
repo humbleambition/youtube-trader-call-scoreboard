@@ -1,0 +1,101 @@
+{
+ "video_id": "qkEExzcYFBk",
+ "channel": "Joseph James Trading With JJ",
+ "title": "(3) Trades to Get PAID on FOMC Day!  (MUST WATCH)",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Joseph James (Trading With JJ)",
+ "macro_themes": [
+  {
+   "theme": "Fed-day playbook",
+   "view": "A big rally the day before FOMC and mega-cap earnings sets up buy-the-rumor-sell-the-news: grind higher into Warsh, then possibly sell off; Fed days historically float higher."
+  },
+  {
+   "theme": "Unfilled gap is a magnet",
+   "view": "The gap left by the post-Tesla/Meta-earnings drop sits just overhead and should attract price."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     29589.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Scenarios: deep two-legged pullback to ~29,589.5 then buy the bear trap; V-bottom buy below a prior swing; or a grind higher to fill the overhead gap and a possible sell-the-news after Warsh.",
+   "action": "buy",
+   "entry": 29589.5,
+   "stop": null,
+   "method": "technical",
+   "reason": "Range breakout measured move on the hourly; double-dip pullback pattern; open gap above acts as a magnet in a bullish environment.",
+   "conviction": "low",
+   "timestamp": "1:50",
+   "quote": "one scenario I'm watching for tomorrow is is that deep pullback into that breakout pullback zone. Let's keep our eyes at 29,589.5",
+   "clarity": "vague",
+   "clarity_reason": "One of three FOMC scenarios; 'no crystal ball'.",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "E-mini S&P futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Same playbook: buy a deep pullback into the breakout-pullback zone/gap near the '27 and 3/4' level, or a nibble long on a channel breakout toward the gap; beware bull traps above a new range.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Measured move from last week's range breakout; price gap above is 'in sight, in mind'.",
+   "conviction": "low",
+   "timestamp": "14:30",
+   "quote": "How do we have this big gap above us? Right? How do we not go into that?",
+   "clarity": "vague",
+   "clarity_reason": "Gap pull is rhetorical within a three-scenario FOMC plan that starts with a pullback.",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: 'FOMC tomorrow' / 'Wednesday's FOMC trading session', so recorded Tue Oct 27 evening. ES support quoted only as '27 and 3/4' (handle unclear), so left out of key_levels."
+}

@@ -1,0 +1,225 @@
+{
+ "video_id": "kBclEZ4TC9I",
+ "channel": "Gareth Soloway",
+ "title": "Oil Is About to Explode: $140 or $70? Midterms Decide",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Midterms and Iran",
+   "view": "The midterm outcome will either trigger a US-Iran escalation or a deal, deciding oil's wedge breakout within days."
+  },
+  {
+   "theme": "Respect broken support",
+   "view": "Traders who react when key support breaks make the most money; a break of S&P 7,470 flips the outlook bearish into 2027."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (index)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 7000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7470,
+     7000
+    ],
+    "resistance": [],
+    "invalidation": 7470
+   },
+   "condition": "below 7,470-7,475 he turns very bearish toward 7,000",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Two converging support trend lines under price give a bullish bias; a break below 7,470 would signal a larger decline to the former 7,000 pivot, which he expects eventually.",
+   "conviction": "medium",
+   "timestamp": "2:00",
+   "quote": "both support lines should be major support and give me a bullish bias still on the S&P 500",
+   "clarity": "clear",
+   "clarity_reason": "'bullish bias still on the S&P 500' at support",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     70,
+     67
+    ],
+    "resistance": [
+     102.75,
+     103,
+     120,
+     140
+    ],
+    "invalidation": null
+   },
+   "condition": "break below the wedge -> ~$70 or $67; close above 102.75-103 -> $120, possibly $140",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Tightening wedge must resolve by ~Dec 7, likely within a week after the midterms; direction unknown.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "while we don't know which way it's going to break, we know the second it breaks, we'll know, and it's going to be a big move."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3885,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if 3,885 pivot low breaks, 3,500 is a good possibility",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding Friday's 3,885 pivot low after a strong bounce; a break opens 3,500.",
+   "conviction": "low",
+   "timestamp": "8:20",
+   "quote": "If it breaks there, you guys know I've talked about the 35 hundred level."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     45
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New overnight low but inside a support zone (retest of the 1980/2011 highs); could dip to ~45.",
+   "conviction": "low",
+   "timestamp": "8:50",
+   "quote": "And it could go down this low to about 45."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75000,
+     75500
+    ],
+    "resistance": [
+     81000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Former support turned resistance; price drifting toward 75,000-75,500 which it has not yet tagged.",
+   "conviction": "low",
+   "timestamp": "9:50",
+   "quote": "it still hasn't hit 75, 75,500 which makes me think at some point it likely will.",
+   "clarity": "vague",
+   "clarity_reason": "'at some point it likely will' - no time frame",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says \"on this election day\" with results \"tonight into tomorrow\" -> Tuesday Nov 3."
+}

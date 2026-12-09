@@ -1,0 +1,104 @@
+{
+ "video_id": "uEAn9TO6aew",
+ "channel": "Meet Kevin",
+ "title": "Trump Accepts Iran Deal Framework | Market Dot Com CRASH Levels.",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Meet Kevin (Kevin Paffrath)",
+ "macro_themes": [
+  {
+   "theme": "Iran MOU",
+   "view": "Reports that Washington approved a draft memorandum of understanding with Iran via Qatar; oil falling from 117 to 102 on imminent-deal hopes."
+  },
+  {
+   "theme": "Tech sell-off",
+   "view": "First -1.5 standard deviation Nasdaq 100 day in 250 sessions; memory and optical stocks crushed, leveraged ETFs forced selling; not the time for leverage."
+  },
+  {
+   "theme": "Cheap valuations",
+   "view": "Forward P/Es around 13, memory pricing and GPU rental indices booming; breadth is good with equal-weight RSP near highs."
+  },
+  {
+   "theme": "Labor data",
+   "view": "ADP and Friday BLS payrolls are critical; a miss would raise real recession fears."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 700,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Stocks cheap on forward P/E; markets historically rally after elections (up 100% of the time in the 6 months after since 1950); the market is just nervous about the election and Iran.",
+   "conviction": "medium",
+   "timestamp": "11:30",
+   "quote": "once we get through the election, historically, the stock market skyrockets. But, we also have to get through the labor data this week. So, can't make guarantees",
+   "clarity": "vague",
+   "clarity_reason": "\"can't make guarantees\"; post-election stats over 6 months",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Trades at ~0.33 PEG; even with a cyclicality discount it should be worth several times its current price; memory pricing up sharply.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "even if you took one PEG off, 1.7 /0.33, they should be 5x where they are right now."
+  }
+ ],
+ "notes": "Host says \"today's the election\" and \"have a good election day\", so Tue Nov 3, 2026 (election day), intraday. QQQ ~700 (\"We just lost 700 on the Qs two days in a row\")."
+}

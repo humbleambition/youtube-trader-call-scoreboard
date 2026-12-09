@@ -1,0 +1,183 @@
+{
+ "video_id": "B72Ojzig7cM",
+ "channel": "Meet Kevin",
+ "title": "The Historic Stock Market Selloff.",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Historic VIX spike and fund blowups",
+   "view": "VIX up ~69% intraday on a day the Nasdaq-100 fell over 6%; hedge funds (Walleye, Lone Pine, Millennium pods) deleveraging; such flushes are usually buy-the-dip moments."
+  },
+  {
+   "theme": "Data center moratorium is about new approvals",
+   "view": "Texas governor-elect targets new permits; 86% of 2027 builds are already vertical so impact falls in 2028-2030."
+  },
+  {
+   "theme": "Fed hold odds rising",
+   "view": "December hold odds jumped to 33% as the 2-year fell 11bp."
+  },
+  {
+   "theme": "Valuation compression",
+   "view": "Tech forward multiples compressed 45%, the most in a decade."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 650,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650,
+     647,
+     617
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "QQQ repeatedly bought at the 647-650 line through the selloff; Nasdaq has averaged +23% in 12 months after corrections.",
+   "conviction": "medium",
+   "timestamp": "16:20",
+   "quote": "Q's holding whole look at them hold this line. This is a pretty impressive line.",
+   "clarity": "vague",
+   "clarity_reason": "observes QQQ holding a line; no stated forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOXL",
+   "instrument_quoted": "SOXL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     39.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "At his fib retracement floor near 39.5; warns about vol crush and will not trade 3x products himself.",
+   "conviction": "medium",
+   "timestamp": "57:40",
+   "quote": "Honestly, it could go straight up from here.",
+   "clarity": "vague",
+   "clarity_reason": "\"it could go straight up\"; won't trade it himself",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SNDK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Big fan given NAND exposure; it has gotten substantially cheap after round-tripping the rally.",
+   "conviction": "medium",
+   "timestamp": "20:20",
+   "quote": "I think they've gotten substantially cheap."
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": 282,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Over half of revenue from search and network advertising, which AI threatens.",
+   "conviction": "medium",
+   "timestamp": "14:40",
+   "quote": "No, I'm just not a fan of Google."
+  }
+ ],
+ "notes": "Livestream on the Thursday selloff; host says CPI on the 10th is \"in 5 days\" = Thu Nov 5 (approx_date Nov 7), running past the close into earnings. Recap segment duplicates video AtEyrDxfrWY. TSLA buys near 360 and MRVL long are position mentions."
+}

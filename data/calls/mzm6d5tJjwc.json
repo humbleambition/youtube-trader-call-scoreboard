@@ -1,0 +1,293 @@
+{
+ "video_id": "mzm6d5tJjwc",
+ "channel": "tastylive",
+ "title": "Markets Are Selling the News on Everything. Is a Big Turn Coming?",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Sell the news",
+   "view": "Markets sell broadly in-line earnings, the hawkish Fed and the war trade: 'buy the rumor all year, now sell the fact'."
+  },
+  {
+   "theme": "Growth risk",
+   "view": "Q3 GDP 3.4% is investment-driven; net exports eat all of consumption's contribution, so the consumer is vulnerable."
+  },
+  {
+   "theme": "Fed",
+   "view": "Despite Warsh's hawkish FOMC (two hike dissents), markets cut hike odds, perceiving a growth turn."
+  },
+  {
+   "theme": "Weak dollar",
+   "view": "Oil up while yields fall and the dollar weakens: the war-trade dynamic broke down in October."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 27500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the Nasdaq slices through its cluster of June-September reference levels, the door opens to ~27,500 and a meaningful top would be in.",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nasdaq smashed back to the bottom of its range on Amazon/Intel earnings; she holds bearish verticals and the sentiment signal looks negative.",
+   "conviction": "medium",
+   "timestamp": "0:05",
+   "quote": "If we can slice through this and open the door down into this uh 27,500 or so area, yes, this would be the initial implication",
+   "clarity": "vague",
+   "clarity_reason": "conditional on slicing a cluster of levels; no single level",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES December futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7800
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rejected again at ~7,800 on the December ES and slicing the intraday shelf; she put bearish verticals on the S&P, though the daily still holds its shelf.",
+   "conviction": "low",
+   "timestamp": "0:27",
+   "quote": "Looking at uh the short side in stocks as they break down, I have put verticals in the Nasdaq and in the S&P.",
+   "clarity": "clear",
+   "clarity_reason": "holds put verticals as stocks break down",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rejected at the former range top turned resistance; gold is selling off with risk assets as another speculative narrative in liquidation.",
+   "conviction": "medium",
+   "timestamp": "0:26",
+   "quote": "I am short gold here, which has been selling off with risk assets seemingly just another speculative narrative in liquidation mode.",
+   "clarity": "clear",
+   "clarity_reason": "short gold as it liquidates",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 50,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver broke range support more aggressively than gold; the next line on the weekly is far below.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "So we could be looking at sub 50 silver if it continues to move this way.",
+   "clarity": "vague",
+   "clarity_reason": "\"could be looking at sub 50 silver if it continues\"",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "EUR/USD, GBP, CAD, AUD vs USD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Euro forming a double-bottom reversal despite French bond stress, pound and Canadian dollar bouncing off retests: the dollar is weak.",
+   "conviction": "medium",
+   "timestamp": "0:28",
+   "quote": "I am short the dollar and in this I've added to the euro side of the position. It seems to be uh forming something like a double bottom",
+   "clarity": "clear",
+   "clarity_reason": "short the dollar, added to the euro side",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT call verticals",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Long bonds for over a month; the long bond sits at a critical inflection as markets price fewer hikes.",
+   "conviction": "low",
+   "timestamp": "0:29",
+   "quote": "Long the bonds, which you can see I've been sitting in for uh a little bit over a month and will uh continue to sit in uh call verticals in TLT"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil call verticals",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Crude consolidates but holds its upper shelf; long via call verticals for a month, may add.",
+   "conviction": "low",
+   "timestamp": "0:29",
+   "quote": "Uh long oil uh through call verticals there. Uh I've been sitting in that for a little over a month and looking for what comes next."
+  }
+ ],
+ "notes": "Date from context: Amazon/Intel earnings crossing the wires, Q3 GDP 'earlier today', FOMC 'yesterday', show runs 'Monday through Thursday' and 'returns next week' -> Thursday Oct 29."
+}

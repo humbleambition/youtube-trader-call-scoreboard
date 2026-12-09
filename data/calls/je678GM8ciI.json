@@ -1,0 +1,255 @@
+{
+ "video_id": "je678GM8ciI",
+ "channel": "tastylive",
+ "title": "Time to Fear a Crisis? Markets Are Starting to Act Like It",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Liquidation / risk-off",
+   "view": "Broad selling across stocks, commodities, crypto and metals with the dollar and yen up looks like a liquidation sweep, the kind of action seen in a crisis."
+  },
+  {
+   "theme": "Fed expectations easing",
+   "view": "Bonds rising and hike odds slipping despite a priced December hike suggest markets sense risk and the Fed may have to back-pedal."
+  },
+  {
+   "theme": "Week ahead",
+   "view": "Retail sales Tuesday (expected slowdown), heavy Fed speak and FOMC minutes Wednesday."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "S&P respected the watched resistance and sold off ~2%; added to shorts there via put verticals.",
+   "conviction": "medium",
+   "timestamp": "3:55",
+   "quote": "The S&P aggressively lower here as the week starts respecting the level of resistance that we've been watching and indeed where we added more short.",
+   "clarity": "clear",
+   "clarity_reason": "S&P moving lower at resistance; added shorts",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Double top / head-and-shoulders against former support turned resistance implies a measured move back to the post-election sell-off lows.",
+   "conviction": "medium",
+   "timestamp": "4:40",
+   "quote": "So here we are seemingly set to come back down here and then we'll figure out what happens from there, but the momentum is picking up",
+   "clarity": "clear",
+   "clarity_reason": "Set to come back down with momentum picking up",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold limping past its lows in a liquidation sweep; flipped to short once range bottoms broke.",
+   "conviction": "medium",
+   "timestamp": "15:35",
+   "quote": "I am newly short gold, having flipped that position over, and short silver because once things break their range bottoms, there's no arguing with the price action.",
+   "clarity": "clear",
+   "clarity_reason": "Newly short gold after range break",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver crashing through range lows, more risk-sensitive than gold; short.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "Silver crashing through and seemingly intent on extending lower.",
+   "clarity": "clear",
+   "clarity_reason": "Silver intent on extending lower; short",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "USD vs AUD, GBP, EUR, CAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "CAD broke its range bottom on 4h/8h charts, AUD forming a major weekly double top; flipped fully long the dollar.",
+   "conviction": "medium",
+   "timestamp": "9:45",
+   "quote": "So it looks like maybe this is giving us the nudge here that there's more dollar strength in the wake of all of this.",
+   "clarity": "clear",
+   "clarity_reason": "Flipped fully long the dollar on more strength",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "bonds (long end)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bonds firming and yields unclenching as hike expectations ease on risk aversion; long bonds waiting for momentum.",
+   "conviction": "medium",
+   "timestamp": "16:05",
+   "quote": "Long the bonds begrudgingly, waiting for them to kind of pick up this momentum as it looks like they're starting to today perhaps.",
+   "clarity": "clear",
+   "clarity_reason": "Long bonds (yields lower) as momentum starts",
+   "trigger": null
+  }
+ ],
+ "notes": "Date pinned: stocks 'start the week', retail sales Tuesday, FOMC minutes Wednesday -> Monday Nov 16, 2026. TNX bias is bearish yields inferred from his long-bond position. Bitcoin call verticals were a position report expected to expire worthless (no view), skipped."
+}

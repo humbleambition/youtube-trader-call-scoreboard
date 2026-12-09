@@ -1,0 +1,226 @@
+{
+ "video_id": "QJjvhTrCJsk",
+ "channel": "tastylive",
+ "title": "Danielle Shay Loves Trading Earnings and She's Sitting This One Out",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Danielle Shay",
+ "macro_themes": [
+  {
+   "theme": "Nvidia earnings jitters",
+   "view": "Market is jittery into Nvidia earnings after the close amid CEO headline risk; she is sitting the report out."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     647,
+     650
+    ],
+    "resistance": [
+     682,
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "if 647/650 breaks, big flush; if it holds and Nvidia is good, rip to 682 200-SMA, above 682 targets 700",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ barely holding lows into Nvidia earnings; high put/call ratio could fuel a squeeze with a catalyst.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "If this low breaks, that's when we're going to see a pretty big flush."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     140,
+     130
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broken far below the 200-SMA to the 2.618 Fib extension; even 2x the $11 expected move up only reaches the 8 EMA, so more downside more likely.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "the more likely scenario is probably some more downside",
+   "clarity": "clear",
+   "clarity_reason": "More likely scenario is more downside",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     440,
+     400
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if 440 breaks, flush to 400 (put butterfly 430/400/370)",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Below the 200-SMA, holding 440 as key technical zone; break targets $400.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "if 440 breaks, this would be a great spot to put a trade on for a flush down into this $400 price point",
+   "clarity": "clear",
+   "clarity_reason": "If 440 breaks, flush to 400",
+   "trigger": {
+    "level": 440.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "PANW",
+   "instrument_quoted": "PANW",
+   "price_at_call": 300,
+   "short_term": {
+    "bias": "bearish",
+    "target": 278,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     278
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke below 50-SMA into earnings with poor earnings reactions; likely heads to 278 and a break could flush cyber stocks.",
+   "conviction": "medium",
+   "timestamp": "18:00",
+   "quote": "I think this one, especially since it's broken down going into this report, is likely to head into 278.",
+   "clarity": "clear",
+   "clarity_reason": "Likely heads to 278 into the report",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "HACK",
+   "instrument_quoted": "HACK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     111,
+     100
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Cybersecurity ETF below 50-SMA on a ledge into Palo Alto earnings; considering 115/110 puts or 110/100/90 butterfly after one more day.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "this is another ticker that looks like it's getting ready to break",
+   "clarity": "clear",
+   "clarity_reason": "Looks like it's getting ready to break lower",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says her slot is every Tuesday and Nvidia reports after the close today; Palo Alto 'on Wednesday'. Resolves to Tuesday 2026-11-17 (approx 11-18). SPY discussed as half a breakdown signal (no bias)."
+}

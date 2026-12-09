@@ -1,0 +1,261 @@
+{
+ "video_id": "gwb-tK7bKC0",
+ "channel": "A1 Trading",
+ "title": "The Post Fed Reaction....",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "A1 Trading hosts (Marco and co-host)",
+ "macro_themes": [
+  {
+   "theme": "Fed: dove in hawk's clothing",
+   "view": "Fed gave no forward guidance; expect a December hike, with the December dot plot the next big volatility event."
+  },
+  {
+   "theme": "Inflation creeping up",
+   "view": "Strong advance GDP (3.4%) and rising oil suggest inflation creeps higher."
+  },
+  {
+   "theme": "AI trade unwind",
+   "view": "Google's miss and tighter AI-capex financing suggest the AI cycle may be near its end."
+  },
+  {
+   "theme": "Midterms next Tuesday",
+   "view": "A Democratic sweep could bring impeachment drama and tariff/dollar volatility; quiet trade expected into the vote."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures (spoken as 'the NAS or the Qs ... 2900', read as 29,000)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 27000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     29000,
+     27000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If 29,000 breaks, 27,000 is on the cards; holding above it is fine.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Google gapped 12% lower on a big EPS miss, Meta sold off, and tightening AI-capex credit suggests the cycle may be near its end; 29,000 round number is the deciding support.",
+   "conviction": "medium",
+   "timestamp": "17:00",
+   "quote": "if we break through it, I think we go to 27. I think 27 is on the cards then.",
+   "clarity": "clear",
+   "clarity_reason": "If 29,000 breaks, expects 27,000",
+   "trigger": {
+    "level": 29000,
+    "side": "below"
+   }
+  },
+  {
+   "group": "crypto",
+   "ticker": "ETH",
+   "instrument_quoted": "ETH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Holding an ETH short; a continued risk-off, rates-higher theme should keep pressuring crypto.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "if we continue with this like risk-on theme or risk-off theme, uh rates higher, I'm sure this continues to pressure crypto.",
+   "clarity": "vague",
+   "clarity_reason": "Short held but says no clear view; pressure only if risk-off continues",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Conflicting macro reads leave gold stuck in stagnation/accumulation until the narrative clears, then a shoot higher; would go long once it shows what he needs.",
+   "conviction": "low",
+   "timestamp": "4:50",
+   "quote": "you probably see just some some stagnation here with gold prices and it's probably just a um accumulation",
+   "clarity": "vague",
+   "clarity_reason": "Probably stagnation amid conflicting reads; no firm direction",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURJPY",
+   "instrument_quoted": "EUR/JPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Hot Tokyo CPI before a Friday BOJ, chance of hawkish guidance or month-end rate checks/intervention, and a weak euro on the ECB energy shock favour yen strength.",
+   "conviction": "medium",
+   "timestamp": "10:15",
+   "quote": "So, I think the risk is for the yen to appreciate in value. That's why I sold EUR/JPY.",
+   "clarity": "clear",
+   "clarity_reason": "Sold EUR/JPY expecting yen strength into BOJ",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "WTI crude",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Would short WTI only if it rallies back to about 105.",
+   "action": "watch",
+   "entry": 105,
+   "stop": null,
+   "method": "macro",
+   "reason": "High prices for too long crush demand, plus weaker winter seasonality.",
+   "conviction": "low",
+   "timestamp": "5:50",
+   "quote": "I have a a bearish view on oil also, but I just can't get into the trade because price is not where I want it to be."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "DXY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     103
+    ],
+    "invalidation": null
+   },
+   "condition": "Looking to sell the dollar near 103.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Marco sees possible dollar strength into the December hike then selling in 2027; co-host would sell DXY as an overcrowded trade at 103.",
+   "conviction": "low",
+   "timestamp": "3:40",
+   "quote": "I think when it comes to DXY mostly an overcrowded trade once you get to 103, where I'll be looking for sales."
+  }
+ ],
+ "notes": "Fed 'yesterday', BOJ (Friday Oct 30) 'in a couple of hours', Google gapping lower 'today' place it on Thu Oct 29. Nasdaq level spoken as '2900'/'27', interpreted as NQ 29,000/27,000; it could be misheard."
+}

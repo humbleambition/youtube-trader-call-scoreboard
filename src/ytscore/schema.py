@@ -30,6 +30,11 @@ class KeyLevels(_Base):
         return v or []
 
 
+class Trigger(_Base):
+    level: float
+    side: Literal["above", "below"]
+
+
 class Call(_Base):
     group: Literal["indices_futures", "metals", "crypto", "stocks", "rates_fx_energy"]
     ticker: str
@@ -48,6 +53,10 @@ class Call(_Base):
     conviction: Literal["low", "medium", "high"] = "medium"
     timestamp: str = ""
     quote: str = ""
+    # Trust label for the short-term call (docs/CALL_RUBRIC.md); None on calls made before labels existed.
+    clarity: Optional[Literal["clear", "vague", "unverifiable"]] = None
+    clarity_reason: str = ""
+    trigger: Optional[Trigger] = None
 
     @field_validator("ticker")
     @classmethod
@@ -71,7 +80,8 @@ class VideoCalls(_Base):
     channel: str
     title: str = ""
     video_date: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}$")
-    date_source: Literal["transcript", "listing"] = "listing"
+    # "estimated": no spoken date and the listing date was interpolated; such videos are kept but not scored.
+    date_source: Literal["transcript", "listing", "estimated"] = "listing"
     recorded_when: Literal["premarket", "intraday", "after_close", "weekend", "unknown"] = "unknown"
     video_type: Literal["daily_market", "deep_dive_stock", "macro_interview", "crypto_daily", "metals"] = "daily_market"
     speaker: str = ""

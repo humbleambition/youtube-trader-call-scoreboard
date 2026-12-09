@@ -1,0 +1,377 @@
+{
+ "video_id": "m0VPVBZvnLQ",
+ "channel": "Verified Investing",
+ "title": "Oil Drops Sharply Triggering Market Surge, Silver Bounces As AI Tech Trade Is Back On, Top Trades!",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Iran negotiations skepticism",
+   "view": "Oil fell 5% on Iran's supreme leader approving talks, but markets distrust repeated deal headlines; suspects insider selling Friday."
+  },
+  {
+   "theme": "Midterms don't matter",
+   "view": "Expects gridlock whatever the result, which markets tend to like."
+  },
+  {
+   "theme": "Rotation back to AI",
+   "view": "AI names bouncing today; look for overbought non-AI names reversing as money rotates."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": 97.5,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     94
+    ],
+    "resistance": [
+     105
+    ],
+    "invalidation": null
+   },
+   "condition": "Wedge must resolve by early December: a breakout could run to $120, a breakdown could head toward $70.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed wedge breakout Friday (popped to ~105 then closed back below) and a 5% drop on Iran negotiation news; still inside the wedge.",
+   "conviction": "medium",
+   "timestamp": "2:50",
+   "quote": "We're still inside of this wedge, which means we don't know which way it ultimately goes."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7480
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Saved from a trendline breakdown Friday; the more diversified S&P still shows upside to about 8,000; midterm gridlock historically positive.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "the S&P is still telling me there's upside to potentially 8,000 or just above."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "AI trade collapsing; the Nasdaq may have put in its cycle high.",
+   "conviction": "low",
+   "timestamp": "5:05",
+   "quote": "I think the Nasdaq may just may have put in its cycle high."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CVX",
+   "instrument_quoted": "CVX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     236.5
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Tagged a long-term trendline that keeps rejecting price at 236.50 on Friday, signalling a pullback with oil.",
+   "conviction": "medium",
+   "timestamp": "7:20",
+   "quote": "both hit key resistance, telling us again, likely pull back on those",
+   "clarity": "clear",
+   "clarity_reason": "hit key resistance, 'likely pull back'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XOM",
+   "instrument_quoted": "XOM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Tagged a long-term rising resistance trendline Friday; dropping as oil falls.",
+   "conviction": "medium",
+   "timestamp": "7:40",
+   "quote": "both hit key resistance, telling us again, likely pull back on those",
+   "clarity": "clear",
+   "clarity_reason": "hit key resistance, 'likely pull back'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MAR",
+   "instrument_quoted": "MAR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     440
+    ],
+    "invalidation": null
+   },
+   "condition": "Looks to short if MAR rallies to about 440 (high-pivot to high-pivot trendline).",
+   "action": "short",
+   "entry": 440,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gapping above a pivot high on earnings; 440 is a projected major high pivot for a day/swing short.",
+   "conviction": "medium",
+   "timestamp": "9:50",
+   "quote": "if we get up to, let's say, this 440 level, that should be a significant... So, I'll be looking at a potential short.",
+   "clarity": "clear",
+   "clarity_reason": "looks to short at ~440 trendline",
+   "trigger": {
+    "level": 440,
+    "side": "above"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3900,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Technical bounce after piercing 3,900; max downside potentially 3,500.",
+   "conviction": "low",
+   "timestamp": "11:40",
+   "quote": "I still think it could go lower if gold still goes down to 3,500, which is still my max downside on gold potentially."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": 50,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     45,
+     40,
+     35
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Battered below 50 and due for a technical bounce; bought $100K of physical silver as a long-term starter, adding at 45/40/35.",
+   "conviction": "medium",
+   "timestamp": "14:55",
+   "quote": "silver getting battened down below 50, due for a technical bounce now. Don't know like I said if it's a bottom",
+   "clarity": "clear",
+   "clarity_reason": "'due for a technical bounce now'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "LLY",
+   "instrument_quoted": "LLY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 1290,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Monthly chart went parabolic to all-time highs as money rotated out of AI; Friday doji can be a reversal; gap fill and pivot high at ~1,290.",
+   "conviction": "medium",
+   "timestamp": "14:10",
+   "quote": "One of my favorite shorts right now, folks, is this one. Eli Lilly... I'd be looking for a pullback to about 1290 here.",
+   "clarity": "clear",
+   "clarity_reason": "favorite short, looking for pullback to 1290",
+   "trigger": null
+  }
+ ],
+ "notes": "'Midterms tomorrow' and 'Happy Monday': Mon Nov 2. LITE buyout discussed with no direction."
+}

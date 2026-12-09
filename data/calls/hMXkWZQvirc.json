@@ -1,0 +1,105 @@
+{
+ "video_id": "hMXkWZQvirc",
+ "channel": "David Lin",
+ "title": "'Financial Crisis' Trigger: What Midterm Elections Will Do To Markets | Steve Hanke",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Steve Hanke (Johns Hopkins), interviewed by David Lin",
+ "macro_themes": [
+  {
+   "theme": "Midterms: Democratic sweep",
+   "view": "Goes with prediction markets on a clean Democratic sweep, driven by Iran-war fuel costs, a K-shaped economy and unpopular tariffs; divided government is good for the economy."
+  },
+  {
+   "theme": "Foreign-policy risk",
+   "view": "A gridlocked president may turn to foreign policy and escalate, the main danger of divided government."
+  },
+  {
+   "theme": "AI investment bubble",
+   "view": "AI capex (~96% of Q3 GDP growth, heading to 3.6% of GDP) with a 58% revenue shortfall and circular financing lifts the probability of a financial crisis to about 40%; a pop would mean ~40% market and ~70% tech declines."
+  },
+  {
+   "theme": "Inflation and money supply",
+   "view": "M4 growing 7.4%, above his 6% golden rate; inflation genie is out of the bottle and money needs to be tighter."
+  },
+  {
+   "theme": "Europe in trouble",
+   "view": "France is already in recession and Germany has a high probability of recession next year due to energy 'economic suicide'; French debt risk if Japanese holders sell."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil price (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Even if a Democratic Congress pushes a deal, refilling emptied storage keeps demand strong through 2027, so any decline would be slow.",
+   "conviction": "medium",
+   "timestamp": "15:20",
+   "quote": "is there anything that the uh American consumer can expect in terms of changes to to the oil price anytime soon, do you think? >> No."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "US stock market (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if the AI bubble pops: ~40% market drop, ~70% tech drop",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Credit boom plus AI asset-price surge raises crisis probability to ~40% (Greenwood et al.); GDP growth likely peaked.",
+   "conviction": "medium",
+   "timestamp": "24:00",
+   "quote": "we're not only increasing the probability of a slowdown, David, we're increasing the probability of of actually having a financial crisis."
+  }
+ ],
+ "notes": "Host states 'It's Monday, November 2nd'. Market moves at recording (Nasdaq +0.7%, gold +2%, S&P +0.5%) suggest intraday. No short-term calls."
+}

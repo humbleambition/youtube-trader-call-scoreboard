@@ -1,0 +1,65 @@
+{
+ "video_id": "aTTqes0mU4o",
+ "channel": "Verified Investing",
+ "title": "Hot CPI! How to Calculate the Market’s Expected Move Using the VIX",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Jake Sweeney with Tabby Pearson Jr. (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Hot CPI",
+   "view": "CPI and core came in a tenth hotter than expected; a 25bp hike is locked in and Waller floated 50bp; SPY faded after an initial pop."
+  },
+  {
+   "theme": "VIX expected move",
+   "view": "VIX/sqrt(252) times yesterday's SPY close (752.69, VIX 19.92) gives a ~9.43 daily expected move, roughly 743-762; sellers win about 80% of days."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "COST",
+   "instrument_quoted": "COST",
+   "price_at_call": 1065,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     1050
+    ],
+    "resistance": [
+     1096.5
+    ],
+    "invalidation": null
+   },
+   "condition": "If COST breaks the rising support trend line and 1050, with RSI cooling toward 50-60, buy the March 19 2027 1050 put",
+   "action": "watch",
+   "entry": 1050,
+   "stop": null,
+   "method": "technical",
+   "reason": "Up-sloping parallel channel rejected at the upper boundary, double-top resistance at 1096.50 and bearish RSI divergence after a two-month vertical run; chain liquidity too thin to enter yet.",
+   "conviction": "medium",
+   "timestamp": "4:50",
+   "quote": "I think this thing is due for a pullback",
+   "clarity": "vague",
+   "clarity_reason": "Due for a pullback, no horizon; entry awaits breakdown",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says yesterday was Monday, so recorded Tuesday Nov 10, CPI day. They passed on the Costco trade for now pending confirmation."
+}

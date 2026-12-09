@@ -1,0 +1,140 @@
+{
+ "video_id": "sP9bfi2Tbvg",
+ "channel": "Meet Kevin",
+ "title": "We need to Talk.",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Workers' pricing power weakening",
+   "view": "Q3 GDP beat (3.4% vs 3.2%) but personal income and spending missed; incomes lag costs, and Microsoft buyouts could eventually feed a labor-market recession, though layoffs are still absorbed."
+  },
+  {
+   "theme": "Credit fear has peaked",
+   "view": "CDS on Oracle, CoreWeave and others peaked around Oct 13 and are falling; markets are missing that fear already peaked."
+  },
+  {
+   "theme": "Dovish Warsh",
+   "view": "He reads Warsh as dovish (possibly tipped to an Iran deal); hike expectations through Sept 2027 fell from 3.1 to 2.5, and a deal could take further hikes off the table, though 5-year breakevens rising is the bearish counterpoint."
+  },
+  {
+   "theme": "AI productivity boom ahead",
+   "view": "Google's search problem and ServiceNow's margins are isolated; the real AI productivity rally and disruption are ahead."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 715,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700,
+     702,
+     707
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Expects volatility until the Fed and earnings pass; bullish even without an Iran deal.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "CDS fear peaking, dovish Fed, strong AI earnings; buying QQQ or its components and cheap hardware into year end.",
+   "conviction": "high",
+   "timestamp": "21:20",
+   "quote": "I think we will be at all-time highs by Black Friday. And we'll be even higher highs by the end of the year."
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLV",
+   "instrument_quoted": "healthcare stocks (Eli Lilly, Moderna cited)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Healthcare does exceptionally well when people panic about hardware; Lilly and Moderna popped at the open after his pre-market call.",
+   "conviction": "medium",
+   "timestamp": "12:10",
+   "quote": "Healthcare, very bullish healthcare."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NOW",
+   "instrument_quoted": "NOW",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Revenue up ~20.5% while subscription costs rose 58%; can't pass on hyperscaler costs and margins keep worsening.",
+   "conviction": "medium",
+   "timestamp": "18:00",
+   "quote": "This is an insane way to say we are spending 58% more to make 20% more."
+  }
+ ],
+ "notes": "Date: 'since the Fed meeting yesterday' (Fed was Oct 28), so Thursday Oct 29. ServiceNow down 24% that day."
+}

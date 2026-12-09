@@ -1,0 +1,390 @@
+{
+ "video_id": "jP3LF03ChGQ",
+ "channel": "StockedUp",
+ "title": "This Week Will Be Insane: Biggest IPO In History, Microsoft Buys Out 60,000 Workers",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Tom and Mike, StockedUp",
+ "macro_themes": [
+  {
+   "theme": "Seasonality into FOMC and midterms",
+   "view": "Late October and the pre/post-midterm window are historically bullish, but the S&P has fallen after every Warsh Fed decision and 2026 is unusual."
+  },
+  {
+   "theme": "Middle East conflict and energy",
+   "view": "Iran escalation risk keeps energy strong and threatens airlines; Europe bears more of the energy crisis."
+  },
+  {
+   "theme": "AI funding stress",
+   "view": "Anthropic's IPO filing revived AI enthusiasm, but Musk warns of neocloud consolidation as debt funding dries up."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     763.5
+    ],
+    "resistance": [
+     768,
+     770
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 768 SPY watch for a push to the trendline near 770; below the 763.50 double top, watch a test of premarket lows.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bearish downtrend structure over recent weeks; today's bounce mimics last week's Monday-Tuesday rally that was rejected at the trendline.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "there is still a lot of bearish structure in play ... If we can see spy break out above 768, I will be watching for a push up"
+  },
+  {
+   "group": "stocks",
+   "ticker": "VGK",
+   "instrument_quoted": "VGK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "European instability (France) and energy crisis; VGK breaking a major trendline and lagging the S&P; a hedge against global selling.",
+   "conviction": "medium",
+   "timestamp": "0:10",
+   "quote": "VGK is on my downside radar ... I certainly wouldn't be surprised if VGK was down tomorrow. But ... multiple weeks and months",
+   "clarity": "vague",
+   "clarity_reason": "says multi-week to multi-month swing; tomorrow only \"wouldn't be surprised\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     400
+    ],
+    "invalidation": null
+   },
+   "condition": "If Tesla continues above $400 tomorrow, it confirms a channel/downtrend break for a short-term upside scalp; a rejection there could mean pullback.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Testing the downtrend line near $400 after bouncing with the market; SpaceX merger rumors add hype.",
+   "conviction": "medium",
+   "timestamp": "0:11",
+   "quote": "I'm looking at Tesla for an overall upside move tomorrow ... if we can see that critical $400 level break",
+   "clarity": "clear",
+   "clarity_reason": "upside move tomorrow if the 400 level breaks",
+   "trigger": {
+    "level": 400.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Stays on upside radar until signs the Middle East conflict is ending.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "New all-time highs on Middle East supply disruption; uptrend intact despite volatility.",
+   "conviction": "medium",
+   "timestamp": "0:13",
+   "quote": "XLE is close on the upside radar and until there are signs that this conflict in the Middle East is ending",
+   "clarity": "vague",
+   "clarity_reason": "upside radar until the conflict ends; no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "UAL",
+   "instrument_quoted": "UAL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     94.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If UAL breaks under ~$94.50 and the Iran war intensifies / oil rises, it could keep falling over the next few weeks.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Airlines in a hard downtrend and exposed to higher oil if US strikes on Iran intensify.",
+   "conviction": "low",
+   "timestamp": "0:15",
+   "quote": "I really think that UAL is in one of the worst setups, and if it breaks under the recent low around $94.50"
+  },
+  {
+   "group": "stocks",
+   "ticker": "LITE",
+   "instrument_quoted": "LITE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     840
+    ],
+    "invalidation": null
+   },
+   "condition": "If LITE breaks out above $840, watch it higher tomorrow.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Momentum play after an 8%+ close; continuation only if the level breaks.",
+   "conviction": "low",
+   "timestamp": "0:16",
+   "quote": "if LITE is able to break out above $840, continue watching it higher.",
+   "clarity": "clear",
+   "clarity_reason": "break above 840 continue higher tomorrow",
+   "trigger": {
+    "level": 840.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "RTX",
+   "instrument_quoted": "RTX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     108
+    ],
+    "invalidation": null
+   },
+   "condition": "If RTX breaks out above $108, watch it to the upside tomorrow.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Defense momentum since earnings; continuation only if the level breaks.",
+   "conviction": "low",
+   "timestamp": "0:16",
+   "quote": "If Raytheon breaks out above 108, continue watching them to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "break above 108 continue higher tomorrow",
+   "trigger": {
+    "level": 108.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "SERV",
+   "instrument_quoted": "SERV",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     2.64
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Serve breaks under $2.64, look for downside continuation tomorrow.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "One of the steepest downtrends among growth stocks; continuation only if the level breaks.",
+   "conviction": "low",
+   "timestamp": "0:16",
+   "quote": "If Serve breaks down under $2.64, look for another continuation tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "break under 2.64 continue lower tomorrow",
+   "trigger": {
+    "level": 2.64,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MMM",
+   "instrument_quoted": "MMM / Jan 21 2028 175 calls",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     173,
+     175
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "A $587K buy of long-dated 175 calls; 3M as a resilient value stock if AI worries grow, consolidating at 173-175 resistance in an uptrend.",
+   "conviction": "medium",
+   "timestamp": "0:18",
+   "quote": "I really wouldn't be surprised if more capital went into more like value stock type companies like 3M."
+  }
+ ],
+ "notes": "'The 27th, which is tomorrow' gives Monday Oct 26. Ticker read as 'SCRV' in transcript; Serve Robotics trades as SERV. EWZ mentioned as a recap of Brazil's crash with no view; skipped. Momentum plays are 'if and only if they break through the levels listed'."
+}

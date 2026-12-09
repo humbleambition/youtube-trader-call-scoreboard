@@ -1,0 +1,332 @@
+{
+ "video_id": "a545eSM3En4",
+ "channel": "StockedUp",
+ "title": "This Is Getting Ridiculous… ($1.3 Trillion Wiped Out)",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Tom and Mike (StockedUp)",
+ "macro_themes": [
+  {
+   "theme": "Tech infrastructure outages",
+   "view": "NSA network outage, a malware attack on 170+ company sites and app outages add to concerns about US tech infrastructure."
+  },
+  {
+   "theme": "Iran escalation",
+   "view": "Reported Iranian plans to attack Washington, drone strikes in Bahrain and tanker attacks near Hormuz keep energy risk high."
+  },
+  {
+   "theme": "Correction statistics",
+   "view": "S&P 500 is 7% off its Oct 6 peak after 42 days and below its 200-day; QQQ's selloff resembles 2018's, which bounced ~10% before new lows."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 728,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     727.5,
+     728,
+     730
+    ],
+    "resistance": [
+     738,
+     741.5,
+     742
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 738 and the 741.50-742 double top he turns more bullish for a recovery; below 727.50 SPY could keep dropping into tomorrow.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY bounced at the post-midterm low zone 727.50-730 and is rising after hours on Nvidia earnings, but remains in a steep downtrend after this morning's rejection.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "If we could see the spy rebreak above that and then rebreak the double top ... I will become a lot more bullish on the spy"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "QQQ had its 10th-worst November start; in 8 of 9 prior cases the Nasdaq finished the month higher.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "In eight of the nine previous instances, the Nasdaq finished the rest of the month higher, suggesting we might see a potential rebound",
+   "clarity": "vague",
+   "clarity_reason": "Seasonal stat; 'might see a potential rebound' over rest of month",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Relatively weak, near the top of its range and not yet sold off like peers, with hyperscaler pressure and a possibly underwhelming holiday season.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "Amazon is on the downside, and I wouldn't be surprised if it could fall in a shorter term sense, but this is primarily a trade for the next couple of weeks.",
+   "clarity": "clear",
+   "clarity_reason": "Named as their downside setup for tomorrow and the next couple of weeks",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SPACEX",
+   "instrument_quoted": "SpaceX (ticker not stated)",
+   "price_at_call": 142,
+   "short_term": {
+    "bias": "bullish",
+    "target": 148,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     148,
+     150
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding up on a choppy day with a short-term higher low and breaking out above 142 after hours; looks for momentum to test 148-150 resistance.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "I would love to see 148 test here over the course of the next couple trading days.",
+   "clarity": "clear",
+   "clarity_reason": "Looks for more upside momentum to test 148 over the next couple trading days, breakout already under way",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "VG",
+   "instrument_quoted": "VG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "US LNG exporter that held up on a red day; worsening US-Iran conflict raises global demand for North American gas.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "I think uh a US natural gas company like Venture Global potentially has a lot to gain"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasty drop this morning and bearish price action; any relief bounce on Nvidia earnings is a chance to look for resistance and a move lower.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "there's still a lot of bearish price action at hand on these overall plays"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Downtrending over the past few days; a break of the $650 support zone could open the floodgates.",
+   "conviction": "low",
+   "timestamp": "18:00",
+   "quote": "I would not be surprised if Micron started to break this key support zone around $650 over the next few days.",
+   "clarity": "vague",
+   "clarity_reason": "Allows a relief bounce first, 'broader term' downside, 'wouldn't be surprised' it breaks 650",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "RIG",
+   "instrument_quoted": "RIG",
+   "price_at_call": 5,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$1.67M of deep in-the-money Jan 2029 $4 calls signals a multi-year bullish bet on offshore drilling, though the uptrend is breaking down near term.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "the trader here is positioning themselves to profit from the stock uh increasing over the next couple of years"
+  }
+ ],
+ "notes": "Nvidia \"reported earnings today after the market closed\", FOMC minutes tomorrow and Anthropic listing \"this Thursday, November 19th\": Tuesday Nov 17, 2026, recorded after the close. SPY closed near the 727.50-730 support."
+}

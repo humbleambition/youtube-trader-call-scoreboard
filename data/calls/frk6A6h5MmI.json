@@ -1,0 +1,108 @@
+{
+ "video_id": "frk6A6h5MmI",
+ "channel": "tastylive",
+ "title": "Samantha LaDuc Called All-Time Highs in Fundamentals, Not Price",
+ "video_date": "2026-10-28",
+ "date_source": "listing",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Samantha LaDuc (guest, LaDuc Trading)",
+ "macro_themes": [
+  {
+   "theme": "All-time highs in fundamentals, not price",
+   "view": "AI demand can stay strong while financing scrutiny (neo-cloud and Nvidia CDS, Anthropic IPO dilution) makes new price highs hard."
+  },
+  {
+   "theme": "Growth scare vs duration scare",
+   "view": "The bond market is undecided between pricing deflation/growth risk and an inflation/duration scare; the 2s10s curve is whipsawing dangerously."
+  },
+  {
+   "theme": "Volatility migrating to FX",
+   "view": "Volatility has moved from rates to equities and now currencies; euro weakness and a dollar squeeze would be a headwind for equities."
+  },
+  {
+   "theme": "Seasonality into midterms",
+   "view": "Now through Nov 3 is seasonally bullish with growth oversold, but after Nov 4 the market must show momentum follow-through it lacks now."
+  },
+  {
+   "theme": "Energy shock phase two",
+   "view": "The second energy shock is harder to offset and feeds a growth scare."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Bounce into the Nov 3 midterms; after Nov 4 needs momentum follow-through.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Seasonally bullish window into the midterms and growth is extremely oversold short term, but dollar strength, rate and currency volatility threaten the post-midterm seasonality.",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "between now and November 3rd is seasonally um bullish... And growth is extremely oversold on a short duration. So, also a bounce.",
+   "clarity": "clear",
+   "clarity_reason": "Seasonally bullish bounce from now into Nov 3",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar (vs euro)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the euro keeps falling, a dollar squeeze follows.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "European financing costs and energy shock weigh on the euro; a weaker euro lifts the dollar, which would pressure equities.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "If euro goes south and it looks really weak and it has been really weak, then the dollar moves higher. We get a dollar squeeze"
+  }
+ ],
+ "notes": "No date or weekday stated; 'this week of FOMC' and Anthropic S-1 'as of yesterday' fit approx_date, kept per spec. Yen carry unwind expected next year, not now."
+}

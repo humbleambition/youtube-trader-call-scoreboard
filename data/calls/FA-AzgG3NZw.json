@@ -59,7 +59,10 @@
    "reason": "Breaking up from multi-month monthly inside-bar base; within 30 cents of ATH.",
    "conviction": "high",
    "timestamp": "10:45",
-   "quote": "we're very likely going up to new all-time highs this week on QQQ"
+   "quote": "we're very likely going up to new all-time highs this week on QQQ",
+   "clarity": "clear",
+   "clarity_reason": "very likely new all-time highs this week",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -102,7 +105,10 @@
    "reason": "Failed breakdown reclaimed, relative equal highs above act as magnet; uptrend.",
    "conviction": "medium",
    "timestamp": "9:15",
-   "quote": "it's pretty obvious we're about to go up to new alltime highs"
+   "quote": "it's pretty obvious we're about to go up to new alltime highs",
+   "clarity": "clear",
+   "clarity_reason": "says it is pretty obvious SPY goes to new all-time highs",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -137,7 +143,10 @@
    "reason": "VIX near lows usually slightly undercuts lows then bounces within a few sessions; not a crash signal.",
    "conviction": "low",
    "timestamp": "14:30",
-   "quote": "every time you slightly take out these lows, you usually get a VIX bounce"
+   "quote": "every time you slightly take out these lows, you usually get a VIX bounce",
+   "clarity": "vague",
+   "clarity_reason": "general pattern of VIX bounces; also expects VIX new low",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -211,7 +220,13 @@
    "reason": "Held daily 21 EMA eight times; equal high at 384.04.",
    "conviction": "medium",
    "timestamp": "16:45",
-   "quote": "I think we get 400 bucks"
+   "quote": "I think we get 400 bucks",
+   "clarity": "clear",
+   "clarity_reason": "thinks it gets 400 if 384.04 is taken out this week",
+   "trigger": {
+    "level": 384.04,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -250,7 +265,10 @@
    "reason": "Repeated fakeout breakouts; 'trappy' name, would stay away.",
    "conviction": "low",
    "timestamp": "23:00",
-   "quote": "I would genuinely just stay far away from it"
+   "quote": "I would genuinely just stay far away from it",
+   "clarity": "unverifiable",
+   "clarity_reason": "advice to stay away; no forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -288,7 +306,10 @@
    "reason": "Uptrend on monthly but doing nothing above monthly 9 EMA.",
    "conviction": "low",
    "timestamp": "24:30",
-   "quote": "I'm not touching the stock until 359.998 gets taken out"
+   "quote": "I'm not touching the stock until 359.998 gets taken out",
+   "clarity": "vague",
+   "clarity_reason": "'doing nothing', not touching until 359.98; no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -330,7 +351,10 @@
    "reason": "Week one of a breakout from a year-and-a-half pennant; won't chase, wants a base.",
    "conviction": "low",
    "timestamp": "25:30",
-   "quote": "I'm not going to tell anybody to long meta up here"
+   "quote": "I'm not going to tell anybody to long meta up here",
+   "clarity": "unverifiable",
+   "clarity_reason": "won't recommend a long; no forecast stated",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -369,7 +393,10 @@
    "reason": "Breaking up from 1.5-month consolidation after impulsive move; top Mag 7 pick.",
    "conviction": "high",
    "timestamp": "26:15",
-   "quote": "I'm going to assume this is going to start trucking into new alltime highs"
+   "quote": "I'm going to assume this is going to start trucking into new alltime highs",
+   "clarity": "clear",
+   "clarity_reason": "assumes it starts trucking into new all-time highs",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -413,7 +440,10 @@
    "reason": "Last ~5 ATH breakouts after consolidation ran 5-6% within 1-2 weeks.",
    "conviction": "high",
    "timestamp": "27:15",
-   "quote": "360 by Friday ... 360 bucks over here on Apple is likely going to be the case"
+   "quote": "360 by Friday ... 360 bucks over here on Apple is likely going to be the case",
+   "clarity": "clear",
+   "clarity_reason": "expects 360 by Friday",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -448,7 +478,10 @@
    "reason": "First daily 21 EMA test since new highs, finding buyers; likely new ATHs.",
    "conviction": "low",
    "timestamp": "29:30",
-   "quote": "Probably going to be taking out 59551 this week"
+   "quote": "Probably going to be taking out 59551 this week",
+   "clarity": "clear",
+   "clarity_reason": "probably takes out 595.51 this week",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -564,7 +597,13 @@
    "reason": "Pullback to daily 21 EMA after breakout over 73.94; 'what I am going to trade this week'.",
    "conviction": "high",
    "timestamp": "31:30",
-   "quote": "above 8150, guys. I'm going to look for 9779. So 100 plus to be tested on this next move"
+   "quote": "above 8150, guys. I'm going to look for 9779. So 100 plus to be tested on this next move",
+   "clarity": "clear",
+   "clarity_reason": "above 81.50 looks for 97.79",
+   "trigger": {
+    "level": 81.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -639,7 +678,10 @@
    "reason": "Broke out of base into earnings; memory pricing to stay elevated into 2027; measured move ~1190.",
    "conviction": "medium",
    "timestamp": "34:00",
-   "quote": "I'm pretty sure they're going to run this into alltime highs"
+   "quote": "I'm pretty sure they're going to run this into alltime highs",
+   "clarity": "clear",
+   "clarity_reason": "pretty sure they run it into all-time highs this week",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -679,7 +721,13 @@
    "reason": "Moves with MU; memory/storage sector.",
    "conviction": "medium",
    "timestamp": "35:30",
-   "quote": "I'm looking for 195259 next. All right. And then I'm targeting 2100 2200 bucks"
+   "quote": "I'm looking for 195259 next. All right. And then I'm targeting 2100 2200 bucks",
+   "clarity": "clear",
+   "clarity_reason": "through 1,827.99 looks for 1,952.59",
+   "trigger": {
+    "level": 1827.99,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -718,7 +766,13 @@
    "reason": "Three inside bars; storage names should run with MU.",
    "conviction": "medium",
    "timestamp": "36:30",
-   "quote": "I'm watch this break over 93754 and above there we have 1013"
+   "quote": "I'm watch this break over 93754 and above there we have 1013",
+   "clarity": "clear",
+   "clarity_reason": "break over 937.54 targets 1,013",
+   "trigger": {
+    "level": 937.54,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -837,7 +891,10 @@
    "reason": "Impulsive move then sideways; breakout from 2-month base, dips expected to be bought.",
    "conviction": "medium",
    "timestamp": "42:45",
-   "quote": "it's probably going back to alltime highs, guys. So, expect dips to bought"
+   "quote": "it's probably going back to alltime highs, guys. So, expect dips to bought",
+   "clarity": "vague",
+   "clarity_reason": "back to highs 'at some point'; no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -879,7 +936,13 @@
    "reason": "Repeated tests of resistance weaken it; impulsive move then controlled pullback.",
    "conviction": "low",
    "timestamp": "45:45",
-   "quote": "if we take out 12674, I'm looking for 135 to 140"
+   "quote": "if we take out 12674, I'm looking for 135 to 140",
+   "clarity": "clear",
+   "clarity_reason": "take out 126.74 for 135-140; expects a move up this week",
+   "trigger": {
+    "level": 126.74,
+    "side": "above"
+   }
   },
   {
    "group": "crypto",
@@ -956,7 +1019,10 @@
    "reason": "Week one of a breakout from 4-week range after triple inside bars; looks to re-long on pullback.",
    "conviction": "medium",
    "timestamp": "48:00",
-   "quote": "I think it's just beginning. All right. So, I'm watching for dips on this name"
+   "quote": "I think it's just beginning. All right. So, I'm watching for dips on this name",
+   "clarity": "vague",
+   "clarity_reason": "'just beginning', watching for dips; no committed short-term move",
+   "trigger": null
   },
   {
    "group": "stocks",

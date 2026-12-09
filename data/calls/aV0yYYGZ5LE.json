@@ -1,0 +1,65 @@
+{
+ "video_id": "aV0yYYGZ5LE",
+ "channel": "Meet Kevin",
+ "title": "oh **** warsh is MAAAAADDDD",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Inflation re-accelerating",
+   "view": "Truflation CPI and 5-year breakevens are back up near pre-Sept-16-hike levels, pressuring Warsh to sound hawkish."
+  },
+  {
+   "theme": "Fed Oct 28: hold but hawkish",
+   "view": "A hold is ~93% priced; without an Iran deal the commentary (and QT talk) is likely hawkish and bad for the market, unless Warsh hints a deal is near."
+  },
+  {
+   "theme": "Rate sensitives",
+   "view": "Without an Iran deal, rate-sensitive assets should be a tiny or zero part of a portfolio; hardware offers value."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ ('Nasdaq' quoted ~700, 703 before last Fed)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Bearish if Warsh repeats 'underlying trends not improved' / no Iran deal hints; bullish (sky-high) if he talks AI disinflation, oil coming down, labor fading.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Expects hawkish Warsh commentary tomorrow with no Iran deal and rising Truflation; last hike day the Nasdaq dropped before ripping to highs.",
+   "conviction": "medium",
+   "timestamp": "0:11",
+   "quote": "there's a good shot that we are going to get punched in the damn face tomorrow. We are going to get shown the bat.",
+   "clarity": "clear",
+   "clarity_reason": "\"good shot we are going to get punched in the face tomorrow\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded the day before the Oct 28 Fed decision ('hold tomorrow'), i.e. Tuesday Oct 27; date inferred from 'Wednesday' being tomorrow. Nasdaq levels (700, 655, 703) appear to be QQQ."
+}

@@ -1,0 +1,139 @@
+{
+ "video_id": "WF-FiTuTrzM",
+ "channel": "Sean Foo",
+ "title": "Bloodbath: US Financial Panic Begins - Japan’s About to Pull the Final Trigger",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "unknown",
+ "video_type": "macro_interview",
+ "speaker": "Sean Foo",
+ "macro_themes": [
+  {
+   "theme": "Japan repatriation risk",
+   "view": "Rising JGB yields (~2.8-3%), hot Japanese CPI and a weak yen (159-160) could bring Japanese money home from $2T+ of US assets or unwind the carry trade."
+  },
+  {
+   "theme": "Fed hike into weakness",
+   "view": "A 25-50 bp December hike would deepen a credit crunch; Bessent warned against hiking on past energy prices."
+  },
+  {
+   "theme": "AI bubble deflating",
+   "view": "SpaceX's 8.26% bonds and Anthropic's weak first day show investors want proof of profit; falling token prices squeeze AI revenue."
+  },
+  {
+   "theme": "Liquidity squeeze",
+   "view": "Margin calls force selling of everything including gold; a first 9-day T-bill in 18 years signals fear."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Tech P/E halved from 32 to 16.4, Fed hike risk, Japanese selling and the Iran war mean the downside is not done.",
+   "conviction": "medium",
+   "timestamp": "16:20",
+   "quote": "The downside for assets still isn't done yet. We could see another 5 to 10% down easily",
+   "clarity": "vague",
+   "clarity_reason": "'could see another 5-10% down', no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANTHROPIC",
+   "instrument_quoted": "Anthropic (ANT)",
+   "price_at_call": 98,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Opened ~$110 and closed ~$98 on day one, a bad omen showing weak post-hype demand; price per million tokens collapsing.",
+   "conviction": "low",
+   "timestamp": "12:20",
+   "quote": "A first day drop is a bad omen. It shows weak demand after the hype."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold",
+   "price_at_call": 3600,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Being sold for liquidity in margin calls; could fall another 5-10% but deficits and central-bank buying could double it in a few years; keeps buying monthly.",
+   "conviction": "medium",
+   "timestamp": "14:20",
+   "quote": "Now, gold could fall another 5 or 10% and then double in a few years."
+  }
+ ],
+ "notes": "\"Anthropic just IPOed yesterday\" (Thursday Nov 19): Friday 2026-11-20 (listing approx 11-21). No intraday reference, so recorded_when unknown."
+}

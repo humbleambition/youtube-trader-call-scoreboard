@@ -57,7 +57,10 @@
    "reason": "Broke and closed below uptrend line; not retracing, trending lower toward flipped 681 support and 665.75 gap fill.",
    "conviction": "low",
    "timestamp": "0:01",
-   "quote": "Should we trend lower? The first major level I expect price to find and bounce is the 681."
+   "quote": "Should we trend lower? The first major level I expect price to find and bounce is the 681.",
+   "clarity": "vague",
+   "clarity_reason": "\"Should we trend lower\" a bounce at 681; conditional with no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -140,7 +143,13 @@
    "reason": "Confirmed breakdown from ascending trend line since Nov 2024; swing long at gap fill 26.59 / pivot 25.92.",
    "conviction": "low",
    "timestamp": "0:05",
-   "quote": "in that zone I think is a great swing long position"
+   "quote": "in that zone I think is a great swing long position",
+   "clarity": "clear",
+   "clarity_reason": "If it fails to stay above $30, trend lower",
+   "trigger": {
+    "level": 30,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",

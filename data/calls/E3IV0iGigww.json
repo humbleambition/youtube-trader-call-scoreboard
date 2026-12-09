@@ -1,0 +1,54 @@
+{
+ "video_id": "E3IV0iGigww",
+ "channel": "tastylive",
+ "title": "$207 Million in Calls Hit One Stock Five Days Before Earnings",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "tastylive Signal vs Noise host",
+ "macro_themes": [
+  {
+   "theme": "Key-man risk",
+   "view": "Jensen Huang's resignation five days before earnings creates succession risk on a tape that was already weak."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA options",
+   "price_at_call": 175,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Heavy call premium (March 2027 175 calls ~$70M, short-dated Nov 13 155-165 calls) after the 14% gap down, but some deep-ITM calls may be stock replacement or hedges; also Nov 172.5 puts.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "So I'm not going to call today's tape just plainly bullish. What's clear though is it's just not indiscriminate liquidation."
+  }
+ ],
+ "notes": "Jensen resigned \"this morning\", earnings Nov 17 \"next week\", \"5 days before earnings\", Nov 13 weekly options short-dated: Thursday 2026-11-12 from transcript (listing approx 2026-11-15). No directional call from the host."
+}

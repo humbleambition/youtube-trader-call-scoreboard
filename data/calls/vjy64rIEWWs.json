@@ -1,0 +1,318 @@
+{
+ "video_id": "vjy64rIEWWs",
+ "channel": "StockedUp",
+ "title": "The AI Bubble Is Crashing: $1 Trillion GONE",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "StockedUp (Mike and Tom)",
+ "macro_themes": [
+  {
+   "theme": "Anthropic IPO",
+   "view": "Record $107B raise at $83, opened at $111.50; history shows a 55% average max drawdown in year one after IPO pops."
+  },
+  {
+   "theme": "Cybersecurity demand",
+   "view": "Outages and hacks (JPMorgan/Visa/Mastercard) make cybersecurity more important; CIBR dip may be a buying opportunity."
+  },
+  {
+   "theme": "Iran escalation",
+   "view": "Odds of another wave of US strikes on Iran have increased; energy demand for refined products supports US energy."
+  },
+  {
+   "theme": "Market structure",
+   "view": "SPY broke 727 support and a long-term trend line; small caps formed a death cross; turn-of-year seasonality has historically been favorable."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     710,
+     709,
+     703.46,
+     700
+    ],
+    "resistance": [
+     720,
+     725,
+     727,
+     728,
+     760
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPY breaks the 709-710 support, he sees a straight shot to 700",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY broke the 727 double-bottom support and the Liberation Day-to-March trend line with velocity; prior peaks get retested, so 700 is on the radar with 709-710 support on the way.",
+   "conviction": "medium",
+   "timestamp": "10:05",
+   "quote": "Once that breaks, I think it's a pretty straight shot down towards 700.",
+   "clarity": "clear",
+   "clarity_reason": "Once 709-710 breaks, straight shot to 700",
+   "trigger": {
+    "level": 709,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AKAM",
+   "instrument_quoted": "AKAM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Cybersecurity rebound with a Microsoft collaboration and management saying they turn away business; outages should add demand.",
+   "conviction": "medium",
+   "timestamp": "14:30",
+   "quote": "AKAM is on my bullish radar... This is on my bullish radar for the next couple of weeks.",
+   "clarity": "clear",
+   "clarity_reason": "On his bullish radar for the next couple of weeks",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     254,
+     255
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Break below today's low and this week's 254-255 low opens the floodgates",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at recent resistance and reversed to close -3.8% on the AMD news; consumer stress could make the holiday season disappoint.",
+   "conviction": "medium",
+   "timestamp": "15:30",
+   "quote": "keep Amazon on the radar for a breakdown tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "Watching Amazon to the downside for tomorrow specifically",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Energy pulled back on US-Iran developments but the conflict is not over and the world needs refined products; nearing a third touch of a major daily trend line.",
+   "conviction": "medium",
+   "timestamp": "16:50",
+   "quote": "I think that is going to continue to benefit US energy companies especially, which is why XLE is on my bullish radar."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If MU breaks ~$650 support over the next couple of days, a much bigger pullback",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Still up ~140% YTD and extended; today's flush puts the support zone at risk.",
+   "conviction": "medium",
+   "timestamp": "18:05",
+   "quote": "If we start to see that break over the next couple of days, I think again the flood gates could open",
+   "clarity": "clear",
+   "clarity_reason": "Expects ~650 support to break over next couple days, then bigger pullback",
+   "trigger": {
+    "level": 650,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Plunged 13% on Hunterbrook China export allegations and moved under this week's low; a down day tomorrow would confirm further flush.",
+   "conviction": "medium",
+   "timestamp": "18:40",
+   "quote": "AMD had that terrible news today and I think it could definitely continue its flush.",
+   "clarity": "clear",
+   "clarity_reason": "Thinks it continues its flush tomorrow",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PM",
+   "instrument_quoted": "PM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     184
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A break below $184 support would confirm the downtrend",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$445K of Feb-2027 170 puts plus a broken uptrend; hosts think entry now is still strong though it is a speculative trade.",
+   "conviction": "low",
+   "timestamp": "19:20",
+   "quote": "I even think though that entry right now is still pretty strong given the possibility of this downtrend starting to develop",
+   "clarity": "vague",
+   "clarity_reason": "Speculative Feb-2027 puts; 'possibility' of a downtrend",
+   "trigger": null
+  }
+ ],
+ "notes": "Anthropic \"rang the Nasdaq opening bell today\" pins IPO day Thursday Nov 19; Trump press conference \"on Friday\" fits. Recorded after the close (\"the market tomorrow\"). AMZN trigger uses the week low 254-255; AMD continuation is relative to today's close."
+}

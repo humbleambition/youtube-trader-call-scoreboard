@@ -1,0 +1,485 @@
+{
+ "video_id": "uQHwQWj1DSM",
+ "channel": "Verified Investing",
+ "title": "NVDA CEO Resigns, Tech Stocks Crash Mode As Investors Panic, Gold, Silver, Bitcoin Drop...I'm Buying",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Nvidia CEO resignation",
+   "view": "Huang's exit is an overreaction opportunity; Nvidia at ~11x P/E is the cheapest in a decade and he is buying."
+  },
+  {
+   "theme": "Capital rotation out of AI",
+   "view": "Money leaving Nvidia is rotating into Microsoft, Meta and Amazon rather than leaving the market, as fund managers can't go to cash in Q4."
+  },
+  {
+   "theme": "Recession risk hits oil",
+   "view": "Turmoil in the market's biggest holding could stall consumption and push the US toward recession, lowering oil demand despite no Iran deal."
+  },
+  {
+   "theme": "Weak hands in gold",
+   "view": "Gold trading with Nvidia shows too many risk-on investors still need to be flushed out."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 154,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     152,
+     148
+    ],
+    "resistance": [
+     160,
+     165
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Trading at an 11 P/E, cheapest in a decade; 152-148 is a huge pivot of support and the CEO exit may clear the deck for investors.",
+   "conviction": "medium",
+   "timestamp": "7:50",
+   "quote": "it [wouldn't] shock me to see Nvidia later today rebound and close back above 160, even if it tags that 152-148 level.",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't shock me' to see a rebound; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": 52.33,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 52.33,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong earnings the day before; sector sell-off on Nvidia news is overdone and he expects the government to keep the AI build-out on track.",
+   "conviction": "low",
+   "timestamp": "3:40",
+   "quote": "I just did pick up a little bit of CoreWeave here. Look at this drop. I just paid $52.33 on CoreWeave."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     578
+    ],
+    "invalidation": null
+   },
+   "condition": "If AMD gets up to the ~578 pivot",
+   "action": "short",
+   "entry": 578,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rallying on rotation out of Nvidia into a pivot high where he would short for a day trade.",
+   "conviction": "medium",
+   "timestamp": "7:30",
+   "quote": "I actually think if it gets up to this pivot around 578, it's a good shortable day trade.",
+   "clarity": "clear",
+   "clarity_reason": "Short day trade if AMD reaches ~578 pivot",
+   "trigger": {
+    "level": 578.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     114
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If NBIS drops to the ~114 double bottom",
+   "action": "watch",
+   "entry": 114,
+   "stop": null,
+   "method": "technical",
+   "reason": "Falling on earnings and AI fear toward a technical double bottom.",
+   "conviction": "low",
+   "timestamp": "10:40",
+   "quote": "There will be a technical double bottom coming into play around 114. If it gets down there, I do think that is interesting as a day trade.",
+   "clarity": "vague",
+   "clarity_reason": "Only 'interesting' as a day trade at 114",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "YETI",
+   "instrument_quoted": "YETI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     38.1,
+     38.12
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If YETI drops to the ~38.10 pivot",
+   "action": "watch",
+   "entry": 38.1,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down on earnings; lower pivot around 38.10 lines up multiple highs and lows.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "I'm going to this lower pivot around 38 looks very interesting as a day trade.",
+   "clarity": "vague",
+   "clarity_reason": "Only 'looks very interesting' as a day trade at 38",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TWST",
+   "instrument_quoted": "TWST",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     104,
+     96
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If TWST comes down to ~96",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Biotech down sharply on earnings into support levels.",
+   "conviction": "low",
+   "timestamp": "11:20",
+   "quote": "this stock again should find some support around 96 if it comes in there.",
+   "clarity": "clear",
+   "clarity_reason": "Should find support around 96 if it comes in",
+   "trigger": {
+    "level": 96.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     58
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If INTC fills the gap near 58",
+   "action": "watch",
+   "entry": 58,
+   "stop": null,
+   "method": "technical",
+   "reason": "AI chip stocks all falling; gap fill near 58 is a day-trade level.",
+   "conviction": "low",
+   "timestamp": "11:40",
+   "quote": "Intel has a gap fill. I'm going to be watching for a day trade today around $58, only $2 away.",
+   "clarity": "vague",
+   "clarity_reason": "Only 'watching' the 58 gap fill for a day trade",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3885,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If gold breaks below 3885",
+   "action": "buy",
+   "entry": 3500,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold trading with Nvidia shows weak-hand risk-on holders still need to be flushed; he buys physical at 3,500.",
+   "conviction": "medium",
+   "timestamp": "12:30",
+   "quote": "If we can break below this 3885 level down here, we're likely headed back to 3,500.",
+   "clarity": "clear",
+   "clarity_reason": "Break below 3885 likely heads to 3,500",
+   "trigger": {
+    "level": 3885.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 45,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     46,
+     45
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If silver breaks back through the recent low",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver getting hammered alongside gold; next pivot low around 45-46.",
+   "conviction": "low",
+   "timestamp": "13:20",
+   "quote": "The key here again is if it breaks back through this low, $45 would be your next level",
+   "clarity": "vague",
+   "clarity_reason": "Condition is breaking 'this low', no price level stated",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Market turmoil could stall the economy into recession, cutting oil demand regardless of Iran.",
+   "conviction": "low",
+   "timestamp": "14:00",
+   "quote": "if you have a recession, it doesn't matter if Iran and the US don't have a deal. Oil is going to go down",
+   "clarity": "vague",
+   "clarity_reason": "Recession scenario, no time frame",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 67000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     71700,
+     67000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Bounce expected at ~71,700 support",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nearing major technical support around 71,700, about $600 away; after a bounce it could head to 67,000.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "I would expect a bounce there, although I still think after a bounce we could be headed back to 67,000.",
+   "clarity": "clear",
+   "clarity_reason": "Expects a bounce at ~71,700 support",
+   "trigger": {
+    "level": 71700.0,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Date: 'bond market was closed yesterday' (Veterans Day Wed Nov 11) and jobless claims this morning, so Thursday 2026-11-12, premarket. NVDA quote '[wouldn't] shock me' - transcript reads 'it shock me', context means wouldn't. Bitcoin support spoken as '71 7' = 71,700. Natural gas: watching for breakout confirmation only."
+}

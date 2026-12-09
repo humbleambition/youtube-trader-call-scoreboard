@@ -1,0 +1,428 @@
+{
+ "video_id": "yehQjipA-Zc",
+ "channel": "tastylive",
+ "title": "Stocks Jumped Before the Fed. Is It Last Week All Over Again?",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak (tastytrade Macro Money)",
+ "macro_themes": [
+  {
+   "theme": "Same playbook as last week",
+   "view": "A two-day pre-event bounce; if the Fed is uncontroversial and mega-cap earnings land in line, markets likely default to liquidation again."
+  },
+  {
+   "theme": "Fed vs market path",
+   "view": "Both see a December hike; markets also price two hikes in 2027 (March, September) while the Fed sees a standstill then cuts in 2028; GDPNow fell to 3.4%."
+  },
+  {
+   "theme": "Earnings lack a positive delta",
+   "view": "S&P earnings growth (~29%) is right on expectations, inspiring profit-taking rather than speculative fervor."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / SPY (put verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the Fed is non-controversial and earnings are broadly in line, markets default to liquidation.",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bounce within a series of lower highs and lower lows; last week's pre-event bounce was followed by a flush once news passed.",
+   "conviction": "medium",
+   "timestamp": "13:20",
+   "quote": "we're probably looking at a situation where the markets again default to some sort of liquidation, some sort of unraveling of risk exposure.",
+   "clarity": "vague",
+   "clarity_reason": "conditional on Fed and earnings, no price level",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / QQQ (put verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Same event-driven liquidation playbook.",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Retesting the top of the range as last week before a rejection; lower highs and lower lows persist.",
+   "conviction": "medium",
+   "timestamp": "1:55",
+   "quote": "But again, lower highs, lower lows. So, for now, looks like this is a thing to continue to hold.",
+   "clarity": "clear",
+   "clarity_reason": "lower highs/lows, holding shorts for continuation lower",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "Russell 2000",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     2850,
+     2875,
+     2900
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Covered the Russell short after a break higher; it looks like a legitimate turn, possibly with a correction testing ~2850-2900.",
+   "conviction": "low",
+   "timestamp": "3:50",
+   "quote": "at least for this index, we have a legitimate turn. Or at least what could be one",
+   "clarity": "vague",
+   "clarity_reason": "\"a legitimate turn, or at least what could be one\", possible correction first",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin (IBIT call vertical)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held the range low and is trying to bounce; treats it as consolidation within a move higher.",
+   "conviction": "low",
+   "timestamp": "6:40",
+   "quote": "I'm still treating this as consolidation in a move higher. So, looking for the next jolt here to the top side.",
+   "clarity": "clear",
+   "clarity_reason": "\"looking for the next jolt here to the top side\"",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "USD vs AUD, GBP, EUR, CAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Dollar correcting higher but within ranges; commodity currencies holding up.",
+   "conviction": "low",
+   "timestamp": "5:30",
+   "quote": "for now, staying short the dollar uh, still seems to make sense"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil (call spreads)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oil trying to find a place; looking to add to the long if pricing works.",
+   "conviction": "low",
+   "timestamp": "6:05",
+   "quote": "this could be an interesting place to add to our long position"
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWZ",
+   "instrument_quoted": "EWZ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Rough week after the election but finding balance; plenty of time left.",
+   "conviction": "low",
+   "timestamp": "14:20",
+   "quote": "Still nursing this long position in EWZ"
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWW",
+   "instrument_quoted": "EWW",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Long Mexico position.",
+   "conviction": "low",
+   "timestamp": "14:30",
+   "quote": "Long Mexico through EWW"
+  },
+  {
+   "group": "stocks",
+   "ticker": "FEZ",
+   "instrument_quoted": "FEZ (put vertical)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Short Europe position.",
+   "conviction": "low",
+   "timestamp": "14:32",
+   "quote": "short Europe through an FEZ put vertical"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "bonds (call spreads)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bonds digesting after last week's surge.",
+   "conviction": "low",
+   "timestamp": "14:40",
+   "quote": "long the bonds through call spreads. They're digesting after a surge last week."
+  },
+  {
+   "group": "stocks",
+   "ticker": "XBI",
+   "instrument_quoted": "XBI (put vertical)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Small short biotech position.",
+   "conviction": "low",
+   "timestamp": "14:45",
+   "quote": "a little bit short biotech through a put vertical in XBI"
+  }
+ ],
+ "notes": "Speaker transcribed as 'Luis Bivak'/'Elias Spivak' = Ilya Spivak. Date: consumer confidence out today, 'first two days of this week', and 'on Wednesday is the big day' -> Tue Oct 27. Gold/silver positioning garbled ('still long gold... long short silver and gold') and contradicts the prior day's short gold/silver, so no metals call recorded."
+}

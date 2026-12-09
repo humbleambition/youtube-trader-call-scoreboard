@@ -1,0 +1,98 @@
+{
+ "video_id": "mR_fnMhL-JM",
+ "channel": "Ricky Gutierrez",
+ "title": "IS NOW A GOOD TIME TO BUY THE DIP?!",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Sentiment shift on CoreWeave",
+   "view": "CoreWeave raised expectations and sentiment turned; QQQ V-shaped from ~667 lows with overnight futures strong."
+  },
+  {
+   "theme": "December hike",
+   "view": "Fed members' comments make a December hike almost 100% likely regardless of this month's inflation data."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 667,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     667
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "V-shaped recovery from ~667 with higher highs and lows on the 5-minute, testing an oversold reversal and the EMA; warns not to over-celebrate.",
+   "conviction": "low",
+   "timestamp": "3:40",
+   "quote": "if you look at the Nasdaq market, it's in its early stages of this possible reversal. So a step in the right direction",
+   "clarity": "vague",
+   "clarity_reason": "Early stages of a possible reversal; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Trading at its lowest valuation since 2019, similar to late 2022 before a huge upswing; must tolerate volatility from the developing Jensen story.",
+   "conviction": "medium",
+   "timestamp": "4:05",
+   "quote": "Nvidia is now trading at its lowest valuation since 2019 ... fundamentally speaking, I feel like we're in a good spot"
+  }
+ ],
+ "notes": "Says banks are closed tomorrow for Veterans Day, so recorded the evening of Nov 10. MU day trade and small CRWV speculative buy are position reports without a stated view."
+}

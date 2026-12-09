@@ -1,0 +1,105 @@
+{
+ "video_id": "vBde0L6iVcg",
+ "channel": "Joseph James Trading With JJ",
+ "title": "This *IMPULSE LEG* Strategy Could Make our ENTIRE WEEK!",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Joseph James (Trading With JJ)",
+ "macro_themes": [
+  {
+   "theme": "Bear market intraday",
+   "view": "After another big drop on the Anthropic IPO day, the hourly trend is clearly bearish; plan is to short pullbacks into the day's impulse legs, with range trades and technical bear traps for bounces."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     26839.5,
+     26921,
+     26953,
+     27663
+    ],
+    "invalidation": null
+   },
+   "condition": "Short on bull traps into impulse legs/38.2% retrace; 27,663 is the key level next week if a reversal comes",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Big, strong hourly leg lower; strong moves retest and big moves give deeper two-legged pullbacks, so he plans to short bull traps at impulse-leg levels and the 38.2% retrace (~26,953), targeting a retest of the low.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "you don't need me to tell you that we're bearish right now, right? Obviously bearish here on the Nasdaq and the S&P.",
+   "clarity": "clear",
+   "clarity_reason": "\"obviously bearish here on the Nasdaq\", shorting bull traps toward a retest of the low",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7240,
+     7264,
+     7281,
+     7343
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Same setup on the S&P: in a range after a big leg down, shorting breakout pullbacks off the underbelly of the range and the 38.2% retrace near 7,264, impulse legs at 7,240 and 7,281; 7,343 is where buyers would hunt in a reversal next week.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "Again, obviously a very bear market right now... we're trying to short the breakout pullbacks off the underbelly of that range",
+   "clarity": "clear",
+   "clarity_reason": "\"very bear market right now\", shorting pullbacks off the range underbelly",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: Anthropic IPO 'today' (Thursday Nov 19) and plan for 'Friday's trading session' tomorrow, so recorded Thursday Nov 19 after the close. Levels are futures prices as read from the charts; '839 and a half' read as 26,839.5 on NQ."
+}

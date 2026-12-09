@@ -97,7 +97,13 @@
    "reason": "Nasdaq peak already in; at neutral-zone pivot at 700.",
    "conviction": "high",
    "timestamp": "2:30",
-   "quote": "If that breaks, that opens the trap door down to this pivot low ... 661"
+   "quote": "If that breaks, that opens the trap door down to this pivot low ... 661",
+   "clarity": "clear",
+   "clarity_reason": "Explicit: if QQQ breaks 700, trap door to 661 next week",
+   "trigger": {
+    "level": 700,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -169,7 +175,10 @@
    "reason": "Bought at end of day at all-time lows touching a descending trend line.",
    "conviction": "low",
    "timestamp": "4:30",
-   "quote": "I did buy one semiconductor at the end of the day because of the chart. And that chart was CBRS"
+   "quote": "I did buy one semiconductor at the end of the day because of the chart. And that chart was CBRS",
+   "clarity": "vague",
+   "clarity_reason": "Bought on chart setup; upside expectation inferred, no stated forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -207,7 +216,13 @@
    "reason": "Gap fill and pivot area at 51.50.",
    "conviction": "low",
    "timestamp": "5:00",
-   "quote": "if we break this current level of around 61 or so on Coreweave, you likely see a move down to 51"
+   "quote": "if we break this current level of around 61 or so on Coreweave, you likely see a move down to 51",
+   "clarity": "clear",
+   "clarity_reason": "If ~61 support breaks, likely move down to 51",
+   "trigger": {
+    "level": 61,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -242,7 +257,10 @@
    "reason": "Rebought near lows at gap fill with ascending trend line; likes future supercomputing tech; small size.",
    "conviction": "low",
    "timestamp": "9:20",
-   "quote": "we rebought in towards the lows today because of this exact trend line setup"
+   "quote": "we rebought in towards the lows today because of this exact trend line setup",
+   "clarity": "vague",
+   "clarity_reason": "Rebought small; says it can still go lower, no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -315,7 +333,10 @@
    "reason": "Beaten-up tech name; very small nibble position.",
    "conviction": "low",
    "timestamp": "4:00",
-   "quote": "names that again have been beaten up OKLO, IonQ, ASTS, very small positions, but beginning to nibble"
+   "quote": "names that again have been beaten up OKLO, IonQ, ASTS, very small positions, but beginning to nibble",
+   "clarity": "vague",
+   "clarity_reason": "Small nibble position; direction inferred",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -352,7 +373,10 @@
    "reason": "Held up better than peers, still in uptrend above support zone.",
    "conviction": "low",
    "timestamp": "7:00",
-   "quote": "If it breaks 210, that would be a very negative thing in the charts"
+   "quote": "If it breaks 210, that would be a very negative thing in the charts",
+   "clarity": "vague",
+   "clarity_reason": "Only a level to watch (210), no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -390,7 +414,10 @@
    "reason": "Descending trend line into gap fills; buying into fear in high-quality names (not a long-term investment).",
    "conviction": "medium",
    "timestamp": "7:20",
-   "quote": "it is on my radar for Monday for a potential swing trade long"
+   "quote": "it is on my radar for Monday for a potential swing trade long",
+   "clarity": "vague",
+   "clarity_reason": "'On my radar' for a potential swing long; not committed",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -425,7 +452,10 @@
    "reason": "Big down day at risk of breaking major trend line; Gemini spending at risk from consumer strain.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "if this breaks, this starts the mega cap potential collapse"
+   "quote": "if this breaks, this starts the mega cap potential collapse",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on a trend line break with no price level",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -460,7 +490,10 @@
    "reason": "Opened higher on flying-car unveil and sold straight down, breaking a key technical line.",
    "conviction": "low",
    "timestamp": "11:40",
-   "quote": "Tesla opened up and it just sold straight down. Even in this market, even in this market, it could not hold up"
+   "quote": "Tesla opened up and it just sold straight down. Even in this market, even in this market, it could not hold up",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of today's sell-off, not a forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -495,7 +528,10 @@
    "reason": "Huge rotation run up into major resistance.",
    "conviction": "low",
    "timestamp": "13:30",
-   "quote": "This is actually one that I actually like as a short now. ABBV"
+   "quote": "This is actually one that I actually like as a short now. ABBV",
+   "clarity": "clear",
+   "clarity_reason": "States he likes it as a short now",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -565,7 +601,10 @@
    "reason": "Holding above trend line, breakdowns never confirmed; safe-haven bid.",
    "conviction": "low",
    "timestamp": "12:20",
-   "quote": "Gold is continuing to hang in there, maybe a little bit of a safe haven play here"
+   "quote": "Gold is continuing to hang in there, maybe a little bit of a safe haven play here",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe' a safe-haven play; no committed direction",
+   "trigger": null
   },
   {
    "group": "metals",

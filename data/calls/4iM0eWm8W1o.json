@@ -1,0 +1,58 @@
+{
+ "video_id": "4iM0eWm8W1o",
+ "channel": "tastylive",
+ "title": "Jim Schultz Says Selling the VIX Outright Is a Really Bad Idea",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Jim Schultz (tastylive / Options on Cath)",
+ "macro_themes": [
+  {
+   "theme": "Correlations break in selloffs",
+   "view": "Gold and silver fell as much as the Nasdaq (about 3.5%) on the day, so non-equity 'safe havens' may not protect a portfolio when correlation goes to one."
+  },
+  {
+   "theme": "Selling elevated volatility",
+   "view": "With VIX near 31-32 in backwardation over VX futures, volatility tends to contract, but sell it indirectly through defined-risk spreads, never outright VIX calls or short VX futures."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX index",
+   "price_at_call": 31.5,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "VIX does not like to live at 30+; elevated volatility needs continual new option demand and tends to revert lower, though it could spike to 50-70.",
+   "conviction": "low",
+   "timestamp": "6:00",
+   "quote": "the VIX at 30, 31, 32, it does not want to live this high in terms of where it typically likes to sit on the range"
+  }
+ ],
+ "notes": "No calendar date stated. Host says he \"won't be here next week because of Thanksgiving\" and the VIX \"could be 50 60 70 on Monday\", with Nasdaq down ~980 and gold down ~160 on the day: Friday Nov 20, 2026 (OPEX selloff). Educational strategy show; no short-term directional calls."
+}

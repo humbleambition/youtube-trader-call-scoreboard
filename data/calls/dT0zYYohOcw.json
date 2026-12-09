@@ -1,7 +1,7 @@
 {
  "video_id": "dT0zYYohOcw",
  "channel": "Joseph James Trading With JJ",
- "title": "WARNING!  Don\u2019t Let this EARNINGS Breakout Fool You!",
+ "title": "WARNING!  Don’t Let this EARNINGS Breakout Fool You!",
  "video_date": "2026-10-20",
  "date_source": "transcript",
  "recorded_when": "after_close",
@@ -55,7 +55,10 @@
    "reason": "Hourly still bearish and price is at overhead resistance after earnings pop; expects earnings breakout to fail, short bull trap down to unfinished breakout-pullback zone (~29,545), then buy. Daily shows breakout-pullback support and measured-move hold, convincing for a bullish reversal.",
    "conviction": "medium",
    "timestamp": "5:30",
-   "quote": "I would love to short a bull trap up here."
+   "quote": "I would love to short a bull trap up here.",
+   "clarity": "clear",
+   "clarity_reason": "hourly bearish; short the bull trap down to ~29,545",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -93,7 +96,13 @@
    "reason": "Daily still a bull market (all-time highs unfinished business, no separation below 21 EMA) but hourly bearish; plans to short bull traps up into 7809-7819 resistance and buy the dip at the unfinished-business range below.",
    "conviction": "medium",
    "timestamp": "16:30",
-   "quote": "up in the resistance, let's let those buyers try to chase after it. I'm going to keep looking to ring that bell"
+   "quote": "up in the resistance, let's let those buyers try to chase after it. I'm going to keep looking to ring that bell",
+   "clarity": "clear",
+   "clarity_reason": "short a bull trap if price pushes into 7809-7819",
+   "trigger": {
+    "level": 7809,
+    "side": "above"
+   }
   }
  ],
  "notes": "Recorded Tuesday evening after Netflix/SpaceX earnings, plan for Wednesday session; 'Tuesday' in transcript taken as recording day (2026-10-20); listing approx_date was 2026-10-21. S&P support gap 'below 46' too ambiguous to record."

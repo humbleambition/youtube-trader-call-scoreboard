@@ -1,0 +1,339 @@
+{
+ "video_id": "7SJl0sYDrio",
+ "channel": "Verified Investing",
+ "title": "Epic Bear Trap? As Tech Stages Bounce, Bitcoin Nears Major Break, Gold And Silver Struggle",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "AI stock collapse",
+   "view": "Margin calls and over-leverage forced liquidation in AI names; beaten-down former favourites now only need to 'show up' to bounce."
+  },
+  {
+   "theme": "Strong October jobs report",
+   "view": "165k jobs and 4.1% unemployment make a December Fed hike more likely, but strong data is better for now until AI stocks stabilise."
+  },
+  {
+   "theme": "Year-end window dressing",
+   "view": "Funds hurt by the AI trade may invest aggressively into late November and December, which can boost the market into year-end."
+  },
+  {
+   "theme": "Data center build-out",
+   "view": "Fears no more data centers get built are overdone; permits through 2028-29 are already issued."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the S&P confirms the breakdown with a close below Thursday's low, ultimate target 7,000.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Thursday's 4% break of key support was not confirmed Friday; muted Friday action points to a bigger bounce early next week.",
+   "conviction": "medium",
+   "timestamp": "1:05",
+   "quote": "the price action to me gives me confidence we will likely see a bigger bounce early next week",
+   "clarity": "clear",
+   "clarity_reason": "Expects a bigger bounce early next week",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 4.7,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Yields well off highs; weak AI stocks or an Iran deal lowering oil would pull yields down.",
+   "conviction": "medium",
+   "timestamp": "5:05",
+   "quote": "I still think we're headed down into this 4.7% range on the 10-year, probably within the next couple weeks"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRVL",
+   "instrument_quoted": "MRVL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 160,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     128
+    ],
+    "resistance": [
+     160,
+     170
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "At epic 2024 support after six straight down days (time count); expectations reset.",
+   "conviction": "medium",
+   "timestamp": "9:25",
+   "quote": "do I think it should bounce back to 160? Maybe a little bit higher, maybe 170 ... Yeah, I do think that it should bounce back there",
+   "clarity": "clear",
+   "clarity_reason": "Does think it should bounce back to 160-170 after time count",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "WDC",
+   "instrument_quoted": "WDC",
+   "price_at_call": 263,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     263
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Kissing major support back to March levels after a run to $800; compelling valuation for a chip company minting money.",
+   "conviction": "low",
+   "timestamp": "10:00",
+   "quote": "Kissing major support going back to where it was in March after a run-up to $800",
+   "clarity": "vague",
+   "clarity_reason": "Only notes it is at major support; direction inferred",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4300
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Pulled back with tech bouncing; key support holding, resistance around 4,300.",
+   "conviction": "low",
+   "timestamp": "13:20",
+   "quote": "As of now, technical support is holding. Resistance remains around 4,300 and change"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver",
+   "price_at_call": 52,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Accumulating physical silver below 50; not sure it has bottomed.",
+   "conviction": "low",
+   "timestamp": "13:35",
+   "quote": "slowly accumulating sub-50 ... I don't know if if silver's bottomed out yet"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "As long as oil does not get back above the broken level, odds favor another leg down.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Huge breakdown this week; a small retrace possible before another leg lower.",
+   "conviction": "medium",
+   "timestamp": "13:55",
+   "quote": "We might get a little bit of a retrace here ... the odds favor heavily another leg down in oil"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC/USD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 67000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75500
+    ],
+    "resistance": [],
+    "invalidation": 75500
+   },
+   "condition": "If 75,500 breaks, BTC could head as low as 67,000, where he would be a big buyer.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bitcoin down on a day tech bounced; 'on the mat and not getting up'.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "watch the 75,500 level. If this breaks, we could head as low as 67,000 on Bitcoin",
+   "clarity": "clear",
+   "clarity_reason": "If 75,500 breaks, could head to 67,000",
+   "trigger": {
+    "level": 75500,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Date: Friday with the October jobs report 'this morning' and the election earlier this week = Fri Nov 6, 2026. Weekly wrap recorded after close; 'next week' bounce view. BTC trigger level from the call."
+}

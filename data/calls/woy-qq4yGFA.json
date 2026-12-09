@@ -72,7 +72,13 @@
    "reason": "Clean rejection at 715 on QQQ as predicted; 707-700 is the buy-the-dip zone ahead of an expected Iran deal, but odds fade after the election.",
    "conviction": "medium",
    "timestamp": "0:57",
-   "quote": "I like the idea of buying the dip at my 707 line or even between like or the 700 line if you really want to be aggressive."
+   "quote": "I like the idea of buying the dip at my 707 line or even between like or the 700 line if you really want to be aggressive.",
+   "clarity": "clear",
+   "clarity_reason": "Buy the dip at 707-700 on QQQ, already bouncing there; own expectation for a bounce",
+   "trigger": {
+    "level": 707,
+    "side": "below"
+   }
   },
   {
    "group": "rates_fx_energy",
@@ -109,7 +115,10 @@
    "reason": "Called 5.27% as near the top in September; yields falling (down 13.5bp today) despite Iran tension.",
    "conviction": "medium",
    "timestamp": "0:37",
-   "quote": "We made a call that 5.27 was pretty dang near the top... the 10-year Treasury is about to break below 5%."
+   "quote": "We made a call that 5.27 was pretty dang near the top... the 10-year Treasury is about to break below 5%.",
+   "clarity": "clear",
+   "clarity_reason": "'10-year Treasury is about to break below 5%' as yields fall today",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -146,7 +155,10 @@
    "reason": "TLT bottomed on a strong weekly line ~78.77 and rises as yields come down.",
    "conviction": "medium",
    "timestamp": "0:36",
-   "quote": "TLT we've been talking about as bottoming out on a very strong weekly line of 7877."
+   "quote": "TLT we've been talking about as bottoming out on a very strong weekly line of 7877.",
+   "clarity": "vague",
+   "clarity_reason": "Says TLT bottoming on a weekly line; no explicit short-term horizon, direction partly inferred from yield view",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -181,7 +193,10 @@
    "reason": "Without the money printer gold can't rally even in a risk-off war backdrop; gets sold to fund other buys like TLT.",
    "conviction": "low",
    "timestamp": "0:36",
-   "quote": "when you take the money printer away, it's really hard for gold to go up."
+   "quote": "when you take the money printer away, it's really hard for gold to go up.",
+   "clarity": "vague",
+   "clarity_reason": "General macro claim that gold struggles without the money printer; no time frame, condition without price level",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -220,7 +235,10 @@
    "reason": "Called a rejection at 165-166 on profit-taking back to 150 (hit); long-term bearish because SpaceX would issue dilutive shares to buy Tesla at a premium on a premium.",
    "conviction": "medium",
    "timestamp": "0:41",
-   "quote": "We said that's going to be a takerit and it'll go right back down to 150. And folks, here it is right at the 150 level."
+   "quote": "We said that's going to be a takerit and it'll go right back down to 150. And folks, here it is right at the 150 level.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of yesterday's call that already hit 150",
+   "trigger": null
   },
   {
    "group": "stocks",

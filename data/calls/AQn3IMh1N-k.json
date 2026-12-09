@@ -1,0 +1,334 @@
+{
+ "video_id": "AQn3IMh1N-k",
+ "channel": "TheTechnicalTraders",
+ "title": "AI Stocks In Trouble, Metals Melting Down",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Chris Vermeulen (TheTechnicalTraders)",
+ "macro_themes": [
+  {
+   "theme": "AI space losing steam",
+   "view": "Jensen's apparent resignation (NVDA -11% premarket) takes the wind out of AI; the Anthropic IPO feeding frenzy could end in a bloodbath."
+  },
+  {
+   "theme": "Bonds rolling over, yields up",
+   "view": "Bonds in a long-term bear market are reversing a counter-trend rally; rising yields and inflation are headwinds for equities."
+  },
+  {
+   "theme": "Defensive rotation",
+   "view": "Money flowing to utilities, staples, healthcare and dividend stocks signals broad market weakness."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nvidia collapse on Jensen news should pull the market and AI space down; market in a downtrend after an oversold bounce.",
+   "conviction": "medium",
+   "timestamp": "0:40",
+   "quote": "that is going to definitely pull on the market, probably take the wind out of the AI space",
+   "clarity": "clear",
+   "clarity_reason": "Nvidia collapse will definitely pull on market, take wind out of AI",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield / bonds",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bonds rolling over from the 150-day in a long-term bear market; inflation persistent.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "we could see yields continue to go back up to these highs or further",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'we could see yields continue'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "DXY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Potential big bull flag pointing to about another 2% upside.",
+   "conviction": "medium",
+   "timestamp": "3:20",
+   "quote": "This looks like potentially a big bull flag pattern pointing to dramatically higher pricing in the very near term",
+   "clarity": "vague",
+   "clarity_reason": "'Potentially' a bull flag; hedged",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 3900,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3600,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3600,
+     3100
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "FOMO-driven counter-trend rally fading; overbought and rolling back to the lows as the dollar rises.",
+   "conviction": "medium",
+   "timestamp": "4:30",
+   "quote": "we could see that continue to flush out and sell off",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'we could see that continue to flush'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Counter-trend bounce into the 20-day resistance is fizzling.",
+   "conviction": "medium",
+   "timestamp": "6:10",
+   "quote": "just a bounce up to the 20 day into resistance and it's starting to fizzle back out.",
+   "clarity": "clear",
+   "clarity_reason": "Bounce into resistance fizzling back out",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bull flag failed; short-term MAs stacked in a strong downtrend that is picking up speed.",
+   "conviction": "medium",
+   "timestamp": "8:10",
+   "quote": "All of the short-term moving averages are layered in a strong down short-term downtrend and picking up speed and unwinding.",
+   "clarity": "clear",
+   "clarity_reason": "Strong short-term downtrend picking up speed",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "No clear direction; expects chop between ~80-85 and 120.",
+   "conviction": "medium",
+   "timestamp": "8:40",
+   "quote": "expecting oil to really be between, you know, 80 85 all the way up to 120. Just let it chop around",
+   "clarity": "vague",
+   "clarity_reason": "Wide 80-120 chop range, no short horizon",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "HG",
+   "instrument_quoted": "copper",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 1.6%, breaking down from a year-long crowded sideways range; miners clinging to support.",
+   "conviction": "medium",
+   "timestamp": "9:10",
+   "quote": "copper itself is breaking down.",
+   "clarity": "clear",
+   "clarity_reason": "Copper is breaking down",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says \"Thursday, November 12th\". Premarket."
+}

@@ -1,0 +1,178 @@
+{
+ "video_id": "ZI8GXowrRd8",
+ "channel": "tastylive",
+ "title": "Brent Kochuba Says Oil Is Driving This Entire Bounce, Not AI",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Brent Kochuba (SpotGamma), with tastylive host",
+ "macro_themes": [
+  {
+   "theme": "Oil drives the bounce",
+   "view": "Oil down ~3.5% on Iran-deal hopes is driving the rally and vol crush, overshadowing the Nvidia news."
+  },
+  {
+   "theme": "Nvidia overhang",
+   "view": "The Nvidia controversy makes the AI leader more uncertain and invites government oversight."
+  },
+  {
+   "theme": "Negative gamma",
+   "view": "Negative gamma from 7,700 down to 7,200 means lots of two-way movement; implied vol falling while realized stays high."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": 7500,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7200
+    ],
+    "resistance": [
+     7500,
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Vol crush and falling oil drive a robust bounce; could reach 7,700 in one or two days, where call selling caps it; 7,200 is the washout if it reverses.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "for this market to bounce all the way up into 7,700 in the S&P, you know, that could be another one or two days. There's no reason to think this stops.",
+   "clarity": "clear",
+   "clarity_reason": "Bounce to 7,700 in one or two days; no reason it stops",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Vol being slammed as the market rallies; expects VIX to keep coming in on a rally up.",
+   "conviction": "medium",
+   "timestamp": "18:00",
+   "quote": "I think VIX is going to continue to come in for your rally up.",
+   "clarity": "clear",
+   "clarity_reason": "Expects VIX to keep coming in as the market rallies",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil futures",
+   "price_at_call": 86,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Host would buy a call spread if crude gets below 86 (or 80)",
+   "action": "watch",
+   "entry": 86,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Host expects oil could creep back up around Thanksgiving; Brent says no one can count on oil staying this low.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "I could definitely see a situation where somehow or another right around Thanksgiving... we start to see oil creeping back up"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Nvidia news adds government oversight risk to the AI leader; stock already weak and buying the dip is a challenge.",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "More government oversight and involvement in a stock is generally not good for the stock, right?"
+  }
+ ],
+ "notes": "Monday after the Democratic sweep and Thursday crash (Bears game \"last night\", CoreWeave reports tomorrow, CPI this week); no weekday or date spoken, listing date matches. VIX labeled vague as it is conditional on the rally. Date from review: First session after the weekend following the Thursday crash and Friday session, week after the Democratic sweep, CPI still ahead = Mon Nov 9"
+}

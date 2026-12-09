@@ -58,7 +58,10 @@
    "reason": "ES rejecting at value area after 4h RSI divergence; leaning toward the bounce being only an oversold bounce, though holding 7751 could form a bottom. Expects ES to outperform NQ.",
    "conviction": "medium",
    "timestamp": "3:20",
-   "quote": "I'm really very close now to saying it's just an oversold bounce and we're probably going lower."
+   "quote": "I'm really very close now to saying it's just an oversold bounce and we're probably going lower.",
+   "clarity": "clear",
+   "clarity_reason": "Leans to oversold bounce only, 'probably going lower'",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -93,7 +96,10 @@
    "reason": "Expects Nasdaq to underperform the S&P; suggests pair trade long SPY / short QQQ.",
    "conviction": "low",
    "timestamp": "5:10",
-   "quote": "you just go long the SPY and short, uh, the Q's and uh, it tends to work out really well"
+   "quote": "you just go long the SPY and short, uh, the Q's and uh, it tends to work out really well",
+   "clarity": "vague",
+   "clarity_reason": "Relative pair trade (NQ under ES), needs patience; not an outright direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -128,7 +134,10 @@
    "reason": "Neocloud earnings on the 22nd could be a 'dumpster fire'; even a good quarter likely gets sold. He has been shorting it, though mentions cheap 170 calls as a lottery.",
    "conviction": "medium",
    "timestamp": "18:00",
-   "quote": "NBIS could be a freaking dumpster fire... if they have a really good quarter, they're just going to sell the hell out of it."
+   "quote": "NBIS could be a freaking dumpster fire... if they have a really good quarter, they're just going to sell the hell out of it.",
+   "clarity": "vague",
+   "clarity_reason": "Earnings 'could be' a dumpster fire; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -163,7 +172,10 @@
    "reason": "Data-center power names (and uranium) are 'toast'; a data-center IPO trading 33% below its price signals data centers have a problem.",
    "conviction": "medium",
    "timestamp": "22:20",
-   "quote": "Be to me is probably like the easiest short in the world."
+   "quote": "Be to me is probably like the easiest short in the world.",
+   "clarity": "clear",
+   "clarity_reason": "'Easiest short in the world'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -268,7 +280,10 @@
    "reason": "Likes the Amazon news and earnings, but has trust issues with the market and won't chase until stability.",
    "conviction": "low",
    "timestamp": "10:00",
-   "quote": "I like the fact that you're holding, but I don't trust anything here right now until I see some level of stability."
+   "quote": "I like the fact that you're holding, but I don't trust anything here right now until I see some level of stability.",
+   "clarity": "vague",
+   "clarity_reason": "Not trusting or chasing; no direction",
+   "trigger": null
   }
  ],
  "notes": "Host says 'hit your level yesterday on Friday' though listing implies Wed Oct 21; date left as listing. ES 7550 treated as downside target ('can get down to 7550')."

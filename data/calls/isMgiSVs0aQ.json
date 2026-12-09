@@ -1,0 +1,105 @@
+{
+ "video_id": "isMgiSVs0aQ",
+ "channel": "Sean Foo",
+ "title": "US Just FLIPPED Completely; Nvidia Pulls Trigger On China; Data Centers Imminent Dump",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Sean Foo",
+ "macro_themes": [
+  {
+   "theme": "Blue sweep",
+   "view": "Democrats took both chambers; markets rally on perceived stability, but politics changes slowly."
+  },
+  {
+   "theme": "Iran war persists",
+   "view": "Trump can veto or rebrand operations to bypass the War Powers Act; Iran's seven conditions are near impossible, so the war likely continues."
+  },
+  {
+   "theme": "Debt and yields",
+   "view": "High yields and exploding spending point to a debt crisis regardless of party."
+  },
+  {
+   "theme": "AI build-out at risk",
+   "view": "Texas's new governor may halt ~170 planned data centers; Anthropic data-center bonds stuck on bank balance sheets; AI revenue far below what capex needs."
+  },
+  {
+   "theme": "Nvidia China rule",
+   "view": "Nvidia forcing clouds to sell 51% to non-Chinese firms cuts indirect Chinese demand."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Cutting off indirect Chinese compute demand reduces cloud revenue and chip orders; valuations sky-high.",
+   "conviction": "medium",
+   "timestamp": "15:10",
+   "quote": "So, if Nvidia goes through with this, their bottom line's going to suffer."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "US stock market / AI trade",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "State-level data-center moratoria, stuck AI bonds and rising yields threaten the AI bubble that props up the market.",
+   "conviction": "medium",
+   "timestamp": "15:40",
+   "quote": "Political pressure alone is enough to crater the build-up, and as a result, the US stock market."
+  }
+ ],
+ "notes": "Date from context: election results just out and US stocks up 1-2% on the day (the Nov 4 post-election rally); no explicit date said."
+}

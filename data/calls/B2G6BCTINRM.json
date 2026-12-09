@@ -1,0 +1,104 @@
+{
+ "video_id": "B2G6BCTINRM",
+ "channel": "Verified Investing",
+ "title": "Can Options Survive A Crash? Why Gamma Matters Now",
+ "video_date": "2026-11-08",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Jake Sweeney with Tabby Pearce",
+ "macro_themes": [
+  {
+   "theme": "Options survive crashes",
+   "view": "Bought options have defined risk; extra time and long gamma let buyers withstand a 6% Nasdaq drop, but chasing puts after a crash means paying peak premium."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650,
+     636,
+     637
+    ],
+    "resistance": [
+     661,
+     677
+    ],
+    "invalidation": null
+   },
+   "condition": "Recovering above 661 vs rejection; further downside finds buyers at 636-637",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Worst selloff since Liberation Day, broke 677 support to 650 then bounced.",
+   "conviction": "medium",
+   "timestamp": "1:20",
+   "quote": "If we continue lower below these pivots, this is where I expect buyers to step up for the Qs."
+  },
+  {
+   "group": "stocks",
+   "ticker": "DELL",
+   "instrument_quoted": "DELL",
+   "price_at_call": 325,
+   "short_term": {
+    "bias": "bearish",
+    "target": 285,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     285,
+     280,
+     267.83,
+     253.09
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 12% on the day and half its value in weeks; bouncing into the 0.5 fib resistance, expects rejection and a drop to the 280-285 trend line, 267.83 fib and 253.09 gap fill.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "Is it going to bounce above this level or is it going to get rejected? My bet is that it's going to get rejected, okay?",
+   "clarity": "clear",
+   "clarity_reason": "Bets on rejection at 0.5 fib",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded during the day the Nasdaq was down 6% (likely Thu Nov 5); no date stated, listing kept. He passes on a DELL call until support near 250-285."
+}

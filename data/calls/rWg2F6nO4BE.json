@@ -1,0 +1,105 @@
+{
+ "video_id": "rWg2F6nO4BE",
+ "channel": "tastylive",
+ "title": "Why Danielle Shay Trades Both Sides Before NVIDIA Earnings",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Danielle Shay",
+ "macro_themes": [
+  {
+   "theme": "Nvidia earnings volatility",
+   "view": "Nvidia earnings tomorrow will make for a volatile week, so she sets up both upside and downside QQQ trades."
+  },
+  {
+   "theme": "Sentiment contrarian signal",
+   "view": "A put/call ratio near 0.87 and rising means the market can rip hard on positive news despite the downtrend."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 665,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650,
+     647
+    ],
+    "resistance": [
+     682,
+     700,
+     715
+    ],
+    "invalidation": null
+   },
+   "condition": "If QQQ breaks above 682 on high volume after Nvidia, trade up to 700; otherwise with the downtrend toward the 650 prior low",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Below the 50 and 200-day SMA in a downtrend, so she placed a 665/650/635 put butterfly toward the prior low; a high put/call ratio and Nvidia beat could spark a breakout above 682 toward the 700 open-interest magnet.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "If you're looking for a hedge and you're saying, you know what, I think the QQQ might go down to those prior lows... I'm looking at 650 as a price target."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 156,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     204
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down at the 2.618 extension, an extremely rare overextension that usually produces at least a dead-cat bounce; historically trades well on earnings.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "typically when it falls that much, you do at least get a dead cat bounce and ideally in a better situation, you would get a nice rip higher.",
+   "clarity": "vague",
+   "clarity_reason": "General pattern ('typically'), trading both sides; no committed view",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: says Nvidia earnings are 'tomorrow' and it's the start of earnings week (NVDA reported Tue Nov 17 per other videos), so Monday 2026-11-16. She placed the bearish QQQ put butterfly herself and presented the bullish call butterfly as the other side; recorded as mixed."
+}

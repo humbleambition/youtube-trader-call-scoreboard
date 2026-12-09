@@ -1,0 +1,105 @@
+{
+ "video_id": "oI3xDT3dj1E",
+ "channel": "tastylive",
+ "title": "Gold Is Falling and the Dollar Can't Find a Bid. Ilya Spivak Says That's the Tell.",
+ "video_date": "2026-10-24",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "daily_market",
+ "speaker": "Ilya Spivak and tastylive co-host",
+ "macro_themes": [
+  {
+   "theme": "Cross-asset warning",
+   "view": "Bonds rallying as stocks fall, gold liquidated to raise cash and the dollar unable to find a haven bid while oil surges suggests the market smells a cyclical, possibly crisis-level problem."
+  },
+  {
+   "theme": "AI and midterms",
+   "view": "The AI trade may just be profit taking after a big run, with midterm political risk to data-center buildout."
+  },
+  {
+   "theme": "Volatility checklist",
+   "view": "Credit weak, VIX up with front-month backwardation, breadth improved; favours short-vol, directionally neutral index setups."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 index",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7662,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7672
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Co-host moved from buy-the-dip to directionally neutral short-vol after volatility jumped and credit kept falling; expects the index to slip below the ~7,672 level.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "S&P here is probably going to get below that level, that 76-72 level by about 10 points.",
+   "clarity": "clear",
+   "clarity_reason": "\"S&P here is probably going to get below that 7672 level by about 10 points\"",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold / precious metals",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gold is selling off in a liquidation, raise-cash way; the speaker flipped from long to short precious metals because the market told him otherwise.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "I was on the long side of precious metals and now I'm on the short side because the market told me other wise.",
+   "clarity": "clear",
+   "clarity_reason": "flipped to short precious metals",
+   "trigger": null
+  }
+ ],
+ "notes": "No date stated; references \"this week\" and \"end of last week\", listing (interpolated) date kept. Speakers are not clearly identified beyond Ilya Spivak; the S&P level \"76-72\" is read as ~7,672."
+}

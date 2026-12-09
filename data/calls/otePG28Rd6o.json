@@ -1,0 +1,664 @@
+{
+ "video_id": "otePG28Rd6o",
+ "channel": "Verified Investing",
+ "title": "NVDA Bottom In After CEO Exit? Capital Rotates Across Tech",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dosick",
+ "macro_themes": [
+  {
+   "theme": "Capital rotation in semis",
+   "view": "Money leaving Nvidia is rotating into AMD, AVGO, ANET and TSM."
+  },
+  {
+   "theme": "Bond yields rising",
+   "view": "The 10-year yield blasted through resistance to 5.125% and is headed for 5.25%, weighing on stocks."
+  },
+  {
+   "theme": "Strong dollar hurts gold",
+   "view": "A three-day DXY rally with room on RSI could push gold down to its next support."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 765.97,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     751.74
+    ],
+    "resistance": [
+     765.97
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at the June 2026 pivot-high trend line after a near-term bear flag; V-shaped recovery leans bullish but needs several days of consolidation to clear the line.",
+   "conviction": "medium",
+   "timestamp": "2:00",
+   "quote": "Just as I stated, it's likely gonna take several days of consolidation to get through this level. Then the next stop is gonna be at 765.97.",
+   "clarity": "clear",
+   "clarity_reason": "Expects several days of consolidation at the level",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "As long as QQQ holds the parallel channel range over the coming days",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounce off the bottom of the parallel channel and two closes outside the big red sell-off candle; $700 is a gap and round-number magnet.",
+   "conviction": "medium",
+   "timestamp": "3:20",
+   "quote": "as long as we can do that over the coming days, I see the next destination being just a pierce of $700 on the QQQ.",
+   "clarity": "clear",
+   "clarity_reason": "Next destination ~700 over coming days while channel holds",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 539.91,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     516.65,
+     539.91
+    ],
+    "invalidation": null
+   },
+   "condition": "If SMH puts in a daily close above the Nov 11 high at 516.65",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed above the April 2025 rising trend line and the declining breakout line; a close above 516.65 makes the rally more secure.",
+   "conviction": "medium",
+   "timestamp": "4:40",
+   "quote": "Put in a daily candle close above high here from November 11th which is at $516.65... Near-term destination, should we march up the chart? 539 and 91 cents",
+   "clarity": "clear",
+   "clarity_reason": "Daily close above 516.65 opens 539.91",
+   "trigger": {
+    "level": 516.65,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield (%)",
+   "price_at_call": 5.125,
+   "short_term": {
+    "bias": "bullish",
+    "target": 5.25,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.25
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Yield blasted through resistance that held the day before.",
+   "conviction": "medium",
+   "timestamp": "5:30",
+   "quote": "Next stop in destination, 5.25%. If we continue on this rally, we could be tagging that level as soon as tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "Next stop 5.25%, possibly as soon as tomorrow",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "DXY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Three-day rally to highest since April 2025 with RSI not yet at 70.",
+   "conviction": "low",
+   "timestamp": "6:20",
+   "quote": "We're not quite up to the 70 threshold yet. So we still got a shot of DXY pushing higher.",
+   "clarity": "vague",
+   "clarity_reason": "'Still got a shot' of pushing higher; hedged",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 3886,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3719,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3719,
+     3700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the dollar keeps pushing up to 70 on RSI",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke below the lower rectangle support; a stronger dollar could push it to the declining trend line near 3,719.",
+   "conviction": "medium",
+   "timestamp": "6:40",
+   "quote": "that could help gold come down to this next support which is on this declining trend line... if we get there in the next couple days as you see it's 3,719 dollars.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on dollar RSI, no price level",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off and consolidating right above a monthly trend line from the April 2011 high; next support is a declining trend line if it fails.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "we'll see tomorrow if we end up failing coming down as the next level of support much like gold chart"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": 71545,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     69000
+    ],
+    "resistance": [
+     74911
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Previous support flipped to resistance; 0.618 fib at 69,000 meets the channel bottom around Nov 27, RSI near 30 sets up a bounce to 74,911.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "Be watching this 618 in the coming days to see if price can touch that and then most importantly bounce off that level and push up higher to the resistance."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "cycles",
+   "reason": "Time-count 'sleeper hold' pattern triggered and Trump's tweet against an Iran deal lifted oil.",
+   "conviction": "low",
+   "timestamp": "9:40",
+   "quote": "a high probability trade setup that's turning out much like this on US oil working in the correct direction that it should.",
+   "clarity": "clear",
+   "clarity_reason": "Setup working in the expected upward direction",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke above the bottom of a rising channel but overbought; expects consolidation or a pullback to the trend line before re-entering the channel.",
+   "conviction": "low",
+   "timestamp": "10:50",
+   "quote": "I still, even with this breakout today in anticipating that gas to at least consolidate if not pull back down, come down and tag this inclining trend line",
+   "clarity": "vague",
+   "clarity_reason": "Consolidate 'if not' pull back; hedged between flat and lower",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     170.41,
+     190.41
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Record 736M-share volume spike and a close at the high after flushing into the Nov 2024 prior all-time-high pivot, which he calls a buy signal and near-term bottom.",
+   "conviction": "high",
+   "timestamp": "13:00",
+   "quote": "that does all illustrate we should be moving up higher on the Chart of NVIDIA.",
+   "clarity": "clear",
+   "clarity_reason": "Says NVDA should be moving higher, near-term bottom",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 647,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     647
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Vertical V-shaped recovery off the rising trend line as capital rotates out of Nvidia.",
+   "conviction": "low",
+   "timestamp": "15:10",
+   "quote": "Looked like it's going to be targeting this upper range of this inclinating trend line right around $647.",
+   "clarity": "clear",
+   "clarity_reason": "Targeting ~647 trendline after V recovery",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANET",
+   "instrument_quoted": "ANET",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 227,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     210.88,
+     217,
+     227
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Up 5% on rotation inside a rising parallel channel with room on the RSI.",
+   "conviction": "medium",
+   "timestamp": "15:30",
+   "quote": "tells me we are likely making a run up to the top of the parallel right around $227 on the chart.",
+   "clarity": "clear",
+   "clarity_reason": "Likely run to top of channel ~227",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSM",
+   "instrument_quoted": "TSM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 433.21,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     433.21
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke down from a rising channel without retracing; bounce should retest the channel.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "So the destination of this bounce on TSM is gonna be up here at $433.21.",
+   "clarity": "clear",
+   "clarity_reason": "Bounce destination 433.21",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PG",
+   "instrument_quoted": "PG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 175,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     170.97,
+     175
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breakout-retrace-bounce off a declining trend line; hitting the 0.786 fib at 170.97 with RSI high.",
+   "conviction": "medium",
+   "timestamp": "17:40",
+   "quote": "So I anticipate PEG put in some more consolidation before we have an opportunity to then attack the next level at $175.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates more consolidation before attacking 175",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS",
+   "price_at_call": 130.25,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     136.75,
+     145.8
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Big earnings beat but soft guidance and heavy capex; back below the parallel channel, would rather trade other names.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "So this one is one to monitor not necessarily one that I'm gonna be going all in, even though I still think NBIS should go up higher on the charts."
+  }
+ ],
+ "notes": "Date: host says 'we're only into Thursday', the 10-year 'was back open today' (bond market closed for Veterans Day Wed Nov 11) and PPI is tomorrow, so Thursday 2026-11-12, recorded after the close. NVDA fell 4.34% on the day; price not stated. SPY/QQQ prices quoted in ETF units. Silver segment partially cut off in transcript."
+}

@@ -1,0 +1,324 @@
+{
+ "video_id": "_IPtZlBUk5Q",
+ "channel": "tastylive",
+ "title": "Tim Knight Says This Chart Could Make Your Week",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "AI bubble deflating",
+   "view": "The AI trade is deflating rapidly; SpaceX, CoreWeave, Cerebras and other AI/space names are breaking down."
+  },
+  {
+   "theme": "Precious metals vs equities divorce",
+   "view": "Precious metals rising while equities fall is an encouraging but not definitive sign for his long-held bullish-precious/bearish-equities ratio view."
+  },
+  {
+   "theme": "Election aftermath",
+   "view": "The administration's incentive to prop the market is gone and Trump conceded quickly, removing interregnum uncertainty."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY hit his 736 target (low 733.95); he cut short exposure to ~45% and went long SPY/QQQ/SMH as hedges, hoping for a rally to re-short, but could keep melting down.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "what I would love to see would be in the days or if necessary weeks ahead, another rally because if we can rally... that would make all kinds of new setups."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ resting on a trend line going back to the prior millennium plus an older base line, a rationale for being less short or even long.",
+   "conviction": "low",
+   "timestamp": "6:00",
+   "quote": "You're going to start to see some rationale for being less short and even long. Here's one, the cubes."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 73000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     73000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bitcoin down and approaching its supporting trend line, with a few thousand dollars to go.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "It's probably got a few thousand dollars to go. Um you know, probably settle down around 73,000 or there abouts.",
+   "clarity": "clear",
+   "clarity_reason": "Expects a few thousand more down, settling near 73,000",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "COIN",
+   "instrument_quoted": "COIN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Still short Coinbase; very large topping pattern with potential to fall plenty more.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "I'm not touching it because it could go down plenty more.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'could go down plenty more'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "KORU",
+   "instrument_quoted": "KORU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Cleanest head-and-shoulders top he has seen; no position but expects it to go a lot lower; any rally back to the line is a put buy.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "The the measured move on this is literally a negative number, so it's irrelevant. But I think it's going to go a lot lower.",
+   "clarity": "clear",
+   "clarity_reason": "Thinks KORU goes a lot lower",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "XOP",
+   "instrument_quoted": "XOP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Energy grinding near the bottom of its multi-month range; spidey sense says XOP bounces higher soon.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "got a my spidey sense that this thing is going to bounce higher pretty soon.",
+   "clarity": "clear",
+   "clarity_reason": "Expects XOP to bounce higher pretty soon",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver still below its right-triangle pattern and much more vulnerable than gold.",
+   "conviction": "low",
+   "timestamp": "18:00",
+   "quote": "I think silver's much more vulnerable than gold. It has not really it is still below its right triangle pattern.",
+   "clarity": "vague",
+   "clarity_reason": "'More vulnerable' is not a committed direction",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "IEF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bought March IEF puts; expects bonds to fall a meaningful amount in the weeks or months ahead; tomorrow will be instructive.",
+   "conviction": "medium",
+   "timestamp": "23:00",
+   "quote": "I cannot shake the the speculation that this will fall in some meaningful amount um in the weeks or the months ahead."
+  }
+ ],
+ "notes": "Crash day: \"the jobs report tomorrow\", \"see how tomorrow goes to end this incredibly crazy week\", yesterday's post-election rally; resolves to Thursday Nov 5, 2026 (listing Nov 7). SPY 736 target from a prior video hit with a 733.95 low. He holds ~22 shorts (GLW, MARA, SNOW, VSAT, GEO, PL, RKLB, TER etc.) mentioned in passing, not recorded as calls."
+}

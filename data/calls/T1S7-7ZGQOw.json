@@ -1,0 +1,375 @@
+{
+ "video_id": "T1S7-7ZGQOw",
+ "channel": "tastylive",
+ "title": "Nvidia Isn’t the Problem. Why Are Stock Markets Really Falling?",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Nvidia not the cure",
+   "view": "Solid Nvidia beat barely dents the decline; the sell-off since early October predates the Jensen scandal."
+  },
+  {
+   "theme": "Consumer weakness",
+   "view": "Soft retail sales internals and falling inflation expectations point to a supply-shock inflation story on top of weak demand; growth rests on AI capex alone."
+  },
+  {
+   "theme": "Fading hike bets",
+   "view": "Markets trimming 2027 hikes; if the Fed fears overtightening, bonds and non-USD majors could get relief."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100 futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 26000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     28700,
+     29250
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Former support at 28,700-29,250 held as resistance on two tests; daily looks ominous and the lows just above 26,000 remain the aim. Holding QQQ put verticals (31 days).",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "it still looks like it's these lows down here just above the 26,000 level that we're still aiming at after the break",
+   "clarity": "clear",
+   "clarity_reason": "Still aiming at the lows just above 26,000",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "S&P closed at the lows of a range in place since June with an unconvincing Nvidia pop; holding SPY put verticals 31-44 days.",
+   "conviction": "medium",
+   "timestamp": "25:00",
+   "quote": "Still standing on the short side of stocks. I've got these put verticals in the NASDAQ via the Q's. Got the put verticals in the S&P",
+   "clarity": "clear",
+   "clarity_reason": "Still short S&P via put verticals near range lows",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold failed to close back above former swing-low resistance; positive RSI divergence a possible turn, but path of least resistance lower. Short.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "for now this still looks like the path of least resistance favors weakness",
+   "clarity": "clear",
+   "clarity_reason": "Path of least resistance favors weakness; short",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver futures (Z6)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     48,
+     49
+    ],
+    "invalidation": null
+   },
+   "condition": "back above ~48-49 on the Z6 contract would open bottom talk",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Break of prior-day low intact with RSI divergence; while below 48-49 the path is lower. Short.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "as long as we're sitting underneath these broadly speaking levels here... the path of least resistance is lower",
+   "clarity": "clear",
+   "clarity_reason": "Path lower while below 48-49; short",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bonds stopped falling; growth worries and fading hike bets favor bonds; long TLT call verticals (44 days).",
+   "conviction": "low",
+   "timestamp": "25:00",
+   "quote": "sitting in call verticals on the bonds that starts to work today uh here. Let's see if it continues.",
+   "clarity": "clear",
+   "clarity_reason": "Long TLT call verticals; bonds stopped falling",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "GBPUSD",
+   "instrument_quoted": "British pound",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Pound bounced off late-March support with positive divergence and pushed through initial levels; flipped long today.",
+   "conviction": "low",
+   "timestamp": "24:00",
+   "quote": "I flipped the pound and the euro to the long side today",
+   "clarity": "clear",
+   "clarity_reason": "Flipped long the pound today",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURUSD",
+   "instrument_quoted": "euro",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Clear positive divergence on 4h and 8h charts, makings of a bounce; flipped long.",
+   "conviction": "low",
+   "timestamp": "24:00",
+   "quote": "the euro, the pound and again the frank and the yen. They may move higher.",
+   "clarity": "clear",
+   "clarity_reason": "Flipped long the euro on positive divergence",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "AUDUSD",
+   "instrument_quoted": "Australian dollar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Risk-sensitive currency hamstrung after long sell-off; staying short against the dollar.",
+   "conviction": "low",
+   "timestamp": "24:00",
+   "quote": "still short the Aussie and still short the Canadian dollar... which might see the Aussie uh and the Canadian dollar stay under pressure",
+   "clarity": "clear",
+   "clarity_reason": "Still short the Aussie, expects pressure to stay",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "USDCAD",
+   "instrument_quoted": "Canadian dollar (CAD weaker)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "CAD broke support and its bounce was rejected at former support; might suffer deeper losses. Short CAD (i.e., long USD/CAD).",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "this still looks like it's in trouble and might suffer deeper losses",
+   "clarity": "clear",
+   "clarity_reason": "CAD in trouble, deeper losses; short CAD",
+   "trigger": null
+  }
+ ],
+ "notes": "Nvidia results 'after the bell' today, retail sales today, FOMC minutes upcoming -> Tuesday 2026-11-17 (Nvidia earnings day per other Nov 17 videos). Nasdaq levels (26,000 / 28,700-29,250) appear to be in futures/index units, not QQQ; quoted as such. USDCAD bias is CAD weakness expressed as USD/CAD bullish."
+}

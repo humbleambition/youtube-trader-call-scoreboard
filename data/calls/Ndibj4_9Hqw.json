@@ -1,0 +1,245 @@
+{
+ "video_id": "Ndibj4_9Hqw",
+ "channel": "Meet Kevin",
+ "title": "The Stock Market, AMD Earnings, and Pre-Election Stream",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Election dips are buys",
+   "view": "Every election has produced a buy-the-dip opportunity; Dems are favored to win both chambers."
+  },
+  {
+   "theme": "AI build-out early innings",
+   "view": "Off-balance-sheet AI commitments doubled to $4.11T in five months and GPU rental prices are rising, so the build-out is just getting started."
+  },
+  {
+   "theme": "Labor market holding",
+   "view": "JOLTS beat with upward revisions and a higher quits rate; both the labor and AI legs of the economy are holding up."
+  },
+  {
+   "theme": "Hardware over token sellers",
+   "view": "Selling tokens is the losing business; winners are hardware/chip makers and 'SaaS 2.0' platforms as models move to local hardware."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "market (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Every election has been a buy-the-dip opportunity and the economy is 'cranking'; nervousness is about the election and Iran and will pass.",
+   "conviction": "medium",
+   "timestamp": "0:02",
+   "quote": "Every single freaking election we have had to has been a buy the dip opportunity."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     520
+    ],
+    "resistance": [
+     523
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Beat across the board with a $17B guide implying 27% sequential growth and rising gross margins; PEG ~1.2; 520 is the key line to buy under.",
+   "conviction": "high",
+   "timestamp": "1:11",
+   "quote": "Every time, in my opinion, AMD is under 520, you should just buy it... I think we're going to stay on top of that line in the long term."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Margins expanded despite memory costs and services grew 13%; Mac Studio sales (one week in the quarter) should push growth to 16-20% vs Wall Street's 9%.",
+   "conviction": "medium",
+   "timestamp": "1:03",
+   "quote": "They're going to blow this growth out of the water. So I put them closer to 16 to maybe even 20% growth."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "AI hardware is cheap after leverage-driven liquidations; Nvidia's PEG about half of AMD's.",
+   "conviction": "medium",
+   "timestamp": "1:04",
+   "quote": "Nvidia is a bargain at about a 6 7."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AVGO",
+   "instrument_quoted": "AVGO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Experienced ASIC designer trading at a PEG of about 0.63.",
+   "conviction": "medium",
+   "timestamp": "1:04",
+   "quote": "Broadcom is a bargain at a 0.63."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Memory names sold off as leveraged holders were liquidated, leaving a PEG around 0.33 while AI spending commitments soar.",
+   "conviction": "medium",
+   "timestamp": "1:04",
+   "quote": "Micron is a bargain at like a 0.33."
+  }
+ ],
+ "notes": "Pre-election live stream around the closing bell; he will be live for midterm results later today, JOLTS was this morning and ADP is tomorrow, and AMD reported, so dated election day Tue Nov 3, 2026 from context. Earnings recaps (DUOL, BKNG, SMCI, TOST, NVTS) not recorded as calls. No short-term directional calls made."
+}

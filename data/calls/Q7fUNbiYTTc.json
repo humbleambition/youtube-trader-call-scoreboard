@@ -1,0 +1,104 @@
+{
+ "video_id": "Q7fUNbiYTTc",
+ "channel": "Meet Kevin",
+ "title": "holy f**k | What the Fed JUST SAID",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Closet dovish Fed",
+   "view": "Fed held 10-2, says more information will help and it will be better positioned in December; Warsh's oil hypothetical and 'left of the decimal' talk are hints of softness."
+  },
+  {
+   "theme": "Iran deal hints",
+   "view": "Warsh's remark about oil moving lower due to geopolitical events suggests a deal with Iran before the next Fed meeting."
+  },
+  {
+   "theme": "CDS peak",
+   "view": "Credit default swaps (CoreWeave, Meta, Oracle) peaked two days ago and are coming down, which is bullish."
+  },
+  {
+   "theme": "Inflation expectations rising",
+   "view": "Five-year breakeven jumped after the presser as the market reads the Fed as dovish."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "stock market (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Fed buying time is bullish; peaking CDS momentum is bullish; an Iran deal on top would bring rates and oil down.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "In my opinion, that's them buying time. That is bullish.",
+   "clarity": "vague",
+   "clarity_reason": "reads the Fed statement as bullish; no forecast or time frame",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If an Iran deal happens.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Expects an Iran deal before the December Fed meeting, which would bring oil prices down sharply.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "this makes me think it's happening before the next Fed meeting."
+  }
+ ],
+ "notes": "Fed decision day (\"We had a hold today\"), Wednesday Oct 28, 2026. Recorded after the Fed press conference."
+}

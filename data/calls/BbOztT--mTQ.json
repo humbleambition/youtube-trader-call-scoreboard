@@ -1,0 +1,205 @@
+{
+ "video_id": "BbOztT--mTQ",
+ "channel": "Money Making Market",
+ "title": "🔥DON'T BE SURPRISED BY WHAT COMES NEXT! SPY QQQ.",
+ "video_date": "2026-11-22",
+ "date_source": "listing",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Money Making Market host",
+ "macro_themes": [
+  {
+   "theme": "Second standard deviation reached",
+   "view": "SPY hit the monthly second standard deviation (688.56), where V-shaped bounces often start; 95% of the time price closes the month back inside the range."
+  },
+  {
+   "theme": "Bears in control",
+   "view": "VIX burst to ~36 and 2-hour/30-minute MACDs show no reversal signals, so continuation with a failed 2-hour bounce is most probable."
+  },
+  {
+   "theme": "Dollar",
+   "view": "DXY has daily MACD/RSI divergence that could turn it down; a dollar turn up would signal a flight to cash."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     688.56,
+     676.11,
+     661.52
+    ],
+    "resistance": [
+     703.51,
+     718.1,
+     722.14
+    ],
+    "invalidation": null
+   },
+   "condition": "a bounce to the daily (703.51) or weekly (718.10) upper expected move should fail; closing the week above the weekly range would signal a V-shape",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Expected-move bands plus a deeply negative 2-hour and 30-minute MACD without divergence: most probable path is a bounce that fails and a new low.",
+   "conviction": "medium",
+   "timestamp": "0:10",
+   "quote": "The 30-minute chart is extremely negative. So, what's very likely here is you can go up to that daily move and then you reject to the downside",
+   "clarity": "clear",
+   "clarity_reason": "very likely a bounce to 703.51 rejects to the downside",
+   "trigger": {
+    "level": 703.51,
+    "side": "above"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     593,
+     591.95,
+     575.11
+    ],
+    "resistance": [
+     624.95,
+     641.79,
+     641.87
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Negative 2-hour MACD suggests a bounce to the center line that fails; weekly and monthly expected moves overlap as resistance at ~641.8.",
+   "conviction": "medium",
+   "timestamp": "0:12",
+   "quote": "the negative MACD on the two-hour would suggest a bounce up to that center line that fails",
+   "clarity": "clear",
+   "clarity_reason": "negative 2-hour MACD: bounce to the center line that fails",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     261.4
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Deepest 2-hour MACD of the three; most probable is a move up to 261.40 that rejects into a new low.",
+   "conviction": "medium",
+   "timestamp": "0:15",
+   "quote": "can we just come up to this level, reject to the downside and see a new low? That would be the most probable",
+   "clarity": "clear",
+   "clarity_reason": "most probable: up to 261.40, reject into a new low",
+   "trigger": {
+    "level": 261.4,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 36,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     36.11
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "VIX 2-hour chart has room to the center line and no 30-minute divergence, so selling may not be done.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "volatility on the two-hour chart is suggesting that continuation right now would be the best thing to pay attention to",
+   "clarity": "vague",
+   "clarity_reason": "\"continuation... best thing to pay attention to\"; no committed call",
+   "trigger": null
+  }
+ ],
+ "notes": "Weekend video (\"going into Monday\", \"yesterday\" was the Saturday macro video, Thanksgiving next week); no explicit date, listing date (Sun Nov 22) used. VIX level \"3611\" read as 36.11."
+}

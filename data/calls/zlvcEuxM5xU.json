@@ -1,0 +1,101 @@
+{
+ "video_id": "zlvcEuxM5xU",
+ "channel": "Meet Kevin",
+ "title": "Jensen JUST Crashed the Market: New STARTUP",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Jensen start-up rumor",
+   "view": "Speculation that Jensen could raise $50B for a new chip company is adding to FUD; Kevin thinks the worse NVDA trades, the more likely the board brings him back."
+  },
+  {
+   "theme": "Google TPU cut is a mix shift",
+   "view": "A reported 1M-unit cut to 2027 Broadcom TPU orders reflects a shift from inference to training, which favors Nvidia."
+  },
+  {
+   "theme": "Sell-off may soften the Fed",
+   "view": "Tightening financial conditions and falling oil (record Hormuz flows) raise odds the Fed reconsiders a December hike."
+  },
+  {
+   "theme": "Risk window next 2-3 weeks",
+   "view": "Fed, Iran, budget fights and China chip fears are the risks; catalysts largely priced in, so he is buying the dip without margin."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 300,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Stock down ~34% from a $5T peak; he expects the Watchtower investigation (Feb-Apr) to clear Nvidia and the board to bring Jensen back, sending shares to $300-400.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "the board goes, damn, well our stock's down 50%. Let's bring the guy back, and the goes up to three or four hundred bucks"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "stock market (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Panic sell-off with catalysts (Fed tightening, Iran) already priced in; he is raising a low ~4-5% stock allocation by buying the dip.",
+   "conviction": "medium",
+   "timestamp": "16:15",
+   "quote": "A lot of uncertainty, a lot of pain right now. I'm buying the dip."
+  }
+ ],
+ "notes": "Date inferred from transcript: day after the AMD short report and Anthropic's Thursday IPO (ANT ~87, 10% decline), with a Black Friday coupon 'up for another seven days and 16 hours' => Friday Nov 20 (listing Nov 22 is a Sunday). Recorded intraday (NVDA down 5-6% on the day). No explicit next-session calls."
+}

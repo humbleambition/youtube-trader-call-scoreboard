@@ -1,0 +1,101 @@
+{
+ "video_id": "AW-nsV06f68",
+ "channel": "Ricky Gutierrez",
+ "title": "Is The Market Crash About To Get Worse?!",
+ "video_date": "2026-10-30",
+ "date_source": "listing",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Big Tech capex",
+   "view": "Amazon and Google's aggressive AI capex and negative free cash flow are spooking investors, understandably."
+  },
+  {
+   "theme": "Intel",
+   "view": "Intel was a Trump-promoted pump with fundamentals far below its valuation."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If QQQ breaks the 700 support",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ testing crucial 700 support after Amazon and Intel slide; a break would mean a big leg down.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "If we break that support, you better get ready for it to get worse before it gets better... we have a big leg down.",
+   "clarity": "clear",
+   "clarity_reason": "If QQQ breaks 700 support, expects a big leg down",
+   "trigger": {
+    "level": 700,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Double miss but he thinks Amazon is undervalued and is willing to take the AI-spend risk; plans to buy more and hold.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "I still think it's undervalued. That's my opinion... I plan to buy more of Amazon and I just plan to hold it long term."
+  }
+ ],
+ "notes": "Amazon having just reported and INTC down 22% put this on Fri Oct 30, 2026, matching the listing date; no weekday stated. SanDisk short was a recap of his own trade."
+}

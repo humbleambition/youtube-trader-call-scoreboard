@@ -1,0 +1,101 @@
+{
+ "video_id": "UrwdUx3h0Hg",
+ "channel": "David Lin",
+ "title": "Collapse Of Tech? Rosenberg &. Bianco Debate AI Bubble, Soaring Bond Yields",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "David Rosenberg and Jim Bianco (host David Lin)",
+ "macro_themes": [
+  {
+   "theme": "Fed hikes",
+   "view": "Both expect a 25bp December hike with 50bp debated; Bianco says the election demands more hikes, Rosenberg says the Fed is chasing lagging indicators into disinflation."
+  },
+  {
+   "theme": "Bonds have value",
+   "view": "At ~5% yields with ~2.8-3% real yields, bonds are a low-risk core holding; Bianco doesn't expect big yield declines, Rosenberg sees bonds cheap vs equities."
+  },
+  {
+   "theme": "Growth slowdown",
+   "view": "Rosenberg sees aggregate demand near zero-to-1% next year as AI capex growth, the wealth effect and fiscal stimulus fade, building slack and disinflation."
+  },
+  {
+   "theme": "AI bubble",
+   "view": "Bianco thinks it's 1997-98 with more to go; Rosenberg says it looks like early 2000 with tripled AI CDS spreads and overbuilt capex."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": 5.0,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Rosenberg expects much better inflation prints and slack next year so yields fall; Bianco sees value at 5% but doesn't expect yields to fall a lot absent a big economic change.",
+   "conviction": "low",
+   "timestamp": "2:10",
+   "quote": "I don't think that they're going to fall a lot in yield unless there's a dramatic change in the economy. But once we got to 5% yields ... low risk"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / AI stocks",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Rosenberg: late-innings bubble resembling early 2000 with credit stress; Bianco: bubble not yet peaked (1997-98) but AI stocks could lose a third to half along the way.",
+   "conviction": "low",
+   "timestamp": "40:40",
+   "quote": "I'm in in camp that we're still probably to 97, 98 and we still got more to go ... This is not 1997. I think not by a stretch."
+  }
+ ],
+ "notes": "Host says 'Equities are rebounding today on the 11th of November', so Nov 11 intraday. Panel with opposing equity views recorded as mixed. Asset allocation: Bianco ~40-50% bonds/30-40% equities/10% cash; Rosenberg 40/40/10 hard assets/10 cash."
+}

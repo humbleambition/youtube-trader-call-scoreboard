@@ -1,0 +1,377 @@
+{
+ "video_id": "_craInnyyIw",
+ "channel": "tastylive",
+ "title": "The Anthropic IPO Went Fine But Stocks Collapsed. What's Going On?",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Sentiment shift on AI capex",
+   "view": "The same capex numbers that were a buy in spring are now read as a sell; after any event risk the market returns to its programming: sell."
+  },
+  {
+   "theme": "Weak growth under the surface",
+   "view": "Q3 GDP shows consumer spending swamped by import costs and only data-center investment holding the economy up, so liquidation makes sense as the AI story slows."
+  },
+  {
+   "theme": "Cost-push inflation fading",
+   "view": "Inflation expectations fall with crude, so the Fed's hawkishness rests on a supply shock that is fizzling; bonds stay calm."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY / S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "S&P bulldozed through support holding since mid-June to its lowest since mid-April; he holds SPY put verticals.",
+   "conviction": "medium",
+   "timestamp": "4:10",
+   "quote": "go back to your regularly scheduled programming. What is that programming? Sell."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the massive October level on QQQ gives way, a whole lot more falling",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nasdaq sinking toward monthly lows; holds QQQ put verticals.",
+   "conviction": "medium",
+   "timestamp": "7:00",
+   "quote": "If that gives way we've got a whole lot more falling to do."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "The previously resilient Russell is breaking with gusto even with rates contained; new put vertical 57 days out to mid-January.",
+   "conviction": "medium",
+   "timestamp": "7:40",
+   "quote": "the Russell here looks like it is breaking with gusto. That's different."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Liquidation of non-yielding, easy-to-sell assets to raise cash; he is short gold and it's working.",
+   "conviction": "medium",
+   "timestamp": "11:20",
+   "quote": "I am still short gold, that's working here, and silver."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Precious metals dumped aggressively to raise cash; still short silver.",
+   "conviction": "medium",
+   "timestamp": "11:20",
+   "quote": "I am still short gold, that's working here, and silver."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "GBPUSD",
+   "instrument_quoted": "British pound",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Flipped back short the pound after its bounce failed.",
+   "conviction": "low",
+   "timestamp": "11:25",
+   "quote": "I flipped back to the short side of the pound. That bounce clearly didn't work."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "AUDUSD",
+   "instrument_quoted": "Australian dollar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "The risk-sensitive Aussie takes it on the chin amid risk aversion; still short.",
+   "conviction": "low",
+   "timestamp": "11:30",
+   "quote": "Still short the Aussie."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURUSD",
+   "instrument_quoted": "euro",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "The euro refuses to sell off amid the risk aversion, so the price action deserves to be believed.",
+   "conviction": "low",
+   "timestamp": "11:35",
+   "quote": "still long the Euro because it refuses to sell off in all of this"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "TLT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Long bonds via TLT call verticals: weak growth and fading cost-push inflation favor lower yields.",
+   "conviction": "low",
+   "timestamp": "12:10",
+   "quote": "Still long the bonds via TLT call verticals."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "USO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 120,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Out-of-the-money USO put vertical needing a drop toward 115-120 to work.",
+   "conviction": "low",
+   "timestamp": "12:15",
+   "quote": "wanting USO to get down to 120 115 or at least to approach there for this trade to work"
+  }
+ ],
+ "notes": "Anthropic IPO day with 'we got Friday left' and Nvidia earnings reaction yesterday: Thursday 2026-11-19 (IWM put vertical '57 days out into mid January' agrees). Calls are mainly position reports (short gold, silver, GBP, AUD; long EUR; SPY/QQQ/IWM put verticals; TLT call verticals; USO put vertical), recorded as medium-term biases. TNX bias is the inferred yield direction from his long-bonds position."
+}

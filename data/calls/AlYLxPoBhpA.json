@@ -1,0 +1,289 @@
+{
+ "video_id": "AlYLxPoBhpA",
+ "channel": "Arete Trading",
+ "title": "Hedge Funds Haven’t Bled Like This Since COVID. Now What?",
+ "video_date": "2026-10-24",
+ "date_source": "listing",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Hedge fund de-risking",
+   "view": "Worst hedge-fund drawdown since COVID (47 of 124 pair trades moved 3+ sigma); funds will de-risk into year end, muting bounces."
+  },
+  {
+   "theme": "France-Germany spread",
+   "view": "Widening French-German 10-year spread could force a levered carry unwind similar to the August 2024 yen event."
+  },
+  {
+   "theme": "Defensive breadth",
+   "view": "Breadth improvement is all defensive sectors, which started cracking Friday; three-legged stool (macro, fundamental, technical) cracked on all legs."
+  },
+  {
+   "theme": "VIX 20",
+   "view": "A sustained close above 20 would trigger CTA selling."
+  },
+  {
+   "theme": "Brazil election",
+   "view": "Brazilian names (EWZ, ITUB) will be very volatile Monday-Tuesday depending on the weekend election."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     780
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY capped near 780 with RSI making lower lows while breadth gains come only from defensive sectors, which began cracking Friday; expects breadth to give way and rallies to be muted, though put-closing could give a Monday bounce.",
+   "conviction": "medium",
+   "timestamp": "0:03",
+   "quote": "when this starts to give way, and I'm saying when, not if"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bearish 12/22 cross, five closes under the 55-day, MACD histogram breaking on daily and weekly, VXN making higher highs; says rallies will be muted.",
+   "conviction": "medium",
+   "timestamp": "0:19",
+   "quote": "what this is telling you is that the rallies are going to be muted"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SOX (semis; units as quoted)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     426
+    ],
+    "resistance": [
+     600
+    ],
+    "invalidation": null
+   },
+   "condition": "If the 200-day moving average breaks, likely accelerates down toward ~426",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Semis failed at the 600 call wall and broke the put wall; his Wednesday swing long in SOX failed; any eventual bottom brings only a muted rally as funds de-risk.",
+   "conviction": "medium",
+   "timestamp": "0:45",
+   "quote": "if you start losing, you know, the 200-day in here, which they're going to defend, you're going to have a real problem"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "GLD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     360,
+     365
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rising nominal yields versus real rates and countries not buying gold; expects the 360-365 put wall to break in a slow-burn decline.",
+   "conviction": "medium",
+   "timestamp": "0:41",
+   "quote": "gold to me is setting up to really crack and really crack hard and much harder than people think it's going to"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Same setup as gold: inflation hedges breaking down while commodities rise.",
+   "conviction": "low",
+   "timestamp": "0:42",
+   "quote": "to me we're heading back to some pretty carnage levels on these metals"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "USO / Brent / XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "USO and Brent breaking out after Paul Tudor Jones' call for $20-25 higher oil; energy is the only sector with macro, fundamentals and technicals aligned.",
+   "conviction": "medium",
+   "timestamp": "0:48",
+   "quote": "the only sector out there that I feel that you have a complete situation where you have the macro, the fundamental lined up, and the technicals lined up is energy"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS / neoclouds",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Neoclouds face rising cost of capital, thin margins and hyperscaler competition; keep failing breakouts.",
+   "conviction": "low",
+   "timestamp": "0:47",
+   "quote": "NeoClouds were just toast"
+  }
+ ],
+ "notes": "Weekend deep dive; host never states today's date (refers to Friday's action and the Brazil election 'over the weekend'), so approx_date kept. Weekly solo market wrap, typed daily_market. The '426' level and '600 call wall' are said for 'socks' (SOX/SMH), units unclear. META after-hours trade is a recap, not recorded. No short-term directional calls, so no trust labels."
+}

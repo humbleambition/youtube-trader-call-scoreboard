@@ -1,0 +1,197 @@
+{
+ "video_id": "4USxcVTGJ8g",
+ "channel": "tastylive",
+ "title": "Nasdaq Jumps 1% Ahead of Midterm Results and AMD Earnings | Tuesday Nov 3 Live Trading",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio with Errol and Ilya Spivak (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Election event risk",
+   "view": "Markets range-bound and waiting for midterm results; prediction-market Democratic Senate odds rose ~11% in a week and correlate tightly with semis."
+  },
+  {
+   "theme": "Post-drawdown statistics",
+   "view": "After a 9%+ Nasdaq drop in 20 days, about 47% of the time it fell another 5%+ the next month."
+  },
+  {
+   "theme": "Gridlock and deficits",
+   "view": "A Democratic Congress means deadlock, though both sides may agree on deficit spending."
+  },
+  {
+   "theme": "Earnings not enough",
+   "view": "Broadly in-line earnings are treated as excuses to sell; markets feel heavy."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100 futures",
+   "price_at_call": 28297,
+   "short_term": {
+    "bias": "bearish",
+    "target": 27500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     27500
+    ],
+    "resistance": [
+     28530
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "No ground recovered from the lows, cannot get through the Oct 30 closing low at 28,530; historical stats favor further downside.",
+   "conviction": "medium",
+   "timestamp": "33:00",
+   "quote": "I think Nasdaq still wants to see maybe to 27,500 something like that. Um, and then we'll see.",
+   "clarity": "clear",
+   "clarity_reason": "Says Nasdaq still wants to see about 27,500",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 futures",
+   "price_at_call": 7595,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7370,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7360,
+     7380,
+     7400
+    ],
+    "resistance": [
+     7615
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Possible head and shoulders from 7,900 to 7,650 projects about 7,400; July lows 7,360-7,380 likely tested at minimum.",
+   "conviction": "medium",
+   "timestamp": "32:30",
+   "quote": "S&P seems like it wants to see 7360 7380 those lows from back in um, June July at minimum.",
+   "clarity": "clear",
+   "clarity_reason": "Says S&P wants to see the 7360-7380 lows at minimum",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": 484,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     435
+    ],
+    "resistance": [
+     520
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Sold a one-day 420/435-520/525 short iron condor into earnings, betting AMD stays inside the expected move.",
+   "conviction": "medium",
+   "timestamp": "15:30",
+   "quote": "They can give us a dollar 82 of credit doing the 430 435 525 25 short iron condor for tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "One-day iron condor betting AMD stays inside the range",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PFE",
+   "instrument_quoted": "PFE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New high then close below yesterday's low after earnings, a bearish key reversal.",
+   "conviction": "medium",
+   "timestamp": "21:20",
+   "quote": "That looks like a bearish key reversal here, which uh you know, could it play just for a little simple continuation off the highs?",
+   "clarity": "vague",
+   "clarity_reason": "Posed as a question ('could it play...'), possibly a trade tomorrow",
+   "trigger": null
+  }
+ ],
+ "notes": "Title and transcript: Tuesday Nov 3 election day, recorded into and after the close. Chris holds a 44-DTE SPX iron condor (7250/7275 - 7975/8000). AAPL and ANET trades are position notes."
+}

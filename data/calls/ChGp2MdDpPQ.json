@@ -1,0 +1,104 @@
+{
+ "video_id": "ChGp2MdDpPQ",
+ "channel": "tastylive",
+ "title": "The Bond Market Tell Nobody Is Talking About",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive trader (Trade of the Day host)",
+ "macro_themes": [
+  {
+   "theme": "Weak rally after selloff",
+   "view": "After the S&P's 4% drop, today's post-jobs-report rally is fading, more a bear market rally or dead cat bounce."
+  },
+  {
+   "theme": "Safe havens not confirming",
+   "view": "Gold faded and Treasuries didn't rally as much as expected, so he closed gold and TLT longs."
+  },
+  {
+   "theme": "Selling short vol",
+   "view": "Volatility is rich after semis fell ~20% in five days; he is short December/January vol across many names and planting a flag here."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX (Nov VIX futures/calls)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 25,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     25,
+     27,
+     30
+    ],
+    "invalidation": null
+   },
+   "condition": "If the market turns red on the day, VIX could reach 25-27 (Nov futures), maybe a 30 print on spot",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Bought laddered 26/28/30 Nov VIX calls as a near-term downside-volatility hedge, while shorting longer-dated vol expecting it to calm down.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "if we went red on the day, I bet you could see VIX get to 25, maybe 27.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on the market turning red, no price level",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Calls the rally a bear market rally that could fail today or Monday, but after heavy selling he is planting a flag and selling volatility.",
+   "conviction": "low",
+   "timestamp": "7:30",
+   "quote": "I'm not discounting the fact that we could probably see a little bit more whether it's today or maybe Monday"
+  }
+ ],
+ "notes": "Host says his only position expiring 'today' is November 6th, and mentions today's jobs report; date resolved to Fri Nov 6, 2026. Gold/TLT closes are position reports, not forecasts."
+}

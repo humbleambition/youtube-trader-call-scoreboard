@@ -1,0 +1,391 @@
+{
+ "video_id": "JcTfRn0K70c",
+ "channel": "Ross Givens",
+ "title": "The Midterms Are Over… Wall Street Is Already Making Its Next Move",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ross Givens",
+ "macro_themes": [
+  {
+   "theme": "Gridlock after midterms",
+   "view": "Democrats taking Congress with a Republican White House means nothing gets done, which is what Wall Street wants."
+  },
+  {
+   "theme": "Stealth bear market in AI",
+   "view": "AI leaders already fell 30-50% while non-AI stocks rose, so the AI reset has happened without an index crash."
+  },
+  {
+   "theme": "Post-midterm seasonality",
+   "view": "In the 12 months after a midterm the market has been up 100% of the time since 1950, averaging 12-15%."
+  },
+  {
+   "theme": "Falling yields",
+   "view": "10-year yield down 40 bp in 30 days will pull money from bonds and money markets into stocks."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gridlock certainty, post-midterm seasonality, falling yields, improving internals and AI reset already done.",
+   "conviction": "high",
+   "timestamp": "8:00",
+   "quote": "I believe that the remainder of the fourth quarter, and especially the next 12 months, are going to be very, very fruitful for the stock market"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Yield rolling over, off 40 bp over 30 days.",
+   "conviction": "medium",
+   "timestamp": "8:10",
+   "quote": "The interest rate run everyone is worried about is rolling over."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SYK",
+   "instrument_quoted": "SYK",
+   "price_at_call": 330,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     330
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Hit the planned 330 profit target and is stalling there.",
+   "conviction": "low",
+   "timestamp": "7:20",
+   "quote": "I'll be looking to take profits at 330 and raise the stop. It just hit it."
+  },
+  {
+   "group": "stocks",
+   "ticker": "RPD",
+   "instrument_quoted": "RPD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     14
+    ],
+    "resistance": [
+     18
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke out from 14 to 18 and is bouncing on a retest of the breakout area; cybersecurity a top group.",
+   "conviction": "medium",
+   "timestamp": "11:20",
+   "quote": "Look how it's already bouncing off there. So, great second opportunity in RPD."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CHKP",
+   "instrument_quoted": "CHKP",
+   "price_at_call": 148,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     140
+    ],
+    "resistance": [
+     160
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Big base breakout on volume, retest of 140 and bouncing.",
+   "conviction": "medium",
+   "timestamp": "11:40",
+   "quote": "Great second opportunity in Check Point. Massive big base forming here."
+  },
+  {
+   "group": "stocks",
+   "ticker": "ZS",
+   "instrument_quoted": "ZS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Clean uptrend; tests of the 20-50 day moving averages have been buy points.",
+   "conviction": "low",
+   "timestamp": "12:00",
+   "quote": "Zscaler another potential trade in this space. It's just a beautiful clean up trend"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRK",
+   "instrument_quoted": "MRK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If it tightens near the top of its consolidation.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Setting up a strength-then-consolidation pattern.",
+   "conviction": "low",
+   "timestamp": "12:20",
+   "quote": "could be a big contender for a strong November-December move here."
+  },
+  {
+   "group": "stocks",
+   "ticker": "ABBV",
+   "instrument_quoted": "ABBV",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breakout after months of institutional accumulation.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "you're right here at the early stages of a big trend higher."
+  },
+  {
+   "group": "stocks",
+   "ticker": "GILD",
+   "instrument_quoted": "GILD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Early-stage consolidation breakout in strong biotech group.",
+   "conviction": "low",
+   "timestamp": "10:50",
+   "quote": "big big consolidation breakout early stages where it has come in and consolidated and tightened up just emerging from that pattern rocking higher."
+  },
+  {
+   "group": "stocks",
+   "ticker": "LLY",
+   "instrument_quoted": "LLY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breaking out after 5-6 months of chop.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "Notice how it spent you know, 5 6 months chopping around in here finally getting some legs and breaking out."
+  }
+ ],
+ "notes": "'Democrats swept last night' and market closed 'here Tuesday': recorded Wednesday Nov 4, 2026, ~45 minutes after the open. HNGE breakout mentioned as a past winner."
+}

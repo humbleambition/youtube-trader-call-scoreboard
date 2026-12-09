@@ -1,0 +1,438 @@
+{
+ "video_id": "1i2koJNFv-Q",
+ "channel": "Ross Givens",
+ "title": "Wall Street Is Rotating Into THESE Stocks... Get In BEFORE the Big Move!",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Ross Givens",
+ "macro_themes": [
+  {
+   "theme": "Nvidia scandal weighing on market",
+   "view": "Jensen Huang's resignation and NVDA's ~40% drop are dragging the market; new Commerce Department limits on remote AI-chip access add pressure."
+  },
+  {
+   "theme": "Rotation from AI infrastructure to AI users",
+   "view": "Money is leaving neoclouds and chip builders for companies that use AI, especially pharma, biotech and medical devices."
+  },
+  {
+   "theme": "Choppy, leaderless market",
+   "view": "A cautionary time with no clear leading group; trade smaller and tighter, but he expects the market to be higher in 6-12 months and leadership to clear in 30-60 days."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rough patch from NVDA and AI regulation, choppy internals, but most stocks still in long-term uptrends.",
+   "conviction": "medium",
+   "timestamp": "1:19",
+   "quote": "I do think it's going to be higher 6 12 months into the future. We are in a rough patch at the moment."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 165,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Forward P/E 13.3 with 83% revenue growth and 65% operating margins; a blood-in-the-streets value buy; expects Jensen to return.",
+   "conviction": "high",
+   "timestamp": "0:48",
+   "quote": "I think buying Nvidia here at 160 or 172 where I'm long, I think it's going to bear tremendous fruit over the next 6 months, year, 2 years"
+  },
+  {
+   "group": "stocks",
+   "ticker": "TREO",
+   "instrument_quoted": "TREO",
+   "price_at_call": 4.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": 5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4.0
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "buy only on a break above the 5-minute opening-range high (4.50)",
+   "action": "buy",
+   "entry": 4.51,
+   "stop": 3.98,
+   "method": "technical",
+   "reason": "Recent IPO basing after its post-IPO sell-off, up 150% in 11 days; opening-range breakout momentum trade.",
+   "conviction": "low",
+   "timestamp": "0:20",
+   "quote": "if there's some big big big acceleration here in TREO, we're going to look at this thing as an opening range breakout trade",
+   "clarity": "clear",
+   "clarity_reason": "opening-range breakout buy above 4.50",
+   "trigger": {
+    "level": 4.5,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "APP",
+   "instrument_quoted": "APP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "buy on a break above the 5-minute opening-range high ~416.65",
+   "action": "buy",
+   "entry": 416.75,
+   "stop": 407.4,
+   "method": "technical",
+   "reason": "AppLovin crushed but trying to reclaim the 200-day; opening-range breakout setup (also considered double-long APPX).",
+   "conviction": "low",
+   "timestamp": "0:35",
+   "quote": "I don't think it's going to trigger based on the action here, but this is how we're going to set this",
+   "clarity": "vague",
+   "clarity_reason": "sets a breakout above 416.65 but says he doesn't think it will trigger",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSTZ",
+   "instrument_quoted": "MSTZ (2x short MicroStrategy)",
+   "price_at_call": 4.8,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "buy on a break above the opening-range high 4.89",
+   "action": "buy",
+   "entry": 4.89,
+   "stop": 4.67,
+   "method": "technical",
+   "reason": "MicroStrategy getting hammered with Bitcoin; opening-range breakout on the double-short ETF.",
+   "conviction": "low",
+   "timestamp": "0:42",
+   "quote": "So we have now an opening range breakout trade set up on MSTZ",
+   "clarity": "clear",
+   "clarity_reason": "opening-range breakout buy above 4.89",
+   "trigger": {
+    "level": 4.89,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "DIS",
+   "instrument_quoted": "DIS",
+   "price_at_call": 112,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 122,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     120,
+     122,
+     125
+    ],
+    "invalidation": 108
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": 108,
+   "method": "technical",
+   "reason": "Four-year base finally tightening and breaking out; swing target into the 120-125 resistance zone.",
+   "conviction": "medium",
+   "timestamp": "0:59",
+   "quote": "I'd be looking for a move up here into probably kind of the middle of that meat. That'd be my swing target"
+  },
+  {
+   "group": "stocks",
+   "ticker": "HNGE",
+   "instrument_quoted": "Hinge Health",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     110
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": 110,
+   "method": "technical",
+   "reason": "Leading healthcare name up ~24% since his breakout call; sell half to two-thirds, trail a stop, rebuy on a 50-day retest.",
+   "conviction": "medium",
+   "timestamp": "0:55",
+   "quote": "I'd probably sell half to two-thirds of it now"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRNA",
+   "instrument_quoted": "MRNA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "High tight flag after a gap up, pulled back to the 50-day; buy risking ~10% below the 50-day.",
+   "conviction": "medium",
+   "timestamp": "1:09",
+   "quote": "you could absolutely make a case for buying Moderna in here"
+  },
+  {
+   "group": "stocks",
+   "ticker": "PFE",
+   "instrument_quoted": "PFE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Pharma leading group; pullback to the 50-day and a prior breakout area; he bought risking 3%.",
+   "conviction": "medium",
+   "timestamp": "1:13",
+   "quote": "I still like Pfizer here. I bought Pfizer in a recent video"
+  },
+  {
+   "group": "stocks",
+   "ticker": "HOOD",
+   "instrument_quoted": "HOOD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Moves with crypto, which is selling off; good long-term business but wait for a base, hopefully at 40 or lower.",
+   "conviction": "low",
+   "timestamp": "1:09",
+   "quote": "I think long term it's a great investment. I think short term the stock is in huge trouble",
+   "clarity": "clear",
+   "clarity_reason": "\"short term the stock is in huge trouble\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "9% bonds yielding 15%; falling compute prices against rising debt; expects neoclouds to go bankrupt.",
+   "conviction": "high",
+   "timestamp": "1:05",
+   "quote": "I think Core Weave's a zero"
+  }
+ ],
+ "notes": "Monday live session before the open (gap down, \"ran 19% on Friday\", live sessions every Monday); resolves to Mon Nov 16, 2026, the approx_date. Opening-range trades were intraday (TREO triggered then failed; APP and MSTZ cancelled). NFLX/OWL/Unity discussed briefly, not recorded."
+}

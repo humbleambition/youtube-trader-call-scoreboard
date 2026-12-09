@@ -57,7 +57,10 @@
    "reason": "Oscillating around 7,800 (largest gamma for this week's expiries) for 6-7 sessions in a rising channel; big bullish flows at 8,000 strike, a year-end target. Selling 7825 puts for income.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "This 8,000 level has been a target of ours since earlier this summer... That is a year-end target."
+   "quote": "This 8,000 level has been a target of ours since earlier this summer... That is a year-end target.",
+   "clarity": "vague",
+   "clarity_reason": "8,000 is a year-end target; no short-term call",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -137,7 +140,10 @@
    "reason": "Pulled back 650 to just below 600 into the 20-day SMA and big gamma at 600; positive GEX, well above 50-day EMA 552.90; buy-the-dip / risk-on into tomorrow.",
    "conviction": "medium",
    "timestamp": "0:03",
-   "quote": "we actually think this pullback from 650 to 600 is another buy the dip opportunity."
+   "quote": "we actually think this pullback from 650 to 600 is another buy the dip opportunity.",
+   "clarity": "clear",
+   "clarity_reason": "Calls the 650-600 pullback a buy-the-dip opportunity, risk-on into tomorrow",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -177,7 +183,10 @@
    "reason": "Holding in 10K portfolio with 1050/1040 put credit spread; 50-day EMA and 1,000 gamma strike a large support zone; expects return to 1,100 and higher into November.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "we think there's more upside coming here back to the 1100 strike and maybe even higher into November."
+   "quote": "we think there's more upside coming here back to the 1100 strike and maybe even higher into November.",
+   "clarity": "clear",
+   "clarity_reason": "Thinks more upside is coming back to 1,100",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -219,7 +228,10 @@
    "reason": "Pulled back into 20-day SMA (227.51) and the 220-230 gamma zone; MAs stacked up; looking to re-enter for 240, maybe 250, in coming weeks.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "I actually like this here in a buy the dip scenario as a potential support zone, looking for higher prices in the coming weeks."
+   "quote": "I actually like this here in a buy the dip scenario as a potential support zone, looking for higher prices in the coming weeks.",
+   "clarity": "vague",
+   "clarity_reason": "Buy-the-dip zone, higher prices 'in the coming weeks'; longer horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -258,7 +270,10 @@
    "reason": "Down 7.18% into the 50-day EMA after run since September; positively skewed GEX and flows at 240; consolidation before another leg.",
    "conviction": "low",
    "timestamp": "0:06",
-   "quote": "this looks like more of a consolidation after a big runup right before another leg higher."
+   "quote": "this looks like more of a consolidation after a big runup right before another leg higher.",
+   "clarity": "vague",
+   "clarity_reason": "Consolidation before another leg; no short-term direction",
+   "trigger": null
   }
  ],
  "notes": "Recorded after Monday Oct 12 close (posted ~2 h before first_seen on Oct 13; puts rolled to 'tomorrow's expiration'); listing approx_date Oct 13 adjusted to Oct 12. SPX close 7,807.20 (-0.06%), QQQ 746.02. NVDA price inconsistent in transcript ('mid 240s' vs trading in the 220-230 gamma zone near 20-day SMA 227.51), so price_at_call null. No CPI/OpEx comment."

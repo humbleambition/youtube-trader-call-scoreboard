@@ -1,7 +1,7 @@
 {
  "video_id": "zeOPS-EBkKE",
  "channel": "StockedUp",
- "title": "This Trap Is Insane\u2026",
+ "title": "This Trap Is Insane…",
  "video_date": "2026-10-15",
  "date_source": "transcript",
  "recorded_when": "after_close",
@@ -174,7 +174,13 @@
    "reason": "Strong into close; value rotation.",
    "conviction": "low",
    "timestamp": "14:00",
-   "quote": "keep watching Lowe's. If it breaks 198, I think there could be some great opportunities there"
+   "quote": "keep watching Lowe's. If it breaks 198, I think there could be some great opportunities there",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks 198, expects continued rotation upside opportunities tomorrow",
+   "trigger": {
+    "level": 198,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -211,7 +217,13 @@
    "reason": "Strength into close, double top near 309; value rotation.",
    "conviction": "low",
    "timestamp": "14:00",
-   "quote": "on Home Depot, there's a double top very close to 309. So, if it breaks 309, keep watching it to the upside"
+   "quote": "on Home Depot, there's a double top very close to 309. So, if it breaks 309, keep watching it to the upside",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks the 309 double top, keep watching it to the upside",
+   "trigger": {
+    "level": 309,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -283,7 +295,10 @@
    "reason": "Money rotating out of AI into healthcare; momentum, gapped above 176.50 high; defensive if economy slows.",
    "conviction": "medium",
    "timestamp": "14:30",
-   "quote": "XLV is on the upside radar. It had more good momentum today"
+   "quote": "XLV is on the upside radar. It had more good momentum today",
+   "clarity": "vague",
+   "clarity_reason": "'On the upside radar'; momentum note, no committed call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -320,7 +335,13 @@
    "reason": "Momentum continuation trade.",
    "conviction": "low",
    "timestamp": "16:00",
-   "quote": "If the recovery continues tomorrow and ASTS breaks out above $45, keep looking for another upside push"
+   "quote": "If the recovery continues tomorrow and ASTS breaks out above $45, keep looking for another upside push",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 45 tomorrow, look for another upside push",
+   "trigger": {
+    "level": 45,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -357,7 +378,13 @@
    "reason": "Strong recovery; momentum continuation.",
    "conviction": "low",
    "timestamp": "16:00",
-   "quote": "If it breaks out above 179, keep watching it to the upside tomorrow"
+   "quote": "If it breaks out above 179, keep watching it to the upside tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 179, keep watching it up tomorrow",
+   "trigger": {
+    "level": 179,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -394,7 +421,13 @@
    "reason": "Red day; breakdown under low of day.",
    "conviction": "low",
    "timestamp": "16:30",
-   "quote": "if VLO breaks down under 435 tomorrow, keep watching it down"
+   "quote": "if VLO breaks down under 435 tomorrow, keep watching it down",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 435 tomorrow, keep watching it down",
+   "trigger": {
+    "level": 435,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",

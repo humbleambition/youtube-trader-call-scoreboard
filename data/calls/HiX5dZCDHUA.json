@@ -1,0 +1,183 @@
+{
+ "video_id": "HiX5dZCDHUA",
+ "channel": "Arete Trading",
+ "title": "Is This Market Is About to EXPLODE?",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Institutional and retail buying",
+   "view": "Both institutions and retail have been buying since Aug/Oct; retail is now buying faster, which he finds constructive rather than a warning."
+  },
+  {
+   "theme": "Hyperscaler capex",
+   "view": "Meta, SpaceX and AVGO raising money signals continued AI build-out, supporting memory/semis names."
+  },
+  {
+   "theme": "Fed and midterms",
+   "view": "Expects no cut at Wednesday's FOMC; sees midterms as status quo, no panic in credit or bond volatility."
+  },
+  {
+   "theme": "Defensive rotation fading",
+   "view": "XLP, healthcare and utilities look like they are stalling at resistance, hinting at rotation back into tech."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held its put wall; says just watch 700 and no need to be first, no panic in credit, VIX failed at 20.",
+   "conviction": "low",
+   "timestamp": "19:19",
+   "quote": "what I would suggest that we do is what we've been doing is just watch 700. I don't think you have to be first here."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / NDX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq held despite Anthropic S1; Nasdaq/SPX ratio starting to bend up; possible oversold bounce or bottom but says he has no answer.",
+   "conviction": "low",
+   "timestamp": "5:58",
+   "quote": "is this a spot where we could form some kind of oversold bounce, or is this a spot, you know, where we could form a bottom? I don't have an answer"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH / SOX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     450
+    ],
+    "resistance": [
+     500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SMH stopped at the 50% retracement, positive RSI divergences on SMH and SOX, held despite reasons to sell; new SOX put wall 450, 500 key level.",
+   "conviction": "low",
+   "timestamp": "9:17",
+   "quote": "What I'm suggesting is, are we trying to carve out bottoms here? And some of these larger names, it sure feels that way",
+   "clarity": "vague",
+   "clarity_reason": "\"are we trying to carve out bottoms?\"; not calling highs",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLP",
+   "instrument_quoted": "XLP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Defensive staples hitting resistance with RSI rolling over after 2 days; healthcare and utilities also stalling.",
+   "conviction": "low",
+   "timestamp": "13:11",
+   "quote": "the defensive side of the trade starting to run into an issue. We're hitting resistance... now we're starting to roll over",
+   "clarity": "vague",
+   "clarity_reason": "defensives stalling, \"doesn't mean that it's over\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Video date: host says Fed meeting Wednesday the 28th and refers to 'Friday and Monday', Brazil election 'last night'; recorded Monday Oct 26 after hours. He calls the midterms 'Tuesday' (election is Nov 3). SPY 700 level assumed SPY units. Mentions MU (put wall 850/900), INTC (put wall 85), GOOGL short closed, MELI bought (position reports), not recorded as calls."
+}

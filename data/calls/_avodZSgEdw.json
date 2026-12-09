@@ -1,0 +1,148 @@
+{
+ "video_id": "_avodZSgEdw",
+ "channel": "Figuring Out Money",
+ "title": "Everyone Is Hiding Somewhere.",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Michael (Figuring Out Money)",
+ "macro_themes": [
+  {
+   "theme": "Defensive rotation",
+   "view": "Staples, utilities and energy outperforming; historically when staples' 12-month relative strength tops ~5% the S&P has struggled."
+  },
+  {
+   "theme": "Growth vs value stretched",
+   "view": "10-day rate of change between growth and value is extended, which usually normalizes, so tech may bounce near term."
+  },
+  {
+   "theme": "Bear-strong regime",
+   "view": "Nasdaq below its gamma flip and declining 10-day MA: expect whipsaws, trade smaller and tactically around the Fed and mega-cap earnings."
+  },
+  {
+   "theme": "Oil and semis",
+   "view": "If oil falls after the midterms as Trump says, negatively correlated semis and airlines could rally."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     705
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Growth vs value rotation stretched; QQQ butting into its declining 5-day MA with a low and higher low; Nasdaq composite near highs in a choppy bullish consolidation.",
+   "conviction": "low",
+   "timestamp": "0:05",
+   "quote": "perhaps we might be seeing a bounce here in the near term term for some of these tech stocks.",
+   "clarity": "vague",
+   "clarity_reason": "\"perhaps we might be seeing a bounce\"; hedged",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     761
+    ],
+    "resistance": [
+     770
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Range-bound with a weekly MACD bearish divergence; expected move 761-770 for the next session, still below a declining 5-day MA; wait for strength.",
+   "conviction": "medium",
+   "timestamp": "19:05",
+   "quote": "About 770 to the upside, 761 to the downside... Patient traders, be patient, wait for strength, wait for some consolidations."
+  },
+  {
+   "group": "stocks",
+   "ticker": "STZ",
+   "instrument_quoted": "Constellation Brands",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If it cools off and consolidates for 3-7 days, it may set up another push higher",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "20-30% run on big volume into prior supply; waiting for a consolidation for continuation.",
+   "conviction": "low",
+   "timestamp": "4:10",
+   "quote": "Give it 3 to 7 days-ish and see how it tightens up. See how it consolidates, and it might be setting up for another push higher.",
+   "clarity": "vague",
+   "clarity_reason": "wait 3-7 days for consolidation, \"might\" set up a push; no price level",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says 'this is just day one of the trading week', 'tomorrow is durable goods', Wednesday Fed day: Monday Oct 26 after the close. Also notes KO, CPB, PG consolidations and IWM holding its rising 5-day MA, no directional calls."
+}

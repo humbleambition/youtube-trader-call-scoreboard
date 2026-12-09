@@ -1,0 +1,100 @@
+{
+ "video_id": "WR37PapOd-A",
+ "channel": "Figuring Out Money",
+ "title": "Every Bottom Starts With This (But There's A Catch)",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money (Mike)",
+ "macro_themes": [
+  {
+   "theme": "Follow-through day",
+   "view": "Nasdaq-100 logged a follow-through day on day four of its rally attempt, a green light to add some exposure but not to go all in."
+  },
+  {
+   "theme": "Caution",
+   "view": "Bull-weak conditions: declining 10-day slope, near gamma flip, more new lows than highs and an RSI divergence on SPX bullish percent."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Follow-through-day candle was small, and with the after-hours Nvidia CEO news he expects its low to be broken; then wants consolidation before follow-through. Medium-term the FTD supports adding exposure.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "with the news around Jensen, chances are this low is going to be broken. At least I would think unless something happens overnight.",
+   "clarity": "clear",
+   "clarity_reason": "Expects follow-through-day low to break next session on Nvidia news",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     755
+    ],
+    "resistance": [
+     765
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Expected move for tomorrow roughly 755-765 on SPY; after hours trading near the lower end; watch week-to-date VWAP.",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "our expected move can bring us up to an around 760 I'm just going to round it 765 and down here to an around 755"
+  }
+ ],
+ "notes": "Mon/Wed/Fri show; follow-through day on day four of the rally from the Nov 5 low and after-close WSJ report on the Nvidia CEO -> Wednesday 2026-11-11."
+}

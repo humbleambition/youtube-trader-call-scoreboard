@@ -59,7 +59,10 @@
    "reason": "Largest gamma at 7800, bullish flow at 7850 (new highs), positive OpEx-week seasonality, drifting toward 8000 into year-end.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "We've been drifting up towards that 8000 level for the last several months, still an important factor heading into year-end."
+   "quote": "We've been drifting up towards that 8000 level for the last several months, still an important factor heading into year-end.",
+   "clarity": "vague",
+   "clarity_reason": "Drift toward 8,000 into year-end; longer horizon",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -97,7 +100,13 @@
    "reason": "VIX flipped to positive GEX and closed above its daily HMA, which previously marked VIX lows.",
    "conviction": "low",
    "timestamp": "1:50",
-   "quote": "Once we get above 16, that really opens the door, you know, potentially to seeing the VIX go to 20."
+   "quote": "Once we get above 16, that really opens the door, you know, potentially to seeing the VIX go to 20.",
+   "clarity": "clear",
+   "clarity_reason": "Once VIX gets above 16, that opens the door to 20",
+   "trigger": {
+    "level": 16,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -137,7 +146,10 @@
    "reason": "Bullish reversal candle above the 50-day EMA with positive gamma and positive options flow.",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "reclaiming 20-day SMA, I think we could see a big rebound to the upside"
+   "quote": "reclaiming 20-day SMA, I think we could see a big rebound to the upside",
+   "clarity": "clear",
+   "clarity_reason": "Bullish reversal candle; 'I think we could see a big rebound' from here",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -174,7 +186,10 @@
    "reason": "Looks worse than AMD after breaking the 50-day EMA, but this setup has been a bounce zone before.",
    "conviction": "low",
    "timestamp": "4:20",
-   "quote": "Those have been bounce zones historically in the previous months."
+   "quote": "Those have been bounce zones historically in the previous months.",
+   "clarity": "vague",
+   "clarity_reason": "Only notes historical bounce zones; no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -211,7 +226,10 @@
    "reason": "Bounced off its 50-day EMA in a broad AI-infrastructure reversal.",
    "conviction": "low",
    "timestamp": "4:50",
-   "quote": "I think this is a positive, not a negative for the AI infrastructure trade."
+   "quote": "I think this is a positive, not a negative for the AI infrastructure trade.",
+   "clarity": "vague",
+   "clarity_reason": "Calls the news a positive for the AI trade; not a price forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -249,7 +267,10 @@
    "reason": "GEX in strongly positive territory with concentration toward 400; holding above all moving averages; bought the Nov 20 370/380 call debit spread.",
    "conviction": "medium",
    "timestamp": "5:40",
-   "quote": "we like Google here."
+   "quote": "we like Google here.",
+   "clarity": "clear",
+   "clarity_reason": "'We like Google here', bullish while above 350, holding a call debit spread",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -289,7 +310,10 @@
    "reason": "Bounced off the 20-day SMA with positive GEX up to 800; holding sold Nov 20 700/690 put credit spreads betting it stays above 700.",
    "conviction": "medium",
    "timestamp": "6:50",
-   "quote": "our bet is essentially that Meta is going to stay above the 700 level in the coming weeks"
+   "quote": "our bet is essentially that Meta is going to stay above the 700 level in the coming weeks",
+   "clarity": "vague",
+   "clarity_reason": "Bet is it stays above 700 for coming weeks (put credit spread); not a directional short-term call",
+   "trigger": null
   }
  ],
  "notes": "OpEx-week Monday/Tuesday close; no explicit date. GOOGL target is the upper strike of their 370/380 call spread. META entry was ~719.32 on Oct 8 (held position)."

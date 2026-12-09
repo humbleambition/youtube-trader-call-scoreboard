@@ -1,0 +1,232 @@
+{
+ "video_id": "rDuV6094_QQ",
+ "channel": "Geeks of Finance",
+ "title": "The VIX Is Quietly Hinting at What's Coming",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance hosts (Shawn, Anthony)",
+ "macro_themes": [
+  {
+   "theme": "Gamma positioning",
+   "view": "SPX closed mid-GEX range 7650-7700 at the 50-day EMA, bottom of a 6-month channel; big gamma at 8000 is the year-end target."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7676.85,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7650,
+     7681
+    ],
+    "resistance": [
+     7700,
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Positive options flows, support at the 50-day EMA and channel bottom, channel rising into big gamma exposure at 8000.",
+   "conviction": "medium",
+   "timestamp": "1:40",
+   "quote": "we're only 225 points away from that 8000 level. That is our target into the end of the year or early next year"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     16,
+     17
+    ],
+    "resistance": [
+     20,
+     22,
+     25,
+     30
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "VIX still holding its higher-low trend line with positive GEX; 1-hour HMA crossover buy signal and close above the 9 SMA.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "we may not quite be out of the woods just yet",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'may not quite be out of the woods'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NOW",
+   "instrument_quoted": "NOW",
+   "price_at_call": 158.19,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150,
+     140
+    ],
+    "resistance": [
+     160,
+     170,
+     180
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Doubled since April, stretched above moving averages with GEX skewed slightly down; wait and see on earnings, would sell call spreads on a pop to 170s-180s; fairly valued with long-term upside.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "it really puts us in a wait-and-see mode"
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     300,
+     305
+    ],
+    "resistance": [
+     345,
+     350
+    ],
+    "invalidation": null
+   },
+   "condition": "If Google sells off initially after Wednesday earnings, it may reverse the next day.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Negative GEX has often marked lows, downside GEX at 300/305 limits downside, and the stock has bounced after past reports.",
+   "conviction": "medium",
+   "timestamp": "7:10",
+   "quote": "I would not want to be short going into earnings based on these prior quarters",
+   "clarity": "vague",
+   "clarity_reason": "'Would not want to be short' is not a committed direction",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "HOOD",
+   "instrument_quoted": "HOOD",
+   "price_at_call": 92.86,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80
+    ],
+    "resistance": [
+     100,
+     120
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Negative gamma into year-end and positioning mixed into earnings; they sit on hands until after the report.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "So, overall it's a relatively mixed picture heading into earnings"
+  }
+ ],
+ "notes": "S&P closed 7676.85 'today' and they rolled 'tomorrow's' Oct 27 SPX puts: Monday 2026-10-26 after close. Short-put SPX position report not treated as a short-term call."
+}

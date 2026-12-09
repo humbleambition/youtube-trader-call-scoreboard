@@ -60,7 +60,13 @@
    "reason": "SPY held the trend-line support he flagged; still in a bullish consolidation since August; weekly looks like consolidation.",
    "conviction": "medium",
    "timestamp": "2:30",
-   "quote": "I imagine it's almost a guarantee once we get a close over $781, we're going to be pressing up there to the $800 mark"
+   "quote": "I imagine it's almost a guarantee once we get a close over $781, we're going to be pressing up there to the $800 mark",
+   "clarity": "clear",
+   "clarity_reason": "Daily close above 781.60 makes a push to 800 near-certain",
+   "trigger": {
+    "level": 781.6,
+    "side": "above"
+   }
   },
   {
    "group": "indices_futures",
@@ -95,7 +101,10 @@
    "reason": "Nasdaq reclaimed its declining breakout trend line; QQQ closed above the inverse H&S neckline after testing below it, measured move 806; IXIC could curl up to tag the rising trend line near 27,000.",
    "conviction": "medium",
    "timestamp": "4:15",
-   "quote": "that does also come with a targeted measured move up here at 806. Thus, you can see why I'm still favoring a little bit more upside"
+   "quote": "that does also come with a targeted measured move up here at 806. Thus, you can see why I'm still favoring a little bit more upside",
+   "clarity": "clear",
+   "clarity_reason": "Favoring more upside, probabilities say near-term bounce on tech",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -130,7 +139,10 @@
    "reason": "Gapped well below support but selling lasted only 30 minutes and it closed near the high, a change of character from the string of bear flags.",
    "conviction": "medium",
    "timestamp": "6:30",
-   "quote": "It's telling me we're already knocking on the door to go higher at least near term"
+   "quote": "It's telling me we're already knocking on the door to go higher at least near term",
+   "clarity": "clear",
+   "clarity_reason": "\"Knocking on the door to go higher at least near term\"",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -165,7 +177,10 @@
    "reason": "'Sleeper hold' pattern on daily and weekly foreshadowed the reversal; yield collapsed after a big upper wick.",
    "conviction": "medium",
    "timestamp": "7:00",
-   "quote": "here I was saying I was going to be optimistic if we had price action on the 10-year trading back to the 5.021%... a very real possibility in the coming days"
+   "quote": "here I was saying I was going to be optimistic if we had price action on the 10-year trading back to the 5.021%... a very real possibility in the coming days",
+   "clarity": "clear",
+   "clarity_reason": "Expects yield to fall to 5.021% in the coming days; reversal pattern",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -240,7 +255,10 @@
    "reason": "Weaker than gold; breaking the 50% area of a channel dating to 2008 with an active head-and-shoulders, measured move 53.26 where buyers should step in.",
    "conviction": "medium",
    "timestamp": "8:15",
-   "quote": "a measured move target of $53.26. One that I anticipate silver to hit before we start rallying back up"
+   "quote": "a measured move target of $53.26. One that I anticipate silver to hit before we start rallying back up",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates silver hitting 53.26 measured move before rallying",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -314,7 +332,10 @@
    "reason": "Oil pushing higher; next stop is the 50% area of its parallel channel.",
    "conviction": "low",
    "timestamp": "10:30",
-   "quote": "Next stop, if US oil continues pushing, is up here at the 102 and 81 level"
+   "quote": "Next stop, if US oil continues pushing, is up here at the 102 and 81 level",
+   "clarity": "vague",
+   "clarity_reason": "Next stop only \"if\" oil continues; also expects consolidation",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -351,7 +372,10 @@
    "reason": "Breakout above declining trend line tagged the bottom of the channel and is overbought; expects a curl/pullback then higher, measured move 3.89.",
    "conviction": "medium",
    "timestamp": "11:15",
-   "quote": "Any sort of pullbacks down here to this declining trend line is a buying opportunity cuz Nat Gas, from what I see, can go higher"
+   "quote": "Any sort of pullbacks down here to this declining trend line is a buying opportunity cuz Nat Gas, from what I see, can go higher",
+   "clarity": "vague",
+   "clarity_reason": "Expects a curl/pullback then higher; no committed near-term direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -386,7 +410,10 @@
    "reason": "Strong earnings beat; bounced off the bottom of a channel defended since April 2024.",
    "conviction": "medium",
    "timestamp": "15:15",
-   "quote": "any sort of pullbacks down here to this trend line could be an opportunity to buy to push up to 1084"
+   "quote": "any sort of pullbacks down here to this trend line could be an opportunity to buy to push up to 1084",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on closing above today's candle (no level), buy pullbacks",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -462,7 +489,10 @@
    "reason": "Reclaimed a channel dating to Sept 2022 after breaching it near 32.14; he bought under the channel with a long horizon; China sales turnaround is the upside story.",
    "conviction": "medium",
    "timestamp": "18:00",
-   "quote": "I was gobbling this up while we were under the parallel... the odds favor price action moving up"
+   "quote": "I was gobbling this up while we were under the parallel... the odds favor price action moving up",
+   "clarity": "clear",
+   "clarity_reason": "Odds favor moves up in coming days, first stop $40",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -502,7 +532,10 @@
    "reason": "Finished green after six straight down days and a gap fill at 868.52, but it broke down from a rising channel which typically retests then fades.",
    "conviction": "low",
    "timestamp": "20:00",
-   "quote": "that level to fade will be basically right here, at $1,035 upwards of $1,070"
+   "quote": "that level to fade will be basically right here, at $1,035 upwards of $1,070",
+   "clarity": "vague",
+   "clarity_reason": "Retest then fade; says he is watching, undecided",
+   "trigger": null
   }
  ],
  "notes": "Host says 'Happy Thursday' (guest Jake Sweeney) -> 2026-10-15, one day before the listing approx_date. TNX 5.021 is a yield in percent as quoted. ERIC target '1084' read as $10.84. MU price_at_call is the gap-fill level, not necessarily the close. NG ticker used for natural gas (not in canonical list)."

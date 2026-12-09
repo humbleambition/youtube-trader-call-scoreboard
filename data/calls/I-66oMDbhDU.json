@@ -59,7 +59,10 @@
    "reason": "S&P still above its neutral zone and <2% from all-time highs; narrow breadth seen as bullish fuel; potential inverse H&S.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "I continue to be net long the market."
+   "quote": "I continue to be net long the market.",
+   "clarity": "clear",
+   "clarity_reason": "Continues to be net long; S&P in bullish zone",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -97,7 +100,10 @@
    "reason": "Yield pierced the 2007 high (5.28%) at 5.29% and rejected; with cooler PCE he expects resistance to hold and yields to ease a little.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "that tells me is that resistance as of now is still holding"
+   "quote": "that tells me is that resistance as of now is still holding",
+   "clarity": "clear",
+   "clarity_reason": "Resistance holding; expects yields to ease",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -132,7 +138,10 @@
    "reason": "Fourth test of the ascending trend line makes a break more likely (50/50); expects a near-term pullback; not buying oil.",
    "conviction": "medium",
    "timestamp": "0:10",
-   "quote": "I'm still expecting a pullback in the near term to this trend line"
+   "quote": "I'm still expecting a pullback in the near term to this trend line",
+   "clarity": "clear",
+   "clarity_reason": "Still expecting a near-term pullback to the trend line",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -239,7 +248,13 @@
    "reason": "Continued weakness after a big pop and retrace; short-term trend-line support.",
    "conviction": "low",
    "timestamp": "0:14",
-   "quote": "If this breaks, we go right down to 270."
+   "quote": "If this breaks, we go right down to 270.",
+   "clarity": "clear",
+   "clarity_reason": "If ~2.85 short-term support breaks, goes right down to 2.70",
+   "trigger": {
+    "level": 2.85,
+    "side": "below"
+   }
   },
   {
    "group": "crypto",
@@ -274,7 +289,10 @@
    "reason": "Long-term breakout, consolidation, another blast; current consolidation may precede another leg up.",
    "conviction": "medium",
    "timestamp": "0:15",
-   "quote": "right now, Bitcoin remains the best major asset out there in terms of charts."
+   "quote": "right now, Bitcoin remains the best major asset out there in terms of charts.",
+   "clarity": "vague",
+   "clarity_reason": "Best chart, 'may be starting to look' like another leg; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -385,7 +403,10 @@
    "reason": "No read on the earnings reaction; expects margin compression as new memory fabs come online, so sees it below $500 (maybe below $300) within two years.",
    "conviction": "medium",
    "timestamp": "0:18",
-   "quote": "I still think within two years, this will be a sub $500 stock. Sounds crazy, I know. Maybe even sub300"
+   "quote": "I still think within two years, this will be a sub $500 stock. Sounds crazy, I know. Maybe even sub300",
+   "clarity": "vague",
+   "clarity_reason": "No earnings read; two-year horizon view",
+   "trigger": null
   }
  ],
  "notes": "Date inferred from transcript: host says the quarter is 'ending today' (Sep 30) and that Micron reports after the bell today; listing approx_date was 2026-10-01. Recorded after the 8:30 ET data, before the open. He mentions holding some shorts in parabolic names such as CrowdStrike (passing, not recorded). Natural gas levels quoted as '285/270' interpreted as $2.85/$2.70. Conagra level '1260' interpreted as $12.60. Long-term gold/silver bias from his combined 'gold and silver' remark."

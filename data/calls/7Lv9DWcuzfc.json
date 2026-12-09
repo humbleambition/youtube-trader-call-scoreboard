@@ -1,0 +1,151 @@
+{
+ "video_id": "7Lv9DWcuzfc",
+ "channel": "Arete Trading",
+ "title": "Wall Street’s Selloff Is Lying to You. Here’s Proof!",
+ "video_date": "2026-11-18",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Nvidia after earnings",
+   "view": "A strong call failed to bring institutions in; they sold semis into it."
+  },
+  {
+   "theme": "Anthropic IPO liquidity",
+   "view": "Buying Anthropic (ANT, ~$83) tomorrow means selling something else, as with SpaceX's IPO."
+  },
+  {
+   "theme": "Short-term trading regime",
+   "view": "Everyone is very short-term; take profits at levels instead of waiting."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150,
+     148.8,
+     140
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If NVDA breaks 150 and especially the 148.80 \"Jensen bar\" low tomorrow, it has a real problem",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Institutions sold semis into a strong earnings call; price action mirrors AMD before it imploded after options expired, with ~23% of normalized open interest expiring Friday; Nvidia pulling forward pay raises signals employee issues.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "if we get below and start breaking below this 148 level, 148.80, we have an issue.",
+   "clarity": "clear",
+   "clarity_reason": "short NVDA; break below 148.80 tomorrow is a problem",
+   "trigger": {
+    "level": 148.8,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD (vs NVDA pair)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Money rotating out of Nvidia into AMD (AMD/NVDA +9.18% today), with AMD likely to recruit Nvidia staff and holding positive gamma above a big put wall.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "it is very clear that they are buying AMD and they are selling Nvidia. So, this pair trade might be in play.",
+   "clarity": "vague",
+   "clarity_reason": "'pair trade might be in play', hedged",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     660,
+     650,
+     635
+    ],
+    "resistance": [
+     680
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Positive RSI divergence and growth-over-value turn give a sliver of a bounce chance, but breadth keeps worsening and Anthropic's IPO may force selling elsewhere; 650 put wall unchanged.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "So today I saw a sliver of a chance... But at the end of the day, are we really seeing anything there that is substantial"
+  }
+ ],
+ "notes": "Date from context: Nvidia's earnings call already digested in today's session, Anthropic pricing \"tomorrow\" (Nov 19), breadth data \"only Tuesday... Wednesday not in the books yet\", Palo Alto reporting tonight: Wednesday Nov 18, 2026 after close (listing approx Nov 21). Host is short NVDA and short VIX (position). QQQ levels inferred as QQQ from 680/660/650 context."
+}

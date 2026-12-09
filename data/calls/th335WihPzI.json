@@ -59,7 +59,10 @@
    "reason": "Overnight bounce ran into the top of the October volume profile and a channel with RSI divergence and is rejecting; much of the oversold bounce may already be done and a retest of lows is likely. S5FI/NDFI breadth ratio signals S&P outperforming Nasdaq.",
    "conviction": "medium",
    "timestamp": "6:06",
-   "quote": "I would be on the sense that you probably come back at some point and retest some of those areas"
+   "quote": "I would be on the sense that you probably come back at some point and retest some of those areas",
+   "clarity": "vague",
+   "clarity_reason": "'Probably come back at some point and retest'; no time frame",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -272,7 +275,10 @@
    "reason": "Defense sold off on a Democratic-sweep / lower defense spending trade that already seems priced in; earnings should be strong given overseas conflict.",
    "conviction": "low",
    "timestamp": "26:00",
-   "quote": "to me, these names are setting up"
+   "quote": "to me, these names are setting up",
+   "clarity": "vague",
+   "clarity_reason": "'These names are setting up' into earnings; hedged ('I don't know')",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -307,7 +313,10 @@
    "reason": "Earnings due tomorrow after crushing last quarter; it seems to be benefiting more from the overseas conflict than NOC.",
    "conviction": "low",
    "timestamp": "26:50",
-   "quote": "maybe RTX over seems to be doing better with what's going on overseas"
+   "quote": "maybe RTX over seems to be doing better with what's going on overseas",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe RTX seems to be doing better'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -342,7 +351,10 @@
    "reason": "Grouped with Lockheed as defense names setting up into earnings tomorrow; he does not see how they report badly.",
    "conviction": "low",
    "timestamp": "26:05",
-   "quote": "I don't know how Lockheed has bad earnings with what you're doing over there or NOOCC"
+   "quote": "I don't know how Lockheed has bad earnings with what you're doing over there or NOOCC",
+   "clarity": "vague",
+   "clarity_reason": "Doesn't see bad earnings; no price direction stated",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -379,7 +391,10 @@
    "reason": "Trades technically with buyers on a favorable Brazil poll; too thin to trade today.",
    "conviction": "low",
    "timestamp": "27:20",
-   "quote": "watch the 1800 level. You you really got to hold that 18."
+   "quote": "watch the 1800 level. You you really got to hold that 18.",
+   "clarity": "vague",
+   "clarity_reason": "Levels to watch only; too thin to trade",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -449,7 +464,10 @@
    "reason": "Software sold off hard on Friday, like holders could not get out fast enough, so be very careful with software today.",
    "conviction": "low",
    "timestamp": "31:00",
-   "quote": "I think you have to be really careful with software today."
+   "quote": "I think you have to be really careful with software today.",
+   "clarity": "vague",
+   "clarity_reason": "'Be careful with software'; ticker inferred, no direction committed",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -489,7 +507,10 @@
    "reason": "Gives levels only: 700 to watch, support at 690, put wall at 680.",
    "conviction": "low",
    "timestamp": "32:00",
-   "quote": "watch 700 there. 690, there's some support. 680 is your put wall"
+   "quote": "watch 700 there. 690, there's some support. 680 is your put wall",
+   "clarity": "vague",
+   "clarity_reason": "Levels only",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -524,7 +545,10 @@
    "reason": "Cannot get back through the put wall, so he has no interest.",
    "conviction": "low",
    "timestamp": "25:15",
-   "quote": "you can't even get back through the put wall. So, I I have no interest in gold."
+   "quote": "you can't even get back through the put wall. So, I I have no interest in gold.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Context is a drug trial (endpoints met), so 'gold' looks misheard",
+   "trigger": null
   }
  ],
  "notes": "No explicit date in transcript; references to missing Friday's buy and NOC/RTX earnings 'tomorrow' suggest a Monday (likely 2026-10-19) but listing date kept. Index calls have no numeric levels. EWY entry said as '1556' (likely 155.56), left null. The gold 'put wall' remark may refer to a ticker in the chat rather than gold itself. The '720 huge level' (around 30:50) is for an unnamed ticker and was not recorded. A tactical semis indicator reading 'really bearish' was not recorded as a call."

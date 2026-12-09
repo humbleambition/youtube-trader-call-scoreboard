@@ -1,0 +1,109 @@
+{
+ "video_id": "U09SMaCL3uo",
+ "channel": "Meet Kevin",
+ "title": "credit spreads JUST *signaled* a FLIP",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Credit spreads peaking",
+   "view": "Credit spreads appear to be peaking; this year the market rallied about 15 days after spread peaks."
+  },
+  {
+   "theme": "CDS priced in AI fundraising",
+   "view": "CDS on Nvidia, CoreWeave, Meta, Oracle spiked on massive AI debt raises and are now peaking: a leading tell that peak fear is behind us."
+  },
+  {
+   "theme": "Catalysts clearing",
+   "view": "Fed, earnings, Israeli and US elections and fundraising all pass by next Wednesday, removing sources of fear."
+  },
+  {
+   "theme": "Oversubscribed raises",
+   "view": "Meta's 5x oversubscribed $25B share sale shows credit fears are overblown."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / Nasdaq 100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Second phase of peak fear: QQQ held 700 again, credit spreads and CDS peaking; last time peak fear led to all-time highs, with roughly a 15-day lag after spread peaks.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "I think we are hitting that second phase of peak fear. The last time we called peak fear, the Qs were at about 700. And then we rallied",
+   "clarity": "vague",
+   "clarity_reason": "peak-fear thesis, rally over weeks; no short-term time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     544,
+     540
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gave up its rally as financing got priced in; now at 100/200-day moving averages, $25B share sale 5x oversubscribed; worst case back up the truck at 544.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "which I think creates an opportunity in the stock. I think it's bullish."
+  }
+ ],
+ "notes": "\"You have 3 days left before this coupon expires\" (Friday) and Fed \"this week\": Tuesday Oct 27, 2026. AMD/Bloom Energy calls are recaps of the morning members-only report. Meta offering priced at $625, 2.7% below Friday close; current price not stated."
+}

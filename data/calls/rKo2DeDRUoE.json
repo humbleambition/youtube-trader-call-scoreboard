@@ -1,0 +1,152 @@
+{
+ "video_id": "rKo2DeDRUoE",
+ "channel": "tastylive",
+ "title": "The Worst Sentiment Since COVID and the Market Is Barely Down",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Brent Kochuba (SpotGamma) with Jamal",
+ "macro_themes": [
+  {
+   "theme": "Extreme sentiment, stable price",
+   "view": "Worst public sentiment since COVID yet S&P price action is only bleeding lower; negative gamma 'all the way down' leaves the market unstable."
+  },
+  {
+   "theme": "Event cluster",
+   "view": "Nvidia earnings, Anthropic IPO, VIX expiration, a Trump-Xi-Putin meeting and OpEx this week; vol could contract once they pass and fuel a rally into Thanksgiving."
+  },
+  {
+   "theme": "Fed and rates",
+   "view": "An all-but-guaranteed December hike with inflation not falling and rates rising clouds the outlook into December-January."
+  },
+  {
+   "theme": "AI financing stress",
+   "view": "AI financing deals struggling; IREN and CoreWeave as signals for the AI trade."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7300,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7300
+    ],
+    "resistance": [
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Negative gamma positioning, sub-50% put delta share at OpEx and VIX not yet rich; sees a washout into the 7300s before events clear, then a possible rally toward 7700 by early December, and weakness again into Dec-Jan.",
+   "conviction": "medium",
+   "timestamp": "17:55",
+   "quote": "I think the downside has more favorability for me at least into again Wednesday.",
+   "clarity": "clear",
+   "clarity_reason": "Downside favored into Wednesday",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 140,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150,
+     140
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Too many unknowns (CEO, financing) to be a hero; back in the 150s after retail bought the 150 level.",
+   "conviction": "medium",
+   "timestamp": "7:05",
+   "quote": "here you are kind of back down to the 150s and I think the stock could now go to kind of 140s as people shifted their position",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'could now go to 140s'",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 20,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX only around 20 with flat vol premium; a move into the S&P 7300s would bring VIX 25-30.",
+   "conviction": "medium",
+   "timestamp": "15:45",
+   "quote": "I think the market could easily trade in the 7300s and then you have VIX 25 to 30",
+   "clarity": "vague",
+   "clarity_reason": "Conditional 'could easily' scenario",
+   "trigger": null
+  }
+ ],
+ "notes": "Date pinned: 'VIX started the week over 20 here today', 'two Thursdays ago' = Thursday the 5th, and 'tomorrow's the last day' for Wednesday-expiry VIX options -> Monday Nov 16, 2026. This video places Nvidia earnings on Wednesday, unlike other videos (Tuesday Nov 17). Jamal's own trades (December VIX calls, SPX short put spreads 7325/7310 for Dec 1) noted here, not recorded as separate calls."
+}

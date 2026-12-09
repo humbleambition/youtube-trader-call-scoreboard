@@ -1,0 +1,332 @@
+{
+ "video_id": "ofhF14rBml4",
+ "channel": "A1 Trading",
+ "title": "Get Ready: Is The Move Starting?",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Marco and James (A1 Trading)",
+ "macro_themes": [
+  {
+   "theme": "Central bank pricing",
+   "view": "Hikes priced for BoE, BoC (~80%), RBA (~64%); traders should look for what is not priced in, e.g. a BoC hold would sink the CAD."
+  },
+  {
+   "theme": "Oil supply shock",
+   "view": "Hormuz traffic near zero per IMF PortWatch, Russia-Ukraine energy strikes and surging tanker rates keep Brent in a clear uptrend; Marco's range thesis was wrong."
+  },
+  {
+   "theme": "Big Wednesday",
+   "view": "UK budget, Fed, Bank of Canada and RBNZ all land Wednesday; James avoids new swing trades until after it."
+  },
+  {
+   "theme": "UK fiscal risk",
+   "view": "Nationalisation plans and higher taxes under the current PM may drive wealth out of the UK, feeding a longer-term bearish UK thesis; BoE hikes may be overpriced."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "AUDNZD",
+   "instrument_quoted": "AUDNZD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "RBNZ hike looks uncertain after an upward repricing while Aussie looks a bit weak; Marco floats selling AUDNZD but still needs more research.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "So, for the Aussie, I think selling Aussie NZD may not be a bad idea.",
+   "clarity": "vague",
+   "clarity_reason": "Selling may not be a bad idea; still needs research",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Brent / crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil down on the day but bid overall: Brent in a clear uptrend, tanker ETF surging and almost nothing passing Hormuz.",
+   "conviction": "low",
+   "timestamp": "4:45",
+   "quote": "Another indication that oil could continue going up.",
+   "clarity": "vague",
+   "clarity_reason": "Oil could continue up; hedged",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CADJPY",
+   "instrument_quoted": "CADJPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the Bank of Canada holds rates while the Bank of Japan possibly hikes",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "An 80% BoC hike is priced, so a hold would sell off CAD; idea borrowed from a colleague.",
+   "conviction": "low",
+   "timestamp": "7:45",
+   "quote": "I saw an idea, a possible idea on CAD yen to to essentially sell CAD yen.",
+   "clarity": "vague",
+   "clarity_reason": "Borrowed idea conditional on a central bank hold",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURUSD",
+   "instrument_quoted": "EURUSD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Euro faces energy inflation pressure with the ECB steady at 2.5%; James still wants to be short the euro.",
+   "conviction": "low",
+   "timestamp": "10:15",
+   "quote": "I'm still looking to go short euro.",
+   "clarity": "clear",
+   "clarity_reason": "Still looking to go short the euro",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "GBPNZD",
+   "instrument_quoted": "GBPNZD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Intraday short is pulling back into the fib zone after a structure break in a daily uptrend, with a bullish EdgeFinder score of 5; may close the short and go long.",
+   "conviction": "low",
+   "timestamp": "11:15",
+   "quote": "maybe it is time to close this short and pivot back long.",
+   "clarity": "vague",
+   "clarity_reason": "Maybe time to close the short and go long; hedged",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "GBPUSD",
+   "instrument_quoted": "GBPUSD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Only after Wednesday's UK budget and Fed decision confirm the idea",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "H4 golden cross, break and retest of structure and a bullish EdgeFinder score of 6, but he will wait for the budget and Fed.",
+   "conviction": "low",
+   "timestamp": "17:15",
+   "quote": "So this could be a fantastic trade and Wednesday could be a fantastic catalyst to actually capitalize on the idea.",
+   "clarity": "vague",
+   "clarity_reason": "Waits for Wednesday budget and Fed before taking it",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "USDCAD",
+   "instrument_quoted": "USDCAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the Fed supports dollar strength on Wednesday (and the BoC outcome fits)",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bullish trend with 50/200 alignment, higher low into a fib zone at prior structure, and a weekly dollar pattern of rallies off a trend line.",
+   "conviction": "low",
+   "timestamp": "20:00",
+   "quote": "So, yeah, the technical setup, I really, really like it. I couldn't ask really for a better entry setup.",
+   "clarity": "vague",
+   "clarity_reason": "Likes the setup but won't trade until the Fed confirms",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "GBPAUD",
+   "instrument_quoted": "GBPAUD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Fundamentally bullish on EdgeFinder, but H4 support (fib, structure, 200 MA) broke and the daily is a bearish trend; sitting on the sidelines.",
+   "conviction": "low",
+   "timestamp": "23:00",
+   "quote": "For now, I'm going to sit on the sidelines uh and just monitor the situation."
+  }
+ ],
+ "notes": "Marco says he \"came in fresh today on a Monday\", so Mon Oct 26 (listing approx Oct 27). Two presenters: Marco (first half: rates, oil, AUD, CAD) and James (EUR, GBP pairs, USDCAD)."
+}

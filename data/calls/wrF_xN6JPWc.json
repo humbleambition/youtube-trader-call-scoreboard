@@ -1,0 +1,410 @@
+{
+ "video_id": "wrF_xN6JPWc",
+ "channel": "David Lin",
+ "title": "Historic Market Implosion: Bigger Crash Or Rebound Next Week? | Gareth Soloway",
+ "video_date": "2026-10-31",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "macro_interview",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Tech rotation",
+   "view": "Recent selling was a rotation out of tech rather than a broad sell-off; he is rotating back into beaten-down quality tech for a relief rally."
+  },
+  {
+   "theme": "Oil is the key",
+   "view": "Oil above $100 is breaking the consumer; if oil falls below ~$80 the market rips, and oil will come down either via a deal or demand destruction."
+  },
+  {
+   "theme": "Fed",
+   "view": "If oil stays $90-100 into December, the Fed will have to hike."
+  },
+  {
+   "theme": "Midterms",
+   "view": "Largely a non-event (gridlock); bigger risk is post-election military action on Iran."
+  },
+  {
+   "theme": "Yields",
+   "view": "10-year likely peaked at 5.2-5.3%; sideways is the best case for stocks."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "bounce next week depends on oil falling; bullish while the lower multi-year trend line holds",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "S&P still structurally bullish inside two multi-year trend lines with upside to just above 8,000; relief rally coming sooner than people think, after which he expects lower as the economy weakens.",
+   "conviction": "medium",
+   "timestamp": "18:40",
+   "quote": "with my bias still bullish on the S&P, I've been really looking at beaten down names that are looking for a relief rally",
+   "clarity": "vague",
+   "clarity_reason": "Structural bullish bias; relief rally timing unspecified, condition on oil",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "WTI crude oil",
+   "price_at_call": 100,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Wedge breakout failed Friday; post-midterm military action could spike oil, but high prices destroy demand so oil comes down one way or another.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "for me at least, it's it's oil will come down. The question is does it come down because a deal is struck"
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Down 12% on earnings into a gap fill, pivot lows and ascending trend line; still Google, accumulating little by little for a relief rally.",
+   "conviction": "medium",
+   "timestamp": "19:30",
+   "quote": "I've inched into Google down here starting to accumulate little by little",
+   "clarity": "vague",
+   "clarity_reason": "Position accumulation for an unspecified relief rally",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ORCL",
+   "instrument_quoted": "ORCL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "as long as it holds the breakout trend line",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Pulled back after a breakout on news; bought Friday as long as it holds the breakout trend line.",
+   "conviction": "low",
+   "timestamp": "18:55",
+   "quote": "I picked it up on Friday as long as it holds this breakout trendline",
+   "clarity": "vague",
+   "clarity_reason": "Position report conditional on trendline, no price level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     60
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Trend line from Aug 2025 near $60 offers a 10-20% bounce on a ~1-month view; over 1-3 years he expects Intel to go lower.",
+   "conviction": "medium",
+   "timestamp": "7:30",
+   "quote": "will I be a buyer for a bounce 10 20% bounce off of the $60 level? That's what the charts are telling me to do",
+   "clarity": "vague",
+   "clarity_reason": "Buyer for a bounce near $60 'getting close', ~1-month horizon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 465,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "New memory factories (including China CXMT) come online over 1-2 years, ending the shortage.",
+   "conviction": "medium",
+   "timestamp": "22:20",
+   "quote": "at some point I think we're going back to $465... within the next 12 to 18 months"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": 66500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 160000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75500,
+     67000,
+     66000,
+     58000
+    ],
+    "resistance": [
+     81000
+    ],
+    "invalidation": null
+   },
+   "condition": "Break of 75,500 opens 66-67k; must reclaim 81,000 to turn constructive",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Hack broke the 81k level; 75.5k must hold or no support until 66-67k, where he would buy; higher-high structure and 2017-2021 trend line project ~160k by Jan 2028.",
+   "conviction": "medium",
+   "timestamp": "23:30",
+   "quote": "we should get some sort of bounce off 75 five if it hits early next week, but unless it reclaims 81, I have to just sit on the sidelines"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Speculative buyers from the 3,300-5,600 run are exiting; trend line broke; long term bull on debt and money-supply growth.",
+   "conviction": "medium",
+   "timestamp": "27:30",
+   "quote": "I would not be surprised to see 3,500 on gold in the next few weeks, even"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "physical silver",
+   "price_at_call": 49.3,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 49.3,
+   "stop": null,
+   "method": "macro",
+   "reason": "Pierced $50 and wiped out stops; former 1980/2011 highs now support; bought physical as start of a long-term position.",
+   "conviction": "medium",
+   "timestamp": "29:00",
+   "quote": "that to me was a starting point of my longer-term investing on silver again"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": 5.25,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bonds catching a bid as risk assets sell; 5.2-5.3% looks like the peak.",
+   "conviction": "medium",
+   "timestamp": "29:45",
+   "quote": "I'm expecting yields to go lower from here"
+  }
+ ],
+ "notes": "Date: 'Happy Halloween' -> Saturday Oct 31. Spec rule applied: interview calls use method 'macro' though Gareth's reasoning is largely technical. SanDisk (won't touch until 1000), CoreWeave (watching $51), IonQ mentioned briefly; skipped."
+}

@@ -1,0 +1,108 @@
+{
+ "video_id": "32Hca8kqu7M",
+ "channel": "tastylive",
+ "title": "The Vol Market Just Flipped From Calm to Flashing Red",
+ "video_date": "2026-10-27",
+ "date_source": "estimated",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "SpotGamma guest (Brent) with tastylive hosts",
+ "macro_themes": [
+  {
+   "theme": "European credit stress",
+   "view": "Lower US yields are just a flight to quality out of a messy French/European credit situation, not a fix; rates could shoot back up."
+  },
+  {
+   "theme": "Vol regime shift",
+   "view": "VIX ~19 vs 10% realized; Nasdaq IV rising fast; market moving from under-hedged to a 'staging' point where things go from bending to breaking."
+  },
+  {
+   "theme": "AI credit issues",
+   "view": "Neo-cloud funding problems and weak hyperscaler charts are a bad short-term look for tech."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7700
+    ],
+    "invalidation": 7700
+   },
+   "condition": "Bearish edge as long as SPX stays under 7,700; regaining 7,700 flips it.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "S&P broke below the 7,700 risk pivot; rising implied vol and credit risk; leaning short while below it, things pick up if 7,700 is regained.",
+   "conviction": "medium",
+   "timestamp": "3:05",
+   "quote": "Our risk pivot level is still 7,700 in the S&P. You know, we're leaning short or want to give edge to downside as long as the S&P's under that level.",
+   "clarity": "clear",
+   "clarity_reason": "Leaning short while S&P under 7,700 risk pivot",
+   "trigger": {
+    "level": 7700,
+    "side": "below"
+   }
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "IBIT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If equities roll over ~5% over the next couple of weeks (no price level).",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "IBIT implied vol screens cheap and BTC correlates with SPY lately; if equities fall 4-5% in a couple of weeks, BTC likely falls ~10%, so IBIT puts are a cheap hedge.",
+   "conviction": "low",
+   "timestamp": "9:10",
+   "quote": "if you see equities roll over 5% let's say over the next couple of weeks. Bitcoin in my view would probably trade down 10%",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on equities rolling over, no price level",
+   "trigger": null
+  }
+ ],
+ "notes": "Weekday not stated; mentions FOMC this week and Microsoft/Meta earnings; \"this morning... dead cat bounce\". Co-host holds long IBIT Dec risk reversal (position report, not recorded as a separate call)."
+}

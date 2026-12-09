@@ -1,0 +1,59 @@
+{
+ "video_id": "1hJhBa-dy-4",
+ "channel": "tastylive",
+ "title": "Why the $157M Intel Put Trade Isn't What You Think",
+ "video_date": "2026-11-18",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "tastylive Signal Versus Noise host",
+ "macro_themes": [
+  {
+   "theme": "Intel post-earnings repricing",
+   "view": "Weak Q4 guidance, Nvidia trimming its stake and analyst target cuts keep pressure on Intel; options pricing suggests downside may not be done."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": 54,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     58.75
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$157M of deep in-the-money put premium on Friday with break-evens clustered near $58.75, flow still net bearish; but could be hedges or one structured trade.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "when we take a look at the options pricing, it's telling you that the downside may not be done",
+   "clarity": "vague",
+   "clarity_reason": "Options flow says downside 'may not be done'; could be hedges; no own call",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says \"maybe even today on Wednesday this week\" and that Nvidia already reported earnings this week (Nvidia reported Tuesday Nov 17 after close), so Wednesday Nov 18, 2026 (5 days before the interpolated listing date). Price quoted around $53-55."
+}

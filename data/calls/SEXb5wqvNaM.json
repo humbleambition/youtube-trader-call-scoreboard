@@ -1,0 +1,227 @@
+{
+ "video_id": "SEXb5wqvNaM",
+ "channel": "Geeks of Finance",
+ "title": "The Market Is Running Into a Major Roadblock",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance (Anthony & Sean)",
+ "macro_themes": [
+  {
+   "theme": "Gamma regime",
+   "view": "S&P flipped back to positive gamma with VIX under 20 after three strong sessions, but sits at major 7600-7650 resistance."
+  },
+  {
+   "theme": "Nvidia scandal",
+   "view": "New CEO affair news hits QQQ after hours; they expect it to blow over."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7619.34,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7600
+    ],
+    "resistance": [
+     7625,
+     7640,
+     7650,
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "needs a close above the 50-day EMA, VIX toward 16-17 and positive gamma to clear resistance",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Confluence of downtrend line, 20/50-day MAs and May pivot at 7600-7650; momentum bullish but still below Thursday's red candle high. Rolled short puts up to 7625.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "So we're not completely out of the woods yet. We need to see a close above the 50 day EMA."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     17
+    ],
+    "resistance": [
+     18,
+     17.9
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX collapsed four sessions into its 50-day EMA (17.90) with gamma concentrated at 17 and 18 strikes.",
+   "conviction": "medium",
+   "timestamp": "2:00",
+   "quote": "we're looking for volatility to hang in this area over the next couple of trading sessions",
+   "clarity": "clear",
+   "clarity_reason": "Looking for VIX to hang in this area next couple of sessions",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 684,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     680,
+     650
+    ],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Hourly HMA at upper Keltner channel gave a tactical short at the close, confirmed after hours on Nvidia news; 650 net-negative GEX zone would be a long area.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "this was a signal for me at the close to go short. Not necessarily saying that QQQ was set to drop a lot",
+   "clarity": "vague",
+   "clarity_reason": "Tactical short only; says not necessarily expecting QQQ to drop much",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR",
+   "price_at_call": 172.47,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 180,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     180,
+     185,
+     200
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Higher highs off mid-150s and positive GEX to 200 strike, but hitting falling 20/50-day MAs; holding Dec 165/185 call spreads, exit above 180.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "I think the most likely outcome for Palantir heading into December is some consolidation around that 180 185 level."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CoreWeave",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 70,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     70
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong earnings, bullish options flow and positive GEX 60-80; expects a test of the 50-day EMA near 70 in the next couple of months.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "It's got to get first above this 50-day EMA sitting right below the 70 level... I think that's going to be tested here in the next couple of months."
+  }
+ ],
+ "notes": "After-close show with 'as we enter Thursday' and CoreWeave reporting 'last night' -> Wednesday 2026-11-11. TSLA: exited Dec 375/400 call spread at 13.50; 380 watched on pullback (no bias)."
+}

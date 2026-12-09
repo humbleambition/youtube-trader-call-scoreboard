@@ -1,0 +1,106 @@
+{
+ "video_id": "S7QBYIEfKLs",
+ "channel": "Meet Kevin",
+ "title": "The Inflation Report is HOT Again...",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "macro_interview",
+ "speaker": "Meet Kevin (Kevin Paffrath)",
+ "macro_themes": [
+  {
+   "theme": "Hot PPI",
+   "view": "Core PPI ex food, energy and trade came in hot at 0.5% vs 0.4%, confirming broad inflation and a December hike."
+  },
+  {
+   "theme": "Fed hikes",
+   "view": "Goolsbee says inflation is not on track to 2%; markets price ~1.1 hikes for Dec 9 and ~3.5 by Sep 2027."
+  },
+  {
+   "theme": "No Iran deal",
+   "view": "Trump signaling no need for an Iran deal after the election removes the main disinflation catalyst; oil back near $96."
+  },
+  {
+   "theme": "Risk assets",
+   "view": "More aggressive hike pricing is bearish for risk assets short term, with Bitcoin under $70K."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "stock market / risk assets",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Hot core PPI after hot CPI and hawkish Goolsbee mean more hikes priced, which he says is bearish for risk assets short term.",
+   "conviction": "low",
+   "timestamp": "44:00",
+   "quote": "That is generally bearish at least in the short term for risk assets. Does create some more buy the dip opportunity.",
+   "clarity": "clear",
+   "clarity_reason": "Says hot PPI is bearish for risk assets in the short term",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": 5.14,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.27
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "10-year at ~5.14% slowly ticking up on hike expectations but still below his 5.27% lid.",
+   "conviction": "low",
+   "timestamp": "32:00",
+   "quote": "The 10 years back at 5.14 still below our 5.27 lid, which is good"
+  }
+ ],
+ "notes": "PPI release day; host says CPI was Wednesday, so PPI day is Thursday 2026-11-12. Pre-market live before/at 8:30 ET release. Mostly macro commentary; no clear directional calls on specific instruments."
+}

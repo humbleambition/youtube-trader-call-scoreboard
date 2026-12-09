@@ -1,0 +1,96 @@
+{
+ "video_id": "nXbtUgtOY80",
+ "channel": "tastylive",
+ "title": "Tim Knight Calls This the Great Sell-the-News Event",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "unknown",
+ "video_type": "deep_dive_stock",
+ "speaker": "Tim Knight",
+ "macro_themes": [
+  {
+   "theme": "Anthropic IPO as sell-the-news",
+   "view": "The market is being propped up for the Anthropic IPO; once done, AI-linked stocks could see surprising weakness, an inflection point for the AI bull market."
+  },
+  {
+   "theme": "IPO template",
+   "view": "Hot IPOs follow the Meta/SpaceX path: hot opening, hard plunge, stabilization."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "ANTHROPIC",
+   "instrument_quoted": "Anthropic IPO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Hot open first, then decline",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Expects a hot opening that may last a day or a few, followed by a price degradation that stabilizes well below the IPO price, like Meta and SpaceX; valuation of $1.25-1.4T on a money-losing business.",
+   "conviction": "medium",
+   "timestamp": "2:00",
+   "quote": "it will follow with a degradation of the price and um uh stabilize somewhere well below where the initial public offering was."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "AI stocks / Nasdaq (no instrument quoted)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "After the Anthropic IPO (Thursday Nov 19)",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Calls the Anthropic IPO a great buy-the-rumor-sell-the-news event; after it the market could see surprising weakness in semis, storage, hyperscalers and AI financiers.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "Once that is done uh I think you could well see a lot of weakness, a surprising weakness in all things AI",
+   "clarity": "vague",
+   "clarity_reason": "\"could well see\" AI weakness after the IPO; hedged, no instrument",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: 'I'm recording this on the Friday before Anthropic is supposed to go public... the 19th, that is to say Thursday', so Friday Nov 13 (3 days before approx_date). AI weakness mapped to NQ since no instrument was quoted."
+}

@@ -1,0 +1,587 @@
+{
+ "video_id": "SBjM_UaQHjY",
+ "channel": "Verified Investing",
+ "title": "Cyber Attacks & NVDA Earnings Keep Market Buyers Away",
+ "video_date": "2026-11-17",
+ "date_source": "estimated",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dosick (Verified Investing, Trading the Close)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia as bellwether",
+   "view": "Nvidia's after-hours earnings pop decides whether the AI trade sees more selling or a near-term bounce."
+  },
+  {
+   "theme": "Cyber attacks weigh on sentiment",
+   "view": "Attacks on banks, airlines and Outlook make investors hesitant to put money to work."
+  },
+  {
+   "theme": "Yields rising",
+   "view": "10-year at 5.15% resistance; rate hikes expected in December and likely January."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 732.44,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     718.99
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Holding Nvidia's after-hours gains avoids more selling",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed below the Nov 5 low (more selling pressure near term) with a long lower wick; Nvidia's reaction decides tomorrow; he closes saying the market is due for a bounce.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "That definitely encourages more selling pressure in the markets in the near term, unless of course Nvidia can hold the gains after hours."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     646.64
+    ],
+    "resistance": [
+     659.94
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed below a rising trend line from the April lows, vulnerable to a confirmed breakdown unless Nvidia lifts it back above.",
+   "conviction": "low",
+   "timestamp": "0:04",
+   "quote": "Be watching the 646 and 64 level tomorrow. Do we close underneath it or do we start gapping up above this trend line at 659.94?"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     465.06,
+     489.78
+    ],
+    "invalidation": null
+   },
+   "condition": "Gap up over 465.06 opens 489.78 intraday",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Confirmed breakdown below a declining trend line; Nvidia's open decides.",
+   "conviction": "low",
+   "timestamp": "0:05",
+   "quote": "If we do, that could be smooth sailing at least intraday tomorrow with a push on the SMH up here to $489 and 78 cents."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": 5.15,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.15
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Yields rallied into 5.15% resistance; with hikes coming in December and January he expects yields higher.",
+   "conviction": "medium",
+   "timestamp": "0:07",
+   "quote": "I still anticipate the way the economy is going that we should be rallying and pushing up higher on the 10-year yield.",
+   "clarity": "vague",
+   "clarity_reason": "Macro expectation, no time frame, stuck at resistance",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3735,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3735
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed below the Nov 2 and Oct 30 pivot lows; RSI 36 room to fall a bit to the declining trend line near 3,735 before a near-term bounce.",
+   "conviction": "medium",
+   "timestamp": "0:08",
+   "quote": "Near term, that does imply that we should be headed down just ever so slightly lower on gold.",
+   "clarity": "clear",
+   "clarity_reason": "Near term should head slightly lower",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 49.8,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     48,
+     49.8,
+     50.5
+    ],
+    "invalidation": null
+   },
+   "condition": "Daily close above $48",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Positive RSI divergence suggests a near-term bottom; a close above 48 escapes the declining trend line toward 49.80 and 50.50.",
+   "conviction": "medium",
+   "timestamp": "0:09",
+   "quote": "Get a daily close above $48 gets price action out from underneath this declining trend line... at least then test the $49.80 level.",
+   "clarity": "clear",
+   "clarity_reason": "Daily close above $48 opens 49.80",
+   "trigger": {
+    "level": 48,
+    "side": "above"
+   }
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 75000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     75000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fourth test of the weekly channel bottom with a daily bottoming tail at the 0.786 fib and RSI under 30; due for a bounce unless a bear flag develops.",
+   "conviction": "medium",
+   "timestamp": "0:11",
+   "quote": "Though I still anticipate a bounce up on the chart of Bitcoin optimistically can push all the way back up here to this low pivot around 75,000",
+   "clarity": "clear",
+   "clarity_reason": "Still anticipates a bounce toward 75k",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     82.21
+    ],
+    "resistance": [
+     96.44,
+     116
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Consolidating on an inverse head and shoulders neckline; Middle East conflict persists so he expects crude to push higher, though a breakdown would target 82.21.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "So I anticipate US oil or actually crude oil in this situation to continue to push back up the chart. Next major resistance at 96 44.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates crude continues higher",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3.1,
+     3.15
+    ],
+    "resistance": [
+     3.65,
+     3.83
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rebounded 2.9% but rejected at the trend line; beat 3.65 for a gap fill near 3.83, he wants to buy 3.10-3.15.",
+   "conviction": "low",
+   "timestamp": "0:13",
+   "quote": "I'm still waiting to be a buyer down here in the 310 315 range."
+  },
+  {
+   "group": "stocks",
+   "ticker": "PANW",
+   "instrument_quoted": "PANW",
+   "price_at_call": 320,
+   "short_term": {
+    "bias": "bearish",
+    "target": 285.95,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     285.95,
+     256
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 285.95,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed below consolidation at the 0.382 fib (320), implying a move to the 50% retrace at 285.95 for a long entry, possibly 256.",
+   "conviction": "medium",
+   "timestamp": "0:14",
+   "quote": "specifically today closing underneath that range of consolidation, implying we're looking to go a little bit lower, which is why I'm eyeing this 50% fib retrace at $285.95",
+   "clarity": "clear",
+   "clarity_reason": "Close below consolidation implies move to 285.95",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "DELL",
+   "instrument_quoted": "DELL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     302,
+     300
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oversold RSI with a near-term bottoming tail; 302 (0.618) and $300 would be a bounce zone, but the bounce may have started early.",
+   "conviction": "low",
+   "timestamp": "0:16",
+   "quote": "That is all the recipe for a near-term technical bounce. Looks like it may have gotten started just a tad bit early",
+   "clarity": "clear",
+   "clarity_reason": "Recipe for near-term technical bounce",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     500,
+     478.89
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off a long-term trend line and $500 today; a break targets the 0.382 fib at 478.89.",
+   "conviction": "low",
+   "timestamp": "0:17",
+   "quote": "keep this trend line on your charts if and when price does break. We're going to be coming down here to the 382 fib retrace at 478 89."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 155.46,
+   "short_term": {
+    "bias": "bullish",
+    "target": 190,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     146.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily RSI 22.5 and a heavy support zone around the 0.618 retrace at 146.50; sell pressure is due for a sharp technical bounce.",
+   "conviction": "medium",
+   "timestamp": "0:21",
+   "quote": "this sort of sell pressure is due for a sharp technical bounce, one that I still see NVIDIA getting back up to this $190 range.",
+   "clarity": "clear",
+   "clarity_reason": "Due for sharp bounce back toward 190",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CHWY",
+   "instrument_quoted": "CHWY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 33.18,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     22.93
+    ],
+    "invalidation": null
+   },
+   "condition": "Daily close above the declining neckline (~22.93)",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Year-long inverse head and shoulders still intact; a neckline break measures to 33.18.",
+   "conviction": "low",
+   "timestamp": "0:19",
+   "quote": "Should a daily close occur above this declining neckline right here on your chart. A huge move up to $33 and 18 cents."
+  }
+ ],
+ "notes": "Recorded as Nvidia released earnings after the close (Nov 17 per other sources); Green Monday 'next Monday'. No date/weekday stated; listing kept. ServiceNow support levels (86/83.75) quoted look misheard relative to its price; skipped."
+}

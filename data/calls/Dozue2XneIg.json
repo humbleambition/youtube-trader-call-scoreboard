@@ -1,0 +1,510 @@
+{
+ "video_id": "Dozue2XneIg",
+ "channel": "tastylive",
+ "title": "Chips Fight Back After a 12% Drop: Today's Trade Ideas | Friday Nov 06 Live Trading",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive Trade of the Day hosts (Danielle, Jamal Chandler, Gus, Errol Coleman, Chris Vecchio, Ilya/Elias Bavec)",
+ "macro_themes": [
+  {
+   "theme": "Bounce needs follow-through",
+   "view": "After the worst day of the year, today's ~1.5% Nasdaq bounce is not enough for a short-covering rally; many call it a dead cat bounce."
+  },
+  {
+   "theme": "Earnings destruction",
+   "view": "Stocks moving 1.5-2x their expected move after earnings (GOOGL, META, INTC, MCHP) tend to keep falling."
+  },
+  {
+   "theme": "Chop after deleveraging",
+   "view": "Historically after a Nasdaq oversold reading the next 1-3 months are choppy; odds of a further 5% drop over a month ~57%, 10% ~40%."
+  },
+  {
+   "theme": "Sentiment shift, not the election",
+   "view": "The AI capex narrative flipped from bullish to fearful since early October; the election just removed event risk and let it unfold."
+  },
+  {
+   "theme": "Economy and bonds",
+   "view": "Business investment carries the economy while consumers lag; slowing investment points to lower yields, less Fed tightening, and support for precious metals."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ put verticals / NQ futures (micro Nasdaq)",
+   "price_at_call": 27064,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     27300
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Ilya: a major Nasdaq level broke and today's retest is failing to build momentum on the 4-hour; he added to QQQ put vertical shorts this week and may add more. Errol shorted micro Nasdaq at the 27,300 value-area high.",
+   "conviction": "medium",
+   "timestamp": "81:45",
+   "quote": "we're already failing to continue to build momentum against these levels. So, this looks very, very soggy.",
+   "clarity": "clear",
+   "clarity_reason": "Retest failing, 'very soggy'; added to Nasdaq shorts",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY put verticals / ES (Dec) / SPX iron condors",
+   "price_at_call": 7359,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7360,
+     7050,
+     7000
+    ],
+    "resistance": [
+     7800
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Ilya sits in SPY put verticals as the rebound is tepid even after a strong jobs report; Chris instead sells a 7050-7075 / 7800-7825 iron condor expecting chop, with 7360 (June low) the closing line in the sand.",
+   "conviction": "medium",
+   "timestamp": "79:15",
+   "quote": "I'm sitting in spy put verticals and there's really no reason to do anything other than to continue to sit in them",
+   "clarity": "vague",
+   "clarity_reason": "Position report on SPY puts; co-host expects chop",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": 532,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 550,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     550
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Danielle: strong daily uptrend with stacked moving averages and a squeeze setup; buy now and add near the 50-day SMA; 530/550/570 call butterfly targeting prior resistance 550 with big open interest.",
+   "conviction": "medium",
+   "timestamp": "7:30",
+   "quote": "I'll take a buy now, and if it falls a little bit further down into this zone at the 50 simple... I would add",
+   "clarity": "clear",
+   "clarity_reason": "Buying now with a butterfly targeting 550",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MCHP",
+   "instrument_quoted": "MCHP",
+   "price_at_call": 55,
+   "short_term": {
+    "bias": "bearish",
+    "target": 50,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Danielle: post-earnings 'earnings destruction' down twice the expected move on high volume, breaking support after support; puts targeting the prior low near 50.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "the next price target is now going to be this prior low, and that's going to come in right around 50.",
+   "clarity": "clear",
+   "clarity_reason": "Next price target the prior low near 50",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "DKNG",
+   "instrument_quoted": "DKNG",
+   "price_at_call": 17.87,
+   "short_term": {
+    "bias": "bullish",
+    "target": 18,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 20,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     17.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gus: earnings drop looks overblown, dip buyers already lifting it from the mid-16s; brand strength in prediction markets; Dec 18 17.5/20 bull put spread needs a gradual climb over 20 (breakeven 18.39).",
+   "conviction": "medium",
+   "timestamp": "42:45",
+   "quote": "DraftKings looking to chase down 18 by the end of the day today, and then all we need is just a nice gradual ascent back over 20",
+   "clarity": "clear",
+   "clarity_reason": "Looking for DKNG to reach 18 by end of day",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX (Nov VIX futures/calls)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 25,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     25,
+     27,
+     30
+    ],
+    "invalidation": null
+   },
+   "condition": "If the market turns red on the day, VIX Nov futures could reach 25-27, maybe a 30 print on spot",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Jamal bought laddered 26/28/30 Nov VIX calls as a near-term downside hedge while short Dec/Jan vol.",
+   "conviction": "low",
+   "timestamp": "24:45",
+   "quote": "if we went red on the day, I bet you could see VIX get to 25, maybe 27.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on the market turning red, no price level",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (100-oz futures)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Ilya: gold is trying to break out and re-anchor; slowing economy implies lower yields and less Fed tightening, and metals attract capital leaving tech.",
+   "conviction": "medium",
+   "timestamp": "84:15",
+   "quote": "I'm going to stay long this for now... it does seem like gold is attempting to mount a pickup here",
+   "clarity": "vague",
+   "clarity_reason": "Staying long; gold 'attempting' a pickup",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver (100-oz futures)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ilya: silver broke the 4-hour range and is holding it from the underside, trying to turn, though choppy.",
+   "conviction": "low",
+   "timestamp": "87:45",
+   "quote": "So, it looks like we're trying to make a turn. Choppy though it is in precious metals.",
+   "clarity": "vague",
+   "clarity_reason": "'Trying to make a turn, choppy'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "6A",
+   "instrument_quoted": "Australian dollar futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ilya flipped short after a violent turn lower and possible top of a major trend; may bounce at support first.",
+   "conviction": "low",
+   "timestamp": "88:30",
+   "quote": "maybe we'll get a little bit of a bounce, but it looks like there is a larger turn here.",
+   "clarity": "vague",
+   "clarity_reason": "Allows a near-term bounce before the larger turn lower",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "6E",
+   "instrument_quoted": "euro futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ilya stays long the euro as it consolidates near lows and tries to find a bottom despite the NFP sell-off.",
+   "conviction": "low",
+   "timestamp": "89:30",
+   "quote": "Still seems to be trying to find a bottom despite today's NFP inspired sell-off.",
+   "clarity": "vague",
+   "clarity_reason": "'Trying to find a bottom'; no committed direction",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US yields",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Ilya: economic wear and lagging consumption mean business-investment slowdown leaves no support, pointing higher for bonds (lower yields) and less Fed tightening.",
+   "conviction": "low",
+   "timestamp": "87:00",
+   "quote": "this all points higher for bonds, suggests the Fed is not likely to do as much tightening as the markets feared"
+  },
+  {
+   "group": "stocks",
+   "ticker": "UNH",
+   "instrument_quoted": "UNH",
+   "price_at_call": 400,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     360,
+     350
+    ],
+    "resistance": [
+     430,
+     440,
+     460
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Chris: non-tech names should be relatively insulated; 42-day 350/360 - 430/440 short iron condor around a choppy 360-460 range.",
+   "conviction": "low",
+   "timestamp": "72:00",
+   "quote": "we're trading at 400 pretty close to the midpoint of this recent trading range."
+  }
+ ],
+ "notes": "Title says Friday Nov 06 live trading; hosts say 'It's Friday' and mention today's jobs report: Fri Nov 6, 2026. Multi-host show; one call per ticker merged across hosts. Jamal's segment repeats the separate video ChGp2MdDpPQ. NQ price_at_call 27,064 is NQ futures per Errol; NQ resistance in NQ futures units. ES price 7359 is today's ESZ6 open."
+}

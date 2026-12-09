@@ -1,0 +1,62 @@
+{
+ "video_id": "i0dhEf5U-Ls",
+ "channel": "tastylive",
+ "title": "Cem Karsan Explains Why All That News Didn’t Move the Market",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Cem Karsan (Kai Wealth)",
+ "macro_themes": [
+  {
+   "theme": "Options flows over macro",
+   "view": "Despite the Jensen scandal, a Microsoft hack and a Democratic sweep, the S&P is only ~2% off highs because the options carry trade (vol selling, dealer delta buyback) dominates."
+  },
+  {
+   "theme": "Friday/Monday unpinning risk",
+   "view": "The only way the vol-suppression machine unpins is bad news meeting illiquidity on a Friday into Monday; low probability."
+  },
+  {
+   "theme": "December OpEx then macro",
+   "view": "Supportive flows build into December OpEx (five weeks away) with Thanksgiving vol compression; after that, likely early January, macro becomes dominant again."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / SPX options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Massive put skew and record December open interest create a reflexive vol-selling and delta-buyback loop that supports the index into December OpEx; macro weighs once those flows fade in January.",
+   "conviction": "medium",
+   "timestamp": "0:09",
+   "quote": "if you're playing trying to fight that tape in the face of these flows, the odds are not working in your favor."
+  }
+ ],
+ "notes": "Date: \"this Friday after... the PPI\" and \"post midterm... last week\" -> Friday 2026-11-13. Long-term bearish is inferred from \"eventually this isn't going to weigh on markets\" / macro getting heavier; low conviction."
+}

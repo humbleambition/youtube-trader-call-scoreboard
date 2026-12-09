@@ -1,0 +1,266 @@
+{
+ "video_id": "yAKGnfSZU_s",
+ "channel": "StockedUp",
+ "title": "This Nvidia News Is Insane…",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Tom and Mike)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia scandal",
+   "view": "Jensen Huang under investigation over an affair with an alleged Chinese spy; money rotated out of NVDA into the rest of the market as SPY rallied 2.4%."
+  },
+  {
+   "theme": "Iran",
+   "view": "Trump says a return to war is unlikely if talks progress, but Rubio calls Iran's demands outrageous and a breakthrough is not near."
+  },
+  {
+   "theme": "CPI risk",
+   "view": "Consensus sees higher headline and core CPI tomorrow; every 2026 CPI release saw SPY decline the day before or the day of."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     749,
+     750
+    ],
+    "resistance": [
+     755,
+     756,
+     765,
+     770
+    ],
+    "invalidation": null
+   },
+   "condition": "Break of 755 early could fill the gap to 755-756 and test 770 if 765 breaks; a breakdown below 749-750 targets recent lows.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Blasted through the 742-744 resistance range at the open, but still in a downtrend from all-time highs with CPI tomorrow.",
+   "conviction": "medium",
+   "timestamp": "6:15",
+   "quote": "for tomorrow there's a very clear resistance in play at $755. If we're able to see that break early on I would not be surprised if the spy tried to actually fill its gap"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     683.65
+    ],
+    "invalidation": null
+   },
+   "condition": "If QQQ fails to reach 683.65 by Tuesday's close.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "VXN fell from above 38 to below 30 in three sessions (QQQ fell the next day in 9 of 12 cases); after 6% drops without recovering the base high, QQQ declined further over 10 days in 15 of 17 cases.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "This pattern would repeat if QQQ fails to reach $683.65 by Tuesday's close. In 15 of the 17 previous cases, QQQ experienced further declines",
+   "clarity": "vague",
+   "clarity_reason": "historical stats on a condition over 10 days, not own expectation",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "UMAC",
+   "instrument_quoted": "UMAC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     13.7
+    ],
+    "invalidation": null
+   },
+   "condition": "Push past today's high of 13.70.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the critical $12 resistance and closed +13%; bouncing off a large historical support range.",
+   "conviction": "medium",
+   "timestamp": "11:45",
+   "quote": "I'm looking for another good relief bounce past the high of day today again at $13.70",
+   "clarity": "clear",
+   "clarity_reason": "looking for another relief bounce tomorrow past 13.70",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "DIS",
+   "instrument_quoted": "DIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 124.5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     124,
+     125
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Strong short-term trend with weak SPY correlation, Adobe gen-AI partnership news; expects a retest of the 124-125 range high ahead of mid-November earnings.",
+   "conviction": "medium",
+   "timestamp": "13:45",
+   "quote": "As I watch it rise over the next few days, I think that we could pop up and test that recent high.",
+   "clarity": "clear",
+   "clarity_reason": "expects short-term push higher over next few days to test 124-125",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "UFO",
+   "instrument_quoted": "UFO (space ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Space stocks ripping on a shift to risk-on; ETF well off recent highs in a high-growth, hyped industry.",
+   "conviction": "low",
+   "timestamp": "12:45",
+   "quote": "as we are seeing a bit of a shift to risk on stocks, I do think the space group uh does have a lot to benefit",
+   "clarity": "vague",
+   "clarity_reason": "on the radar, space group could benefit; no firm short-term call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ADBE",
+   "instrument_quoted": "ADBE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     220
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$703K in-the-money March 2027 210/220 call debit spread at key support plus the Disney partnership; hosts like the setup while above 220.",
+   "conviction": "medium",
+   "timestamp": "17:45",
+   "quote": "As long as Adobe can pretty much stay above this key support range around, you know, 220, it's it's sitting pretty solid right now."
+  }
+ ],
+ "notes": "Hosts mention Hegseth's press conference \"Tuesday\" as \"tomorrow\" and CPI \"tomorrow\", so Monday Nov 9, 2026. XLE discussed as on the radar without a bias."
+}

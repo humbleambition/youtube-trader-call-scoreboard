@@ -1,0 +1,187 @@
+{
+ "video_id": "CeOyIC60eyA",
+ "channel": "Geeks of Finance",
+ "title": "Market Gamma Is Reaching Extremes - Here's What Comes Next",
+ "video_date": "2026-11-01",
+ "date_source": "estimated",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Extreme negative gamma",
+   "view": "SPX and QQQ gamma exposure near -1.7B, an extreme that often precedes at least a temporary mean-reversion bounce."
+  },
+  {
+   "theme": "Volatility regime",
+   "view": "VIX has made higher lows for months; the question is whether it breaks above 24 into a high-vol regime or vol sellers push it back to 16-17."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX options / SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7500
+    ],
+    "resistance": [
+     7650
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Friday bounce came off the bottom of the 7500-7650 negative GEX range; similar -1.7B reading in mid-October produced a multi-day mean-reversion bounce; buying at 7600/7700 strikes late Friday.",
+   "conviction": "low",
+   "timestamp": "1:55",
+   "quote": "You often times will see mean reversion, especially from the negative side, even if just temporary. So, we're going to be watching Monday morning",
+   "clarity": "vague",
+   "clarity_reason": "Generic 'often see mean reversion'; will watch Monday",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX index",
+   "price_at_call": 19.72,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     16,
+     17
+    ],
+    "resistance": [
+     24
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Spike to ~24 faded into the close; rising lows argue for more vol, while vol sellers have sold every move above 20 since April.",
+   "conviction": "medium",
+   "timestamp": "4:25",
+   "quote": "Are we going to breach this high above 24 and reenter a period of elevated volatility... or will vol sellers hold on firm here... To be determined"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     500
+    ],
+    "resistance": [
+     600
+    ],
+    "invalidation": null
+   },
+   "condition": "A reclaim of 600 would repair the damage.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Big gamma concentrations at the 500 and 600 strikes bracket price into the Nov 3 earnings after a 10.8% drop.",
+   "conviction": "medium",
+   "timestamp": "6:20",
+   "quote": "Our bet is that we're going to continue trading within this zone... I think we're more likely than not trading within these two major levels.",
+   "clarity": "clear",
+   "clarity_reason": "States bet that AMD keeps trading inside 500-600 into earnings",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU shares",
+   "price_at_call": 884.69,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     860
+    ],
+    "resistance": [
+     950,
+     1000
+    ],
+    "invalidation": null
+   },
+   "condition": "If 860 holds and it reclaims the declining 50-day EMA.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Only down 5.3% on Friday; still positive GEX with big exposure at 950/1000 and 860 support holding.",
+   "conviction": "low",
+   "timestamp": "7:20",
+   "quote": "given another couple of weeks, we could see the potential for some momentum to the upside if these current levels hold."
+  }
+ ],
+ "notes": "Recorded the weekend after Friday Oct 30 ('the month of October ended... Friday's trading session', 'watching Monday morning'); recording day not stated, listing date kept. Strategy P&L ($28,280 October) is a position report."
+}

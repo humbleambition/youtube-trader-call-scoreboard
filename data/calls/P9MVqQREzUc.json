@@ -1,0 +1,65 @@
+{
+ "video_id": "P9MVqQREzUc",
+ "channel": "tastylive",
+ "title": "Don't Fear Volatility, Fade it Like a Pro: Noel Smith",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Noel Smith (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Fed looking backwards",
+   "view": "Hawkish Fed speak clashes with falling oil, crack spreads and copper; rate hikes are unlikely to be sustained through next September."
+  },
+  {
+   "theme": "Correlation selloff",
+   "view": "All 11 sectors fell, including utilities and staples; gold sold off despite falling rates. Exchanges and market makers (CBOE, Virtu) benefit from the volume."
+  },
+  {
+   "theme": "Fade volatility",
+   "view": "With VIX near 30 implying ~2% daily moves, a defined-risk short-vol trade is a better bet than picking bottoms."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 30,
+   "short_term": {
+    "bias": "bearish",
+    "target": 22,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Volatility mean-reverts; VIX near 30 implies too much realized movement for a holiday week, so he is fading it with VIX put spreads and 1x2 put spreads.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "VIX coming from, you know, just under 30 to, you know, maybe low 20s in the next 5 days.",
+   "clarity": "clear",
+   "clarity_reason": "Expects VIX from ~30 to low 20s in the next 5 days and is trading VIX put spreads on it",
+   "trigger": null
+  }
+ ],
+ "notes": "No date stated; \"a three and a half day week next week\" (Thanksgiving), the IPO \"yesterday\" (Anthropic, Thu Nov 19) and talk of Fridays pin Friday Nov 20, 2026. E-mini S&P down almost 100 at the time. Target \"low 20s\" recorded as 22."
+}

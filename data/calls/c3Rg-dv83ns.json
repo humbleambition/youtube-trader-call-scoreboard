@@ -1,0 +1,198 @@
+{
+ "video_id": "c3Rg-dv83ns",
+ "channel": "Geeks of Finance",
+ "title": "Where The Options Market is Pointing Next",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Anthony and Sean (Geeks of Finance)",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma sell-off",
+   "view": "The S&P fell 2% to 7,175.89 after a failed gap up, sitting in strongly negative GEX; much rolls off into November OPEX, with the next big gamma at 7,000."
+  },
+  {
+   "theme": "Volatility spike",
+   "view": "VIX in positive GEX with targets at 30/35/40, but bearish option flow on a green VIX day is a contrarian sign participants may be positioning for a rebound."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     25
+    ],
+    "resistance": [
+     30,
+     35,
+     40
+    ],
+    "invalidation": null
+   },
+   "condition": "Hold above 30 targets the 35-40 strikes; a move below 25 looks more bullish for stocks.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX has five straight green sessions in positive GEX with most gamma at 30, but bearish cumulative flow is a contrarian signal.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "If we get past 30 and we can hold above 30, that could lead to these higher strikes."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 645,
+   "short_term": {
+    "bias": "bullish",
+    "target": 660,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     640,
+     630,
+     625
+    ],
+    "resistance": [
+     650,
+     660,
+     680
+    ],
+    "invalidation": null
+   },
+   "condition": "QQQ reaches the 640 GEX cluster and bounces",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "QQQ closed at 645 heading into a large net-GEX cluster at 640 with positive net flow; in negative GEX, bounces can be violent.",
+   "conviction": "medium",
+   "timestamp": "6:10",
+   "quote": "I could definitely see one scenario that I believe is a likely scenario where we see QQQ bounce off of 640 and potentially go up to retest some of these higher strikes, you know, 660",
+   "clarity": "clear",
+   "clarity_reason": "Calls a bounce off 640 toward 660 a likely scenario",
+   "trigger": {
+    "level": 640,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": 257.18,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     255,
+     257.1
+    ],
+    "resistance": [
+     260,
+     270
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Amazon has held near 260 for months, closed at its 50-day EMA with upside-skewed gamma and $9.8M bullish flow; they keep rolling short 260 puts while it holds 255-270.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "we're going to continue rolling as long as Amazon can hang out around this 255 to 270 area.",
+   "clarity": "vague",
+   "clarity_reason": "Position-management condition (as long as it holds 255-270), not a stated forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": 489.17,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     450,
+     400
+    ],
+    "resistance": [
+     500,
+     600
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Large gamma at 500 sandwiched between 400 and 600 should keep AMD range-bound into year end; he models selling Dec 500 puts hedged with Jan 470 puts.",
+   "conviction": "medium",
+   "timestamp": "7:20",
+   "quote": "I really think this is probably the range for AMD heading into the end of the year, unless there's a massive reversal in market momentum"
+  }
+ ],
+ "notes": "Date from context: negative GEX 'rolling off today and tomorrow into the November OPEX' (Friday Nov 20) and Nov 20 Amazon puts closed today, so Thursday Nov 19 after the close. S&P close 7,175.89 and a 7,000 gamma level noted without a stated forecast (no ES call)."
+}

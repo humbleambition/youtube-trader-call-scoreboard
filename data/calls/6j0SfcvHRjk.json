@@ -1,0 +1,101 @@
+{
+ "video_id": "6j0SfcvHRjk",
+ "channel": "Ricky Gutierrez",
+ "title": "Is This The Stock Market Crash We Were Waiting For?",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Big-tech earnings",
+   "view": "GOOGL missed and fell ~10% while keeping heavy capex; MSFT beat; ServiceNow down ~16-18% on growth concerns."
+  },
+  {
+   "theme": "Stealth tech bear market",
+   "view": "Several tech names, including Meta (-22%), are in bear-market territory; AI-bubble fear is a live debate."
+  },
+  {
+   "theme": "Macro data",
+   "view": "PCE and Q3 GDP tomorrow; watching whether GDP turns negative."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "10% drop after a miss: a discount for bulls, but after a 100% rally and amid AI-bubble fear; viewer must decide.",
+   "conviction": "low",
+   "timestamp": "0:40",
+   "quote": "I see both sides of it... how are you not going to buy the dip on Google at a 10% discount?"
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     550
+    ],
+    "resistance": [
+     675
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 22% from 797.80 high; recurring support near 550 and resistance near 675; over-investment concerns.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "We have a common support range at lows of 550. We'll see if it finds a support there again"
+  }
+ ],
+ "notes": "Recorded evening after FOMC (Wed Oct 28) with MSFT/GOOGL results out; Nasdaq futures down 1.3%. Reported trades (GOOGL, MSFT, NOW, ORCL) are recaps. No directional commitment."
+}

@@ -1,7 +1,7 @@
 {
  "video_id": "ev6mEKNHGA8",
  "channel": "Verified Investing",
- "title": "Bitcoin Keeps Knocking On This Level. Here\u2019s What Happens If It Breaks.",
+ "title": "Bitcoin Keeps Knocking On This Level. Here’s What Happens If It Breaks.",
  "video_date": "2026-10-23",
  "date_source": "listing",
  "recorded_when": "unknown",
@@ -52,7 +52,13 @@
    "reason": "Repeated tests of horizontal support plus a broken inclining trend line make a near-term breakdown likely.",
    "conviction": "medium",
    "timestamp": "0:02",
-   "quote": "all of which points towards we could be breaking this level in the near term."
+   "quote": "all of which points towards we could be breaking this level in the near term.",
+   "clarity": "clear",
+   "clarity_reason": "Repeated tests point to a near-term break; below 80,524 heads to ~75,000",
+   "trigger": {
+    "level": 80524,
+    "side": "below"
+   }
   },
   {
    "group": "crypto",
@@ -130,7 +136,10 @@
    "reason": "Consolidating on top of support with a possible right shoulder forming.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "That could put the price down in Solana down here at 8388 um in the near term if this does end up breaking."
+   "quote": "That could put the price down in Solana down here at 8388 um in the near term if this does end up breaking.",
+   "clarity": "vague",
+   "clarity_reason": "Possible H&S; 'could' drop 'if this does end up breaking'",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -169,7 +178,10 @@
    "reason": "Failed weekly bullish consolidation, rejected at broken trend line; making a beeline to 7.3 cents.",
    "conviction": "medium",
    "timestamp": "0:06",
-   "quote": "it looks like a Dogecoin is already making a bee line straight down there to that level."
+   "quote": "it looks like a Dogecoin is already making a bee line straight down there to that level.",
+   "clarity": "clear",
+   "clarity_reason": "Says it is already making a beeline down to 7.3 cents",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -204,7 +216,10 @@
    "reason": "Expects chop near minor support then next decline to the 50% fib retrace, meeting a trend line around Nov 24 for a bounce.",
    "conviction": "low",
    "timestamp": "0:07",
-   "quote": "we likely could start chopping sideways for a couple days and then the next decline occurs"
+   "quote": "we likely could start chopping sideways for a couple days and then the next decline occurs",
+   "clarity": "vague",
+   "clarity_reason": "'Likely could' chop then decline, conditional on reaching a level",
+   "trigger": null
   }
  ],
  "notes": "BNB 50% fib level not stated as a number. DOGE quoted in cents, converted to USD."

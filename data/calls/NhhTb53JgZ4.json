@@ -1,0 +1,145 @@
+{
+ "video_id": "NhhTb53JgZ4",
+ "channel": "Meet Kevin",
+ "title": "here we go, push it: SK Hynix, Hood, Enphase, Visa, Cake, Seagate, Teradyne Earnings",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Margin debt slowdown",
+   "view": "BofA warning on slowing margin debt growth is overblown; levels look like a mid-cycle rally, not a permanent peak."
+  },
+  {
+   "theme": "Credit spreads peaked",
+   "view": "High-yield spreads have likely peaked, which is bullish for the market."
+  },
+  {
+   "theme": "Catalysts ahead",
+   "view": "With the election and Fed (tomorrow) out of the way and a possible Iran deal, things could do well."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "HOOD",
+   "instrument_quoted": "HOOD",
+   "price_at_call": 92,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     69,
+     70
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Better entry in the 70s or 69, or after an Iran deal / Bitcoin rally.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Q3 miss on monthly active users and EPS, rising credit-loss provisions from the Gold card; PEG about 2, only a 5-10% discount; stock in down momentum and tied to the Bitcoin cycle, so he would wait for the 70s/69.",
+   "conviction": "medium",
+   "timestamp": "45:00",
+   "quote": "Right now, we're just sort of in a little bit of a down momentum argument.",
+   "clarity": "vague",
+   "clarity_reason": "bullish on HOOD, only waiting for a better entry; bearish inferred",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": 600,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     602
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Beat across the board with 50.7% margins and strong pricing power, yet trades near a 0.5 PEG after falling 7-8%; would wait for the earnings call.",
+   "conviction": "low",
+   "timestamp": "37:00",
+   "quote": "It trades for a half peg. There's a lot of bearishness in this."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": 80000,
+   "short_term": {
+    "bias": "bullish",
+    "target": 102000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If there is a deal on Iran.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "An Iran deal would send Bitcoin to $102,000 quickly; currently rubber-banding around 80,000 and slowing.",
+   "conviction": "medium",
+   "timestamp": "45:00",
+   "quote": "if there's a deal on Iran, I think Bitcoin will skyrocket up to $102,000 really well, really quickly.",
+   "clarity": "vague",
+   "clarity_reason": "conditional on an Iran deal, no price level",
+   "trigger": null
+  }
+ ],
+ "notes": "Closing live stream; host says \"Fed's done after tomorrow\" and reviews Robinhood's 10/27 release, so Tuesday Oct 27, 2026 (Fed Oct 28). No explicit weekday. BTC price_at_call is the ~80,000 line he cites. Earnings results (ENPH, V, CAKE) were recaps only."
+}

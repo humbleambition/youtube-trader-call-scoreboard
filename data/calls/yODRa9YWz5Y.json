@@ -1,0 +1,367 @@
+{
+ "video_id": "yODRa9YWz5Y",
+ "channel": "Verified Investing",
+ "title": "Tech COLLAPSE Resumes: Bitcoin Plunges Before Anthropic IPO",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway and Verified Investing team (Drew, Lawton, Jake, Nick)",
+ "macro_themes": [
+  {
+   "theme": "IPO liquidity pull",
+   "view": "Bitcoin dropped ~28% into both the SpaceX and Anthropic IPOs; may be capital rotating toward the IPO rather than a new bear market."
+  },
+  {
+   "theme": "Nvidia leadership turmoil",
+   "view": "Uncertainty over whether Jensen Huang returns is weighing on chips; bad earnings could trigger a head-and-shoulders collapse."
+  },
+  {
+   "theme": "Hawkish Fed and yields",
+   "view": "93% odds of a December hike; PPI still ~5% y/y; 10y yields likely to push higher."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": 5.14,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 5.3,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     5.021
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Drew: hike odds high and PPI still ~5% y/y, so the 10y should push toward 5.3% with 5.021% as the near-term floor, pressuring small caps.",
+   "conviction": "medium",
+   "timestamp": "6:55",
+   "quote": "What I anticipate happening over the coming weeks is on the 10-year yield we could push up to this 5.3%"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 748,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     745,
+     731
+    ],
+    "resistance": [
+     750
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPY opens and is rejected at 750, it acts as resistance with 745 intraday support; a rejection at the 200-day on bad AI news could test 731",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Jake: VIX above 20 with traders buying index puts ahead of Nvidia earnings; SPY lost 750 premarket.",
+   "conviction": "low",
+   "timestamp": "10:50",
+   "quote": "If we sell and get rejected from this level, we could come down to test this 731 level should we get bad news",
+   "clarity": "vague",
+   "clarity_reason": "'could' test 731 if rejected and bad news; no clean break level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Nvidia reports bad earnings, the head and shoulders triggers and the stock collapses",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gareth: holding a major late-2024/early-2025 pivot; Lawton: bad earnings would trigger the H&S.",
+   "conviction": "low",
+   "timestamp": "8:40",
+   "quote": "imagine if Nvidia has bad earnings, you'll see this chart, this head and shoulders pattern trigger and this thing is going to absolutely collapse."
+  },
+  {
+   "group": "stocks",
+   "ticker": "UAL",
+   "instrument_quoted": "UAL",
+   "price_at_call": 109.31,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     104.24
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If UAL plunges into the 104.24 gap fill, expect a $1-1.50 bounce",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Drew: some investors may exit airlines after Friday's FAA disruption; gap fill and pivots near 100-104 are support.",
+   "conviction": "low",
+   "timestamp": "15:00",
+   "quote": "I anticipate we could see a bounce anywhere about a dollar to a dollar 50 when and if price plunges into that gap fill level."
+  },
+  {
+   "group": "stocks",
+   "ticker": "LITE",
+   "instrument_quoted": "LITE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     507
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy if it falls to the ~507 pivot low",
+   "action": "buy",
+   "entry": 507,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lawton: down ~7% premarket; the post-AI-collapse low near 507 is a buy level.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "If it comes down to this low pivot... I would be looking to pick some up around 507."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRVL",
+   "instrument_quoted": "MRVL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     132.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy if it falls to the ~132.50 pivot low",
+   "action": "buy",
+   "entry": 132.5,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lawton: chart nearly identical to LITE (Marvell buying Lumentum); buy at the AI-selloff low.",
+   "conviction": "low",
+   "timestamp": "16:20",
+   "quote": "Should it come down to the pivot low... at around 132.50, I will be a buyer there."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS",
+   "price_at_call": 106.29,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     100,
+     92.26,
+     81.53
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Day scalp near 100; swing buys in the 80-90 zone (92.26 gap fill, 81.53 Fib)",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Jake: volatile neocloud; $100 handle for a quick scalp, deeper swing support at the gap fill and Fib 0.236.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "I do expect some support at the $100 handle for a quick day scalp."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SNDK",
+   "price_at_call": 825,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     735,
+     675
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy zone 735-675 (prior Feb-May shelf), possibly hit today or tomorrow",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gareth: prior consolidation floor from February to May is a day and swing trade level.",
+   "conviction": "medium",
+   "timestamp": "19:00",
+   "quote": "The level I'm watching is anything between $735 and $675... this becomes not only a good day trade, but also a good swing trade."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     58000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nick: two wick levels are the lines in the sand, then the ~58,000 bear-market low; drop may mirror the pre-SpaceX-IPO liquidity pull.",
+   "conviction": "low",
+   "timestamp": "12:40",
+   "quote": "if we lose that, well then the line in the sand is going to be the bear market low of Bitcoin right around $58,000."
+  }
+ ],
+ "notes": "\"Happy Monday\" plus Green Monday \"next Monday, November 23rd\", Nvidia earnings \"tomorrow\" and Anthropic debuting Thursday pin Monday Nov 16 (listing estimate Nov 14). Gareth quotes Nvidia \"around $58\" (likely misheard). MSTR $100 support mentioned only as a level."
+}

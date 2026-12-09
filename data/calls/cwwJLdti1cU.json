@@ -1,0 +1,259 @@
+{
+ "video_id": "cwwJLdti1cU",
+ "channel": "TheTechnicalTraders",
+ "title": "New major warning signal for stocks and metals",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Chris Vermeulen (TheTechnicalTraders)",
+ "macro_themes": [
+  {
+   "theme": "AI capex and debt",
+   "view": "Tech giants are raising tens of billions in debt; neocloud worries and a quick ETF launch suggest the theme may be late-stage."
+  },
+  {
+   "theme": "Semiconductor topping risk",
+   "view": "SMH shows three surges and distribution volume typical of a topping phase; either one euphoric 50% push or a major haircut, so wait for a signal."
+  },
+  {
+   "theme": "Yields long-term up",
+   "view": "Bonds have one more small bull-flag push (yields dip a bit), but the long-term trend in yields is up, especially if oil spikes toward $120."
+  },
+  {
+   "theme": "Precious metals bleed-out",
+   "view": "Gold, silver and palladium are fading out of favor; host wants lower prices (silver ~$40) to buy physical for the long term."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Topping-phase pattern with distribution volume and lower highs; could be a giant bull flag for a final euphoric push (~50%) or break the horizontal low and get ugly.",
+   "conviction": "low",
+   "timestamp": "0:02",
+   "quote": "Semiconductors, the SMH, could rally 50%, which we'll see if that happens or not, or it is obviously going to have a massive haircut"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "bond market chart (bond ETF price, inverse of yields)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Two bull flags in bonds with measured moves pointing to the same target near the 150-day average, so bonds push a little higher and yields dip a bit more; long-term yield trend is up.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "I am expecting the bond market to push a little bit higher, which means we are going to see yields pull back just a little bit more",
+   "clarity": "clear",
+   "clarity_reason": "States he expects bonds higher and yields to pull back a bit more",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oil up 1.8% and coiling under resistance; a Middle East flare-up could make it break out, possibly toward $120.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "building pressure to pop and move higher potentially if things get a little crazy over in the Middle East again",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on Middle East flare-up, no price level",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Small bounce after a breakdown, stalling while clinging to $4,000 support; short-term trend and momentum down on the 30-minute chart.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "Kind of stalling out, trying to cling onto this 4,000 support level. The short-term trend is down",
+   "clarity": "vague",
+   "clarity_reason": "Describes short-term downtrend; 'could fall' hedged",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 39,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     40,
+     39,
+     36
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Series of bear flags after a euphoric run with volume drying up; measured move to ~$39, key level ~36; would start buying physical near $40 for the long term.",
+   "conviction": "medium",
+   "timestamp": "0:08",
+   "quote": "If we do have selling in the stock market or some panic selling, it's probably going to start to pick up speed ... we've got about $39 downside target on silver",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on stock market selling, no price level",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "PA",
+   "instrument_quoted": "palladium",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke a critical level with lower highs and lower lows, showing weak precious-metals demand; host wants metals to keep falling for a better entry.",
+   "conviction": "low",
+   "timestamp": "0:09",
+   "quote": "We want to see metals continue to fall down to give us a new entry price at a much lower level"
+  }
+ ],
+ "notes": "Host says 'Wednesday October 28th', Fed decision day. Bond chart instrument not named (likely TLT-type bond price); bias recorded on TNX as the inverse (bonds up = yields down)."
+}

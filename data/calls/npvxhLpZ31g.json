@@ -1,0 +1,150 @@
+{
+ "video_id": "npvxhLpZ31g",
+ "channel": "Money Making Market",
+ "title": "🚨WARNING!!! WE LIKE TO BOUNCE AT THESE LEVELS...",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Money Making Market host",
+ "macro_themes": [
+  {
+   "theme": "Expected-move framework",
+   "view": "SPY hit the lower weekly expected move on day one of the week; the market lands inside the weekly range 68% of the time by Friday."
+  },
+  {
+   "theme": "VIX spike stat",
+   "view": "VIX up 18.71% in a day implies an 85% chance of an SPY up day within two sessions, but the dollar breaking out is a risk."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     739.52,
+     729.84
+    ],
+    "resistance": [
+     750.06
+    ],
+    "invalidation": null
+   },
+   "condition": "A two-hour higher low/curl up would flip it to test the high",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Two-hour chart turned negative and continuation lower is the most probable path, though he watches for a 30-minute divergence trap at the lower weekly expected move and notes the 85% up-day VIX stat.",
+   "conviction": "low",
+   "timestamp": "10:00",
+   "quote": "And overall, downside is the big thing here, right? Downside, downside, downside. That's why we said that this is the most probable situation.",
+   "clarity": "clear",
+   "clarity_reason": "\"downside, downside, downside\"; most probable path lower",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 647.42,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     647.42
+    ],
+    "resistance": [
+     676.08
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ has not yet reached its weekly expected move and has a gap to close, so it may need to go a bit lower, possibly tomorrow, before any divergence.",
+   "conviction": "low",
+   "timestamp": "6:00",
+   "quote": "maybe the cues need to go a little bit lower to take care of a gap. And maybe even that happens tomorrow",
+   "clarity": "vague",
+   "clarity_reason": "\"maybe... a little bit lower... maybe even tomorrow\"; hedged",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     268.98
+    ],
+    "resistance": [
+     276.9
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "IWM sinking with a deep MACD and technically confirming down; waiting for a triple RSI divergence or higher low before any long.",
+   "conviction": "low",
+   "timestamp": "10:00",
+   "quote": "this is a very risky time for IWM as it is technically confirming to the downside.",
+   "clarity": "clear",
+   "clarity_reason": "\"technically confirming to the downside\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: 'we get there the first day of the week' with Nvidia earnings ahead and 'rest of your night', so Monday Nov 16 after the close. Levels on SPY, QQQ, IWM."
+}

@@ -1,0 +1,427 @@
+{
+ "video_id": "6kQsJygoI5w",
+ "channel": "Verified Investing",
+ "title": "Markets Swing After Midterms, Gold And Silver Surge, Oil Dumps: Master Trader Insight",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway and Verified Investing team (Drew, Nick, Jake, Lawton)",
+ "macro_themes": [
+  {
+   "theme": "Democratic midterm sweep",
+   "view": "The blue wave was priced in by prediction markets; the overnight selloff was weak hands and markets historically rise in the 3 months after midterms."
+  },
+  {
+   "theme": "Falling dollar",
+   "view": "The dollar dropping ~0.5% on gridlock concerns and easing yields is lifting gold and silver."
+  },
+  {
+   "theme": "Data center regulation",
+   "view": "Democrats may slow data-center build-outs (Goldman: up to 25% put on hold), weighing on data-center plays."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Election priced in, overnight flush was weak hands; historically markets higher after midterms (12 of 19 after 3 months, 19 of 19 after 12 months).",
+   "conviction": "medium",
+   "timestamp": "7:55",
+   "quote": "if you looked at the data, you expected there to be maybe a rally because that's what the data shows that after midterms you get rallies",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of overnight rally and historical data, no forward call",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold spot",
+   "price_at_call": 4000,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4104
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Catching a bounce off key support with the falling dollar; near-term resistance 4104.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "right now catching a great bounce with the falling dollar. Near term resistance on gold will be at 4104",
+   "clarity": "vague",
+   "clarity_reason": "Describes current bounce and resistance, no stated expectation",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver spot",
+   "price_at_call": 51.72,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 59,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [
+     59
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off long-term support at the bottom of a decade-long parallel channel; first target is the 50% channel line.",
+   "conviction": "medium",
+   "timestamp": "3:25",
+   "quote": "one of which I anticipate a near to medium term bounce on the chart of silver. First target that I see on my chart is this 50% area",
+   "clarity": "vague",
+   "clarity_reason": "Near-to-medium term horizon, far target",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": 96,
+   "short_term": {
+    "bias": "bearish",
+    "target": 86.9,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Should oil keep hitting the rising trend line it weakens and opens another leg lower to 86.90, likely only on good Middle East news.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Second straight day testing a rising trend line.",
+   "conviction": "low",
+   "timestamp": "4:05",
+   "quote": "Should we continue to hit this, this will weaken and open the door for another leg lower, which will point to us towards 86.90",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on Middle East news, no level",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC/USD",
+   "price_at_call": 78000,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Either rejection at the declining trend line, or a push above forming a W pattern.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bouncing from the election-night flush low into a 4h declining trend line.",
+   "conviction": "low",
+   "timestamp": "15:30",
+   "quote": "I'm watching for one of two scenarios. Scenario number one, we're going to hit against this resistance and then fall over"
+  },
+  {
+   "group": "crypto",
+   "ticker": "WLD",
+   "instrument_quoted": "Worldcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Blue wave seen as favourable to Sam Altman's digital-ID coin.",
+   "conviction": "low",
+   "timestamp": "17:55",
+   "quote": "I wouldn't be surprised if, let's just say that one starts to get a little favorability",
+   "clarity": "vague",
+   "clarity_reason": "Wouldn't be surprised; no horizon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "FSLR",
+   "instrument_quoted": "FSLR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 225,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 225,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     225
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed weekly bear flag after Democrats won; breakdown-retrace back to the bottom of the parallel channel.",
+   "conviction": "medium",
+   "timestamp": "19:05",
+   "quote": "FSLR in the near to medium term. Can be putting in a run up here to $225",
+   "clarity": "vague",
+   "clarity_reason": "Near-to-medium term, can be",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "DDOG",
+   "instrument_quoted": "DDOG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     178.64
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If DDOG comes back down to 178.64 support, expect a bounce.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 17-18% after earnings, found support at the 178.64 pivot low and bounced.",
+   "conviction": "medium",
+   "timestamp": "20:40",
+   "quote": "should it come back into that level, I certainly anticipate a bounce",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates bounce if it returns to 178.64",
+   "trigger": {
+    "level": 178.64,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "WMT",
+   "instrument_quoted": "WMT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     130,
+     131,
+     131.85
+    ],
+    "invalidation": null
+   },
+   "condition": "Should WMT get a sharp move into the open up to ~130-131.85, look for a fade.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Two-touch trend line, gap resistance and a 131.85 pivot top cluster.",
+   "conviction": "low",
+   "timestamp": "21:50",
+   "quote": "that is where I'm going to look for a potential fade",
+   "clarity": "clear",
+   "clarity_reason": "Fade on a sharp move into the 130-131.85 zone",
+   "trigger": {
+    "level": 130,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "ASTS",
+   "instrument_quoted": "ASTS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     36,
+     38
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Government space contracts may shift away from Elon's companies under a Democratic Congress; descending trend line and 36-38 pivot support.",
+   "conviction": "low",
+   "timestamp": "24:30",
+   "quote": "For me, this becomes very intriguing in a Democrat House and Senate kind of controlled entity",
+   "clarity": "vague",
+   "clarity_reason": "Finds it intriguing; no direction or horizon",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: 'post election day', 'what we saw last night' = Wed Nov 4, 2026. DDOG price at call not stated (Lawton says it needs a ~$16 fall to reach 178.64); Gareth reports a 177->181 DDOG trade. Oil level 96 per opening briefing vs ~87 in other videos; kept as quoted."
+}

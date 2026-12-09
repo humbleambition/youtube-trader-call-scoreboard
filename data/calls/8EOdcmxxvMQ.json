@@ -1,0 +1,100 @@
+{
+ "video_id": "8EOdcmxxvMQ",
+ "channel": "tastylive",
+ "title": "Cem Karsan Explains What a Dead Cat Bounce Actually Is",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Cem Karsan (guest)",
+ "macro_themes": [
+  {
+   "theme": "Post-event vol crush",
+   "view": "After the election, high skew and vol decayed and dealers bought back hedges, producing a flows-driven bounce that faded at the 20-day."
+  },
+  {
+   "theme": "Dead cat bounce",
+   "view": "Weak macro plus a flows-driven rally is a dead cat bounce to sell into; the administration is no longer supporting the market."
+  },
+  {
+   "theme": "Dispersion stress",
+   "view": "Compressed index vol with huge dispersion can break; likely a slow, choppy decline like 2000 where tech falls while other sectors rotate up."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Today's bounce is vanna/charm flow into broadly negative macro news; once supportive flows fade by December the market is \"a goner\".",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "normally on another day this would be a dead cat bounce that would you would want to fade.",
+   "clarity": "vague",
+   "clarity_reason": "'Normally on another day' a dead cat bounce; explanatory, not committed",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / semis",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Semis down 26% in 20 days; the weak stuff keeps getting weaker under a pinned index, like 2000 when the Nasdaq fell 50%.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "Slow at first, choppy, stair-steppy, lots of supportive flows, but underneath the hood, the weak stuff just gets weaker and weaker"
+  }
+ ],
+ "notes": "Guest says \"yes, this is a Friday\" the day after the big tech selloff = Fri Nov 6 (approx_date Nov 8)."
+}

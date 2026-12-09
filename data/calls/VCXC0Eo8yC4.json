@@ -55,7 +55,10 @@
    "reason": "Weekly chart: yields above the 2007 peak, highest since 2002; continuing higher after the jobs-report dip.",
    "conviction": "medium",
    "timestamp": "2:00",
-   "quote": "if we close above this level, especially with confirmation, I would insinuate or expect a move up to the 5.5% level on yields"
+   "quote": "if we close above this level, especially with confirmation, I would insinuate or expect a move up to the 5.5% level on yields",
+   "clarity": "vague",
+   "clarity_reason": "Move to 5.5% only if it closes above the 2007 peak (no number given)",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -93,7 +96,10 @@
    "reason": "Holding above his bullish line; trend-line target near 8,000; upside through midterms into year-end before 2027 issues.",
    "conviction": "high",
    "timestamp": "4:00",
-   "quote": "It's right around 8,000 currently sneaking up slowly, and that's where I think we are headed."
+   "quote": "It's right around 8,000 currently sneaking up slowly, and that's where I think we are headed.",
+   "clarity": "clear",
+   "clarity_reason": "Bullish, expects S&P headed to ~8000",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -132,7 +138,13 @@
    "reason": "Bear flag hammering a trend line from May 2025; rising yields pressure gold; long-term bull on fiscal irresponsibility.",
    "conviction": "medium",
    "timestamp": "7:00",
-   "quote": "if it breaks 3950, which was the previous low on the last dip, it is going down to 3500"
+   "quote": "if it breaks 3950, which was the previous low on the last dip, it is going down to 3500",
+   "clarity": "clear",
+   "clarity_reason": "High alert for breakdown; break of 4100 heads to 3950, then 3500",
+   "trigger": {
+    "level": 4100,
+    "side": "below"
+   }
   },
   {
    "group": "metals",
@@ -172,7 +184,10 @@
    "reason": "Sitting on a longer-term trend line; just below $50 is the 1980/2011 high and his buy level; industrial demand helps it vs gold in a strong economy.",
    "conviction": "medium",
    "timestamp": "10:00",
-   "quote": "If it breaks that, you're likely headed down to this pivot just below 50."
+   "quote": "If it breaks that, you're likely headed down to this pivot just below 50.",
+   "clarity": "vague",
+   "clarity_reason": "Downside only if an unnumbered trend line breaks",
+   "trigger": null
   }
  ],
  "notes": "Date inferred: host says jobs data was 'last Friday', ISM services 'this morning' and the S&P is up today, i.e. Monday 2026-10-05 (listing says 10-06). Gold/silver bearish calls are conditional on trend-line breaks; long-term bias bullish for both (silver long-term implied from 'overall long-term bull'). Gold price at call not stated (just above 4,100 implied)."

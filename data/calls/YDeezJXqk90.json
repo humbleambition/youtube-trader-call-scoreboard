@@ -1,0 +1,186 @@
+{
+ "video_id": "YDeezJXqk90",
+ "channel": "A1 Trading",
+ "title": "Has the CRASH started?",
+ "video_date": "2026-10-24",
+ "date_source": "listing",
+ "recorded_when": "unknown",
+ "video_type": "daily_market",
+ "speaker": "A1 Trading host",
+ "macro_themes": [
+  {
+   "theme": "Oil and tanker rates",
+   "view": "Brent at new highs and tanker freight (BWET) up ~1,484% since March; a further pop would pressure US CPI and could give the dollar a bid."
+  },
+  {
+   "theme": "Fed",
+   "view": "90% hold priced for October; expects the Fed to pause now and possibly resume hikes in December."
+  },
+  {
+   "theme": "Euro weakness",
+   "view": "Sees no bull case for the euro; most upcoming catalysts are euro-bearish."
+  },
+  {
+   "theme": "Central-bank week",
+   "view": "Next week's RBNZ, BoC, Fed, ECB and BoJ meetings should shift volatility to FX."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURCHF",
+   "instrument_quoted": "EUR/CHF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     0.91,
+     0.9
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Short EUR/CHF in profit; expects another leg lower toward a Fib 0.618 target, but wary of SNB intervention near the 0.90 'no-fly zone'.",
+   "conviction": "medium",
+   "timestamp": "15:50",
+   "quote": "I'm short. I think this goes down more, but I'm also being careful.",
+   "clarity": "clear",
+   "clarity_reason": "Short and thinks it goes down more",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURUSD",
+   "instrument_quoted": "euro (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "EU fuel prices high, diesel-reserve release not working, rising Brent; sees catalysts as euro-bearish.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "I think at the moment the most clear story that I have is selling the euro. So, I think the euro is just going to suffer.",
+   "clarity": "clear",
+   "clarity_reason": "Clearest story is selling the euro; euro will suffer",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Brent",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Pressure from Brent keeps increasing with tanker freight surging and EU reserve releases failing to calm markets.",
+   "conviction": "medium",
+   "timestamp": "14:10",
+   "quote": "I think the biggest issue is that the pressure from Brent is just increasing. So, Brent is just going to go up.",
+   "clarity": "clear",
+   "clarity_reason": "Brent is just going to go up",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "QQQ down 7.8% from the peak after Meta earnings sparked the AI sell-off.",
+   "conviction": "low",
+   "timestamp": "8:58",
+   "quote": "nothing big big in the grand scheme. But could be a bigger pullback coming. Could be.",
+   "clarity": "vague",
+   "clarity_reason": "'Could be a bigger pullback coming. Could be.'",
+   "trigger": null
+  }
+ ],
+ "notes": "End-of-week recap (references 'yesterday' yield drop and jobless claims of Oct 22; '7 days to go' in October); no explicit date or weekday, listing date kept. Mentions closed USD/CAD short (+3R) and a Russell short (+0.8%) as past trades; AUD/NZD only a 'potential idea'."
+}

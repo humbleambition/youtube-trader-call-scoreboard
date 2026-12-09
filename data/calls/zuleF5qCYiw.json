@@ -1,0 +1,256 @@
+{
+ "video_id": "zuleF5qCYiw",
+ "channel": "tastylive",
+ "title": "Kathy Lien Says Stocks Shrugged Off Inflation but Nothing Else Did",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Kathy Lien",
+ "macro_themes": [
+  {
+   "theme": "Hot CPI and hawkish Fed",
+   "view": "CPI blew out expectations and Waller floated a 50bp hike; hawkish Fed speakers make non-equity trades cleaner."
+  },
+  {
+   "theme": "Yields drive cross-asset",
+   "view": "Yields should climb back above 5% (5.1-5.2%), translating into gold weakness and dollar strength; persistent moves there can foreshadow equity exhaustion."
+  },
+  {
+   "theme": "Anthropic IPO going ahead",
+   "view": "Good for the market: pulling it after the Nvidia scandal would have been a one-two punch for the Nasdaq; the company is solid long term."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "E-mini S&P / S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "S&P has not reclaimed its 100-day SMA and the Nasdaq sits under its 200-day; her long failed at the Tokyo low and hawkish Fed speak could make the rally fizzle; better to buy protection or sell the bounce.",
+   "conviction": "medium",
+   "timestamp": "3:55",
+   "quote": "we could start to fizzle out of here here, especially if we close into the Fed speeches later today... I wouldn't be buying into this rally right now.",
+   "clarity": "vague",
+   "clarity_reason": "'could start to fizzle', conditional on hawkish Fed",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Higher yields after hot CPI translate into gold weakness; selling gold to revisit the early-month lows near 4,000 is a good trade this week.",
+   "conviction": "medium",
+   "timestamp": "9:05",
+   "quote": "So that makes um selling gold um at least to revisit um you know, at least get towards revisiting those lows in the near term is um is a good trade.",
+   "clarity": "clear",
+   "clarity_reason": "selling gold to revisit lows near term",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 5.1,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 5.2,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     5.0
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Yields fell a lot in recent weeks and hawkish Fed (December hike likely) leaves room to settle back above 5%, maybe 5.1-5.2.",
+   "conviction": "medium",
+   "timestamp": "9:00",
+   "quote": "I think the um rally in yields is really the story, and that's going to be um here to stay. I think yields are going to try to climb back above 5%.",
+   "clarity": "clear",
+   "clarity_reason": "yields to climb back above 5%",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Rising yields and Fed tightening thought into the December meeting mean more dollar flows; she will buy dollars on dips this week.",
+   "conviction": "medium",
+   "timestamp": "8:55",
+   "quote": "the markets for me is going to be bullish dollars. I think, you know, I'll be looking for to buy dollars on dips.",
+   "clarity": "clear",
+   "clarity_reason": "bullish dollars for the rest of the week",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "USDCAD",
+   "instrument_quoted": "USD/CAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Falling oil and terrible Canadian jobs vs hot US jobs; could revisit last month's highs.",
+   "conviction": "medium",
+   "timestamp": "6:20",
+   "quote": "But in the near term though, I really like dollar CAD... I think um we could, you know, revisit those highs we saw last month",
+   "clarity": "clear",
+   "clarity_reason": "near term really likes USD/CAD to revisit highs",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "USDJPY",
+   "instrument_quoted": "USD/JPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If US yields get back above 5% with a December hike, USD/JPY could head back toward 160",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Pair stuck in a narrow range waiting for Fed action; higher US yields would push it up.",
+   "conviction": "low",
+   "timestamp": "5:55",
+   "quote": "I think that if we get back above 5%... we could see dollar yen head back towards 160."
+  }
+ ],
+ "notes": "CPI released \"this morning\"; other videos put the hot CPI on Tuesday (Tim Knight's puts expire Friday the 13th with three days left; Schiff calls it \"Tuesday's hotter inflation report\"), so video date Tue Nov 10 (listing estimate Nov 11). Recorded intraday. Host Jamal also called the bounce a dead cat bounce. TNX short-term target 5.1 and medium 5.2 split from her \"5.1, 5.2\"."
+}

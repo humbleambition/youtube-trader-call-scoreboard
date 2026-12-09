@@ -1,0 +1,273 @@
+{
+ "video_id": "54X5YTkoOk8",
+ "channel": "Geeks of Finance",
+ "title": "Traders Are Positioning For The Next Big Move",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Mean reversion after sell-off",
+   "view": "Since last Thursday's sell-off, AI infrastructure and semis are finding support and names like Micron have mean-reverted sharply."
+  },
+  {
+   "theme": "Elevated volatility",
+   "view": "VIX rising lows preceded the recent spike; expect VIX to consolidate 18-20, which favors premium-selling option strategies."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX (GEX strikes)",
+   "price_at_call": 7600,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7600,
+     7500
+    ],
+    "resistance": [
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "If 7,600 holds, rally to 7,700; a break of the channel could see a swift move to 7,500.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "S&P is at the bottom of a rising 15-minute channel with heavy gamma at 7,600; holding it makes 7,700 the likely next path.",
+   "conviction": "medium",
+   "timestamp": "0:50",
+   "quote": "7,600 holds a rally into 7,700 in the coming sessions is the likely next path for the market. So we're at a crucial decision point",
+   "clarity": "clear",
+   "clarity_reason": "Names holding 7,600 then 7,700 as the likely next path in coming sessions",
+   "trigger": {
+    "level": 7600,
+    "side": "above"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     685,
+     680
+    ],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 700 momentum could return; 680-700 likely brings dealer selling.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "QQQ mirrors the S&P channel with bullish flows, but thin gamma above 700 suggests resistance over the next five or six sessions.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "we could be seeing some upside resistance just in terms of the next five or six trading sessions."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     18
+    ],
+    "resistance": [
+     20
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX fell back to its rising-low trendline with the 50-day EMA at 17.94 and the largest gamma at the 18 strike.",
+   "conviction": "medium",
+   "timestamp": "3:05",
+   "quote": "what we're expecting is some consolidation between 18 and 20 on the VIX.",
+   "clarity": "clear",
+   "clarity_reason": "States expectation of consolidation 18-20",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": 800,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     750
+    ],
+    "resistance": [
+     900
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "After a 150-point rebound, they opened a diagonal spread betting Micron stays within 750-900.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "We think Micron is likely to stay within this zone over the next week",
+   "clarity": "clear",
+   "clarity_reason": "Says Micron likely stays in 750-900 over the next week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 167,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 200,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     186.94,
+     200,
+     208
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "The morning squeeze and dip buyers look like the start of a larger mean reversion toward the 10-day SMA and 50-day EMA; 200 is a 2027 target.",
+   "conviction": "medium",
+   "timestamp": "6:20",
+   "quote": "I think is the start of a larger mean reversion move ... I do think this is a target heading into 2027."
+  },
+  {
+   "group": "stocks",
+   "ticker": "PANW",
+   "instrument_quoted": "PANW",
+   "price_at_call": 320,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 400,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     320,
+     300
+    ],
+    "resistance": [
+     340,
+     400
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Testing major 320 support near the bottom of its gamma range before earnings; watching for momentum back toward 400 into year end.",
+   "conviction": "low",
+   "timestamp": "7:50",
+   "quote": "I'm really looking at this for momentum into the end of the year to see if that can be reestablished and the price head back towards that 400 level."
+  }
+ ],
+ "notes": "Date from context: OPEX cycle runs to 'next Friday, November 20th' and much gamma 'rolls off tomorrow' (Friday Nov 13), so recorded Thursday Nov 12 after the close. NVDA price_at_call approximate: 10-day SMA 186.94 said to be 'another 20 points' above the close."
+}

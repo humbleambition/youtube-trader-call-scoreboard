@@ -1,0 +1,69 @@
+{
+ "video_id": "iOLXdoZmzqg",
+ "channel": "tastylive",
+ "title": "Chris Vecchio Says Don't Trust the First Reaction on Fed Day",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Don't trust the first Fed-day reaction",
+   "view": "All six 2026 FOMC announcement days were flat or negative for the S&P, yet four of six FOMC weeks were positive; wait for Thursday's follow-through."
+  },
+  {
+   "theme": "Bond market vote matters more",
+   "view": "A dovish Fed can still hurt stocks if long yields jump; watch 10y/30y, SR3Z6 (~80% priced for one more hike), dollar and VIX."
+  },
+  {
+   "theme": "Mega-cap earnings dominate",
+   "view": "Microsoft, Alphabet and Amazon (~15% of S&P) reporting can override the Fed reaction."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "MNQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     29000,
+     27500
+    ],
+    "resistance": [
+     31000,
+     31500,
+     31750
+    ],
+    "invalidation": null
+   },
+   "condition": "A break below 29,000 with rising vol would mean testing the range bottom (he'd exit the iron condor); VIX under 15 with NQ through 31,000 points to a move back to the all-time high.",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Holds a directionally neutral 37-DTE iron condor in the 27,500-31,750 range established since late April; won't assume a direction from the Fed-day reaction.",
+   "conviction": "low",
+   "timestamp": "12:20",
+   "quote": "I'm not assuming any directional trend because of what happens today, tomorrow is really what gives us that cue."
+  }
+ ],
+ "notes": "Recorded about 30 minutes before the Oct 28 FOMC decision; ES quoted near 7,769. No directional trade given."
+}

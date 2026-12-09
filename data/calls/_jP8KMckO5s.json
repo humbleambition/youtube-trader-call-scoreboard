@@ -1,0 +1,178 @@
+{
+ "video_id": "_jP8KMckO5s",
+ "channel": "tastylive",
+ "title": "The Market Was Too Well Hedged to Actually Crash",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "macro_interview",
+ "speaker": "Jim Carson & Noel Smith (Kai Wealth) with Jamal Chandler",
+ "macro_themes": [
+  {
+   "theme": "Over-hedged market",
+   "view": "Low implied correlation and calm vol during the drawdown meant the market was too well hedged to crash; bounce expected."
+  },
+  {
+   "theme": "Year-end flows",
+   "view": "Supportive vanna/charm flows and vol compression into December OPEX, barring a shock in the next week and a half (Nvidia earnings, VIX OPEX, Anthropic IPO)."
+  },
+  {
+   "theme": "Macro risks",
+   "view": "Liquidity drying up in AI capex, administration stepping back from market support, and a risk of long-end yields reaccelerating."
+  },
+  {
+   "theme": "Iran/oil",
+   "view": "Jim fades every positive deal headline; Noel thinks Trump is de-escalating."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Supportive dealer flows and vol compression make a positive setup into December, but the next week or so carries event risk.",
+   "conviction": "medium",
+   "timestamp": "9:00",
+   "quote": "In the absence of any shocking outcome, which are not likely, right? This is a very positive setup for stocks into December"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 20,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     17
+    ],
+    "resistance": [
+     23
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Implieds are above realized, which can't last; Noel expects both to come in, Jim sees VIX settling in a higher 17-23 range rather than back to 14-15.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "I think that uh realized vol and implied vol are both going to come to come in.",
+   "clarity": "clear",
+   "clarity_reason": "Expects realized and implied vol to come in",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "long-end Treasury yields",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "If the market keeps rallying, Jim expects long-end rates to reaccelerate into year end, a major risk.",
+   "conviction": "low",
+   "timestamp": "12:00",
+   "quote": "It would not shock me. I'm going to say it right here if interest rates reaccelerate into the end of the year"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Jim fades Iran-deal optimism, seeing the conflict as strategic and likely to continue or accelerate; Jamal bought a call spread to fade the drop.",
+   "conviction": "low",
+   "timestamp": "18:00",
+   "quote": "I much like I've faded now for about 9 to 10 months, every uh positive deal coming through the works, I would continue to fade this."
+  }
+ ],
+ "notes": "Bears game 'yesterday' and Trump's 60 Minutes 'last night' (Sunday), inflation numbers 'tomorrow', huge up day -> Monday 2026-11-09; show at 3 pm Central (after the cash close)."
+}

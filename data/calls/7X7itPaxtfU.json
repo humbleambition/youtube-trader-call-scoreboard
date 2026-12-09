@@ -1,0 +1,634 @@
+{
+ "video_id": "7X7itPaxtfU",
+ "channel": "Verified Investing",
+ "title": "Selling Pressure Subsides on Election Day: NVDA Leads, Earnings Setups",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dossett",
+ "macro_themes": [
+  {
+   "theme": "Election certainty",
+   "view": "Once the midterms are behind us investors get clarity on the next 2 years and will likely start putting capital to work."
+  },
+  {
+   "theme": "Fed hike odds",
+   "view": "FedWatch shows ~79% odds of a December hike; jobs and inflation data could change that."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     749.78
+    ],
+    "resistance": [
+     760.4
+    ],
+    "invalidation": null
+   },
+   "condition": "Once election certainty arrives.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Subdued green day inside prior range ahead of the election; post-election certainty should bring buying.",
+   "conviction": "low",
+   "timestamp": "0:40",
+   "quote": "once we get this behind us, investors are going to have a clearer picture ... and likely start putting capital to work",
+   "clarity": "vague",
+   "clarity_reason": "Generic 'likely' buying once election certainty arrives; no level",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 700,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     660
+    ],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "Should selling resume and support give way, a lasting bounce from ~660 at the channel bottom toward 700.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Close below prior low raised downside odds but support held; wants selling into the channel bottom then a bounce.",
+   "conviction": "low",
+   "timestamp": "4:10",
+   "quote": "If price can plunge down to this lower range of the parallel channel right around the 600 and $60 mark. That's where I see we could have actually a lasting bounce"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 570,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     495,
+     503
+    ],
+    "resistance": [
+     570
+    ],
+    "invalidation": null
+   },
+   "condition": "Should price keep selling into 495-503, expect a near-to-medium-term bounce to the 20-week MA at 570.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Five straight red weekly candles approaching the 50-week MA; basing above support instead of tagging it could mean more downside.",
+   "conviction": "low",
+   "timestamp": "5:40",
+   "quote": "that's the support zone that I'm seeing should price continue selling down into likely will develop a near-to-medium-term bounce"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.08
+    ],
+    "invalidation": null
+   },
+   "condition": "If yields push up, next resistance 5.08%.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Three straight wicks off the 50% line of a channel since March 2023 suggest the area is defended.",
+   "conviction": "low",
+   "timestamp": "7:10",
+   "quote": "that's telling you this area is being defended, which could mean near-term upside",
+   "clarity": "vague",
+   "clarity_reason": "'Could mean near-term upside'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3620,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3886,
+     3950,
+     3620,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If gold keeps chopping sideways inside the 3886-3950 rectangle in coming days, it moves down to 3620, then a buy near 3500.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Sideways chop on support is not good for gold and likely leads to another leg lower.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "The longer we continue this sideways chop, that's not good for gold. That means we're likely going for another leg lower",
+   "clarity": "vague",
+   "clarity_reason": "Leg lower conditional on continued sideways chop, no trigger level",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 59.32,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     59.32
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New lower low then a bounce; possible daily bottoming tail; retest of the broken 50% channel line from 2008.",
+   "conviction": "medium",
+   "timestamp": "9:50",
+   "quote": "I see silver is due for a near-term technical bounce",
+   "clarity": "clear",
+   "clarity_reason": "Silver due for a near-term technical bounce",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC/USD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 74911,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     74911,
+     69833
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the bearish consolidation keeps going sideways, next stop 74,911, then the floor at 69,833.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Small bounce but still in bearish consolidation; 69,833 is the bottom of a channel from 2021.",
+   "conviction": "medium",
+   "timestamp": "10:05",
+   "quote": "Next stop down if this bearish consolidation continues to go sideways is just under 75,000 at 74,911",
+   "clarity": "vague",
+   "clarity_reason": "Next stop down only if consolidation continues; conditional, no clear commitment",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     86.9
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the rising trend line breaks, next support 86.90; a move back above the declining neckline risks an inverse H&S toward 148.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced right off a rising trend line from July 2; wants price below the shoulder.",
+   "conviction": "low",
+   "timestamp": "12:05",
+   "quote": "If we break this neck or this inclining trend line, next support $86.90"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     194.49
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A daily close below the Oct 30 candle low makes a move to 194.49 likely.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Trading under a long-term channel without a confirmed breakdown; fighting to regain it into Nov 17 earnings.",
+   "conviction": "low",
+   "timestamp": "14:55",
+   "quote": "Now trading near the upper range of these three candles telling me Nvidia does not want to break down in this near term"
+  },
+  {
+   "group": "stocks",
+   "ticker": "BE",
+   "instrument_quoted": "BE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 260,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     238.66,
+     240,
+     260
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Regained its parallel channel; gap fill 238.66-240 is near-term resistance before an eventual bounce to 260.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "I see a bounce on BE eventually is going to take us up here in the $260 range"
+  },
+  {
+   "group": "stocks",
+   "ticker": "DT",
+   "instrument_quoted": "DT (Dynatrace)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     44.88,
+     39.05
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed breakout and 14% collapse; RSI 23 oversold at the 0.618 fib makes a bounce more likely than failure.",
+   "conviction": "low",
+   "timestamp": "17:30",
+   "quote": "this area is more likely to provide a bounce instead of fail",
+   "clarity": "clear",
+   "clarity_reason": "Oversold at 0.618 fib, bounce more likely than failure",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "UPS",
+   "instrument_quoted": "UPS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 105,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 112.85,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     105,
+     103,
+     101
+    ],
+    "resistance": [
+     112.85
+    ],
+    "invalidation": null
+   },
+   "condition": "Buy the pullback at 105 (aggressive) or 103/101 (conservative), targeting the 112.85 gap fill.",
+   "action": "watch",
+   "entry": 105,
+   "stop": null,
+   "method": "technical",
+   "reason": "Overbought (RSI 74) and hung up at a 2009-2020 rising trend line after a breakout; expects rejection and a retrace toward the broken declining trend line.",
+   "conviction": "medium",
+   "timestamp": "19:10",
+   "quote": "What I'm looking for UPS to do in the coming days, get rejected by this longer-term inclining trend line, have price action pull back",
+   "clarity": "clear",
+   "clarity_reason": "Expects rejection and pullback in coming days",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD (after hours)",
+   "price_at_call": 527,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     536.89
+    ],
+    "invalidation": null
+   },
+   "condition": "If AMD opens under the 536.8-537 trend line, it will likely struggle to get above it all day.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Two-day drop confirmed a break below a rising trend line, now resistance.",
+   "conviction": "low",
+   "timestamp": "20:50",
+   "quote": "If we open under that, AMD will likely have a difficult time fighting to get above that throughout the course of the day",
+   "clarity": "clear",
+   "clarity_reason": "If it opens under 536.8-537 trend line, struggles all day",
+   "trigger": {
+    "level": 536.8,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMCI",
+   "instrument_quoted": "SMCI (after hours)",
+   "price_at_call": 34,
+   "short_term": {
+    "bias": "bullish",
+    "target": 38.94,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     28
+    ],
+    "resistance": [
+     38.94
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lifting after earnings off a rising trend line and 0.786 fib near 28.",
+   "conviction": "medium",
+   "timestamp": "22:20",
+   "quote": "I see SMCI can and will have some more upside room. Next key level of resistance is going to come at 38.94",
+   "clarity": "clear",
+   "clarity_reason": "Can and will have more upside to 38.94",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ALAB",
+   "instrument_quoted": "ALAB (after hours)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 255.69,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 303.25,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     215
+    ],
+    "resistance": [
+     255.69,
+     303.25
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Positive after earnings with continuation; next resistance 255.69, ultimate bullish destination a re-entry of the channel near 303.25.",
+   "conviction": "low",
+   "timestamp": "23:05",
+   "quote": "That's the ultimate bullish destination for A lab. Get it back inside that inclining parallel channel",
+   "clarity": "vague",
+   "clarity_reason": "'Ultimate bullish destination' with no time frame",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: 'welcome to election day' = Tue Nov 3, 2026; Trading the Close after the bell with AMD/SMCI/ALAB after-hours prints. Nat gas levels (3.14/3.19) omitted as only what bulls want to see."
+}

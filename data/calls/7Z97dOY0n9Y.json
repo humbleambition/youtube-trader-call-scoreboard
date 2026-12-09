@@ -1,0 +1,57 @@
+{
+ "video_id": "7Z97dOY0n9Y",
+ "channel": "tastylive",
+ "title": "Can the Price of Fear Predict Tomorrow's Volatility?",
+ "video_date": "2026-10-31",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive research presenter (with host)",
+ "macro_themes": [
+  {
+   "theme": "Volatility mean reversion",
+   "view": "IV rank and volume, not price, predict next-day and five-day IV changes; after IV spikes with IV rank above 30, IV fades about two-thirds of the time."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "SPY implied volatility / IV rank",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "With SPY IV rank above 30, their 20-year study shows about a 66% chance IV is lower over the next day to five days.",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "right now, the IV rank is above 30, right? And that's where we have 66% of the chance of the IV to be lower the next day or the next five days.",
+   "clarity": "unverifiable",
+   "clarity_reason": "study statistic (66% IV lower) used to teach a scan; SPY IV rank, not a VIX call",
+   "trigger": null
+  }
+ ],
+ "notes": "Research presentation. A slide shows 'today ... October 26' data, but no recording date or weekday is stated; listing date kept."
+}

@@ -1,0 +1,191 @@
+{
+ "video_id": "s1ANP9k0OgY",
+ "channel": "Arete Trading",
+ "title": "Big Money Is Dumping Tech Before Nvidia Earnings",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "IPO supply drain",
+   "view": "As with SpaceX in June, investors sell other speculative assets (semis, AI names, Bitcoin) to buy the Anthropic IPO on Thursday, which may mark a top for the Nasdaq."
+  },
+  {
+   "theme": "Nvidia scandal risk",
+   "view": "FBI-requested raid on MegaSpeed found no chips; could become an SMCI-type situation; expects a conservative call from the interim CEO with limited Q&A."
+  },
+  {
+   "theme": "Recession worry",
+   "view": "Oil dropping and defensives failing to rally reflect recession fears; cash remains king."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 660,
+   "short_term": {
+    "bias": "bearish",
+    "target": 633,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     660,
+     633
+    ],
+    "resistance": [
+     680,
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "If QQQ closes below 660 after retesting the July low, downside to ~633",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Retesting the undercut July low with 12/22/55 MAs pointing down, below the 200-day, 680 flipped to resistance; breaks after retests usually do not hold.",
+   "conviction": "medium",
+   "timestamp": "2:00",
+   "quote": "if we break then we're probably not going to hold here ... It's about 33 is really where your downside is",
+   "clarity": "clear",
+   "clarity_reason": "break of 660 likely doesn't hold, downside ~633",
+   "trigger": {
+    "level": 660.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "VIX finally moved but too much uncertainty this week (Nvidia, Anthropic); expects it to take out prior highs.",
+   "conviction": "medium",
+   "timestamp": "3:05",
+   "quote": "I think there's way too much uncertainty and I think you have to take out these highs. That's where my head is",
+   "clarity": "clear",
+   "clarity_reason": "\"you have to take out these highs\" on VIX this week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150,
+     140
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Institutions buying puts and building a 140 put wall under the 150 wall; expects an extremely conservative call and possibly no Q&A due to the FBI inquiry.",
+   "conviction": "low",
+   "timestamp": "11:15",
+   "quote": "A lot of people think that Nvidia is going to come out and it's going to just make everything better ... I'm not in that camp",
+   "clarity": "vague",
+   "clarity_reason": "doubts the earnings fix things; no stated move in the stock",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "cycles",
+   "reason": "SpaceX IPO analog: a ~28% drawdown as investors sold Bitcoin to fund the IPO, then a bottom at the listing.",
+   "conviction": "low",
+   "timestamp": "15:30",
+   "quote": "you might be getting close to putting some kind of bottom this week or next week into Bitcoin",
+   "clarity": "vague",
+   "clarity_reason": "\"might be getting close to putting some kind of bottom\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded after the close the day before Nvidia earnings ('tomorrow'), with the Anthropic IPO on Thursday; no date stated for the recording, so listing used. '33' downside read as QQQ ~633. Plans to short the Anthropic IPO (not yet listed) not recorded. Date from review: After the close with Nvidia earnings 'tomorrow night', 'you still come in on Wednesday', Anthropic IPO Thursday, and a weekend just past: Monday; the only Monday within 4 days of Nov 18 is Nov 16."
+}

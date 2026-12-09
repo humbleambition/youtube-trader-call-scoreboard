@@ -1,0 +1,185 @@
+{
+ "video_id": "rlTNVV6o2bE",
+ "channel": "tastylive",
+ "title": "ELECTION WEEK: S&P SLIPS to 7,580 as Nvidia Drops 4% Before AI Earnings | SUNDAY Nov 1 First Call",
+ "video_date": "2026-11-01",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio and Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Sentiment shift",
+   "view": "Event risk gets bought into, then markets sell once it passes regardless of substance; a sentiment shift is under way."
+  },
+  {
+   "theme": "9% Nasdaq drawdown study",
+   "view": "After a 9% Nasdaq drop in 20 days, 47% of cases saw another 5%+ loss within a month."
+  },
+  {
+   "theme": "Midterms",
+   "view": "Base case is Democrats taking both chambers; deadlock in a crisis would slow any policy response."
+  },
+  {
+   "theme": "Oil curve",
+   "view": "The back of the oil curve now prices longer-lasting risk."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": 7634,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 7350,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7550,
+     7350,
+     7200
+    ],
+    "resistance": [
+     7670
+    ],
+    "invalidation": null
+   },
+   "condition": "Hold below 7670 resistance and take out 7550, then 7350 (June lows) is the next stop; a further 5% drop would mean ~7200.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Ilya expects a decent Apple report to lift markets early in the week before selling resumes after the election; Chris is short an iron condor and says give it more room to the downside.",
+   "conviction": "medium",
+   "timestamp": "0:22",
+   "quote": "You hold that and you get back lower. You take out 7550. 7350 is your next stop."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100 / MNQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 27500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If TSM breaks 375 and Nvidia gets down through 190, the Nasdaq likely has a date with ~27,500 or worse.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nasdaq lost 9% from its October high; the range low near 27,500 'is calling out' to the market.",
+   "conviction": "medium",
+   "timestamp": "0:24",
+   "quote": "27,500 or so seems like it's calling out ... it does feel like it wants it."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Chris flipped to a short iron condor in crude on Oct 23 and is not changing it; oil gapped lower after a quiet weekend.",
+   "conviction": "low",
+   "timestamp": "0:21",
+   "quote": "I flipped over into that short iron condor here in crude after being long. ... So, I'm not going to really change anything here.",
+   "clarity": "clear",
+   "clarity_reason": "holds a short iron condor, range view unchanged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     190
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nvidia is bouncing at its 200-day average at the open.",
+   "conviction": "low",
+   "timestamp": "0:24",
+   "quote": "Nvidia is bouncing at its 200 day average right now. So, maybe that gives us a little bit of relief at the start of the week.",
+   "clarity": "vague",
+   "clarity_reason": "\"maybe that gives us a little bit of relief\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Title says 'SUNDAY Nov 1 First Call'; recorded at the Sunday evening futures open. ES iron condor strikes 7975/8000 and 7250/7275."
+}

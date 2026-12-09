@@ -1,0 +1,60 @@
+{
+ "video_id": "aii0z0WUxPk",
+ "channel": "Ricky Gutierrez",
+ "title": "NVDA STOCK CRASH?! Is It Time To Buy Or Sell Everything?!",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "deep_dive_stock",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Nvidia CEO exit and export risk",
+   "view": "The bigger risks to NVDA are China export limits and off-balance-sheet guarantees, not the CEO scandal; proceed with caution."
+  },
+  {
+   "theme": "PPI tomorrow",
+   "view": "Producer inflation data tomorrow could add volatility."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 166.19,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     149
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down ~32% from highs with low PE, but institutions selling, no insider buys, export-limit risk and CEO exit; host trims part of his long-term position to tolerate volatility while chart still above moving averages.",
+   "conviction": "low",
+   "timestamp": "13:57",
+   "quote": "I might just want to maybe trim a little bit of my position to be able to be more comfortable to tolerate more volatility."
+  }
+ ],
+ "notes": "Date from context: Nvidia all-hands 'November 18th, 6 days out', 13Fs due 'Monday the 16th', PPI 'tomorrow' -> Thursday-eve Nov 12, 2026 (NVDA 'closed at 166.19'). Much of the video is a chat with an AI assistant; its 'proceed with caution' view and the host's 'still looks incredibly bullish' chart remark conflict, so NVDA bias recorded as mixed. Micron trade is a recap."
+}

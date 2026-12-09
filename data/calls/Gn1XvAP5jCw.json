@@ -1,0 +1,213 @@
+{
+ "video_id": "Gn1XvAP5jCw",
+ "channel": "David Lin",
+ "title": "China's Tech Stocks Crash 40%: Is Wall Street Next? | David Woo",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "David Woo (guest), David Lin (host)",
+ "macro_themes": [
+  {
+   "theme": "AI commoditization",
+   "view": "Nasdaq prices a winner-take-all AI outcome; commoditization is more likely; Anthropic/OpenAI margins squeezed and debt investors cooling."
+  },
+  {
+   "theme": "Iran strike risk",
+   "view": ">50% chance of US/Israel military action on Iran in the next 1-2 weeks, not priced by oil; oil stays high."
+  },
+  {
+   "theme": "Midterms",
+   "view": "Expects Democrats to devastate Republicans, eroding political support for the AI trade."
+  },
+  {
+   "theme": "Europe/France",
+   "view": "France's situation is dire and will be a major 2027 story; bearish Europe."
+  },
+  {
+   "theme": "Brazil",
+   "view": "Post-election sell-off makes Brazil worth tiptoeing into as a diversifier."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broke trend support and 50/100-day MAs, AI revenue slowing, AI bond yields soaring, crowded trade, midterms remove political support.",
+   "conviction": "medium",
+   "timestamp": "19:05",
+   "quote": "I would say the balance risk is starting to turn and I think it's pointing to the downside in my humble opinion."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Israeli election removes the IDF chief's objection; US readiness signals; risk of strikes on Iran in the next week or two above 50% and unpriced.",
+   "conviction": "medium",
+   "timestamp": "34:40",
+   "quote": "oil is going to stay high for a while, but most importantly, I think the risk of military action against Iran over the next week or 2 weeks actually I would say is greater than 50%",
+   "clarity": "vague",
+   "clarity_reason": "Oil 'stays high for a while'; event risk, not a short-term direction",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If higher oil hits AI and Nasdaq corrects toward the July low.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Yields trade with an 80% correlation to Nasdaq; an AI correction would rally bonds.",
+   "conviction": "low",
+   "timestamp": "37:20",
+   "quote": "you could easily get another 20 basis point rally in 10-year Treasury yields."
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWZ",
+   "instrument_quoted": "Brazil assets / EWZ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bolsonaro conceded; massive exit from Brazil trade; uncorrelated with AI and oil.",
+   "conviction": "low",
+   "timestamp": "29:50",
+   "quote": "this is a time to actually start tiptoeing into Brazil"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold vs basket of currencies",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Wants gold against a basket for 2027 but notes gold sold off with AI on margin calls, so not right away.",
+   "conviction": "low",
+   "timestamp": "40:40",
+   "quote": "I do want to buy gold against, you know, let's just say a basket of euro, dollar, yen and and maybe even RMB for a 2027 trade."
+  }
+ ],
+ "notes": "Recorded 2:30 pm ET, 27 October (host says so). \"20 basis point rally in 10-year yields\" means yields falling (bond rally)."
+}

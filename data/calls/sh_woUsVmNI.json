@@ -1,0 +1,331 @@
+{
+ "video_id": "sh_woUsVmNI",
+ "channel": "tastylive",
+ "title": "A Tough-Talking Fed Failed to Impress the Markets. What's Next?",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ilya Spivak (tastylive Macro Money)",
+ "macro_themes": [
+  {
+   "theme": "Soggy Fed reaction",
+   "view": "Fed held and upgraded growth to 'strong'; markets still price ~50bp more hikes than the Fed's projections, so the hawkish tone changed little."
+  },
+  {
+   "theme": "Bonds and stocks linked by AI",
+   "view": "If AI becomes less of a tailwind, easing demand for loanable funds supports long-end bonds while tech drags the S&P."
+  },
+  {
+   "theme": "Narrow growth",
+   "view": "GDPNow slid to 3.3%; growth concentrated in data centers and defense while consumers are squeezed."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPY put verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Still setting lower lows and lower highs, fading into mega-cap earnings like last week's pattern of a pre-earnings bounce then a flush; short via SPY put verticals.",
+   "conviction": "low",
+   "timestamp": "1:20",
+   "quote": "Notice we're still setting lower lows and lower highs here and fading into the end of the day as we approach the next big round of tech earnings",
+   "clarity": "clear",
+   "clarity_reason": "lower lows and highs, short via SPY put verticals",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq (QQQ put verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Scraping the top of its mid-October range; a solid-earnings-then-flush response would confirm a trend; short via QQQ put verticals.",
+   "conviction": "low",
+   "timestamp": "2:10",
+   "quote": "We'll see of course if we get the flush after the earnings.",
+   "clarity": "vague",
+   "clarity_reason": "\"we'll see of course if we get the flush after the earnings\"",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Coming off the underside of the range it retested yesterday and looking softer after the Fed; still short.",
+   "conviction": "medium",
+   "timestamp": "2:40",
+   "quote": "we have gold coming off the underside of this range that it retested yesterday looking a little bit softer.",
+   "clarity": "vague",
+   "clarity_reason": "describes gold \"looking a little bit softer\"",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Slumping toward the bottom of its recent range; still short.",
+   "conviction": "medium",
+   "timestamp": "2:55",
+   "quote": "The same thing happening broadly speaking with silver. It's starting to slump toward the bottom of its recent range.",
+   "clarity": "vague",
+   "clarity_reason": "describes silver slumping in its range",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC (IBIT call verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "More constructive, trying to come off the bottom of its range; long via IBIT call verticals.",
+   "conviction": "low",
+   "timestamp": "3:05",
+   "quote": "The situation in Bitcoin is a bit more constructive. We can see we're trying to come off the bottom of this range right here.",
+   "clarity": "vague",
+   "clarity_reason": "\"a bit more constructive\", trying to bounce",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar vs EUR, GBP, AUD, CAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Euro holding range support, pound holding former resistance, Aussie extending on hot CPI, CAD finding footing; long the currency complex against the dollar.",
+   "conviction": "medium",
+   "timestamp": "3:15",
+   "quote": "we're looking at a seemingly concerted attempt to find some kind of turning point across the major currencies.",
+   "clarity": "vague",
+   "clarity_reason": "\"attempt to find some kind of turning point\"",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil (USO call verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Back on offense after holding former resistance-turned-support and the rising trendline, aiming for another pop above this week's high.",
+   "conviction": "medium",
+   "timestamp": "4:20",
+   "quote": "Crude oil back on offense... it looks like the shelf has held as might have been expected.",
+   "clarity": "vague",
+   "clarity_reason": "describes the shelf holding; no stated expectation",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "bond futures / TLT call verticals",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "An unwinding AI boom eases competition for long-term borrowing, supporting long-end bonds; the uptrend in bond futures holds despite Fed-day softness.",
+   "conviction": "medium",
+   "timestamp": "8:40",
+   "quote": "So, a little bit soggier today in the wake of the Fed, but ultimately, the trend holds and seems likely to continue to do so at least for now.",
+   "clarity": "clear",
+   "clarity_reason": "\"the trend holds and seems likely to continue... for now\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded on Fed day (Wed Oct 28) after the decision, before Google/Microsoft earnings. Intro name in the transcript ('Lindsey Piegza') appears garbled; sign-off handle matches Ilya Spivak. Positions in XBI, FEZ and Brazil listed only in passing."
+}

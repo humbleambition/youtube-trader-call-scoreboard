@@ -1,0 +1,181 @@
+{
+ "video_id": "zYBATY2PPPE",
+ "channel": "Meet Kevin",
+ "title": "The Stock Market Recovery or Dead Cat Bounce?",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Catalysts behind us",
+   "view": "Iran threats, election, hot CPI and repricing to ~3.2 hikes are in; moving to a low-catalyst period that usually favors stocks."
+  },
+  {
+   "theme": "Fed's two issues: AI and oil",
+   "view": "Bowman attributes about a quarter of inflation each to tariffs, Iran/oil and AI; an Iran deal or AI unwind would let the Fed avoid hiking."
+  },
+  {
+   "theme": "Iran stalemate",
+   "view": "Rubio's 'do nothing' option means no deal soon; oil drifting lower as Saudi output returns to pre-war levels."
+  },
+  {
+   "theme": "AI credit fears overblown",
+   "view": "CoreWeave will fund growth via delayed-draw loans and customer prepayments; CDS peaking; Anthropic IPO oversubscribed at ~1.4T."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "An Iran deal would send QQQ toward 800 rapidly",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Broad-based recovery from ridiculously oversold tech with hikes, no-deal and hot CPI already priced; QQQ up ~2-2.5% on its way back to 700.",
+   "conviction": "high",
+   "timestamp": "1:28:20",
+   "quote": "I expect this is going to continue even if we don't get an Iran deal and even if we get Fed rate hikes",
+   "clarity": "clear",
+   "clarity_reason": "\"I expect this is going to continue\"",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield",
+   "price_at_call": 5.0,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "10-year reached the clean 5% psychological level where buyers step in; expects yields to cap there.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "yesterday we were talking about h this puppy's probably going to go to 5%, but I think it caps out there",
+   "clarity": "vague",
+   "clarity_reason": "expects yields to cap at 5%, not to fall",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Earnings call confirmed no unsecured borrowing at current yields, financing via delayed-draw loans and prepayments; up ~21-22% today.",
+   "conviction": "medium",
+   "timestamp": "1:41:00",
+   "quote": "oh my gosh, so you're saying they've hit a bottom? Yeah, basically"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AVGO",
+   "instrument_quoted": "AVGO",
+   "price_at_call": 350,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     355
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Calls Broadcom very cheap as it approaches his 355 line.",
+   "conviction": "low",
+   "timestamp": "50:30",
+   "quote": "Come on, Broadcom. It's so cheap right now"
+  }
+ ],
+ "notes": "Veterans Day (Nov 11) open livestream; the second half repeats the separately published Fed-letter segment (v-B79qJ6df0). The memory basket (SNDK, MU, SK Hynix, STX) is mentioned as yesterday's idea now up 8-16%, folded into the NQ call."
+}

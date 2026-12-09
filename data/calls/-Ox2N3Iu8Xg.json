@@ -1,0 +1,588 @@
+{
+ "video_id": "-Ox2N3Iu8Xg",
+ "channel": "Verified Investing",
+ "title": "Tech Surge Re-Ignited: AI Datacenter Stocks Pop +10%",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dosick",
+ "macro_themes": [
+  {
+   "theme": "Dollar strength",
+   "view": "DXY broke out above 102.86 and has room toward 104.50 and eventually ~106.37, which pressures gold."
+  },
+  {
+   "theme": "Thin Veterans Day session",
+   "view": "Bond market was closed so sellers were absent; the rally may face more selling Thursday/Friday when bonds reopen."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 765.97,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     759.81
+    ],
+    "resistance": [
+     759.81,
+     765.97
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPY gaps above the 759.81 pivot, 765.97 (top of the big red candle) comes into view, likely over several days",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gap over the channel top ran into the June pivot and closed under it; a gap over 759.81 opens 765.97.",
+   "conviction": "medium",
+   "timestamp": "2:30",
+   "quote": "a gap up over this level that we discussed, the previous pivot high, puts the cap in clear clear sight, 765.97",
+   "clarity": "clear",
+   "clarity_reason": "Gap over 759.81 pivot opens 765.97; stated conditional with level",
+   "trigger": {
+    "level": 759.81,
+    "side": "above"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 705,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     705
+    ],
+    "invalidation": null
+   },
+   "condition": "If tomorrow closes above today's candle, 705 comes into view",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed above the Nov 5 big red sell candle after bouncing off a long rising trendline; rapid recovery.",
+   "conviction": "medium",
+   "timestamp": "3:50",
+   "quote": "getting a candle close tomorrow above today's candle will bring into view this next level of resistance",
+   "clarity": "vague",
+   "clarity_reason": "Condition is a candle close, no price level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": 516.65,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 539,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     539,
+     540
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gapped over the rising trendline (+4.8%); may stall before a run at the 539-540 pivot cluster.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "Near term, may need to start chilling and stalling out just a little bit before it makes another run at the next key level",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'may need to stall'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "DXY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 104.5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 106.37,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     102.86
+    ],
+    "resistance": [
+     104.5,
+     106.37
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breakout, retest and bounce on top of a parallel channel through 102.86; weekly cap from Oct 2022 high near 106.37.",
+   "conviction": "medium",
+   "timestamp": "5:30",
+   "quote": "DXY still has a lot of room to maneuver and start heading to go up a little bit higher",
+   "clarity": "clear",
+   "clarity_reason": "Says DXY has room to head higher",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold futures (quoted $)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3711,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3950,
+     3711,
+     3650,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the dollar keeps ripping, gold breaks 3,950 support and targets ~3,711",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong dollar pushed gold out of its consolidation range; next support is the declining trendline from March/June lows.",
+   "conviction": "medium",
+   "timestamp": "6:50",
+   "quote": "If that dollar keeps ripping though, I can see a scenario where gold comes down, breaks through this support",
+   "clarity": "vague",
+   "clarity_reason": "'I can see a scenario' conditional on the dollar, no level",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Could succumb if the dollar keeps rising and tech does not",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Industrial demand/risk-on kept silver in bullish consolidation despite the dollar.",
+   "conviction": "medium",
+   "timestamp": "7:40",
+   "quote": "So, near term very positive for silver.",
+   "clarity": "clear",
+   "clarity_reason": "'Near term very positive for silver'",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     74911
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Only one daily close below the 74,911 trendline support; support still pulling price back up.",
+   "conviction": "medium",
+   "timestamp": "8:20",
+   "quote": "it's not officially breaking down in the near term. Buyers are doing a good job to keep it elevated.",
+   "clarity": "vague",
+   "clarity_reason": "Only says not breaking down yet; no directional commitment",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil (WTI)",
+   "price_at_call": 86,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     86.9
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Doji plus time count into support creates the recipe for a near-term bounce toward the broken rising trendline.",
+   "conviction": "medium",
+   "timestamp": "9:30",
+   "quote": "That that all spells and creates the recipe for a near-term bounce developing on the chart of oil.",
+   "clarity": "clear",
+   "clarity_reason": "Calls for a near-term bounce in oil",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3.25,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3.25,
+     3.17
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 3.25,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nine green candles into the bottom of a 2024 rising parallel channel, now rejected; buy zone 3.25-3.17.",
+   "conviction": "medium",
+   "timestamp": "10:40",
+   "quote": "Price action simply the last couple days was making a bee line straight up here into that level and is now getting rejected.",
+   "clarity": "clear",
+   "clarity_reason": "Rejected at resistance, looking lower to 3.25 buy zone",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "+11.9% back to the broken channel trendline; expects profit taking but eventual higher move toward the declining trendline.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "I think MU can go higher than this and potentially reattack this declining trend line"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMCI",
+   "instrument_quoted": "SMCI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 31.5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 35.79,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     28.17
+    ],
+    "resistance": [
+     31.5,
+     35.79
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off the 0.786 fib and rising trendline after litigation news; room to 31.50 then 35.79.",
+   "conviction": "medium",
+   "timestamp": "14:30",
+   "quote": "SMCI I see can have some more and good room to run on this chart.",
+   "clarity": "clear",
+   "clarity_reason": "Says SMCI has room to run toward 31.50",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     550.82
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed above the key March breakdown trendline (550.82) after +36% in a week; maybe too far too fast.",
+   "conviction": "medium",
+   "timestamp": "15:50",
+   "quote": "It might be a little bit too soon too fast on AMD."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AVGO",
+   "instrument_quoted": "AVGO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     346.6
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at the declining trendline at 346.60; could build momentum to retest the broken channel and Aug 2026 pivot by ~January.",
+   "conviction": "medium",
+   "timestamp": "17:00",
+   "quote": "a move all the way back up to attack the broken inclining parallel channel"
+  },
+  {
+   "group": "stocks",
+   "ticker": "RUM",
+   "instrument_quoted": "RUM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 7,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     6.82,
+     7
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "+16.6% on mixed earnings into resistance; needs a couple days to digest then toward 6.82 fib and the 7 pivot.",
+   "conviction": "medium",
+   "timestamp": "19:00",
+   "quote": "We likely after a 16% move we'll need a couple days to digest that and then it will start barreling up",
+   "clarity": "clear",
+   "clarity_reason": "Expects a couple days of digestion (sideways) before moving up",
+   "trigger": null
+  }
+ ],
+ "notes": "Veterans Day (bond market closed) and \"tomorrow, Thursday\" pin the date to Wed Nov 11. Gold support said as \"39.50\", read as 3,950; SMCI levels said as 2817/3150/3579, read as dollars 28.17/31.50/35.79."
+}

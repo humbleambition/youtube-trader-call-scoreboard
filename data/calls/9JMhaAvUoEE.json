@@ -1,0 +1,174 @@
+{
+ "video_id": "9JMhaAvUoEE",
+ "channel": "tastylive",
+ "title": "The Headline Says Up 15%, Anyone Who Bought the Open Is Down 20%",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight",
+ "macro_themes": [
+  {
+   "theme": "Bear market",
+   "view": "Now in a bear market; any rally is just another chance to short."
+  },
+  {
+   "theme": "IPO psychology broken",
+   "view": "Anthropic's flat debut and VCX at lifetime lows show the public no longer wants IPOs."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if it keeps flying lower tomorrow he will cover big; a rally would not be shocking",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY broke a support that now becomes resistance; deeply sold off so he will cover half of a very large short before the close.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "I've got a ridiculously large short position on the Spiders. I'll probably get rid of half of that before the close"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if there is follow-through tomorrow, next support zone (blue line) is a major support",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ down 2% and squished below the low from a couple of Thursdays back; next major support not far away.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "Maybe this is where we'll get tomorrow. Maybe if we do get follow-through tomorrow, this is where we'll get to",
+   "clarity": "vague",
+   "clarity_reason": "\"maybe... if we do get follow-through\"; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XBI",
+   "instrument_quoted": "XBI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 118,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     143.78
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if XBI breaks below the 143.78 neckline, heads toward ~118",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Head-and-shoulders style topping pattern in biotech; a neckline break opens his ~118 target.",
+   "conviction": "medium",
+   "timestamp": "0:05",
+   "quote": "if we can get below that neckline I think that we'll start to to um head toward my target which is around 1 118",
+   "clarity": "clear",
+   "clarity_reason": "if it breaks below the 143.78 neckline he expects a move toward ~118",
+   "trigger": {
+    "level": 143.78,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLU",
+   "instrument_quoted": "XLU March $46 puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Re-entered a big utilities short via March $46 puts a few days ago.",
+   "conviction": "medium",
+   "timestamp": "0:05",
+   "quote": "I got back into utilities in a big way a few days ago by way of uh $46 strike puts March expiration"
+  }
+ ],
+ "notes": "Tasty segment on Anthropic IPO day (\"another plunge today\", \"two Thursdays ago was a big plunge\"), a Thursday: Nov 19, 2026 (Anthropic IPO set for Thursday Nov 19 per other videos). Many single-stock shorts listed as recap (ACN, DKS, MS, RCL, SHOP, SATS, VIAC, XME, SpaceX); not recorded as forecasts."
+}

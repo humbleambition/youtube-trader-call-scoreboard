@@ -1,0 +1,223 @@
+{
+ "video_id": "3w1__ZSDduk",
+ "channel": "TheTechnicalTraders",
+ "title": "Record selling in technology stocks, and metals meltdown",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Chris Vermeulen (TheTechnicalTraders)",
+ "macro_themes": [
+  {
+   "theme": "Tech rotation",
+   "view": "Hedge funds dumped tech at record pace in October; money is rotating into dividend and equal-weight stocks, not leaving the market."
+  },
+  {
+   "theme": "Benner cycle",
+   "view": "The Benner cycle flags 2026 as a panic/top year with a downward bias to 2032."
+  },
+  {
+   "theme": "Oil and yields",
+   "view": "Oil should grind higher, feeding inflation worries and pushing yields back to their highs."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq (index chart)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq is breaking a pause that now looks like a bear flag; Fibonacci measured moves point to roughly 6-7% below yesterday's close; their trend system exited to cash.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "now it is looking like a bear flag and pointing to much lower pricing",
+   "clarity": "clear",
+   "clarity_reason": "Bear flag pointing much lower; their system exited to cash",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3600,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3300,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3600,
+     3300,
+     3100
+    ],
+    "resistance": [
+     4000
+    ],
+    "invalidation": null
+   },
+   "condition": "If gold breaks the ~4,000 level",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bear flag on gold at a critical level plus negative seasonality from October to mid-November.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "once it is broken, we can see a very big unwinding to 36 all the way down to about 3,300",
+   "clarity": "clear",
+   "clarity_reason": "Gold breaking bear flag at ~4,000; unwinding toward 3,600-3,300 once broken",
+   "trigger": {
+    "level": 4000,
+    "side": "below"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 39,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 36,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     39,
+     36
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver already breaking down; top-down projections and Fibonacci levels converge on 39-36.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "We might see this continue all the way down to about 40 39 40 and there is potential for it to go down to about 36",
+   "clarity": "clear",
+   "clarity_reason": "Silver in freefall, expects continuation down to 39-40",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil up 2%, expected to hold up and grind higher over time.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "We are expecting this to hold up and grind its way potentially higher over time."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "yields",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Higher oil should bring inflation concerns and push yields back up to their highs.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "Probably also going to see yields eventually want to go back up to these highs or potentially go higher"
+  }
+ ],
+ "notes": "Date stated: 'Friday, October 30th'. Nasdaq Fibonacci target heard as '2750' / '28' / '27 and change' (units unclear, likely 27,500), so target left null."
+}

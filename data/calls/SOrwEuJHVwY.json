@@ -1,0 +1,61 @@
+{
+ "video_id": "SOrwEuJHVwY",
+ "channel": "tastylive",
+ "title": "What Happened When AI Ran a Trader Deliberation",
+ "video_date": "2026-11-11",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak with David Baltaks (Unanimous AI)",
+ "macro_themes": [
+  {
+   "theme": "Crowd sentiment",
+   "view": "A 51-person AI-moderated deliberation (Nov 5 close) leaned slightly positive on the S&P for the week with low conviction and picked CoreWeave as the biggest post-earnings mover."
+  },
+  {
+   "theme": "Contrarian read",
+   "view": "Ilya, bearish, sees lingering optimism as more longs to burn through."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Ilya reveals he is bearish and reads the crowd's mild optimism as fuel for further selling into the end of the week.",
+   "conviction": "medium",
+   "timestamp": "21:00",
+   "quote": "If you're bearish and I as I as as I will reveal I am, you look at this and you go, oh, wonderful. More wood to chop.",
+   "clarity": "clear",
+   "clarity_reason": "States he is bearish; more selling into end of week",
+   "trigger": null
+  }
+ ],
+ "notes": "Deliberation held 'last Thursday' (Nov 5, after election day Tuesday); recording is the following week with CoreWeave earnings still upcoming and a market rebound 'today' (likely Nov 9 or 10), but no single day is pinned, so listing date used. Crowd views on CRWV are not recorded as speaker calls."
+}

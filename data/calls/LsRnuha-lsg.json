@@ -137,7 +137,10 @@
    "reason": "Crude following a clear uptrend and bouncing near trendline; Iran deal hopes fading.",
    "conviction": "medium",
    "timestamp": "8:20",
-   "quote": "crude oil futures, it's been following a very clear uptrend... we could see a continuation higher"
+   "quote": "crude oil futures, it's been following a very clear uptrend... we could see a continuation higher",
+   "clarity": "vague",
+   "clarity_reason": "'Could see' continuation if the trend bounce holds; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -172,7 +175,10 @@
    "reason": "Breakout over last week's high with oil bouncing; daily target 167-170.",
    "conviction": "medium",
    "timestamp": "7:40",
-   "quote": "If we look at the daily chart, there is a good target up around 167 to 170."
+   "quote": "If we look at the daily chart, there is a good target up around 167 to 170.",
+   "clarity": "vague",
+   "clarity_reason": "Upside only if it breaks last week's high, level not stated as a number",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -207,7 +213,10 @@
    "reason": "Rising oil/gas prices, third carrier to Middle East, China suspending exports; closed up 1.9%.",
    "conviction": "medium",
    "timestamp": "8:55",
-   "quote": "XLE is uh definitely on the upside watch."
+   "quote": "XLE is uh definitely on the upside watch.",
+   "clarity": "vague",
+   "clarity_reason": "'On the upside watch'; watchlist only",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -242,7 +251,10 @@
    "reason": "Bounced off multi-year uptrend line; US Army ALADDIN award; last bounce reached ~$15.",
    "conviction": "medium",
    "timestamp": "9:45",
-   "quote": "breaking through this week's high around $13 up to that $15 range, it would be a great end to the week"
+   "quote": "breaking through this week's high around $13 up to that $15 range, it would be a great end to the week",
+   "clarity": "vague",
+   "clarity_reason": "'If we could see' a break of 13 to 15 it 'would be great'; a hope, not a call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -279,7 +291,10 @@
    "reason": "Strong biotech year, pulling back to major support/double bottom; good risk-reward if it holds.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "if it continues to hold these levels of support if it can make for a good riskreward opportunity playing it back up"
+   "quote": "if it continues to hold these levels of support if it can make for a good riskreward opportunity playing it back up",
+   "clarity": "vague",
+   "clarity_reason": "Good risk-reward only if support holds; no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -316,7 +331,13 @@
    "reason": "Momentum play; closed up 5.9%.",
    "conviction": "low",
    "timestamp": "12:25",
-   "quote": "If it breaks out above $9.30, watch ASAN up."
+   "quote": "If it breaks out above $9.30, watch ASAN up.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 9.30, watch it up",
+   "trigger": {
+    "level": 9.3,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -353,7 +374,13 @@
    "reason": "Momentum play; software making a slight comeback.",
    "conviction": "low",
    "timestamp": "12:35",
-   "quote": "If N can break out above $141, watch it to the upside as well."
+   "quote": "If N can break out above $141, watch it to the upside as well.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 141, watch it to the upside",
+   "trigger": {
+    "level": 141,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -390,7 +417,13 @@
    "reason": "Massive pullback at the open; continuation momentum short.",
    "conviction": "low",
    "timestamp": "12:50",
-   "quote": "if it breaks down under $11 tomorrow, watch it for a downside move towards $100, if not even lower."
+   "quote": "if it breaks down under $11 tomorrow, watch it for a downside move towards $100, if not even lower.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under ~110 (transcribed '$11') tomorrow, watch for a move toward 100",
+   "trigger": {
+    "level": 110,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",

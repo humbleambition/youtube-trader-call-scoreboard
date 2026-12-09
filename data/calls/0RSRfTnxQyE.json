@@ -1,0 +1,260 @@
+{
+ "video_id": "0RSRfTnxQyE",
+ "channel": "ShadowTrader",
+ "title": "Nvidia CEO Out, Anthropic IPO Next: Stocks at Make-or-Break",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Peter Reznicek (ShadowTrader)",
+ "macro_themes": [
+  {
+   "theme": "Fed turning hawkish",
+   "view": "Two-year yield well above fed funds points to a December hike (~85% odds) and probably another in January, per Williams' comments."
+  },
+  {
+   "theme": "Rising yields and dollar",
+   "view": "10-year above 5% and 30-year near 5.5% with a rising dollar are headwinds for gold and, to a lesser degree, stocks."
+  },
+  {
+   "theme": "AI trade nerves",
+   "view": "Nvidia CEO resignation and the Anthropic IPO keep tech choppy; Nasdaq 100 has more work to do than the S&P."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX cash",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7650,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7600,
+     7650
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPX moves through 7,600, next stop is the trend line near 7,650",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Look-below-and-fail rejection of the multi-month balance area raises odds of rotation to the upper end of balance; 7,600 capped price Wed-Fri.",
+   "conviction": "medium",
+   "timestamp": "7:30",
+   "quote": "Moving through it would probably get you to the trend line, get you to 7,650.",
+   "clarity": "clear",
+   "clarity_reason": "through 7,600 probably gets to 7,650",
+   "trigger": {
+    "level": 7600,
+    "side": "above"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100 (NDX)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     28750
+    ],
+    "invalidation": null
+   },
+   "condition": "If NDX gets over ~28,750 it could easily go a bit higher",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke down from balance and is trending back up but still well below the 28,743 bottom of the balance band; cleaner chart than the S&P.",
+   "conviction": "low",
+   "timestamp": "10:00",
+   "quote": "Call it 28,750... the key level for this coming week to get over. And if it does get over, we could easily see a bit higher.",
+   "clarity": "clear",
+   "clarity_reason": "key level 28,750 to get over, then higher",
+   "trigger": {
+    "level": 28750,
+    "side": "above"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold futures / GLD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rising 10y/30y yields, a bullish dollar channel and a two-year yield above fed funds signalling more hikes; bailed on the long trade Nov 12 after a 100% retracement. Possible long setup mid-2027 if the Fed turns dovish.",
+   "conviction": "medium",
+   "timestamp": "19:10",
+   "quote": "even though I would not be shorting gold, I do think it's going to be quite some time before gold sets up long again and it may actually go quite a bit lower"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Bitcoin fell 8.4% on the week to a 6-handle; only higher prices attract interest.",
+   "conviction": "low",
+   "timestamp": "5:50",
+   "quote": "when you see a six in the front, could easily be lower from here",
+   "clarity": "vague",
+   "clarity_reason": "'could easily be lower', hedged",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar index",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Dollar moving higher inside a rising channel; warns against guessing the turn.",
+   "conviction": "medium",
+   "timestamp": "20:40",
+   "quote": "I think the dollar looks very bullish here.",
+   "clarity": "clear",
+   "clarity_reason": "'dollar looks very bullish here'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANT",
+   "instrument_quoted": "Anthropic IPO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Don't buy day one (Nov 19); enter if it falls for several days then comes back up to the opening price",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong IPO demand; early sellers without lock-up usually push new IPOs down first, so wait for a reclaim of the opening price.",
+   "conviction": "medium",
+   "timestamp": "2:20",
+   "quote": "comes back up at the point where the open was... that's your entry and then you take it from there and it should go much much higher"
+  }
+ ],
+ "notes": "Host says the gold exit was 'yesterday, November 12th', so recorded Friday Nov 13, 2026 evening (weekend edition; listing approx 2026-11-14). Anthropic IPO ticker not stated; 'ANT' used to match other files. Free PPP week Nov 16-20."
+}

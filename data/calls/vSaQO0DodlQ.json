@@ -55,7 +55,10 @@
    "reason": "Bounce off double-bottom/trend-line support; bull flag; remains bullish until neutral zone breaks; rotation can carry S&P to 8,000.",
    "conviction": "high",
    "timestamp": "0:04",
-   "quote": "until we break into the neutral zone on the S&P, I have to remain bullish"
+   "quote": "until we break into the neutral zone on the S&P, I have to remain bullish",
+   "clarity": "clear",
+   "clarity_reason": "\"Until we break into the neutral zone, I have to remain bullish\"",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -90,7 +93,10 @@
    "reason": "Big bounces expected but AI trade has topped with lower highs since summer.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "I actually think the tech trade, the AI trade has topped"
+   "quote": "I actually think the tech trade, the AI trade has topped",
+   "clarity": "vague",
+   "clarity_reason": "Thinks AI trade topped while expecting bounces; mixed, untimed",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -127,7 +133,10 @@
    "reason": "Expects retrace after late-week pullback to ~101 then watch for bounce or break.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "I'm expecting a retrace on the dollar back to about the 101 or just below level"
+   "quote": "I'm expecting a retrace on the dollar back to about the 101 or just below level",
+   "clarity": "clear",
+   "clarity_reason": "\"Expecting a retrace on the dollar back to about 101\"",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -165,7 +174,10 @@
    "reason": "Net bearish, short oil in live portfolio; target 88.75 then a bigger dump to ~75.",
    "conviction": "high",
    "timestamp": "0:07",
-   "quote": "I'm still betting that we come down to seven to 88.75 and at some point break that"
+   "quote": "I'm still betting that we come down to seven to 88.75 and at some point break that",
+   "clarity": "clear",
+   "clarity_reason": "Net bearish and short; betting on 88.75",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -202,7 +214,10 @@
    "reason": "Broke below long-term trend line; can bounce back to ~102 'scene of the crime' but that is rejection resistance.",
    "conviction": "medium",
    "timestamp": "0:08",
-   "quote": "Intel could easily trade back let's say to $102 per share, but once there it's going to meet significant resistance"
+   "quote": "Intel could easily trade back let's say to $102 per share, but once there it's going to meet significant resistance",
+   "clarity": "clear",
+   "clarity_reason": "Should bounce back toward ~102 before resistance",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -391,7 +406,13 @@
    "reason": "Wedge breakdown; bounce weak.",
    "conviction": "medium",
    "timestamp": "0:14",
-   "quote": "do we take out 55? If we do, $50 is on the horizon"
+   "quote": "do we take out 55? If we do, $50 is on the horizon",
+   "clarity": "clear",
+   "clarity_reason": "If 55 breaks, $50 is next",
+   "trigger": {
+    "level": 55,
+    "side": "below"
+   }
   },
   {
    "group": "rates_fx_energy",
@@ -426,7 +447,10 @@
    "reason": "Bullish wedge wearing down resistance.",
    "conviction": "medium",
    "timestamp": "0:14",
-   "quote": "I remain bullish on natural gas here going into the future"
+   "quote": "I remain bullish on natural gas here going into the future",
+   "clarity": "unverifiable",
+   "clarity_reason": "bias misread: speaker says \"I remain bullish on natural gas\", extracted neutral",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -466,7 +490,10 @@
    "reason": "Range between 81k support and 87.2k resistance; waiting for confirmation.",
    "conviction": "medium",
    "timestamp": "0:15",
-   "quote": "Based on what we're seeing right now, you're just kind of in neutral zone"
+   "quote": "Based on what we're seeing right now, you're just kind of in neutral zone",
+   "clarity": "vague",
+   "clarity_reason": "Neutral zone with both breakdown and breakout scenarios",
+   "trigger": null
   }
  ],
  "notes": "Host says 'Happy Monday' -> dated 2026-10-19 (listing approx 2026-10-20). NG not in canonical list; used NG. Oil quote garbled ('seven to 88.75'), target taken as 88.75."

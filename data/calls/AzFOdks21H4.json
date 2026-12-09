@@ -1,0 +1,382 @@
+{
+ "video_id": "AzFOdks21H4",
+ "channel": "Verified Investing",
+ "title": "Tech Stocks Bounce (Tops Trades REVEALED)",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway, Drew Dosik, Jake, Lawton, Nick (Verified Investing Pro Trader Firepower)",
+ "macro_themes": [
+  {
+   "theme": "CoreWeave calms AI fears",
+   "view": "CoreWeave beat with a $132.5B backlog and raised outlook, reigniting the AI trade and Asian chip stocks."
+  },
+  {
+   "theme": "Rising yields",
+   "view": "10-year pushed into the 5.02% 2023 pivot; Waller says a December hike is all but guaranteed, possibly 50bp, which pressures growth stocks."
+  },
+  {
+   "theme": "Holiday light volume",
+   "view": "Bond market closed for Veterans Day gives a neutral-to-upside bias, with profit taking likely when it reopens."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 190,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     190
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down 30% in a month into three converging trend lines and a gap-fill pivot; forward P/E of 12; scandal fears overdone. Gareth bought aggressively.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "So I'm going to look for a move maybe back to about 190 or so before it comes into these little resistance levels.",
+   "clarity": "clear",
+   "clarity_reason": "Bought; looks for move back to ~190",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 749.92,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     760
+    ],
+    "invalidation": null
+   },
+   "condition": "Holiday pop likely today; profit taking expected when bonds reopen tomorrow; needs volume to reclaim 760",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Options price a ~$9 move; big call wall at 760; Drew expects sellers tomorrow.",
+   "conviction": "medium",
+   "timestamp": "11:20",
+   "quote": "Big money is positioned for a pop today, but still not a full risk on week."
+  },
+  {
+   "group": "stocks",
+   "ticker": "QCOM",
+   "instrument_quoted": "QCOM",
+   "price_at_call": 180.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": 185.41,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     185.41,
+     191.85
+    ],
+    "invalidation": null
+   },
+   "condition": "If tech holds the rally: 185.41 gap fill (then a $1-2 pullback), or a float up to 191.85",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gapping up from a 173.53 close toward a gap fill and declining trend line.",
+   "conviction": "medium",
+   "timestamp": "15:20",
+   "quote": "I've also got a declining trend line on the chart where I think price could eventually float to if tech maintains this rally",
+   "clarity": "vague",
+   "clarity_reason": "Could float higher if tech rally holds",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AVGO",
+   "instrument_quoted": "AVGO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     352
+    ],
+    "invalidation": null
+   },
+   "condition": "Short if it pushes up to ~352",
+   "action": "short",
+   "entry": 352,
+   "stop": null,
+   "method": "technical",
+   "reason": "Up 6-7% premarket; 352 resistance.",
+   "conviction": "medium",
+   "timestamp": "16:30",
+   "quote": "If we can push up there, I would potentially take a short there today.",
+   "clarity": "clear",
+   "clarity_reason": "Short today if it pushes to ~352",
+   "trigger": {
+    "level": 352,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "ALAB",
+   "instrument_quoted": "ALAB",
+   "price_at_call": 230,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     264,
+     266
+    ],
+    "invalidation": null
+   },
+   "condition": "Short at 264-266 where the pivot top and the broken trend line meet",
+   "action": "short",
+   "entry": 264,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke its ascending trend line, which now acts as resistance alongside the 264 pivot top.",
+   "conviction": "medium",
+   "timestamp": "17:20",
+   "quote": "two factors of resistance, 264 to 266 on A Lab. That's why I look to start a short position today.",
+   "clarity": "clear",
+   "clarity_reason": "Short at 264-266 resistance",
+   "trigger": {
+    "level": 264,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "BMNR",
+   "instrument_quoted": "BMNR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     16.75
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A little more downside to ~16.75 support, then long for a swing (or long ETH at its breakout retest)",
+   "action": "buy",
+   "entry": 16.75,
+   "stop": null,
+   "method": "technical",
+   "reason": "Parallel channel support near 16.75 aligns with ETH retesting its consolidation breakout.",
+   "conviction": "medium",
+   "timestamp": "18:40",
+   "quote": "Either way, I'm looking for a little bit of downside here then the long play setup for a swing trade.",
+   "clarity": "clear",
+   "clarity_reason": "Long swing after dip to ~16.75 support",
+   "trigger": {
+    "level": 16.75,
+    "side": "below"
+   }
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": 73910,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Trend line from late September/Oct 8 held as support on the Sunday dump and yesterday.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "So this is the main level that I'm going to be watching for Bitcoin."
+  },
+  {
+   "group": "crypto",
+   "ticker": "UNI",
+   "instrument_quoted": "UNI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Potential head and shoulders forming; trend line acting as support with a small bounce.",
+   "conviction": "medium",
+   "timestamp": "13:50",
+   "quote": "we have a nice little potential head and shoulders starting to form."
+  },
+  {
+   "group": "crypto",
+   "ticker": "ZEC",
+   "instrument_quoted": "ZEC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     1000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lost the 1,000 support (now resistance) and is trying to get back into its down-sloping parallel channel.",
+   "conviction": "medium",
+   "timestamp": "14:30",
+   "quote": "it looks like price is is trying, folks. It is trying to get back in the parallel."
+  }
+ ],
+ "notes": "\"Happy Veterans Day\" and bond market closed = Wed Nov 11 (approx_date Nov 10). Multi-host morning show; Gareth NVDA and BMNR, Drew QCOM and macro, Lawton AVGO, Jake ALAB/SPY/VIX, Nick crypto."
+}

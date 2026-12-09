@@ -1,0 +1,213 @@
+{
+ "video_id": "9_J3fUk1buU",
+ "channel": "TheTechnicalTraders",
+ "title": "Elections Trigger New Trends In Stocks & Commodities",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Chris Vermeulen (TheTechnicalTraders)",
+ "macro_themes": [
+  {
+   "theme": "Panic flush",
+   "view": "Global panic takes up to three days to work through; today could be a flush-out pivotal low."
+  },
+  {
+   "theme": "Rotation back to growth",
+   "view": "Money hid in staples, utilities and dividend stocks; once the election uncertainty clears, he expects money to rotate back into tech and growth."
+  },
+  {
+   "theme": "Anthropic",
+   "view": "Anthropic's 12-fold revenue growth makes it the AI company that could become profitable and lift tech."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Sharp pullback, high fear, three-day panic pattern nearly complete and election clarity coming.",
+   "conviction": "medium",
+   "timestamp": "7:00",
+   "quote": "I think we're going to start to see the Nasdaq have a bounce... I wouldn't say that just yet, but I do think we're potentially this week we could see a bit of a turning point",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't say that just yet'; potentially a turning point this week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If semiconductors hold the support and turn back into an uptrend",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SMH at a critical horizontal support; Fibonacci extension shows ~60% upside if the uptrend resumes, but it is in a short-term downtrend.",
+   "conviction": "low",
+   "timestamp": "1:00",
+   "quote": "if the semiconductors do hold and start to go back into an uptrend, they have big upside potential"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver down 2% and picking up speed lower; metals could keep falling out of favour if money returns to tech.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "silver looking like it's picking up speed. Same with gold to the downside... We might actually see metals continue to fall out of favor",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'might see metals continue to fall', depends on tech flows",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold down and picking up speed lower alongside silver.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "Same with gold to the downside and we'll just have to see if money starts to pile back into technology.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged; 'we'll just have to see'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 120,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     120
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oil in an upper resistance zone; expected to chop with big up and down days and grind higher along its rising average until the Middle East is resolved.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "it's got that potential to go up to about 120 and we're expecting it to just chop around and slowly hold its value and grind higher."
+  }
+ ],
+ "notes": "Date stated: 'Tuesday, November 3rd' (election day). GDX miners and palladium mentioned without a forecast."
+}

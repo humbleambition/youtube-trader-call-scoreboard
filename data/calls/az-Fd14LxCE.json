@@ -1,0 +1,154 @@
+{
+ "video_id": "az-Fd14LxCE",
+ "channel": "Money Making Market",
+ "title": "BIG UP DAY MONDAY??? SPY QQQ IWM",
+ "video_date": "2026-10-24",
+ "date_source": "listing",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Money Making Market host",
+ "macro_themes": [
+  {
+   "theme": "Volatility signal",
+   "view": "VIX jumped 14.1% in a day, which historically gives an ~85% chance of an up day within two sessions; it did not come Friday, so Monday is flagged as the likely up day."
+  },
+  {
+   "theme": "Trap setups",
+   "view": "Bullish divergences are formed but unconfirmed on SPY, QQQ and futures; bulls need 30-minute/2-hour confirmation, otherwise bears keep lower highs and lower lows."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     744.54,
+     755.12
+    ],
+    "resistance": [
+     764.82,
+     775.4,
+     800
+    ],
+    "invalidation": null
+   },
+   "condition": "If a 30-minute higher low and 2-hour upside confirmation form, target the weekly expected move 775.40 and later ~800 (annual expected move); if no confirmation, a down move into 744.54 is possible",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "85% volatility-based probability of a Monday up day and RSI divergences versus a lower-high/lower-low price structure and an MACD divergence that was violated; he is waiting for confirmation.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "if this shape forms this week, we're pointing directly to that annual expected move, which sits right about at 800."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 728.51,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     680.29,
+     696.48
+    ],
+    "resistance": [
+     712.32,
+     728.51
+    ],
+    "invalidation": null
+   },
+   "condition": "If the 2-hour divergence at the monthly expected move confirms (30-minute higher low), look for a move to the weekly expected move 728.51",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ sits at its monthly expected move with a clean 2-hour MACD/RSI divergence; a confirmation would flip the trend toward the weekly expected move.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "So this would tell me, if this confirms, I don't want to be overly bearish or anything like that.",
+   "clarity": "vague",
+   "clarity_reason": "conditional on an indicator confirmation, no price level",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 277.97,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     273.53
+    ],
+    "resistance": [
+     277.97,
+     280,
+     284,
+     285
+    ],
+    "invalidation": null
+   },
+   "condition": "If a 30-minute confirmation forms after the pullback to the 5-day MA, target 277.97; taking out 280 and 284-285 would be better",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "IWM made a solid move up off a 2-hour divergence and looks like a 30-minute consolidation/pullback that could confirm higher.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "if we get a nice solid 30-minute confirmation, it could take you to 277.97",
+   "clarity": "vague",
+   "clarity_reason": "'if we get a 30-minute confirmation, it could' - no price trigger",
+   "trigger": null
+  }
+ ],
+ "notes": "Weekend video (says \"happy weekend\", talks about Monday); no explicit date, so listing date kept. SPY treated as mixed: up-day odds and bullish divergence versus bearish price structure."
+}

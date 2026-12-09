@@ -61,7 +61,10 @@
    "reason": "Triggered inverse head-and-shoulders today at new ATHs; resistance trendlines also point to ~800.",
    "conviction": "medium",
    "timestamp": "2:10",
-   "quote": "this can take us all the way up here up to $800 and 92 cents."
+   "quote": "this can take us all the way up here up to $800 and 92 cents.",
+   "clarity": "clear",
+   "clarity_reason": "In the immediate near term markets still have room to go higher",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -96,7 +99,10 @@
    "reason": "New ATH; sloppy inverse H&S breakout with near-term resistance just over 28,000 (~500 points higher).",
    "conviction": "medium",
    "timestamp": "3:30",
-   "quote": "we have a destination for near-term resistance just over 28,000 points"
+   "quote": "we have a destination for near-term resistance just over 28,000 points",
+   "clarity": "clear",
+   "clarity_reason": "Breakout underway with near-term destination just over 28,000",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -170,7 +176,10 @@
    "reason": "Back up to 5.289% after Oct 2 reprieve; he anticipates a slight taper/downward drift.",
    "conviction": "low",
    "timestamp": "5:20",
-   "quote": "I'm anticipating this yield to taper out just a little bit"
+   "quote": "I'm anticipating this yield to taper out just a little bit",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates the yield to taper a little",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -208,7 +217,10 @@
    "reason": "Chopping sideways in bearish consolidation, rebounded off lows; 4,104 support then 3,947.",
    "conviction": "low",
    "timestamp": "6:00",
-   "quote": "that still keeps us right here in bearish consolidation."
+   "quote": "that still keeps us right here in bearish consolidation.",
+   "clarity": "vague",
+   "clarity_reason": "Bearish consolidation; only support levels given",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -243,7 +255,10 @@
    "reason": "Bear flag and head-and-shoulders with measured move to 53.26.",
    "conviction": "medium",
    "timestamp": "6:30",
-   "quote": "That bear flag is implying it's trying to work to hit this destination target down here at $53."
+   "quote": "That bear flag is implying it's trying to work to hit this destination target down here at $53.",
+   "clarity": "clear",
+   "clarity_reason": "Bear flag implies a move down toward $53",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -280,7 +295,10 @@
    "reason": "Held bottom of weekly parallel channel; 'make or break point for the remainder of the year'.",
    "conviction": "low",
    "timestamp": "7:10",
-   "quote": "If it does and it does so with a confirming push, guys, green light to start buying more Bitcoin."
+   "quote": "If it does and it does so with a confirming push, guys, green light to start buying more Bitcoin.",
+   "clarity": "vague",
+   "clarity_reason": "Make-or-break; two-sided",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -317,7 +335,10 @@
    "reason": "Tagged 86.86 support and wicked back; inverse H&S targets ~116.4-116.5; reserve restocking keeps oil elevated 1-2 years.",
    "conviction": "medium",
    "timestamp": "9:50",
-   "quote": "We're not going to have a big kerplunk on US oil."
+   "quote": "We're not going to have a big kerplunk on US oil.",
+   "clarity": "vague",
+   "clarity_reason": "'No big kerplunk'; multi-year framing, no short-term direction",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -356,7 +377,13 @@
    "reason": "Recovery bounce into a near-term breakout after a non-confirmed breakdown Oct 1.",
    "conviction": "medium",
    "timestamp": "12:10",
-   "quote": "this declining trend line at $3.22, is the buying signal"
+   "quote": "this declining trend line at $3.22, is the buying signal",
+   "clarity": "clear",
+   "clarity_reason": "Close above today's candle makes 3.22 the buy signal toward 3.60",
+   "trigger": {
+    "level": 3.22,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -395,7 +422,13 @@
    "reason": "$4.3B Google power deal; inverse H&S closed right at neckline; measured move just under 400 (~391), with 327 and 345 resistance on the way.",
    "conviction": "medium",
    "timestamp": "14:30",
-   "quote": "capture some of that $100 move all the way up there to $391."
+   "quote": "capture some of that $100 move all the way up there to $391.",
+   "clarity": "clear",
+   "clarity_reason": "Breakout on a daily close above the ~300.41 neckline targets higher",
+   "trigger": {
+    "level": 300.41,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -432,7 +465,10 @@
    "reason": "DOE $4.2B conditional loan, up 10.77%; declining neckline since January caps price; overbought now.",
    "conviction": "low",
    "timestamp": "16:30",
-   "quote": "That's the key level for a near-term breakout on VST."
+   "quote": "That's the key level for a near-term breakout on VST.",
+   "clarity": "vague",
+   "clarity_reason": "Overbought; wait for a breakout and retest; no commitment",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -512,7 +548,10 @@
    "reason": "Down 9.18%, closed below a parallel channel after frequent hits (weakness); 50% fib/gap fill 748.21 is first bounce zone, then retest 834.75; risk of slide to 78.6% fib.",
    "conviction": "medium",
    "timestamp": "20:30",
-   "quote": "that's showing it's looking like it wants to go down lower on the charts."
+   "quote": "that's showing it's looking like it wants to go down lower on the charts.",
+   "clarity": "clear",
+   "clarity_reason": "Says it looks like it wants to go lower; first stop 748.21",
+   "trigger": null
   }
  ],
  "notes": "Date: not stated outright; host says STX 'got a great bounce on Monday. Now we find ourselves today closing under' and the options service launched 'starting yesterday' (Ys1XEgtVrsE, which says 'today is Wednesday', calls the IXIC topping tail 'yesterday's') => Tuesday 2026-10-06; listing approx_date is 2026-10-07. Oil target stated as both 116.51 and 116.42. CEG neckline first said '$290' then corrected to 300.41. SPY 800 target merges same pattern as next day's video."

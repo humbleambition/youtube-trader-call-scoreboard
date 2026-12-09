@@ -1,0 +1,357 @@
+{
+ "video_id": "JOklCMNxtYs",
+ "channel": "Verified Investing",
+ "title": "Major AI CRASH Triggers Buying Opportunity (Gold And Silver Bottomed?)",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway and Verified Investing team (Drew, Jake Sweeney, Lawton, Nick)",
+ "macro_themes": [
+  {
+   "theme": "AI sell-off capitulation",
+   "view": "VIX spiking ~70% and retail dumping AI names was a short-term bottom signal and a swing buying opportunity."
+  },
+  {
+   "theme": "Jobs report",
+   "view": "Strong 165k payrolls barely moved futures; the AI trade is the only thing the market cares about."
+  },
+  {
+   "theme": "Elevated fear",
+   "view": "Until the VIX falls back under ~23, the S&P likely has another leg lower despite intraday bounces."
+  }
+ ],
+ "calls": [
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTCUSD",
+   "price_at_call": 75500,
+   "short_term": {
+    "bias": "bearish",
+    "target": 67000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75500,
+     75000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the 75.5k key level breaks, watch for 67,000.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Repeated tests of 75k support and a descending trendline; more knocks make a break more likely.",
+   "conviction": "medium",
+   "timestamp": "2:30",
+   "quote": "As long as it holds, I think we're okay. Breaks that level, watch out down to 67,000 there.",
+   "clarity": "clear",
+   "clarity_reason": "Break of 75.5k opens 67k",
+   "trigger": {
+    "level": 75500,
+    "side": "below"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4450,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4104,
+     4450
+    ],
+    "invalidation": null
+   },
+   "condition": "Consolidate under then clear 4104 to rip toward 4450.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "V-shaped recovery into the 4104 shelf (prior support now resistance); rising DXY a headwind.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "Keep knocking on that door. That's going to allow gold to start ripping higher.",
+   "clarity": "vague",
+   "clarity_reason": "What bulls want to see; optimistic scenario",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 735.55,
+   "short_term": {
+    "bias": "bearish",
+    "target": 729.14,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     729.14
+    ],
+    "resistance": [
+     740
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Call wall at 740 becomes resistance; VIX at 27 above 23 means traders still buying protection, like after March 3.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "I still think Spiders are going to have another leg lower.",
+   "clarity": "clear",
+   "clarity_reason": "Still thinks SPY has another leg lower",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 338.13,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     338.13,
+     331.9
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Gap fill at 338.13 (aggressive) or 331.90 (conservative) for a bounce.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Apple retreats whenever AI data-center plays rally.",
+   "conviction": "low",
+   "timestamp": "17:40",
+   "quote": "Let's see how much of a rally occurs in the AI data center plays that could push Apple a little bit lower",
+   "clarity": "vague",
+   "clarity_reason": "Could push lower; setups are bounce longs",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NFLX",
+   "instrument_quoted": "NFLX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     63.42
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If it drops to the 63.42 gap, buy for a bounce.",
+   "action": "watch",
+   "entry": 63.42,
+   "stop": null,
+   "method": "technical",
+   "reason": "Coming down to Tuesday's gap after already falling 2%.",
+   "conviction": "low",
+   "timestamp": "18:50",
+   "quote": "Should we get down about $63.42, there should be an opportunity for a bounce.",
+   "clarity": "clear",
+   "clarity_reason": "Bounce expected at the 63.42 gap",
+   "trigger": {
+    "level": 63.42,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "WMT",
+   "instrument_quoted": "WMT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Overextended after sharp month-long rise; rejection after a higher high; holding puts.",
+   "conviction": "medium",
+   "timestamp": "20:00",
+   "quote": "we need to get a put on this play and as we see we're getting further downside. This chart is just getting overextended",
+   "clarity": "clear",
+   "clarity_reason": "Holding puts, expects further downside",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TGT",
+   "instrument_quoted": "TGT",
+   "price_at_call": 155,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If it comes down to 150, day long.",
+   "action": "watch",
+   "entry": 150,
+   "stop": null,
+   "method": "technical",
+   "reason": "Pivot shelf at psychological 150 plus trendline from Nov 20, 2025.",
+   "conviction": "low",
+   "timestamp": "20:20",
+   "quote": "Should we come back to this 150? This could be a quick play for a day long.",
+   "clarity": "clear",
+   "clarity_reason": "Day long if it comes back to 150",
+   "trigger": {
+    "level": 150,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "CSCO",
+   "instrument_quoted": "CSCO",
+   "price_at_call": 96,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     91,
+     88
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy if it pulls back to the 91-88 zone.",
+   "action": "buy",
+   "entry": 91,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ascending trendline meets prior pivot top at 88-91 in a bull-flag pullback.",
+   "conviction": "medium",
+   "timestamp": "21:40",
+   "quote": "If we can get down to this level, to me, this becomes a very attractive buying opportunity."
+  }
+ ],
+ "notes": "'It's still Friday' with the October jobs report out at 8:30, and the day after the big Thursday sell-off: Friday Nov 6. Price units for NFLX (~$63) and TGT (~$155) as quoted. NVDA/Seagate buys are recaps of positions; ARB breakout watch skipped."
+}

@@ -1,0 +1,373 @@
+{
+ "video_id": "G-eqJenVnrU",
+ "channel": "tastylive",
+ "title": "MIDTERMS TOMORROW: Cem Karsan PREVIEWS Flows Into Election Day | Monday Nov 2 Live Trading",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio, Ilya Spivak, Cem Karsan (Kai), Jamal Chandler",
+ "macro_themes": [
+  {
+   "theme": "Hedge fund deleveraging",
+   "view": "Cem: long/short equity funds are degrossing at a record pace on top of vol compression; the unwind usually doesn't stop after four weeks, so expect more pain in tech."
+  },
+  {
+   "theme": "Flows vs macro",
+   "view": "Structural vol and charm flows are supportive until Dec/Jan opex, but the macro (AI credit, oil, inflation) is getting worse; be very cautious through Q1."
+  },
+  {
+   "theme": "AI debt crowding out",
+   "view": "AI debt through 2027 equals ~29% of new Treasury notes and bonds, pushing up the long end and stressing hyperscaler CDS."
+  },
+  {
+   "theme": "Nasdaq correction odds",
+   "view": "After a 9% Nasdaq drop in 20 days, there's a ~47% chance of another 5%+ decline within a month."
+  },
+  {
+   "theme": "Sector preferences",
+   "view": "Cem favors healthcare and energy (and some clean energy) over staples and utilities."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / NQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Ilya added to Nasdaq shorts as it closed at session lows; Chris sees no reason to buy the dip with ~47% odds of a further 5% drop; Cem expects the deleveraging to continue.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "That one I'm happy I added short... I have no reason to buy this dip just yet.",
+   "clarity": "clear",
+   "clarity_reason": "Added Nasdaq shorts; no reason to buy the dip",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX)",
+   "price_at_call": 7576,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7350,
+     7300,
+     7250
+    ],
+    "resistance": [
+     7825,
+     7844,
+     7850
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Cem expects some flow support tomorrow absent news but more macro pain later; Chris and Jamal sell iron condors around 7250/7350 and 7825-8000 with downside put-fly hedges.",
+   "conviction": "low",
+   "timestamp": "25:30",
+   "quote": "Now, nothing happens. Uh You know, we don't have any news tomorrow. I would still expect some support to this market, oddly."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ilya: gold is behaving like stocks, ignoring a weaker dollar and lower yields, which is a bad sign in a liquidation; he is adding to shorts on the bounce.",
+   "conviction": "medium",
+   "timestamp": "0:15",
+   "quote": "So, I've been short, I'm going to get a little bit more short on this bounce here.",
+   "clarity": "clear",
+   "clarity_reason": "Short gold and adding more on this bounce",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Cem: people are piling into bonds for safety, but Hormuz tension, inelastic oil and a year-end cash crunch could send yields sharply higher on the next leg.",
+   "conviction": "low",
+   "timestamp": "40:45",
+   "quote": "I think that's the perfect setup for something much uglier on the next leg higher in yields."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Cem would not be surprised by renewed Iran escalation sending oil prices sharply higher before long.",
+   "conviction": "low",
+   "timestamp": "43:00",
+   "quote": "I wouldn't uh be surprised if that if what we see something heat up in Iran and that oil prices start screaming here before too long."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": 338.55,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     350,
+     355
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Chris put on a short iron condor bracketing the all-time highs into earnings and doubts the CEO's words can push it through 350.",
+   "conviction": "low",
+   "timestamp": "48:00",
+   "quote": "Do I think we're going to break through 350 because of what the CEO says I don't know",
+   "clarity": "vague",
+   "clarity_reason": "'I don't know' if it breaks 350; neutral iron condor",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "LITE",
+   "instrument_quoted": "LITE (Marvell deal)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Jamal: the all-stock Marvell-Lumentum deal was badly received and keeps losing value; he expects things to get uglier and vol to explode before selling vol.",
+   "conviction": "low",
+   "timestamp": "55:45",
+   "quote": "I think it's about to get uglier in here, and I think vol's going to explode.",
+   "clarity": "clear",
+   "clarity_reason": "Says it is about to get uglier and vol will explode",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLV",
+   "instrument_quoted": "healthcare sector",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Cem: healthcare has finally turned, can benefit from AI and possible bipartisan policy, and is cheap with strong earnings.",
+   "conviction": "medium",
+   "timestamp": "37:00",
+   "quote": "I really really really like health care. I think it's finally turned."
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLE",
+   "instrument_quoted": "energy sector",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Cem: energy is under-loved with strong cash flow and structural inflation-hedge qualities.",
+   "conviction": "medium",
+   "timestamp": "37:15",
+   "quote": "Yeah, energy. I really like energy a lot."
+  }
+ ],
+ "notes": "Title says Monday Nov 2 live trading; hosts say midterm elections are 'tomorrow' and Apple/Palantir report after hours: Mon Nov 2, 2026. Listing date (Nov 4) was two days late. Multi-host show; ES views conflict so marked mixed."
+}

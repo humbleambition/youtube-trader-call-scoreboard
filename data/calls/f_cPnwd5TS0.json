@@ -1,0 +1,140 @@
+{
+ "video_id": "f_cPnwd5TS0",
+ "channel": "The Traveling Trader",
+ "title": "The UNTHINKABLE is About to Happen to Stocks [Emergency Update]",
+ "video_date": "2026-11-09",
+ "date_source": "estimated",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Z (The Traveling Trader)",
+ "macro_themes": [
+  {
+   "theme": "Volatility spike after midterms",
+   "view": "A 4.6-sigma Nasdaq drop historically leads to outsized 6-12 month gains, though the next week can stay volatile."
+  },
+  {
+   "theme": "AI data-center politics",
+   "view": "Fear that a Democratic Congress halts AI build-out is an overreaction; contracts run to 2028-29 and a bipartisan bill may fast-track data centers."
+  },
+  {
+   "theme": "Divided government",
+   "view": "Mixed government after midterms has historically been the best setup for investing."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 634,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     634
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Expects liquidity below the July FOMC low (~634 on QQQ) may still be swept as in 2018 post-midterm action; adds to QQQ at 634 and heavier at -20%, expects market much higher in 12 months.",
+   "conviction": "medium",
+   "timestamp": "19:40",
+   "quote": "That means that QQQ does have a chance of taking out that 634 level.",
+   "clarity": "vague",
+   "clarity_reason": "QQQ 'does have a chance' of reaching 634. Hedged, no horizon.",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Thinks SPY still takes out the July FOMC low and may give a -10% correction (now -6% from highs); will DCA heavily at -10%.",
+   "conviction": "medium",
+   "timestamp": "19:30",
+   "quote": "I still think that Spy takes out that July FOMC low. It might give us that minus 10%",
+   "clarity": "vague",
+   "clarity_reason": "Expects SPY to take out the July low eventually, with no time frame; -10% is a 'might'.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Cheapest in 16 years at ~20x forward earnings with record revenue, cash flow and almost no debt.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "Do you think that this company is not going to be higher in 5 to 10 years?"
+  }
+ ],
+ "notes": "Sunday weekly video (refers to \"last Friday\" and Thursday Nov 5 drop); recording date not stated, listing date kept. Closed QQQ 690 puts Thursday; no new hedge yet."
+}

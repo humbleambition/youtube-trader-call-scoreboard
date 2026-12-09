@@ -1,0 +1,215 @@
+{
+ "video_id": "jxetqZenu_4",
+ "channel": "TheTechnicalTraders",
+ "title": "What to watch for. How to navigate markets. Are You Blinded By Love?",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris Vermeulen (TheTechnicalTraders)",
+ "macro_themes": [
+  {
+   "theme": "Bubble and reset",
+   "view": "Free-money bailouts and AI frenzy signal a bubble phase; he sees the market getting closer to a big reset."
+  },
+  {
+   "theme": "From rotation to exit",
+   "view": "Monday's broad selloff was money leaving stocks, not rotating to defensives, which is the step from a stage-3 top toward bear territory."
+  },
+  {
+   "theme": "Distribution in defensives",
+   "view": "Gap-ups in XLP, healthcare and dividend ETFs keep getting sold on high volume, a sign of institutional distribution."
+  },
+  {
+   "theme": "Don't marry assets",
+   "view": "Metals, miners, uranium, copper and Bitcoin are in downtrends below falling moving averages; step aside until price proves itself."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "broad market (S&P 500 / Nasdaq)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Panic-selling indicator fired and the VIX spiked, so after a possible gap down he expects at least a short-term technical bounce or pause within a downtrend.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "I do feel like we're going to see this market have at least a short-term technical bounce. Not tradable, just expect some type of pause or bounce.",
+   "clarity": "clear",
+   "clarity_reason": "\"I do feel like we're going to see... at least a short-term technical bounce\"",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Possible gap fill roughly 11% lower, which would put the Nasdaq negative on the year",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq in a short-term downtrend with a large unfilled gap about 11% below; gaps generally get filled.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "Gaps on the Nasdaq and the S&P 500 generally get filled and this was a massive gap. So the market may be gunning for that."
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANTHROPIC",
+   "instrument_quoted": "Anthropic IPO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Six-times oversubscribed, huge retail demand and FOMO should produce an initial IPO pop like SpaceX's three-day run, which he wants to trade.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "This is what we want to play in Anthropic is the initial pop and push, the greed, the FOMO, the excitement.",
+   "clarity": "clear",
+   "clarity_reason": "expects an initial IPO pop from FOMO and plans to play it",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLP",
+   "instrument_quoted": "XLP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Repeated gap-ups sold on above-average volume indicate distribution; could run out of steam quickly.",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "It's volatile and it could run out of steam here very quickly.",
+   "clarity": "vague",
+   "clarity_reason": "\"could run out of steam here very quickly\"; hedged",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver / silver miners",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver and miners below downward-sloping moving averages with miners at multi-month lows; don't hold until it proves itself.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "If they're all sloping down and prices below them, you don't want to be holding them no matter what the story is"
+  }
+ ],
+ "notes": "Date: host says 'It is Tuesday, November 17th'. Anthropic IPO 'tomorrow'. Recorded in the morning with markets trading lower."
+}

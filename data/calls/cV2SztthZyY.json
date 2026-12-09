@@ -1,0 +1,217 @@
+{
+ "video_id": "cV2SztthZyY",
+ "channel": "tastylive",
+ "title": "Stocks Are in Liquidation Mode. Will the Jobs Report Make It Worse?",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak (tastytrade Macro Money)",
+ "macro_themes": [
+  {
+   "theme": "Liquidation mode",
+   "view": "Correlations moving toward one; capital chasing safety and liquidity rather than returns."
+  },
+  {
+   "theme": "Growth depends on AI capex",
+   "view": "Q3 growth came almost entirely from AI investment; ISM details show slowing backlogs, so a weak jobs report would mean more selling."
+  },
+  {
+   "theme": "Fed hike odds falling",
+   "view": "December hike odds down to ~65% from a lock a week ago."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7200,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7200,
+     7000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Post-election relief bounce failed; lower highs and lower lows, back to late-July levels; taking out this level targets ~7,200 with 7,000 the big line; holds SPY put verticals.",
+   "conviction": "medium",
+   "timestamp": "2:00",
+   "quote": "today we find, yes indeed, we still have a bearish bias... If we take out this level, then we're looking toward let's call it 7,200 or so",
+   "clarity": "clear",
+   "clarity_reason": "States a bearish bias with ~7,200 the next target",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq broke an important level with more room to go; added to short put verticals, though interim support could give a reaction pop.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "It looks like we've taken out an important level. It looks like we've got more room to go.",
+   "clarity": "clear",
+   "clarity_reason": "Broke an important level with more room to go; added shorts",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold broke former resistance, retested and is holding on the 4-hour chart, decoupling from stocks as bonds rally; he is long.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "it seems like uh gold here is trying to find some support amongst the carnage",
+   "clarity": "vague",
+   "clarity_reason": "'Trying to find some support'; no committed forecast",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "ZB",
+   "instrument_quoted": "Treasury bond futures (active contract)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bonds turned from their low in October and broke a level this week; next leg higher could be 1-1.5% to the next resistance; long bonds.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "the next uh looks like a further leg higher uh from here... maybe a move in excess of a further percent higher.",
+   "clarity": "clear",
+   "clarity_reason": "Expects a further leg higher of about 1-1.5% in bonds",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Beaten up but still holding support; a lottery-ticket long that expires in 15 days; more Nasdaq selling could break it.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "perhaps uh this might survive yet but if we've got more selling to do in Nasdaq, well maybe that's not going to last for much longer."
+  }
+ ],
+ "notes": "Day of the post-midterm crash, NFP \"tomorrow\", show runs Monday-Thursday and returns \"Monday\", so Thursday Nov 5, 2026. Also short USD vs AUD/GBP/EUR, long USD/CAD, long silver (not recorded as calls). Bonds are a long position (bearish TNX)."
+}

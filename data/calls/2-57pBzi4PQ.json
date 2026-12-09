@@ -1,0 +1,62 @@
+{
+ "video_id": "2-57pBzi4PQ",
+ "channel": "tastylive",
+ "title": "Markets Grind Higher and Crash Lower, and Here's the Proof",
+ "video_date": "2026-11-16",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "tastylive host with Kevin Davitt (Nasdaq)",
+ "macro_themes": [
+  {
+   "theme": "Nasdaq volatility spike",
+   "view": "Last Thursday's 6.34% NDX drop was the largest since April 2020; VXN ~30 vs VIX ~20, a ~50% premium, and short-term realized vol is the highest since the tariff shock."
+  },
+  {
+   "theme": "Markets grind higher, crash lower",
+   "view": "Up days outnumber down days but down moves are larger; define risk with spreads in this backdrop."
+  },
+  {
+   "theme": "Nvidia leadership loss",
+   "view": "Without Jensen as the AI cheerleader, AI stocks could see more downside (host)."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NDX December options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 29000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Bought a 29,000/29,100 December NDX call butterfly for ~2.60, betting on a move back between the 50- and 200-day as the market enters a favorable seasonal window.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "if we do see sentiment shift and we do see the market make some seasonal move higher ... my risk reward I like it"
+  }
+ ],
+ "notes": "No date stated (\"last Thursday\" big NDX drop, \"losing that today\"); listing date used. Butterfly strikes read as 29,000/29,100 from \"289 29,000 291\"."
+}

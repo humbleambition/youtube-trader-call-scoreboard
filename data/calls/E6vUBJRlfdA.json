@@ -1,0 +1,217 @@
+{
+ "video_id": "E6vUBJRlfdA",
+ "channel": "tastylive",
+ "title": "The Last Time This Setup Appeared, Stocks Lost 25% Into Christmas",
+ "video_date": "2026-11-22",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Carley Garner (guest) with Ilia Spevak (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Dollar rally",
+   "view": "DXY held 20-year range support amid lopsided debasement sentiment and is tracking Trump 1.0; the rally is nowhere near complete."
+  },
+  {
+   "theme": "2018 repeat",
+   "view": "Fed likely hikes in December as in 2018, when stocks lost 25% into Christmas; now a sell-the-rallies market, the next month could be bloody."
+  },
+  {
+   "theme": "Warsh Fed draining liquidity",
+   "view": "Warsh sees inflation as too much liquidity; pulling it would hit asset prices broadly."
+  },
+  {
+   "theme": "Metals dead money",
+   "view": "Gold and silver likely dead money for 5-10 years after their boom, with short-lived rallies."
+  },
+  {
+   "theme": "Holiday markets",
+   "view": "Lighten up, trade small and use options or micro/nano contracts into year-end."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar index",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 110,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 113,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bounce from 20-year range support with extreme bearish sentiment; following the Trump 1.0 road map; safe haven in risk-off.",
+   "conviction": "high",
+   "timestamp": "0:02",
+   "quote": "If that continues, the dollar rally is nowhere near being complete. In fact, we probably go My best guess is we probably go to uh 110"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Strong dollar headwind and a likely December Fed hike echo 2018's 25% drop; clean rejection at resistance today.",
+   "conviction": "medium",
+   "timestamp": "0:14",
+   "quote": "the next month or so could be pretty tricky and maybe even pretty bloody"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3650,
+     3600,
+     3300
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Overstretched to the downside, would not sell here and would nibble small with put protection; monthly trend line at 3,300 and pivot near 3,650 are the zones to get more aggressive; long-term dead money as the dollar rises.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "I wouldn't want to sell down here ... I think it probably is a buy the dips market, but you want to be really really careful"
+  },
+  {
+   "group": "metals",
+   "ticker": "HG",
+   "instrument_quoted": "copper futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 4.0,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Crowded AI-driven long rejected at a pre-2008 trend line; boom-bust commodity likely to reprice sharply in a 2018-style selloff.",
+   "conviction": "medium",
+   "timestamp": "0:18",
+   "quote": "I do think copper is a sell the rally market along with the stock market"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 70,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     73,
+     70
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Shopping cheap micro puts / put spreads; expects crude to fall to the daily trend line and 200-day near 70-73.",
+   "conviction": "medium",
+   "timestamp": "0:24",
+   "quote": "I believe crude oil is going to 70 73 somewhere in there. That's the daily trend line. That's the 200-day moving average"
+  }
+ ],
+ "notes": "No date stated (CPI \"last week\", Thanksgiving/holidays ahead); listing date used. No short-term (1-5 day) calls made, so no trust labels."
+}

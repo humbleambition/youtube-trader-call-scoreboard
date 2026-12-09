@@ -1,0 +1,144 @@
+{
+ "video_id": "ALamBNjO0s4",
+ "channel": "tastylive",
+ "title": "Larry McMillan Says the Damage Isn't Reversed Until One Number Clears",
+ "video_date": "2026-11-17",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Larry McMillan (McMillan Analysis)",
+ "macro_themes": [
+  {
+   "theme": "Technical damage not reversed",
+   "view": "S&P must close above 7,700 (downtrend line, 20-day, gap) to undo the breakdown; below it bears can still do damage."
+  },
+  {
+   "theme": "Market internals negative",
+   "view": "Equity put-call ratios racing higher and new lows dominating are sell signals, partly offset by a calmer VIX."
+  },
+  {
+   "theme": "Equal-weight outperformance",
+   "view": "RSP/SPX ratio bottoming; recommends 3 RSP calls vs 1 SPX put."
+  },
+  {
+   "theme": "Normal correction",
+   "view": "A 6% drop is small; expects about a 10% correction, not a bear market, since there is no breadth divergence."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7350
+    ],
+    "resistance": [
+     7600,
+     7700,
+     7840
+    ],
+    "invalidation": 7700
+   },
+   "condition": "A close over 7,700 eliminates the negativity",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Back in the old 7,300-7,600/7,700 trading range with negative internals; VIX spike peak buy signal is a bullish offset; expects at least a 10% correction but not a bear market.",
+   "conviction": "medium",
+   "timestamp": "0:09",
+   "quote": "we corrected 6%. That's hardly anything, you know. So I would expect at least a 10% correction and then we'll see."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     25.8
+    ],
+    "invalidation": 25.8
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Monday's close 3+ points below the 25.80 peak triggered a VIX spike peak buy signal (bullish stocks) for 22 trading days unless the peak is exceeded.",
+   "conviction": "medium",
+   "timestamp": "0:08",
+   "quote": "Monday gave us a VIX spike peak buy signal. So that's an effect for 22 days, 22 trading days, unless that peak is is exceeded."
+  },
+  {
+   "group": "stocks",
+   "ticker": "RSP",
+   "instrument_quoted": "RSP calls vs SPX puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "RSP/SPX ratio declined since 2022 and has leveled out; pair trade bets on equal-weight outperforming.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "we've been recommending a trade where we buy RSP calls slightly out of the money and buy an SPX put slightly out of the money in a ratio of three calls to one put."
+  }
+ ],
+ "notes": "No date or weekday stated for the recording; VIX buy signal 'Monday' and 'this rebound today' suggest a day early in the week of Nov 9 or 16; listing kept. RSP call is relative (vs SPX)."
+}

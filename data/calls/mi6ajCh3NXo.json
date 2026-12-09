@@ -1,0 +1,185 @@
+{
+ "video_id": "mi6ajCh3NXo",
+ "channel": "Money Making Market",
+ "title": "🔥VIX CALLING ANOTHER BOUNCE... but we are in the recipe for continuation!",
+ "video_date": "2026-11-05",
+ "date_source": "estimated",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Money Making Market host",
+ "macro_themes": [
+  {
+   "theme": "VIX spike",
+   "view": "VIX up 69.7% gives an 85% historical chance of a bounce within two sessions, but moves this big are the recipe for the 15% failure."
+  },
+  {
+   "theme": "Bear-market behavior",
+   "view": "No 2-hour higher low or divergence, so any bounce is likely to roll lower; lower position sizes when VIX is above 20."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 800,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     718.64
+    ],
+    "resistance": [
+     747.36
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bears clamped down through the weekly expected move with divergence wiped out; most probable path is a 30-minute bounce toward the daily expected move that rolls lower (possible \"Friday trap\"); still thinks SPY can reach 800 by year-end.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "And as of right now, continuation is the most probable again.",
+   "clarity": "clear",
+   "clarity_reason": "'continuation is the most probable again' (bounce then roll)",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     666.58
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weak 2-hour bounce then crushed; daily expected move 666.58 sits at the weekly expected move, likely resistance.",
+   "conviction": "low",
+   "timestamp": "6:30",
+   "quote": "Are we due for a retest because the weekly expected move can now turn into resistance",
+   "clarity": "vague",
+   "clarity_reason": "posed as a question - 'are we due for a retest'",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     264.86
+    ],
+    "resistance": [
+     277.1
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "2-hour lower high confirmed with a dramatic down bar; 30-minute deeply negative, so test the low and make a new one unless a V-shaped recovery.",
+   "conviction": "low",
+   "timestamp": "8:50",
+   "quote": "So the 30-minute chart is well into negative territory. This means that continuation is highly probable unless we see a V-shaped recovery.",
+   "clarity": "clear",
+   "clarity_reason": "'continuation is highly probable unless we see a V-shaped recovery'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "VIX MACD strongly positive; even if it pulls back on a market bounce, a curl back up keeps volatility rising.",
+   "conviction": "low",
+   "timestamp": "9:50",
+   "quote": "all that has to happen is, uh-oh, we curl into positive territory, test the high, and volatility continues.",
+   "clarity": "clear",
+   "clarity_reason": "VIX 'test the high, and volatility continues'",
+   "trigger": null
+  }
+ ],
+ "notes": "No date stated; VIX +69.7% and \"big Friday trap\" imply Thursday Nov 5 evening, which matches the listing date. Levels are option-implied daily expected moves."
+}

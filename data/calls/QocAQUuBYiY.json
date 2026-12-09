@@ -1,0 +1,181 @@
+{
+ "video_id": "QocAQUuBYiY",
+ "channel": "Figuring Out Money",
+ "title": "The Market Has Seen This Before",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Bear-strong regime",
+   "view": "Negative gamma (flip ~7578) and a declining Nasdaq 10-day MA keep intraday moves large; patient traders wait for a rising 10-day and price above the flip line."
+  },
+  {
+   "theme": "Washed-out positioning",
+   "view": "CTA and vol-control positioning are at extremes, so once Nvidia earnings, the Anthropic IPO and Trump-Xi-Putin meetings pass, rip-your-face-off rallies are possible in late November or December."
+  },
+  {
+   "theme": "Defensive rotation",
+   "view": "Consumer staples and REITs outperforming like in 2000, a dot-com-style deflation that still allows sharp bear-market rallies; possible slowdown in Q1-Q2 2027."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     732
+    ],
+    "resistance": [
+     747,
+     7578
+    ],
+    "invalidation": null
+   },
+   "condition": "a bounce tomorrow could still fade back to the weekly expected move while below the declining 5-day MA",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down at the lower weekly implied move; daily expected range 732-747 for the next session; extreme CTA/vol-control de-risking sets up a relief rally once event risk clears.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "When that's behind us, this could open the doors for a nice rally here, whether that be in the back half of November or even into December"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar index",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Dollar grinding higher; expects it to consolidate and slow down soon.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "I'd be looking for that to consolidate, slow down here probably pretty soon",
+   "clarity": "vague",
+   "clarity_reason": "Looking for dollar to consolidate 'probably pretty soon'; loose",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold getting frothy to the downside.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "Gold's getting rather frothy to the downside. May see this bounce in the very near future",
+   "clarity": "vague",
+   "clarity_reason": "'May see this bounce' in near future; hedged",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver down 3.65% and pressing lower alongside gold, which looks oversold.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "Same with silver. Silver's been kind of just pressing, pressing, pressing today",
+   "clarity": "vague",
+   "clarity_reason": "Quote is a recap; bounce only implied by 'same with silver' after a 'may'",
+   "trigger": null
+  }
+ ],
+ "notes": "Host states \"November 16th. It's a start of a new week\" (Monday), after the close. Expected-move levels 732/747 appear to be in SPX units divided by 10 (or SPY); kept as quoted."
+}

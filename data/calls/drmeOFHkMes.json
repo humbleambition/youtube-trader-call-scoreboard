@@ -1,0 +1,231 @@
+{
+ "video_id": "drmeOFHkMes",
+ "channel": "Geeks of Finance",
+ "title": "The Stock Market Is Approaching Its Biggest Test Yet",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Anthony and Sean (Geeks of Finance)",
+ "macro_themes": [
+  {
+   "theme": "Back to positive gamma",
+   "view": "S&P flipped back into positive gamma exposure above 7,500 with big bullish SPX flows; still only half of last Thursday's losses recouped."
+  },
+  {
+   "theme": "VIX",
+   "view": "VIX needs to get back below 20 and stay in negative GEX; 18 is the next line, chop between 18 and 20 possible."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7550,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 7700,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7500
+    ],
+    "resistance": [
+     7600,
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Up 2.34% to just below 7,550 with GEX skewing to 7,500-7,600 this week; need continuation and a return to 7,700 to have a chance at new highs by year-end.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "Now we need to see some continuation into the end of this week. In our view, we still got to get all the way back up to the 7,700 level"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": 282.48,
+   "short_term": {
+    "bias": "bullish",
+    "target": 290,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 290,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     281.78,
+     270
+    ],
+    "resistance": [
+     290
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Small caps up 3.23%, third close above the 50-day EMA, big GEX at the 290 strike; base case continuation to 290 in the coming weeks, with risk back to 270 while gamma is negative.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "our base case scenario is that momentum is coming back on the side of small caps and that 290 strike on IWM looks very interesting here in the coming weeks.",
+   "clarity": "vague",
+   "clarity_reason": "Base case framed 'in the coming weeks', with downside risk noted",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650,
+     680
+    ],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "QQQ held Thursday's ~650 low with GEX support; 700 is a potential upside target near the 15 EMA, where a pullback is expected.",
+   "conviction": "low",
+   "timestamp": "6:00",
+   "quote": "if we look at the GEX picture, you know, 700 looks like a potential target to the upside.",
+   "clarity": "vague",
+   "clarity_reason": "'Potential target'; strong downtrend noted",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": 500,
+   "short_term": {
+    "bias": "bullish",
+    "target": 520,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     500
+    ],
+    "resistance": [
+     520,
+     530
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Up 13% to above 500 into a big GEX strike; base case grinds up into the 50-day EMA (520-530) and consolidates around 500 into mid-November; 20-30% chance of renewed downtrend.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "if this setup continues especially into the end of the week, we could really see price just start grinding up here into this 50-day EMA and then consolidating.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'if this setup continues... could' grind up",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 20,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     18
+    ],
+    "resistance": [
+     20
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Back-to-back red VIX candles are encouraging, but VIX still in positive GEX with higher lows and closed just above 20.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "That 20 area is key to keeping bear dreams alive."
+  }
+ ],
+ "notes": "They locked in profit on IWM puts expiring \"November 9th\" today, with remaining expirations Tuesday-Friday, so Mon Nov 9, 2026."
+}

@@ -1,0 +1,229 @@
+{
+ "video_id": "updW9bj07JU",
+ "channel": "Geeks of Finance",
+ "title": "FOMC + Earnings Just Changed the Market Setup",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Anthony and Shawn (Geeks of Finance)",
+ "macro_themes": [
+  {
+   "theme": "Gamma pivots",
+   "view": "S&P closed right at the 7,750 pivot inside a 7,700-7,800 gamma concentration; near-term SPX flows were bullish."
+  },
+  {
+   "theme": "Positive GEX often marks QQQ tops",
+   "view": "QQQ reaching positive gamma has often marked tops, so a pullback is due, but rising averages make dips buyable for a year-end rally."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7750,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7700
+    ],
+    "resistance": [
+     7800
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Zigzagging under 7,750 for weeks; closing right at the key pivot sets up the end of the week, with bullish near-term net flows.",
+   "conviction": "low",
+   "timestamp": "0:25",
+   "quote": "the fact that we closed right at that key pivot zone today, I think is an important setup heading into the end of the week"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 710,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     715,
+     710,
+     700,
+     690
+    ],
+    "resistance": [
+     720,
+     725,
+     740
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "QQQ closed with positive GEX, which lately marks tops, and is stretched above the HMA; Google's miss sank it after hours, but heavy GEX at 710-715 should slow declines.",
+   "conviction": "medium",
+   "timestamp": "1:45",
+   "quote": "while I think we are due a pullback, you know, potentially to 700, but it might not be any lower than 710",
+   "clarity": "clear",
+   "clarity_reason": "Says QQQ is due a pullback toward 700-710",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PANW",
+   "instrument_quoted": "PANW",
+   "price_at_call": 394.54,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     400
+    ],
+    "invalidation": null
+   },
+   "condition": "After consolidation around the 400 strike as gamma builds at higher strikes.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Dealer selling above the big 400 gamma concentration; a stair-step of growing GEX at higher strikes would precede more upside; a 2026 leader.",
+   "conviction": "medium",
+   "timestamp": "4:40",
+   "quote": "even though we exited Palo Alto today, I still like this for further upside in the coming weeks"
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL (after hours in the 290s)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 300,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     300
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If it opens below 300, mean reversion back to 300 at minimum; reclaiming 300 could squeeze higher.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Earnings miss pushed it below the lower daily Keltner channel, which it rarely breaches; oversold contrarian signals and negative GEX at 300.",
+   "conviction": "medium",
+   "timestamp": "6:05",
+   "quote": "If we open up below 300, I would expect some mean reversion back to 300 at a minimum.",
+   "clarity": "clear",
+   "clarity_reason": "Expects reversion to 300 if it opens below 300",
+   "trigger": {
+    "level": 300.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": 981.99,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     850
+    ],
+    "resistance": [
+     1000,
+     1100
+    ],
+    "invalidation": null
+   },
+   "condition": "Big call buying would push it through 1,000 after a couple of sessions of consolidation.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Bounced off the 850 dealer cluster toward the long-standing 1,000 gamma strike; hyperscaler spending supports another leg into year end.",
+   "conviction": "medium",
+   "timestamp": "7:50",
+   "quote": "I suspect if the rest of the hyperscalers are spending as much as what we saw in Google's report today, names like Micron will have another leg into the end of the year"
+  }
+ ],
+ "notes": "Date: 'following the FOMC announcement this afternoon' (Oct 28), recorded after the close with Google earnings out."
+}

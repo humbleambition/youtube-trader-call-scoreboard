@@ -1,0 +1,312 @@
+{
+ "video_id": "efkPWEe9sNU",
+ "channel": "Verified Investing",
+ "title": "Massive Market Sell: Tech Stocks Collapse, Silver Crashes, Crypto Flushes...Here Are The Epic Trades",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Oil as the market's anchor",
+   "view": "Oil near $103-105 since the US-Iran conflict is the 'lead chain' around the economy and markets; S&P upside needs oil to come down."
+  },
+  {
+   "theme": "Tech/SaaS sell-off",
+   "view": "AI fears (SaaS-pocalypse, search disruption) drove epic drops in Intel, Google, ServiceNow, Reddit; he thinks AI replacing software is harder than feared."
+  },
+  {
+   "theme": "Fear and cash raising",
+   "view": "Capital went partly to cash rather than rotating, a sign of fear that he treats as a time to start nibbling on quality names."
+  },
+  {
+   "theme": "Midterms and no Iran deal",
+   "view": "Markets fear no deal and escalation into next Tuesday's midterms, implying oil stays high."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 index",
+   "price_at_call": 7580,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7580
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "8,000 needs oil to come down",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "S&P closed just at/above a key trend line at 7580 after a 2% intraday drop; chart still points to 8,000 if oil eases.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "will the S&P still see 8,000? I still think as of now the chart is telling us that. But for that to happen, you have to get oil down."
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     60
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if INTC hits 60 next week, small swing long",
+   "action": "watch",
+   "entry": 60,
+   "stop": null,
+   "method": "technical",
+   "reason": "Major trend line from Aug 2025 through the Mar 30 2026 low sits at $60 after a ~28% earnings drop.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "I'm watching this next week. If we hit 60, I probably take a small swing trade long.",
+   "clarity": "clear",
+   "clarity_reason": "Small swing long if it hits 60 next week",
+   "trigger": {
+    "level": 60,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gap fill, 50% Fibonacci retrace and ascending trend line make a zone to start accumulating.",
+   "conviction": "low",
+   "timestamp": "8:50",
+   "quote": "you have a gap fill, Fibonacci 50% retrace, and ascending trend line, which gives me a good zone to start accumulating",
+   "clarity": "vague",
+   "clarity_reason": "Zone to start accumulating",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold spot",
+   "price_at_call": 3900,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3750,
+     3700,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Confirmed breakdown on the gold chart; next pivot 3,700-3,750, larger target 3,500 where he would nibble on physical.",
+   "conviction": "medium",
+   "timestamp": "12:20",
+   "quote": "I'm watching more and more the 3,500 level on gold. Again, there will be bounces in between.",
+   "clarity": "clear",
+   "clarity_reason": "Confirmed breakdown, next pivot 3,700",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver spot",
+   "price_at_call": 49,
+   "short_term": {
+    "bias": "bullish",
+    "target": 55,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50,
+     49
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 49,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver flushed stops below $50 and retested the 1980/2011 highs (retrace to the scene of the crime); he bought physical.",
+   "conviction": "medium",
+   "timestamp": "13:50",
+   "quote": "at least in the near term, I'm flipping to a more bullish stance on silver for a bounce next week... back to let's say 55, 60 bucks",
+   "clarity": "clear",
+   "clarity_reason": "Bullish for a bounce next week",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": 76800,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75500
+    ],
+    "resistance": [
+     81000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Break below 81,000 projected 75,500; price retested and failed, then the Binance hack accelerated the drop.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "If we break 81,000, we're going down to 75.5... Now, right now we haven't hit 75 5. That's about $1,300 lower",
+   "clarity": "clear",
+   "clarity_reason": "Probably going down to 75,500",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Remarkable weakness despite strong oil and seasonality; bounced off a low pivot.",
+   "conviction": "low",
+   "timestamp": "17:20",
+   "quote": "Natural gas continues to stay weak... We'll see if on Monday it flushes down",
+   "clarity": "vague",
+   "clarity_reason": "We'll see if it flushes Monday",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from context: Friday weekly wrap-up, midterms 'next Tuesday' (Nov 3) -> Fri Oct 30. Oil discussed at length (closed back below wedge at ~$103, 'doesn't mean it can't break out next week') but no directional call, so not recorded. NQ breakdown, ServiceNow, Reddit (~82 support), VIX described as recaps."
+}

@@ -110,7 +110,10 @@
    "reason": "Confirmed break below the mid-July support ~7.20, closed 6.70 down 6.9%; AI infrastructure names breaking.",
    "conviction": "medium",
    "timestamp": "9:00",
-   "quote": "I'm definitely going to be looking for a downside continuation play into tomorrow"
+   "quote": "I'm definitely going to be looking for a downside continuation play into tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "Looking for a downside continuation play into tomorrow after the support break",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -147,7 +150,10 @@
    "reason": "Aggressive valuation, bearish momentum, profit taking after China DRAM news; ATH ~660 is major resistance.",
    "conviction": "medium",
    "timestamp": "10:30",
-   "quote": "I am looking at it in a downside sense for the coming weeks and months"
+   "quote": "I am looking at it in a downside sense for the coming weeks and months",
+   "clarity": "vague",
+   "clarity_reason": "Bearish for the coming weeks and months; longer horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -185,7 +191,10 @@
    "reason": "$1.3M buy of Mar 2027 220 calls Friday; gapped up, consistent uptrend; biotech may hold up if AI falls.",
    "conviction": "medium",
    "timestamp": "12:00",
-   "quote": "if we start to see it push through this resistance, we could see a continued move to the upside"
+   "quote": "if we start to see it push through this resistance, we could see a continued move to the upside",
+   "clarity": "vague",
+   "clarity_reason": "'Could see' upside if it pushes through resistance; hedged, Mar 2027 calls",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -220,7 +229,10 @@
    "reason": "Trying to come up off recent dip and hold key support; good year for biotech.",
    "conviction": "low",
    "timestamp": "13:00",
-   "quote": "I kind of like this sector going forward"
+   "quote": "I kind of like this sector going forward",
+   "clarity": "vague",
+   "clarity_reason": "Likes the sector going forward; no short-term horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -255,7 +267,10 @@
    "reason": "Middle East supply disruption escalating and Russia-Ukraine ceasefire failing; XLE holding structure, pushing recent high.",
    "conviction": "medium",
    "timestamp": "13:30",
-   "quote": "XLE and CRK are still on the upside radar"
+   "quote": "XLE and CRK are still on the upside radar",
+   "clarity": "vague",
+   "clarity_reason": "'Still on the upside radar'; watchlist only",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -290,7 +305,10 @@
    "reason": "Aramco says inventory cushion is barely a cushion; pressure will intensify until Hormuz reopens.",
    "conviction": "low",
    "timestamp": "0:30",
-   "quote": "until Hormuse fully reopens and confidence returns, the pressure across the energy chain will only intensify"
+   "quote": "until Hormuse fully reopens and confidence returns, the pressure across the energy chain will only intensify",
+   "clarity": "unverifiable",
+   "clarity_reason": "Paraphrase of Aramco's view on supply pressure, not the speaker's own price forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -327,7 +345,13 @@
    "reason": "Strong short-term run-up; momentum play for next session.",
    "conviction": "low",
    "timestamp": "15:00",
-   "quote": "If it breaks out above 11320, keep watching it up for tomorrow"
+   "quote": "If it breaks out above 11320, keep watching it up for tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 113.20, keep watching it up tomorrow",
+   "trigger": {
+    "level": 113.2,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -364,7 +388,13 @@
    "reason": "Rough move today; downside momentum play.",
    "conviction": "low",
    "timestamp": "15:10",
-   "quote": "If it breaks down under $32 even, continue watching Oaklow lower"
+   "quote": "If it breaks down under $32 even, continue watching Oaklow lower",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 32, keep watching it lower",
+   "trigger": {
+    "level": 32,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -401,7 +431,13 @@
    "reason": "Nasty drop at open on China DRAM news; downside continuation play.",
    "conviction": "low",
    "timestamp": "15:20",
-   "quote": "If it breaks down under $1,464, keep watching it to the downside"
+   "quote": "If it breaks down under $1,464, keep watching it to the downside",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 1,464, keep watching it to the downside",
+   "trigger": {
+    "level": 1464,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -440,7 +476,10 @@
    "reason": "$765K buy of Nov 20 140 puts; multi-year downtrend, filled July 2025 gap and rejecting resistance.",
    "conviction": "medium",
    "timestamp": "16:00",
-   "quote": "I'm definitely going to be watching for ALGN to make this downside continuation towards... $127 to $130 over the next month or so"
+   "quote": "I'm definitely going to be watching for ALGN to make this downside continuation towards... $127 to $130 over the next month or so",
+   "clarity": "vague",
+   "clarity_reason": "Target over the next month or so; longer horizon",
+   "trigger": null
   }
  ],
  "notes": "Host says 'tomorrow starts the earnings season' with banks reporting, CPI Wednesday, Trump posted Sunday -> Monday Oct 12 after close (listing said Oct 13). Brent 'above $17' assumed ~$117 (transcription). ALGN medium target recorded as midpoint of 127-130 zone. Fed chair speech listed for Thursday."

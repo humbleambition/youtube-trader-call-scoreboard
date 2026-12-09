@@ -1,0 +1,249 @@
+{
+ "video_id": "2AIS7LS2X_g",
+ "channel": "tastylive",
+ "title": "Why He Cut Down to 38% Right Before This Rally",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Tim (guest bear trader) with tastylive host",
+ "macro_themes": [
+  {
+   "theme": "Relief rally into supply",
+   "view": "Post-Thursday rally is running into a monstrous amount of overhead supply and should exhaust itself, after which he looks to short again."
+  },
+  {
+   "theme": "AI worry",
+   "view": "More meaningful damage and growing AI worry make a run back to lifetime highs unlikely."
+  },
+  {
+   "theme": "Metals vs equities",
+   "view": "He wants precious metals to rally for months while equities resume the Oct 6-Nov 6 decline."
+  },
+  {
+   "theme": "Rates higher",
+   "view": "Holding March IEF puts betting interest rates rise again; CPI tomorrow could remind people of inflation."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Strong rally approaching a big overhead supply rectangle; the easy part is done and it should slow down. He is 38% invested, not yet shorting.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "I think that between now and when you and I speak again the rally will have exhausted itself.",
+   "clarity": "vague",
+   "clarity_reason": "Says the rally will have exhausted itself by next week; no committed near-term drop",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Collapse-recover pattern; a bull could cite the prior recovery to highs, but he doubts a run to lifetime highs given AI worries.",
+   "conviction": "medium",
+   "timestamp": "1:20",
+   "quote": "I'm not so sure we're going to get this post Leopold ash and Briner rally going to lifetime highs again."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold bottomed sub-$4,000 last week and is cleanly above it; silver reclaiming its trend line would confirm.",
+   "conviction": "medium",
+   "timestamp": "3:10",
+   "quote": "precious metals seem to be kind of dusting themselves off for what I think might be a bit more of a sustainable rally."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "IEF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Overhead supply on IEF; he holds cheap March puts, betting yields rise again, invalid if IEF zips past the horizontal.",
+   "conviction": "medium",
+   "timestamp": "6:30",
+   "quote": "So I'm banking on interest rates cooking a higher again."
+  },
+  {
+   "group": "stocks",
+   "ticker": "ACN",
+   "instrument_quoted": "ACN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Contrarian short: rallied strongly June to October while AI names fell; now red on a green day.",
+   "conviction": "medium",
+   "timestamp": "5:10",
+   "quote": "as a good contrarian, uh I'm looking for things that are acting weird like that. And so I shorted this one last week."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SPACEX",
+   "instrument_quoted": "SpaceX (ticker not stated)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rally into a blob of overhead supply; he sees no more upside.",
+   "conviction": "medium",
+   "timestamp": "8:40",
+   "quote": "I think that's about all it's going to get. ... I don't think it's got any more gas in the tank.",
+   "clarity": "clear",
+   "clarity_reason": "Says SpaceX's rally is all it gets, no more gas in the tank",
+   "trigger": null
+  }
+ ],
+ "notes": "Monday Nov 9 context (Friday limp, CPI \"tomorrow morning\", \"have a good week\"), no weekday stated so listing kept. Second host segment is position management (SPX put butterfly 7200-7400, short vol), not recorded as calls. INTU short mentioned in passing. Date from review: 'We got the CPI tomorrow morning' with Friday/Thursday recap; CPI Tue Nov 10 => Mon Nov 9"
+}

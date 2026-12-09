@@ -1,0 +1,285 @@
+{
+ "video_id": "NoziXUK8lzU",
+ "channel": "The Traveling Trader",
+ "title": "what a mess...how i'm investing now [What & Where I'm Buying]",
+ "video_date": "2026-11-19",
+ "date_source": "listing",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "The Traveling Trader",
+ "macro_themes": [
+  {
+   "theme": "Seasonal midterm correction",
+   "view": "S&P closing below its 200-day and the July FOMC low looks like a typical 2018-style midterm correction, not a bear market; post-midterm 12-month returns have been positive every time since 1942."
+  },
+  {
+   "theme": "Tech in a bear market",
+   "view": "XLK down 20%+ with RSI oversold has been green three months later six of six times."
+  },
+  {
+   "theme": "Buy in -10% tranches",
+   "view": "Buys index ETFs at each -10% from the high and diversifies into equal weight, dividend, healthcare and cybersecurity."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 634,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     634
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "His QQQ projection is a sweep of the equal highs near 634; already bought the -10% tranche and will add at -20% in the April 'fake Iran peace deal' gap.",
+   "conviction": "medium",
+   "timestamp": "6:40",
+   "quote": "I do think that we are going to hit these equal highs. Now we are very close to it at 6:34.",
+   "clarity": "vague",
+   "clarity_reason": "equal-highs projection unclear and nearly reached; no horizon",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     701
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 701,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Base case is a typical 10-20% seasonal correction with positive 3-12 month forward returns; buys SPY at -10% from the 52-week high close (~$701) and RSP at its 200-day.",
+   "conviction": "medium",
+   "timestamp": "4:40",
+   "quote": "This to me looks like a typical seasonal correction."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Swept the Jensen resignation candle; cheap on paper but the market wants a quarter or two under a new CEO, with December hearings ahead; thinks the board could bring Jensen back if it nears $100.",
+   "conviction": "low",
+   "timestamp": "12:10",
+   "quote": "In my opinion, it's not going to be smooth sailing from here, even though for the long term in this is great value"
+  },
+  {
+   "group": "stocks",
+   "ticker": "LLY",
+   "instrument_quoted": "Eli Lilly",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Down 8.5% from highs with record revenue, cash flow and EPS; will DCA on a 10% pullback or a tag of the moving averages.",
+   "conviction": "medium",
+   "timestamp": "9:55",
+   "quote": "I will dollar cost average into Eli Lilly on a 10% pullback and or when it reaches the moving averages once again."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CIBR",
+   "instrument_quoted": "CIBR (cybersecurity ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     85
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 85,
+   "stop": null,
+   "method": "technical",
+   "reason": "Underweight cybersecurity all year; wants a retracement to the 0.5 Fib near the 200-day around $85.",
+   "conviction": "medium",
+   "timestamp": "11:05",
+   "quote": "I'll be looking at CIBR if we can get more of a retracement down to at least the 0.5 next to the 200-day moving average at around 85 bucks."
+  },
+  {
+   "group": "stocks",
+   "ticker": "ASML",
+   "instrument_quoted": "ASML",
+   "price_at_call": 1342,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     1100
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 1100,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Monopoly impervious to drama, down 32% from highs; at ~1,100 (0.618 Fib, prior highs) forward P/E would be ~19.",
+   "conviction": "medium",
+   "timestamp": "13:50",
+   "quote": "if one can get ASML at around the 1,100 level, these previous highs here at the 0.618"
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSM",
+   "instrument_quoted": "TSM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     310
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 310,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Monopoly with no real competition; 310 is the 0.5 Fib of the whole move.",
+   "conviction": "medium",
+   "timestamp": "14:05",
+   "quote": "I would start interested in TSM at around that 310 level, which is at the 0.5 fib of this entire move."
+  }
+ ],
+ "notes": "Masterclass 'this Saturday, November 21st' places recording before Nov 21; no weekday for the recording itself, so listing approx 2026-11-19 kept. QQQ '6:34' read as 634. SCHD also mentioned as a diversifier."
+}

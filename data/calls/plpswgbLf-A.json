@@ -1,0 +1,250 @@
+{
+ "video_id": "plpswgbLf-A",
+ "channel": "Click Capital",
+ "title": "🚨 Is The AI-STOCK-POCALYPSE Here Now??",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Jared (Click Capital)",
+ "macro_themes": [
+  {
+   "theme": "AI sell-off is midterm-driven",
+   "view": "Sees a likely Democratic sweep threatening data-center growth as the real driver of the AI sell-off, not earnings misses."
+  },
+  {
+   "theme": "Risk-clearing events",
+   "view": "Midterms and a possible Iran escalation could clear risk, then post-midterm seasonality and 30% Q3 earnings growth support stocks."
+  },
+  {
+   "theme": "Hedge fund deleveraging",
+   "view": "Biggest unwind of hedge-fund equity exposure since 2017 amplifies the moves."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Midterm uncertainty (Democratic sweep threatening AI data-center growth), capex-driven negative cash flow, Anthropic IPO supply and possible Iran escalation mean more volatility next week; afterwards risk-clearing events and strong earnings should support a dip buy.",
+   "conviction": "low",
+   "timestamp": "3:05",
+   "quote": "We may not have seen the low in the sell-off just yet. And next week could get more spicy",
+   "clarity": "vague",
+   "clarity_reason": "'May not have seen the low... could get more spicy' is hedged.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell 4.2% in the AI bloodbath; the sell-off low may not be in.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "We may not have seen the low in the sell-off just yet.",
+   "clarity": "vague",
+   "clarity_reason": "'May not have seen the low' is hedged.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": 65,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 98,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     60
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Bought the 28% dip: AI agents drive CPU demand, government-backed foundry turnaround, ~33.5% below Gecko fair value of $98; could still dip under $60 near term.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "I wouldn't be surprised to see it trade below $60 over the coming week or two... that just presents another opportunity to buy the dip.",
+   "clarity": "vague",
+   "clarity_reason": "Just bought the dip; 'wouldn't be surprised' below 60 in 1-2 weeks is hedged.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "RDDT",
+   "instrument_quoted": "RDDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 175,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Record one-day drop on lower Google referrals is an overreaction: DAUs +12%, revenue +53%, $3B net cash; fair value $175.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "just fast forwarding in months, Reddit in the low 90s may look to be quite cheap in my opinion."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SPACEX",
+   "instrument_quoted": "SpaceX shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     130
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Looks for support around 130 next week as a buy-the-dip level.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Falling sharply as an AI stock; 130 is prior support and slightly below fair value.",
+   "conviction": "low",
+   "timestamp": "11:40",
+   "quote": "next week I'll be looking for support around 130 here on SpaceX, as that's a level it's bounced off before."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Trump strikes Iran after a Democratic midterm sweep.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil grinding higher pricing a possible post-midterm escalation with Iran.",
+   "conviction": "low",
+   "timestamp": "5:05",
+   "quote": "could very well blame Iran for causing the high price of oil, then obliterate them afterwards, potentially next weekend, thus sending oil higher."
+  }
+ ],
+ "notes": "'Last day of trading for October' and 'have a great weekend': Fri Oct 30, after the close. Extensive political commentary not recorded."
+}

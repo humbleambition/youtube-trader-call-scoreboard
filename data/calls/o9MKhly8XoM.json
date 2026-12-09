@@ -55,7 +55,10 @@
    "reason": "Sideways session (-0.06%) with bond market closed; no directional call given.",
    "conviction": "low",
    "timestamp": "1:05",
-   "quote": "today with the bond markets not in participation, we basically didn't do too much on the S&P 500"
+   "quote": "today with the bond markets not in participation, we basically didn't do too much on the S&P 500",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of a flat session, no forecast",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -92,7 +95,10 @@
    "reason": "Weekly topping tail plus OpenAI/AVGO AI-capex monetization worries; trend line from March lows has held every test.",
    "conviction": "medium",
    "timestamp": "3:30",
-   "quote": "Any further selling on tech is going to find support right here at this inclining trend line... 26,856 points"
+   "quote": "Any further selling on tech is going to find support right here at this inclining trend line... 26,856 points",
+   "clarity": "vague",
+   "clarity_reason": "Names support \"any further selling\" would find; no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -130,7 +136,10 @@
    "reason": "SMH -2.05% back inside rising parallel channel since Apr 2025; 50% fib 588.60, 61.8% fib 576.59 aligns with prior pivot highs.",
    "conviction": "medium",
    "timestamp": "4:50",
-   "quote": "That's where I'm anticipating uh price to stop and if not provide a near-term bounce up"
+   "quote": "That's where I'm anticipating uh price to stop and if not provide a near-term bounce up",
+   "clarity": "vague",
+   "clarity_reason": "Support at 576.59 only \"if\" selling continues, then a bounce; conditional without a stated direction",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -167,7 +176,10 @@
    "reason": "Massive weekly topping tail and weekly + daily 'sleeper hold' signals; yield 'cooked', should come down and relieve tech.",
    "conviction": "medium",
    "timestamp": "5:30",
-   "quote": "I'm anticipating the 10-year yield to consolidate in this range... 5.021"
+   "quote": "I'm anticipating the 10-year yield to consolidate in this range... 5.021",
+   "clarity": "clear",
+   "clarity_reason": "Weekly and daily signals say the 10-year yield should come down",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -206,7 +218,13 @@
    "reason": "Bear flag sitting on support; dollar firmer.",
    "conviction": "medium",
    "timestamp": "6:55",
-   "quote": "If we put in a daily close under that level, that increases probabilities of price action coming down, piercing $4,000"
+   "quote": "If we put in a daily close under that level, that increases probabilities of price action coming down, piercing $4,000",
+   "clarity": "clear",
+   "clarity_reason": "Daily close under 4,014.14 raises odds of piercing 4,000 to 3,945",
+   "trigger": {
+    "level": 4014.14,
+    "side": "below"
+   }
   },
   {
    "group": "metals",
@@ -243,7 +261,10 @@
    "reason": "Bearish consolidation, active daily head and shoulders with measured move to 53.26, then near-term bounce.",
    "conviction": "medium",
    "timestamp": "7:25",
-   "quote": "an active head and shoulders pattern on the daily chart of silver with a targeted measured move down here at $5326"
+   "quote": "an active head and shoulders pattern on the daily chart of silver with a targeted measured move down here at $5326",
+   "clarity": "clear",
+   "clarity_reason": "Bearish consolidation resolving to the 53.26 H&S target",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -280,7 +301,10 @@
    "reason": "Dollar pushed slightly higher, breaking consolidation.",
    "conviction": "low",
    "timestamp": "7:50",
-   "quote": "Next key resistance... is up here at $102.86"
+   "quote": "Next key resistance... is up here at $102.86",
+   "clarity": "vague",
+   "clarity_reason": "Only names next resistance, no committed direction",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -318,7 +342,10 @@
    "reason": "Near-term bear flag; Nov 2025 low pivot flipped to support but sideways chop.",
    "conviction": "low",
    "timestamp": "8:50",
-   "quote": "near-term price action here on Bitcoin isn't something that I'm very excited about... near-term bare flag"
+   "quote": "near-term price action here on Bitcoin isn't something that I'm very excited about... near-term bare flag",
+   "clarity": "vague",
+   "clarity_reason": "\"Not very excited\" about a near-term bear flag; mild, hedged",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -353,7 +380,10 @@
    "reason": "Saudi airport bombings; administration's efforts to lower oil before the election are an uphill battle.",
    "conviction": "medium",
    "timestamp": "10:20",
-   "quote": "we've got a good shot of the targeted measured move at $116 to be tagged"
+   "quote": "we've got a good shot of the targeted measured move at $116 to be tagged",
+   "clarity": "vague",
+   "clarity_reason": "\"May result in\" oil going up, measured move to 116; hedged, long target",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -390,7 +420,10 @@
    "reason": "Consolidating after breakout; extended, wants a dip to buy (sold BOIL).",
    "conviction": "low",
    "timestamp": "11:05",
-   "quote": "Upside target where I anticipate NAC gas to go, $360"
+   "quote": "Upside target where I anticipate NAC gas to go, $360",
+   "clarity": "vague",
+   "clarity_reason": "Consolidating; hopes for a dip to buy, no committed near-term direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -469,7 +502,10 @@
    "reason": "Confirmed breakout on heavy call buying; AI story (like Meta's MetaMuse) may rescue it.",
    "conviction": "medium",
    "timestamp": "14:20",
-   "quote": "any sort of pullback on Snapchat down to 618 these previous pivots or even 607 can be a buying opportunity"
+   "quote": "any sort of pullback on Snapchat down to 618 these previous pivots or even 607 can be a buying opportunity",
+   "clarity": "vague",
+   "clarity_reason": "Buy pullbacks to 6.18/6.07; no committed near-term direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -507,7 +543,10 @@
    "reason": "Bearish consolidation despite +3.38% day; trend line 690.36 + channel bottom + 0.382 fib support zone.",
    "conviction": "low",
    "timestamp": "17:20",
-   "quote": "a support zone right around $690 all the way down if it does pierce that level down to $675"
+   "quote": "a support zone right around $690 all the way down if it does pierce that level down to $675",
+   "clarity": "vague",
+   "clarity_reason": "Buy zone if it curls over in the next month or two; longer horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -549,7 +588,10 @@
    "reason": "Broke rising trend line, bounced off 0.382 fib; M pattern caps upside.",
    "conviction": "low",
    "timestamp": "19:25",
-   "quote": "the near-term resistance to get over is going to be right here at $321.7"
+   "quote": "the near-term resistance to get over is going to be right here at $321.7",
+   "clarity": "vague",
+   "clarity_reason": "Names resistance \"any bounce\" faces; no committed direction",
+   "trigger": null
   }
  ],
  "notes": "SNAP levels quoted as '618', '607', '706', '766', '$76' interpreted as dollars and cents (6.18 etc.); confirm vs actual SNAP price. Gold support quoted '$4,14.14' interpreted as 4014.14."

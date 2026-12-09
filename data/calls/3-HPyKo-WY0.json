@@ -182,7 +182,10 @@
    "reason": "Sitting at the 200-day, doing nothing; no reason to act until it gets going (Gemini 4 pop faded).",
    "conviction": "low",
    "timestamp": "0:16",
-   "quote": "There's no reason to really do anything with it right now."
+   "quote": "There's no reason to really do anything with it right now.",
+   "clarity": "unverifiable",
+   "clarity_reason": "says there is no reason to do anything; no view stated",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -261,7 +264,13 @@
    "reason": "Base breakout attempt after five rejections; expects resolution by end of week, leans breakout.",
    "conviction": "medium",
    "timestamp": "0:21",
-   "quote": "Microsoft looks like it wants to be busting out of this base over 51778."
+   "quote": "Microsoft looks like it wants to be busting out of this base over 51778.",
+   "clarity": "clear",
+   "clarity_reason": "leans breakout over 517.78 into end of week",
+   "trigger": {
+    "level": 517.78,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -336,7 +345,10 @@
    "reason": "Lost the 21 EMA it held for a month; 'not the best sign'; he stays away except mean-reversion trades.",
    "conviction": "low",
    "timestamp": "0:23",
-   "quote": "you've been holding that for a straight month. You now lost it. It's not the best sign."
+   "quote": "you've been holding that for a straight month. You now lost it. It's not the best sign.",
+   "clarity": "vague",
+   "clarity_reason": "'not the best sign' assessment; break either way possible",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -374,7 +386,13 @@
    "reason": "Every breakout over the past year has produced a move within a couple of sessions.",
    "conviction": "medium",
    "timestamp": "0:24",
-   "quote": "I'm assuming AXTI in the short term into end of week is going to make the move."
+   "quote": "I'm assuming AXTI in the short term into end of week is going to make the move.",
+   "clarity": "clear",
+   "clarity_reason": "expects the breakout move over 81.5 into end of week",
+   "trigger": {
+    "level": 81.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -412,7 +430,13 @@
    "reason": "Leader 'ripe to rip'; measured move of the ~200-point consolidation gives 1,200.",
    "conviction": "medium",
    "timestamp": "0:26",
-   "quote": "So, above 1,000 bucks, you're going 108568 new alltime highs and then 1,200 bucks."
+   "quote": "So, above 1,000 bucks, you're going 108568 new alltime highs and then 1,200 bucks.",
+   "clarity": "clear",
+   "clarity_reason": "above 1,000 targets 1,085.68 then 1,200",
+   "trigger": {
+    "level": 1000,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -452,7 +476,10 @@
    "reason": "Smashed earnings, consolidating above 1,035.50 breakout; expects >=7.6% weekly range to the upside; sees $2-2.5T market cap (~2x) if growth continues 2-3 quarters.",
    "conviction": "high",
    "timestamp": "0:29",
-   "quote": "it's going to like double from here"
+   "quote": "it's going to like double from here",
+   "clarity": "clear",
+   "clarity_reason": "assumes the weekly range expansion goes to the upside",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -490,7 +517,13 @@
    "reason": "Memory names moving with MU.",
    "conviction": "low",
    "timestamp": "0:30",
-   "quote": "SNDK, watch for the break over 1762. Above there you have 182799."
+   "quote": "SNDK, watch for the break over 1762. Above there you have 182799.",
+   "clarity": "clear",
+   "clarity_reason": "break over 1,762 targets 1,827.99",
+   "trigger": {
+    "level": 1762,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -527,7 +560,13 @@
    "reason": "Tightening between 21 EMA and range top; follows MU/SNDK.",
    "conviction": "low",
    "timestamp": "0:30",
-   "quote": "above 93754 this goes"
+   "quote": "above 93754 this goes",
+   "clarity": "clear",
+   "clarity_reason": "above 937.54 it goes higher",
+   "trigger": {
+    "level": 937.54,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -567,7 +606,13 @@
    "reason": "Controlled base at weekly 21 above the 200-day; memory names running.",
    "conviction": "low",
    "timestamp": "0:30",
-   "quote": "Watch for the breakover 47566. Above there you got 49549, 54860 and 580."
+   "quote": "Watch for the breakover 47566. Above there you got 49549, 54860 and 580.",
+   "clarity": "clear",
+   "clarity_reason": "break over 475.66 targets 495.49",
+   "trigger": {
+    "level": 475.66,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -643,7 +688,13 @@
    "reason": "Bullish consolidation above breakout, first 9 EMA test since run resumed, likely bought.",
    "conviction": "medium",
    "timestamp": "0:33",
-   "quote": "above 26748 target 280 and 300 bucks"
+   "quote": "above 26748 target 280 and 300 bucks",
+   "clarity": "clear",
+   "clarity_reason": "above 267.48 targets 280 and 300",
+   "trigger": {
+    "level": 267.48,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -719,7 +770,10 @@
    "reason": "Every big move started from premarket-high break; expects push higher into end of week; trial catalyst ~10/14.",
    "conviction": "medium",
    "timestamp": "0:35",
-   "quote": "MRNA guys, I'm watching over the coming sessions for a move up."
+   "quote": "MRNA guys, I'm watching over the coming sessions for a move up.",
+   "clarity": "vague",
+   "clarity_reason": "only 'watching for' a move up over coming sessions",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -799,7 +853,13 @@
    "reason": "First 21 EMA test since new highs, double inside day; thinks breakout more likely.",
    "conviction": "medium",
    "timestamp": "0:37",
-   "quote": "I don't think it's going to break down here. I think it's more likely going to break up."
+   "quote": "I don't think it's going to break down here. I think it's more likely going to break up.",
+   "clarity": "clear",
+   "clarity_reason": "thinks a break up over 557 is more likely than a breakdown",
+   "trigger": {
+    "level": 557,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -838,7 +898,10 @@
    "reason": "First 9 EMA test after breaking out of a 25-point base; expects 10-15% pop; started dated calls.",
    "conviction": "medium",
    "timestamp": "0:38",
-   "quote": "I am assuming this will turn into at least a 10 to 15% pop from these lows"
+   "quote": "I am assuming this will turn into at least a 10 to 15% pop from these lows",
+   "clarity": "clear",
+   "clarity_reason": "assumes at least a 10-15% pop from the lows",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -873,7 +936,10 @@
    "reason": "First 9 EMA test after ATH breakout; expects it to be bought for another leg.",
    "conviction": "medium",
    "timestamp": "0:39",
-   "quote": "This is the first 90 MA test. It's probably going to be bought."
+   "quote": "This is the first 90 MA test. It's probably going to be bought.",
+   "clarity": "clear",
+   "clarity_reason": "first 9 EMA test probably gets bought",
+   "trigger": null
   },
   {
    "group": "stocks",

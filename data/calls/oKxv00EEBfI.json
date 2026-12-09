@@ -1,0 +1,537 @@
+{
+ "video_id": "oKxv00EEBfI",
+ "channel": "HJTrades",
+ "title": "THESE NEXT 2 WEEKS WILL BE VERY VOLATILE!!",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "HJ (HJTrades)",
+ "macro_themes": [
+  {
+   "theme": "Capitulation / washout",
+   "view": "A 4.75% high-to-low reversal on Anthropic IPO day looks like a washout; VIX weekly RSI near 67 has historically preceded VIX crushes and equity bounces."
+  },
+  {
+   "theme": "Midterm-year seasonality",
+   "view": "Since 1942, midterm years have SPY near all-time highs by the following June; downside probably limited."
+  },
+  {
+   "theme": "Defensive rotation",
+   "view": "Consumer staples (Walmart, Target, Costco) being bid but will get 'creamed' when the market bounces."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 732.71,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     716.58,
+     710,
+     705,
+     700,
+     697.84
+    ],
+    "resistance": [
+     722.59,
+     727,
+     732.71
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Washout candle under the 200-day; ideally one more flush tomorrow with VIX spiking, then a dead-cat bounce into the 200-day (~732.71) next week, likely rejected; midterm stat implies near ATH by June.",
+   "conviction": "medium",
+   "timestamp": "2:40",
+   "quote": "I'm more inclined to believe they're going to sell it down tomorrow in a decently big way.",
+   "clarity": "clear",
+   "clarity_reason": "More inclined to believe they sell it down tomorrow in a big way",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 641.57,
+   "short_term": {
+    "bias": "bearish",
+    "target": 635,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     637,
+     635,
+     630,
+     600,
+     580
+    ],
+    "resistance": [
+     647.05,
+     653.99,
+     663.36,
+     676.49
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ pressed against its low like SMH and looks set to undercut it (last time fell another 3.7%); then expects a 10%+ bounce within one to two weeks.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "QQQ does look like it wants to puke and uh you know, it could it looks like it at least we'll get down to 637 635 637.",
+   "clarity": "clear",
+   "clarity_reason": "Looks like it wants to puke to at least 635-637 before bounce",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "IWM broke down under the 200-day after a 3-week retest, cloud flipped red; looks worst as it has not fallen much yet.",
+   "conviction": "medium",
+   "timestamp": "10:20",
+   "quote": "It looks like this can be a multi-week sell, something like that, maybe multi-month.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'could be' multi-week to multi-month sell; longer horizon",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "YM",
+   "instrument_quoted": "DIA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weekly RSI at levels where the last three occurrences bottomed that week or the next.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "we go a little bit lower, we probably have a low being put in"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 135,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     140,
+     135,
+     130
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Seven red weeks, weekly RSI under 30; expects one more leg out of the base to 130-140 then a 30-40% snapback over 1-2 weeks.",
+   "conviction": "medium",
+   "timestamp": "20:00",
+   "quote": "I'm willing to bet that you sell a little bit lower out of this base you've been building here, okay? Maybe we come 135 140",
+   "clarity": "clear",
+   "clarity_reason": "Willing to bet it sells a bit lower out of base to 135-140",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 583.8,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     583.8,
+     560,
+     525.4
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected the daily 21 and the 200-day from underneath; expects one more week of selling then a pop.",
+   "conviction": "medium",
+   "timestamp": "22:20",
+   "quote": "Meta also got a heavy look to it going on here rejecting the daily 21, rejecting the 200 day moving average from underneath. Looks like it has a date with 58380.",
+   "clarity": "clear",
+   "clarity_reason": "Has a date with 583.80; one more week of selling expected",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 262.51,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     271.54,
+     262.51,
+     256.7,
+     243
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if it breaks below 271.54, targets 262.51 then 256.70; 243 (0.618 fib) is the long-term buy zone",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected the daily 21 to new lows; measured supports below.",
+   "conviction": "medium",
+   "timestamp": "23:40",
+   "quote": "If you break underneath 27154, you got 26251 then 25670.",
+   "clarity": "clear",
+   "clarity_reason": "Below 271.54 targets 262.51 then 256.70",
+   "trigger": {
+    "level": 271.54,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 477.15,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     491.22,
+     486,
+     477.15,
+     468.35
+    ],
+    "resistance": [
+     513.82,
+     530
+    ],
+    "invalidation": null
+   },
+   "condition": "if it takes out 486, 477.15 then 468.35",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected the daily 21 after a bounce toward the breakdown area and slammed to a new low.",
+   "conviction": "medium",
+   "timestamp": "27:50",
+   "quote": "Take out 486. You're going to have 477 15 then 468 35",
+   "clarity": "clear",
+   "clarity_reason": "Take out 486 and it goes to 477.15 then 468.35",
+   "trigger": {
+    "level": 486,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Sitting at the daily 21 while others sell after hours; a close like this suggests a roll-over.",
+   "conviction": "medium",
+   "timestamp": "28:10",
+   "quote": "if you close out like this, I think Apple's going to roll over.",
+   "clarity": "clear",
+   "clarity_reason": "Thinks Apple rolls over on this close; move up not happening this week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 248.6,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     254,
+     248.6,
+     244.3
+    ],
+    "resistance": [
+     275.34
+    ],
+    "invalidation": null
+   },
+   "condition": "if below 254, 248.60 then 244.30; a retest of the 200-day ~244-245 probably holds",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected 275.34 with a bearish engulfing; 200-day has been a key support/resistance flip.",
+   "conviction": "medium",
+   "timestamp": "28:50",
+   "quote": "Underneath 254, you're going to have 248.60 and then 244.30.",
+   "clarity": "clear",
+   "clarity_reason": "Below 254 targets 248.60 then 244.30",
+   "trigger": {
+    "level": 254,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Stacked right above the previous low; could see an 80-100 point capitulation move like a prior -12% day.",
+   "conviction": "medium",
+   "timestamp": "31:45",
+   "quote": "Looks like you could have a minus 80 to 100 point move coming. Maybe a capitulation move",
+   "clarity": "clear",
+   "clarity_reason": "Says capitulation move of -80 to -100 points is exactly what he's thinking",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "COST",
+   "instrument_quoted": "COST",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New all-time high with weak RSI into overbought; staples get creamed once the market bounces.",
+   "conviction": "medium",
+   "timestamp": "30:20",
+   "quote": "Makes me think they're going to pull back and consolidate in this area.",
+   "clarity": "clear",
+   "clarity_reason": "Thinks it pulls back and consolidates after weak-RSI new high",
+   "trigger": null
+  }
+ ],
+ "notes": "Date pinned: Anthropic IPO day and 'tomorrow's Friday' -> Thursday Nov 19, 2026. SPY close not stated directly (200-day 732.71 is '2.3% higher' than the close, implying ~716). QQQ 641.57 was quoted after hours. Skipped TSLA, AMD, DELL, AVGO, CRWD/RBRK/OKTA (no committed short-term view or conditional on the market)."
+}

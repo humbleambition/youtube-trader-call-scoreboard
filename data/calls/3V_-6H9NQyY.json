@@ -1,0 +1,99 @@
+{
+ "video_id": "3V_-6H9NQyY",
+ "channel": "tastylive",
+ "title": "The Biggest Options Volume Day Ever Signaled the Bottom",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Andrew Raider (SMB Capital, on tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Capitulation bottom",
+   "view": "Record non-OPEX options volume and the first put/call ratio above 1 since April last Thursday signal a technical bottom; bias shifts long."
+  },
+  {
+   "theme": "Choppy, headline-driven tape",
+   "view": "Sticky implied vol means big overnight gaps and intraday swings; no clean multi-week uptrend without a catalyst like an Iran resolution."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 690,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Capitulation Thursday, hold of the low Friday and no new low on the Jensen scare = right side of the V; but expects only modest gains and choppy ranges.",
+   "conviction": "medium",
+   "timestamp": "9:10",
+   "quote": "I would expect maybe one to two days more of potential small gains or maybe it gaps down and tries to push again.",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe' small gains 'or maybe' gaps down; both ways",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRVL",
+   "instrument_quoted": "MRVL",
+   "price_at_call": 153,
+   "short_term": {
+    "bias": "bullish",
+    "target": 158,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": 153,
+   "stop": 142,
+   "method": "technical",
+   "reason": "Down 7 straight days (~100 points) after an acquisition; most beaten-down semi in a post-capitulation bounce; targeting one ATR (~158) and trailing VWAP.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "I think I'll just want to hold this until the VWAP is broken, the remainder of it.",
+   "clarity": "clear",
+   "clarity_reason": "Holding long bounce trade toward ~1 ATR until VWAP breaks",
+   "trigger": null
+  }
+ ],
+ "notes": "Day not stated; context pins it: midterm election (Nov 3) bounce, gap down next day, record options volume \"last Thursday\" (Nov 5), sideways Friday, Jensen weekend headlines \"overnight\", so today = Mon Nov 9. Spoken \"I would be looking for a 720 bounce by the end of the week\" contradicts his earlier \"I would not bet on ... 720 by weekend\"; recorded the 690 target."
+}

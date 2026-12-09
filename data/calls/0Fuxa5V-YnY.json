@@ -1,0 +1,101 @@
+{
+ "video_id": "0Fuxa5V-YnY",
+ "channel": "Ticker Symbol: YOU",
+ "title": "This AI Stock Crash is a Gift. Here's How I'm Investing.",
+ "video_date": "2026-11-04",
+ "date_source": "listing",
+ "recorded_when": "unknown",
+ "video_type": "deep_dive_stock",
+ "speaker": "Alex (Ticker Symbol: YOU)",
+ "macro_themes": [
+  {
+   "theme": "Midterm-year seasonality",
+   "view": "Market fell before every midterm since 1950 and was higher one year later every time, averaging +15.1%."
+  },
+  {
+   "theme": "Rising rates and inflation",
+   "view": "Oil-driven inflation and possible December rate hike hit unprofitable, debt-funded AI names hardest."
+  },
+  {
+   "theme": "AI capex funding",
+   "view": "Hyperscaler spending exceeds cash flow, funded by bonds and dilution, worrying investors though demand still grows."
+  },
+  {
+   "theme": "Extreme fear",
+   "view": "CNN Fear & Greed in extreme fear, which previously marked S&P bottoms; he gets greedier as fear rises."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Extreme fear readings marked prior bottoms, and the market rose a year after every midterm since 1950.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "all 19 times, the market went higher one year later with an average gain of 15.1%"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AI semiconductors",
+   "instrument_quoted": "AI/semiconductor stocks (NVDA, MU, AMD etc.)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "AI bear market is a buying window; he dollar-cost averages more aggressively as prices fall and keeps cash for a possibly long bottom.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "I just average in more aggressively as prices go lower and trust the market to recover like it always has."
+  }
+ ],
+ "notes": "No date stated in video; mentions next CPI Nov 10 and Reddit drop \"on Friday\". Long-term investing video, no short-term calls."
+}

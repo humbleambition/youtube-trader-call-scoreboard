@@ -1,0 +1,339 @@
+{
+ "video_id": "tQBdAdPCAcg",
+ "channel": "Verified Investing",
+ "title": "Oil Continues Flush On Potential Deal, Midterm Fear Ignites, AI Comeback, Gold, Silver, Bitcoin",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Midterm elections",
+   "view": "Gridlock likely (Democrats take House and Senate); historically markets like gridlock, but inaction on debt eventually negative."
+  },
+  {
+   "theme": "Iran / oil",
+   "view": "Qatar proposal and China involvement knocked oil lower; oil wedge will break big either way."
+  },
+  {
+   "theme": "AI rotation",
+   "view": "Apple was the anti-AI trade; Apple falling after earnings rotates money back into AI names."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7470,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7470,
+     7475
+    ],
+    "resistance": [
+     7570
+    ],
+    "invalidation": null
+   },
+   "condition": "Year-end 8,000 target holds only if 7470 support holds",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed back below the ~7570 midpoint line; market looks like it wants to tap the multi-year 7470-7475 trend line; holding it keeps 8,000+ into year-end.",
+   "conviction": "medium",
+   "timestamp": "3:20",
+   "quote": "the markets are looking more and more like they want to tap this 7470, 7475 level on the S&P",
+   "clarity": "clear",
+   "clarity_reason": "Market looks like it wants to tap 7470-7475",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "WTI crude oil",
+   "price_at_call": 99,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Long wedge squeezing price; breakout targets north of $120, breakdown about $70; direction unknown.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "a breakout north of $120 a barrel, a breakdown back to about $70 a barrel"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": 325,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     300
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 300,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ascending parallel channel; would only swing-trade long at the channel low near 300, does not expect it to drop that far.",
+   "conviction": "medium",
+   "timestamp": "8:50",
+   "quote": "The low end of the parallel channel is around the 300 even number. Should we come into that, that would be where I would consider"
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR",
+   "price_at_call": 166,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     156,
+     125,
+     120
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 156,
+   "stop": null,
+   "method": "technical",
+   "reason": "Great earnings but lofty valuation; day-trade level at 156 gap fill, swing interest at 120-125 gap fill and trend line.",
+   "conviction": "low",
+   "timestamp": "10:20",
+   "quote": "between 120 and 125, that is where I will start looking at Palantir as an intriguing opportunity for a swing trade"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SHOP",
+   "instrument_quoted": "SHOP",
+   "price_at_call": 130,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     123,
+     106
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 123,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gap fill and pivot low at 123 for a day trade; ascending trend line near 106 for a swing trade.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "123, this one for me is going to be most likely a day trade"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3885
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bouncing off the 3885 pivot; neutral-to-bullish, holding a small swing position and near accumulation on physical.",
+   "conviction": "low",
+   "timestamp": "15:40",
+   "quote": "I am neutral to bullish on gold on silver at this point",
+   "clarity": "vague",
+   "clarity_reason": "\"Neutral to bullish\"; hedged",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": 50,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     48.6
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New low near 48.60 then recovered to $50; in accumulation mode.",
+   "conviction": "low",
+   "timestamp": "15:55",
+   "quote": "I am neutral to bullish on gold on silver at this point... silver I'm I'm in accumulation mode",
+   "clarity": "vague",
+   "clarity_reason": "\"Neutral to bullish\", accumulation mode; hedged",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounce on oil news fading back toward his key 75,000 support line; expects it to tag or pierce 75k.",
+   "conviction": "medium",
+   "timestamp": "16:35",
+   "quote": "I still honestly think it's got to tag that maybe even pierce 75,000 before all is said and done",
+   "clarity": "clear",
+   "clarity_reason": "Thinks it has to tag or pierce 75,000",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: 'We have midterm elections today' -> Tuesday Nov 3 (listing estimate Nov 2). BTC '75 five' heard as 75,000 key support. Intel trade was a closed position report; FISV only a maybe day-trade; both skipped."
+}

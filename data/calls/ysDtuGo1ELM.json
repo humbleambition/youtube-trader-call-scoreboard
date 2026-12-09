@@ -1,0 +1,237 @@
+{
+ "video_id": "ysDtuGo1ELM",
+ "channel": "tastylive",
+ "title": "Todd Horowitz Called This Rally and Now He's Selling Into It",
+ "video_date": "2026-11-15",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Todd \"Bubba\" Horowitz",
+ "macro_themes": [
+  {
+   "theme": "Bear market rally",
+   "view": "The short-covering rally after last week's selloff is a vicious bear-market rally; time to look to re-short at overbought levels."
+  },
+  {
+   "theme": "AI and off-balance-sheet debt",
+   "view": "Trillions in off-balance-sheet AI financing make this 'the love child of 2001 and 2008'; consumers cannot afford it."
+  },
+  {
+   "theme": "Hot inflation, more hikes",
+   "view": "Hot inflation means at least one more hike, possibly 50bp in December; rates should resume rising after near-term stress."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "sell into a return to overbought conditions / a lower high",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Economy and AI financing problems, hot inflation and a possible 50bp hike; the Nasdaq meltdown is not over.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "I don't think the Nasdaq meltdown is over. I think there's a lot more room to go on the downside."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 6.0,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Expected 6% by year-end before a V-shaped bond rally on bank stress; once that passes and the Fed hikes, rates go higher again.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "But once we get through this, I think that rates will start to go higher again."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Good company with a replaced CEO; a buyer down at these levels for investors.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "I think Nvidia is a play down in these areas down here as a buyer."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "re-enter if it comes down a little lower",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Exited his long this morning at a loss; still sees metals as a great place for the future.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "if it comes down a little bit lower, I will look to re-enter."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "short if it gets back to 90",
+   "action": "short",
+   "entry": 90,
+   "stop": null,
+   "method": "macro",
+   "reason": "War fear premium is coming out of oil.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "oil is still a great short. Maybe not right here, but if it goes back to 90, I think it's a great short."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Kept rising through the collapse and looks overpriced; wants to buy lower later.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "I don't think Apple is a buy here. I think Apple's a little bit overpriced here. It needs to come down."
+  }
+ ],
+ "notes": "Recorded during the week after the Nov 5 selloff (\"getting creamed last week\", rally \"last Friday\", \"an enormous overnight shock followed by this intraday recovery\", Nvidia \"replaced the CEO\") -> likely Nov 12-13, but no day stated; listing date used."
+}

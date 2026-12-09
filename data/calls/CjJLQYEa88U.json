@@ -1,0 +1,259 @@
+{
+ "video_id": "CjJLQYEa88U",
+ "channel": "A1 Trading",
+ "title": "Time to Sell Tech Stocks?",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Nick and Chris (A1 Trading)",
+ "macro_themes": [
+  {
+   "theme": "Post-midterm seasonality",
+   "view": "Historically the market is higher one year after midterms; split government is something markets like."
+  },
+  {
+   "theme": "AI trade getting checked",
+   "view": "Democratic gains put a check on the data center build-out, making the Nasdaq the relative loser and favoring rotation into rate-sensitive and equal-weight stocks."
+  },
+  {
+   "theme": "Rates sticky",
+   "view": "Calling yields lower is hard; the 10-year likely stays sticky near 5%."
+  },
+  {
+   "theme": "Metals as long-term hold",
+   "view": "Gold and silver will be higher in 2-10 years even if they fall another 20-30% first."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "Russell 2000",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Went long the Russell into the clearing event; it is less sensitive to a cooling AI trade and benefits from rate-sensitive rotation.",
+   "conviction": "medium",
+   "timestamp": "2:45",
+   "quote": "I think I prefer the rate sensitive stuff in the short term over something like the NASDAQ. And I continue to kind of be in that camp.",
+   "clarity": "vague",
+   "clarity_reason": "Relative preference for rate-sensitive stocks; says will it stick, we'll see",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "If Mag 7 takes a breather and the AI trade falls apart the index is challenged; flat on a day the rest of the market rallied.",
+   "conviction": "low",
+   "timestamp": "1:30",
+   "quote": "I think the NASDAQ is kind of the loser here.",
+   "clarity": "vague",
+   "clarity_reason": "Calls Nasdaq the relative loser, not an outright direction",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (cash/overnight)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7500
+    ],
+    "resistance": [
+     7700,
+     7800,
+     7844
+    ],
+    "invalidation": null
+   },
+   "condition": "Watch whether price by Friday's jobs report breaks the election-night low (~7500) or the recent highs (~7800); between 7500 and 7700 there is no decision",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Election candle defines a range; year-end buybacks and post-midterm seasonality could bring a retest of highs if the Iran war de-escalates.",
+   "conviction": "low",
+   "timestamp": "18:00",
+   "quote": "we might just be rangebound Nick we might stay that 7,500 support, 7,800ish resistance, all-time highs at 78.44.",
+   "clarity": "vague",
+   "clarity_reason": "Only says we might be range-bound; watching for a break either way",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (spot, GLD/PHYS)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Nick leans short-term bearish since bottoms are hard to call; Chris is accumulating for a 2-10 year view and sees $8,000-10,000 spot as AI-bubble unwinds favor gold like 2000.",
+   "conviction": "medium",
+   "timestamp": "15:30",
+   "quote": "short term I am actually leaning a little bit more on the bearish side of precious metals",
+   "clarity": "clear",
+   "clarity_reason": "Says short term he leans bearish on precious metals",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Down 50-60% from highs; Chris accumulates and expects a return to all-time highs over the long run.",
+   "conviction": "medium",
+   "timestamp": "15:45",
+   "quote": "Silver, if we just get back to all-time highs, now that we're down 50 plus%, 60%"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield",
+   "price_at_call": 5.0,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Both hosts think rates stay sticky around 5% rather than falling.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "I would say we probably stick... I think rates going down is a really really hard call to make."
+  }
+ ],
+ "notes": "Content is clearly the day after the Nov 3 midterms (Wed Nov 4, 2026: 'today's move' bounce after the 'clearing event', nonfarm payrolls 'on Friday'), but no date or weekday is stated for today, so the listing date (Nov 9) is kept per the rule; listing date is likely ~5 days late. Two speakers: Chris long-term bullish metals, Nick short-term bearish; merged into one GC call. Date from review: Day after the midterm 'clearing event': bounce 'today', 'yesterday' went long expecting green 'by the morning', election-night low, nonfarm payrolls 'on Friday' ahead: Wed Nov 4 (election Tue Nov 3)."
+}

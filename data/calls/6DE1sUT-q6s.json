@@ -59,7 +59,10 @@
    "reason": "Bearish engulfing pattern and a small failed bullish breakout back below the breakout horizontal after lifetime highs.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "we've got a bearish engulfing pattern at the moment um based on today's action"
+   "quote": "we've got a bearish engulfing pattern at the moment um based on today's action",
+   "clarity": "vague",
+   "clarity_reason": "Points to a bearish engulfing / failed breakout; direction inferred, not stated.",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -94,7 +97,10 @@
    "reason": "Gave back recent gains but has not sunk below the breakout level.",
    "conviction": "low",
    "timestamp": "0:00",
-   "quote": "the ENQ hasn't given up the ghost yet."
+   "quote": "the ENQ hasn't given up the ghost yet.",
+   "clarity": "vague",
+   "clarity_reason": "NQ hasn't broken down yet; no direction given.",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -129,7 +135,10 @@
    "reason": "Dow in a down channel since an Aug 5 shooting star, thousands of points from record highs; reshorted DIA, his biggest position.",
    "conviction": "high",
    "timestamp": "3:00",
-   "quote": "I I reshorted the DIIA yesterday and it was my biggest uh position and my only meaningful ETF position"
+   "quote": "I I reshorted the DIIA yesterday and it was my biggest uh position and my only meaningful ETF position",
+   "clarity": "vague",
+   "clarity_reason": "Reshorted DIA and describes a down channel; direction inferred from the position.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -164,7 +173,10 @@
    "reason": "Topping pattern and fell even on a record-high day; added to the short; could hold weeks or months; stop tightened.",
    "conviction": "high",
    "timestamp": "4:00",
-   "quote": "if if if something's down and it should be up, sell it, or in my case, short more of it."
+   "quote": "if if if something's down and it should be up, sell it, or in my case, short more of it.",
+   "clarity": "vague",
+   "clarity_reason": "Added to short on relative weakness; position-based, may hold weeks or months.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -199,7 +211,10 @@
    "reason": "Opportunistic short after the politically driven pop on Monday; plans to exit before the runoff election.",
    "conviction": "low",
    "timestamp": "6:00",
-   "quote": "This was just opportunistic because it popped so high um on Monday based on that."
+   "quote": "This was just opportunistic because it popped so high um on Monday based on that.",
+   "clarity": "vague",
+   "clarity_reason": "Opportunistic short with low confidence, day-to-day; no stated expectation.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -234,7 +249,10 @@
    "reason": "Bitcoin stalled after a big run-up and is down ~$3,000 today; MSTR short held below a horizontal ray, added and stop tightened to just above yesterday's low.",
    "conviction": "medium",
    "timestamp": "7:00",
-   "quote": "you could do worse than shorting MSTR if you wanted to be short crypto."
+   "quote": "you could do worse than shorting MSTR if you wanted to be short crypto.",
+   "clarity": "vague",
+   "clarity_reason": "'You could do worse than shorting MSTR'; hedged suggestion.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -274,7 +292,10 @@
    "reason": "Failed at the ~170 July high; weak market plus news of raising $40B to buy Nvidia chips; could slump to ~150 and to 110-120 by around March.",
    "conviction": "medium",
    "timestamp": "9:00",
-   "quote": "I wouldn't be surprised to see this kind of slump uh back down to the 150ish area."
+   "quote": "I wouldn't be surprised to see this kind of slump uh back down to the 150ish area.",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't be surprised' to see a slump to ~150; hedged, months-long horizon.",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -309,7 +330,10 @@
    "reason": "Strong run in recent months with lots of overhead supply; trades highly correlated with SpaceX.",
    "conviction": "low",
    "timestamp": "10:00",
-   "quote": "I'm short Tesla, not based on SpaceX"
+   "quote": "I'm short Tesla, not based on SpaceX",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report (short Tesla); no view stated.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -344,7 +368,10 @@
    "reason": "Long-term enthusiastic, but gold is moving with equities and is down with them today.",
    "conviction": "low",
    "timestamp": "1:00",
-   "quote": "as enthusiastic as I'm about gold and silver in the long term, um they still seem to be sort of at the mercy of whatever …"
+   "quote": "as enthusiastic as I'm about gold and silver in the long term, um they still seem to be sort of at the mercy of whatever …",
+   "clarity": "vague",
+   "clarity_reason": "Long-term bullish, moving with equities; no short-term direction.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -379,7 +406,10 @@
    "reason": "Down ~2.5% but today's low perfectly kissed the supporting trend line; long-term enthusiastic.",
    "conviction": "low",
    "timestamp": "1:00",
-   "quote": "silver is at least respecting um that trend line."
+   "quote": "silver is at least respecting um that trend line.",
+   "clarity": "vague",
+   "clarity_reason": "Notes silver holding its trend line; no committed direction.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",

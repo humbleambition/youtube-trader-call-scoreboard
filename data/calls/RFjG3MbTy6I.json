@@ -1,0 +1,105 @@
+{
+ "video_id": "RFjG3MbTy6I",
+ "channel": "ShadowTrader",
+ "title": "Market Outlook QQQ",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Hank",
+ "macro_themes": [
+  {
+   "theme": "Market ignoring headwinds",
+   "view": "Rally on Veterans Day with no news while dollar, oil, hot CPI and possible 50bp December hike are headwinds; bounce is oversold euphoria."
+  },
+  {
+   "theme": "Oil",
+   "view": "Middle East tension and SPR drawdown keep oil supported; 83 area a buy."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     701,
+     711,
+     715
+    ],
+    "invalidation": null
+   },
+   "condition": "if QQQ breaks above the 21-day MA, look for a gap fill at 701-716",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounce from oversold RSI into weekly double-top resistance while macro headwinds pile up; he thinks the market should correct to his lower load-up zone.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "I think maybe we may hit 4950 work and continue this work down, or we may start this work down now overnight.",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe' with upside gap scenario also given",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": 88,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     83
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Middle East problems and SPR dumping; 83 area a good buy and oil may run higher.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "I think it may run up a little higher than that cuz we still have the same problem in the in the Middle East",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'may run a little higher', no time frame",
+   "trigger": null
+  }
+ ],
+ "notes": "Host states 11/11/2026, Wednesday, Veterans Day. Gap target quoted inconsistently (701-711, later 715-716)."
+}

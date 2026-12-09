@@ -1,0 +1,107 @@
+{
+ "video_id": "ctILegheoSA",
+ "channel": "tastylive",
+ "title": "What 40 Years of Data Say After a 9% Nasdaq Drop",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive host (Trading Trends / data study segment)",
+ "macro_themes": [
+  {
+   "theme": "AI capex skepticism",
+   "view": "Nasdaq down 9% from the October high and 3.6% today as Amazon and Intel earnings revive doubts over AI spending."
+  },
+  {
+   "theme": "9% drawdown study",
+   "view": "Since 1986, 9% Nasdaq-100 drops saw another 5% decline within a month 47% of the time, 68% during crises vs 17% outside them."
+  },
+  {
+   "theme": "Buyer beware",
+   "view": "Credit (JNK, HYG) turning lower into the week close; not the time to pick up long deltas."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100 index",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Historical study shows high odds of a further 5% drop within a month when 9% corrections occur in crisis-like conditions; he exited his long and won't buy the dip.",
+   "conviction": "medium",
+   "timestamp": "12:40",
+   "quote": "the market is telling us, if history is any guide, that we may not be done with this yet.",
+   "clarity": "vague",
+   "clarity_reason": "'May not be done' based on probabilities over a month; hedged, longer horizon",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": 7600,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7275,
+     7250,
+     7200
+    ],
+    "resistance": [
+     7975,
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Building a 48-DTE short iron condor in ES with IVR 54: short puts 7250/7275 and short calls 7975/8000, allowing for another ~5% drop toward 7200-7300.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "I've started to build into a short iron condor position in ES... 7975 8,000 on the short call spread side. 7250 7275 on the short put spread side."
+  }
+ ],
+ "notes": "'Monday, Tuesday recovery... Wednesday, Thursday, Friday', credit 'into the week close', backdrop of Amazon and Intel earnings -> Friday Oct 30 intraday (listing estimate Oct 31). ES price_at_call ~7600 inferred from '5 * 76'."
+}

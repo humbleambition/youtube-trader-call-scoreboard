@@ -1,0 +1,296 @@
+{
+ "video_id": "SBomHY0ldMQ",
+ "channel": "David Lin",
+ "title": "Trader Is ‘Short Everything’, Reveals Terrifying Downside Target | Todd Horwitz",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Todd \"Bubba\" Horwitz (guest) with David Lin",
+ "macro_themes": [
+  {
+   "theme": "Bear market, 40-60% haircut",
+   "view": "Overvaluation (CAPE at 1990s levels), hidden off-book debt, housing and consumer credit stress make this a 2001-2008 \"love child\"; he expects a 40-60% decline and a possible black Christmas."
+  },
+  {
+   "theme": "Fed hikes 50bp",
+   "view": "Barring a banking crisis the Fed hikes 50bp because inflation is still out of control; 10-year could reach 6% by year end."
+  },
+  {
+   "theme": "Sellable rallies",
+   "view": "VIX over 30 and prices three standard deviations below the mean point to a sharp short-covering rally within days, to be sold."
+  },
+  {
+   "theme": "Short everything",
+   "view": "Short equities, oil and Treasuries; long-term portfolio long but hedged with put ratio backspreads."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7600,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 6650,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     6600,
+     6700
+    ],
+    "resistance": [
+     7600
+    ],
+    "invalidation": null
+   },
+   "condition": "if markets gap lower Sunday night he buys; if they gap higher he sells",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Extremely oversold (3 SD below the mean, VIX >30) so a short-squeeze rally is ~90% likely, possibly back to 7,600, before the downtrend resumes toward 6,600-6,700 by year end.",
+   "conviction": "medium",
+   "timestamp": "0:24",
+   "quote": "I would say the likely open on Monday will be higher. I would think we're going to get that rally that I'm looking for, that I really want to sell into",
+   "clarity": "clear",
+   "clarity_reason": "Expects Monday open higher and the rally he wants to sell into",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100",
+   "price_at_call": 26000,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 25500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     25500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Next real support around 25,500, another ~500 points lower; but he also expects a sharp short-covering rally within days.",
+   "conviction": "medium",
+   "timestamp": "0:01",
+   "quote": "the next real support in the Nasdaq is around 25,500. Uh another 500 points from here, if not more"
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANT",
+   "instrument_quoted": "Anthropic (ANT)",
+   "price_at_call": 86,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 75,
+   "stop": null,
+   "method": "mixed",
+   "reason": "IPO round-tripped from ~115 to the 83 offer price under market pressure; would buy in the mid-70s, 10-12% lower.",
+   "conviction": "low",
+   "timestamp": "0:05",
+   "quote": "I'd look to be a buyer another 10% 12% lower from here. And I think we might see that today",
+   "clarity": "vague",
+   "clarity_reason": "'Might see' 10-12% lower today; depends on the close",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 137,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     130,
+     120
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 137,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Down 45% from its high; good company worth buying here even if it drops to 130 or 120.",
+   "conviction": "medium",
+   "timestamp": "0:19",
+   "quote": "I would be a buyer of Nvidia right here at 137. I mean, again, it could go to 130, it could go to 120"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 3550,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 3500,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bought physical at 4,000, will average in at 3,500; rising rates make gold less of a safety play for now.",
+   "conviction": "medium",
+   "timestamp": "0:09",
+   "quote": "certainly I'm a buyer of gold at 3,500"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": 82,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil already off the 120 high; a year out is priced at 72; he is short.",
+   "conviction": "medium",
+   "timestamp": "0:14",
+   "quote": "I'm still short oil. I think oil's going into the 70s before the year's out"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield (%)",
+   "price_at_call": 4.95,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 6.0,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Short Treasuries; the Fed must hike to fight inflation and today's yield dip is only a fear bid.",
+   "conviction": "medium",
+   "timestamp": "0:15",
+   "quote": "I would not be surprised to see 6% 10-year by the end of the year"
+  }
+ ],
+ "notes": "Host states \"Friday, November 20th\" (Anthropic listed \"yesterday\"). He also says SpaceX (~129) is a decent buy (bought at 113 and 140); ticker unclear, not recorded."
+}

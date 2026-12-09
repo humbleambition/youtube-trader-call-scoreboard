@@ -1,0 +1,326 @@
+{
+ "video_id": "FosAKU4raoY",
+ "channel": "tastylive",
+ "title": "GRIDLOCK TRADE: Cem Karsan Breaks Down the Sweep as Gold Jumps 3% | Wednesday Nov 4 Live Trading",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio, Errol Coleman, Cem Karsan (Kai Volatility), Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Post-event vol crush",
+   "view": "The midterm reversal was structural flow from decaying hedges and skew once event risk passed, not a macro narrative; VIX fell to ~16.7."
+  },
+  {
+   "theme": "Positive year-end flows",
+   "view": "Cem: absent tail events, flows into year-end are incredibly positive; Chris notes 3-month-out S&P higher 87% of the time after such VIX contango thrusts, but 2018 saw a 12-13% drop after midterms."
+  },
+  {
+   "theme": "Tech-led risk-off default",
+   "view": "Ilya: the headline indexes leak lower because of tech even as most stocks rise; until the Nasdaq bottoms, risk-off is the default."
+  },
+  {
+   "theme": "Populist turn and debasement",
+   "view": "Cem: the populist rebuke points to more fiscal spending, eventual money printing, higher yields until government responds, and is gold-positive."
+  },
+  {
+   "theme": "Gridlock and lower yields",
+   "view": "Ilya: gridlock plus a slowing data center boom means less competition for loanable funds, lower yields, higher gold and a weaker dollar."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Cem sees positive structural flows into year-end; Ilya holds a risk-off default because tech sets the pace for the index.",
+   "conviction": "low",
+   "timestamp": "39:45",
+   "quote": "in the absence of these kind of tail issues or uh you know something much bigger in the short term uh the flows are incredibly positive"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Ilya: a sentiment shift against tech is not over; the Nasdaq looks soggy and the post-election default is unchanged from before.",
+   "conviction": "medium",
+   "timestamp": "57:45",
+   "quote": "this is going to be still, in my mind, a riskoff kind of default. pretty much until further notice.",
+   "clarity": "clear",
+   "clarity_reason": "Risk-off default for the Nasdaq 'until further notice'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Risk-off selling by Middle East entities unwound; populist spending, debasement and lower yields from gridlock all support gold.",
+   "conviction": "medium",
+   "timestamp": "46:45",
+   "quote": "That means probably higher gold. That means probably weaker dollar."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Ilya: governments and hyperscalers will both borrow less, lowering long-end yields; Cem: structurally yields go higher until a government/Fed response.",
+   "conviction": "low",
+   "timestamp": "46:30",
+   "quote": "both are less ravenous going forward. And that means lower yields."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Ilya: gridlock and a slowing AI capex boom imply lower yields and a weaker dollar.",
+   "conviction": "low",
+   "timestamp": "46:45",
+   "quote": "That means probably weaker dollar."
+  },
+  {
+   "group": "stocks",
+   "ticker": "XHB",
+   "instrument_quoted": "XHB",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Errol: homebuilders are overextended after a 5-7% one-day jump; sold a 44-day call spread and bought a 9-day expected-move put for a pullback in the next week.",
+   "conviction": "low",
+   "timestamp": "9:45",
+   "quote": "If we can get a pullback within the next few days, uh you know, next seven days, take advantage of that. Even if this trend continues to the upside",
+   "clarity": "vague",
+   "clarity_reason": "Hedged pullback trade 'even if this trend continues to the upside'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "WDC",
+   "instrument_quoted": "WDC / STX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Chris and Ilya: memory names broke down and inverted charts show clear weakness; the sentiment shift is not over.",
+   "conviction": "low",
+   "timestamp": "58:45",
+   "quote": "There's now a deep sickness has set in... This sentiment shift is not over.",
+   "clarity": "clear",
+   "clarity_reason": "'Sentiment shift is not over' for memory names",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "BIDU",
+   "instrument_quoted": "'BU' (likely Baidu)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     73.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Errol/Chris: neglected Chinese names with high IV are reversing off lows; bounced off the April 2025 range low (~73.5); 44-day 70/75 put spread with 90/95 call spread 'Super Bowl'.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "Things in long downtrends talking about finding a fade here. This is actually a really interesting level."
+  }
+ ],
+ "notes": "'Turnaround Wednesday' and 'post midterms Wednesday': Wed Nov 4, 2026 (title also says Wednesday Nov 4). Last 30 minutes plus Overtime after the close. Ticker 'BU' as transcribed is likely BIDU (Baidu); uncertain. ARM earnings beat reported after hours, no view."
+}

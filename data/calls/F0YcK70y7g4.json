@@ -1,0 +1,67 @@
+{
+ "video_id": "F0YcK70y7g4",
+ "channel": "tastylive",
+ "title": "Wall Street’s Best Known Bull Says It’s Almost Over, Here’s What the Options Think",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Jamal Chandler (tastylive), discussing Mike Wilson's view",
+ "macro_themes": [
+  {
+   "theme": "Wilson's final innings",
+   "view": "Morgan Stanley's Mike Wilson keeps an 8,000 year-end S&P target, seeing a bottom between 7,100 and 7,300 first."
+  },
+  {
+   "theme": "Options-implied odds",
+   "view": "Dec 31 options price a 21% chance of finishing below 7,100 (47% touch) and 9% above 8,000 (18% touch); skew favors downside."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7500,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7300,
+     7100
+    ],
+    "resistance": [
+     7850,
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Host sees the S&P as weak since the post-midterm drop and options skew pricing more downside; Wilson's call is a 7,100-7,300 bottom then a rally to 8,000 by year end.",
+   "conviction": "low",
+   "timestamp": "0:01",
+   "quote": "S&P 500, I got to say, you know, it does look somewhat weak right This is something that we've been noticing after that massive drop",
+   "clarity": "vague",
+   "clarity_reason": "'Looks somewhat weak' description; no committed call",
+   "trigger": null
+  }
+ ],
+ "notes": "'Monday's close was near 7,550' and '51 days' to the Dec 31 expiration -> Tuesday Nov 10, 2026. Medium-term bullish 8,000 target is Mike Wilson's (reported), not the host's own."
+}

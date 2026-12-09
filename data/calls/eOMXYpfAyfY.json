@@ -1,0 +1,369 @@
+{
+ "video_id": "eOMXYpfAyfY",
+ "channel": "tastylive",
+ "title": "The Market Isn't Crashing, It's Sagging. Here's Why That's Worse",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (host)",
+ "macro_themes": [
+  {
+   "theme": "Bear market",
+   "view": "Charts broken and valuations still extreme; expects a lengthy de-rating with vicious counter-trend rallies, and a series of lows in 2027."
+  },
+  {
+   "theme": "AI / semiconductor unwind",
+   "view": "Nvidia's leadership scandal has wiped ~$2T; cheap semiconductor PEs don't matter, Nvidia could lose 90% over a couple of years."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "Dismisses the 'market always rises after midterms' idea as disproved."
+  },
+  {
+   "theme": "Rotation to staples",
+   "view": "Money is running to consumer staples (XLP) as AI collapses."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the short-term trend line; risk is a rally back to today's open at the long trend line from the April 2025 low; next failure would be a break below the recent Thursday low.",
+   "conviction": "medium",
+   "timestamp": "0:30",
+   "quote": "the risk right now would be a rally to something like where we began the day"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / NQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ broke below its trend line with the next target at the prior breakout support zone, but he expects a counter-trend rally around Nvidia earnings/Anthropic this week.",
+   "conviction": "medium",
+   "timestamp": "24:15",
+   "quote": "I'm more confident of what's going to happen in the months ahead than I am in the hours and days ahead"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 75000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     62000
+    ],
+    "resistance": [
+     73000,
+     75000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "After falling from ~90k to ~62k, a broken pattern and trend line point to a recovery bounce into 73-75k, which would then be a new short setup.",
+   "conviction": "medium",
+   "timestamp": "15:20",
+   "quote": "I fully expect this to recover to some degree. Uh $75,000. Let's call it that.",
+   "clarity": "clear",
+   "clarity_reason": "Fully expects a recovery to ~75K",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "COIN",
+   "instrument_quoted": "COIN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if Bitcoin starts to recover",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Took profits on the Coinbase short; it should recover with Bitcoin and become a short again near the pink zone.",
+   "conviction": "medium",
+   "timestamp": "16:50",
+   "quote": "if Bitcoin starts to recover, Coinbase should also recover",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on Bitcoin recovering, no price level",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "SLV / ZSL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver far more vulnerable than gold; ZSL in a steady uptrend since late August.",
+   "conviction": "medium",
+   "timestamp": "13:20",
+   "quote": "silver, as I've said every day for god knows how long, it's way more way more vulnerable than gold",
+   "clarity": "vague",
+   "clarity_reason": "Relative 'more vulnerable than gold', no timed call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Turned short energy on Friday after being bullish; XLE reversing away from its peak.",
+   "conviction": "medium",
+   "timestamp": "12:40",
+   "quote": "So I'm bearish on energy and I'm going to hang on to that one.",
+   "clarity": "clear",
+   "clarity_reason": "Bearish on energy, holding the short",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLF",
+   "instrument_quoted": "XLF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bearish engulfing just after a lifetime high; Thursday's high is a reasonable stop; also short GS and MS.",
+   "conviction": "medium",
+   "timestamp": "17:55",
+   "quote": "we've got a bearish engulfing pattern right now and I would say that the high we saw on Thursday... is a pretty reasonable stop loss level",
+   "clarity": "clear",
+   "clarity_reason": "Bearish engulfing after lifetime high; short with stop",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "EEM",
+   "instrument_quoted": "EEM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Big short position; main support only at filling the price gap below.",
+   "conviction": "medium",
+   "timestamp": "10:50",
+   "quote": "I think there's plenty of downside to go there.",
+   "clarity": "clear",
+   "clarity_reason": "Plenty of downside to go; big short position",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Leveraged through circular deals; leadership scandal; highs likely the highest for years.",
+   "conviction": "medium",
+   "timestamp": "21:40",
+   "quote": "it's within the realm of possibility that Nvidia go that Nvidia could lose 90% of its value um over the next couple of years"
+  }
+ ],
+ "notes": "Weekday pinned: 'Friday and today', Thursday was 'two trading days ago', Nvidia earnings 'tomorrow' and Anthropic Thursday -> Monday Nov 16, 2026 (listing estimate Nov 18). Speaker name not said in transcript; tastylive bear host assumed to be Tim Knight. Many other shorts (GS, MS, UFO, RKLB, PL, STX, MU, BE, BBWI, etc.) were position mentions and skipped."
+}

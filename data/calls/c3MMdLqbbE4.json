@@ -59,7 +59,10 @@
    "reason": "Daily bearish divergence caps momentum while a 6h bullish divergence gives a small relief; the weekly bullish divergence points to a multi-year bull market.",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "between now and tomorrow, I expect more of the same, basically the calm before the storm"
+   "quote": "between now and tomorrow, I expect more of the same, basically the calm before the storm",
+   "clarity": "clear",
+   "clarity_reason": "expects more of the same range until tomorrow",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -97,7 +100,10 @@
    "reason": "Holding 2.3-2.4k support, but the daily bearish divergence means weakness and no real bullish momentum.",
    "conviction": "medium",
    "timestamp": "12:00",
-   "quote": "don't expect any significant bullish momentum... expect a lot of weakness"
+   "quote": "don't expect any significant bullish momentum... expect a lot of weakness",
+   "clarity": "clear",
+   "clarity_reason": "expects 2.3-2.4k support to hold next day",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -139,7 +145,13 @@
    "reason": "Losing $1.30 weekly support and testing September lows with an active daily bearish divergence.",
    "conviction": "medium",
    "timestamp": "14:00",
-   "quote": "that'll be a very bearish signal for the price of XRP pointing towards easily a drop down towards $1.16"
+   "quote": "that'll be a very bearish signal for the price of XRP pointing towards easily a drop down towards $1.16",
+   "clarity": "clear",
+   "clarity_reason": "break below ~1.25 targets 1.16",
+   "trigger": {
+    "level": 1.25,
+    "side": "below"
+   }
   },
   {
    "group": "crypto",
@@ -185,7 +197,10 @@
    "reason": "Bearish divergence on the 3-day and daily charts; likely drifts toward the 96-99 support.",
    "conviction": "medium",
    "timestamp": "16:00",
-   "quote": "don't expect significant bullish momentum anytime soon"
+   "quote": "don't expect significant bullish momentum anytime soon",
+   "clarity": "vague",
+   "clarity_reason": "pullback-or-sideways hedge; no committed direction",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -225,7 +240,10 @@
    "reason": "Larger bearish divergence; close to breaking support and weaker than BTC, especially if BTC dominance breaks out.",
    "conviction": "medium",
    "timestamp": "18:00",
-   "quote": "we are moving closer towards actually breaking below this area of support"
+   "quote": "we are moving closer towards actually breaking below this area of support",
+   "clarity": "vague",
+   "clarity_reason": "'moving closer' to a breakdown; not a stated forecast",
+   "trigger": null
   }
  ],
  "notes": "Date taken as Sun 2026-10-18 from \"US stock market opening back up tomorrow\". BTC 84.5k is a liquidity target, conditional on a stock bounce. BTC dominance view is in macro_themes, not recorded as a call."

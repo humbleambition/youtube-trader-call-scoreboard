@@ -64,7 +64,10 @@
    "reason": "Swept Thursday's low and popped back; consolidating just under all-time highs (within 30c last week) and likely to retest them.",
    "conviction": "medium",
    "timestamp": "1:00",
-   "quote": "We're probably going to be pushing back up to test those."
+   "quote": "We're probably going to be pushing back up to test those.",
+   "clarity": "clear",
+   "clarity_reason": "probably pushes back up to test the highs",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -146,7 +149,10 @@
    "reason": "After an insane run it is finally getting a cool-off; hasn't tested the 21 EMA on this run; likely runs the ATH on the next monthly candle.",
    "conviction": "low",
    "timestamp": "5:00",
-   "quote": "it does look like we are probably going to be running this all-time high on the next monthly candle. That would be 796.25"
+   "quote": "it does look like we are probably going to be running this all-time high on the next monthly candle. That would be 796.25",
+   "clarity": "vague",
+   "clarity_reason": "says he does not know the short-term path; cool-off is an ideal scenario",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -187,7 +193,10 @@
    "reason": "Gapped up into prior week's high, which historically ends poorly, so he's leaving it alone; bulls still in control and relative equal highs will likely be run eventually.",
    "conviction": "low",
    "timestamp": "7:00",
-   "quote": "Bulls are in control. You got these relative equal highs sitting up top. You know they're likely going to be running that."
+   "quote": "Bulls are in control. You got these relative equal highs sitting up top. You know they're likely going to be running that.",
+   "clarity": "vague",
+   "clarity_reason": "leaving it alone; highs likely run but timing unknown",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -224,7 +233,13 @@
    "reason": "Strongest Mag 7 name today; ~2 months of sideways action after a big move with equal highs overhead, so a move is likely and likely up.",
    "conviction": "medium",
    "timestamp": "7:00",
-   "quote": "You can't be surprised if they run that this week and we hit the 530 plus."
+   "quote": "You can't be surprised if they run that this week and we hit the 530 plus.",
+   "clarity": "clear",
+   "clarity_reason": "taking out 517.78 equal highs this week brings 530+",
+   "trigger": {
+    "level": 517.78,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -264,7 +279,10 @@
    "reason": "Weekly candles making new highs started with 2-7 point pullbacks; downside likely limited; past ATH breakouts led to 15+ point moves by week two.",
    "conviction": "medium",
    "timestamp": "11:00",
-   "quote": "if we can get back up 344.57 this week, which I again, it's the first day of the week here. I think it's very likely."
+   "quote": "if we can get back up 344.57 this week, which I again, it's the first day of the week here. I think it's very likely.",
+   "clarity": "clear",
+   "clarity_reason": "thinks reclaiming 344.57 this week is very likely",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -301,7 +319,13 @@
    "reason": "Holding up fine in a trend that is up 45%; every big move has triggered off the pre-market-high break.",
    "conviction": "medium",
    "timestamp": "15:00",
-   "quote": "Watch for the break over 202.67. Above there, I'm going to target 217.25 next."
+   "quote": "Watch for the break over 202.67. Above there, I'm going to target 217.25 next.",
+   "clarity": "clear",
+   "clarity_reason": "above 202.67 targets 217.25",
+   "trigger": {
+    "level": 202.67,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -340,7 +364,13 @@
    "reason": "Holding up very well into MU earnings inside a ~150-175 point range that hasn't broken out; measured move nearly back to all-time highs.",
    "conviction": "medium",
    "timestamp": "16:00",
-   "quote": "Above 937.54, you got 1013.99"
+   "quote": "Above 937.54, you got 1013.99",
+   "clarity": "clear",
+   "clarity_reason": "above 937.54 targets 1,013.99",
+   "trigger": {
+    "level": 937.54,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -375,7 +405,10 @@
    "reason": "One of the strongest names; pushed off the weekly 21 EMA in a break-and-retest of a 6-year base breakout; 'looks like a launchpad'. He says he will trade it.",
    "conviction": "high",
    "timestamp": "17:00",
-   "quote": "I think this is probably going to be pushing it to all-time highs this week"
+   "quote": "I think this is probably going to be pushing it to all-time highs this week",
+   "clarity": "clear",
+   "clarity_reason": "probably pushes to all-time highs this week",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -412,7 +445,13 @@
    "reason": "Tightening right under 398.88 while cybersecurity peers (CRWD) made new highs.",
    "conviction": "medium",
    "timestamp": "18:00",
-   "quote": "you can't be surprised it's going to get a breakout going in the short term. And all of a sudden, you're at 420, 430 by …"
+   "quote": "you can't be surprised it's going to get a breakout going in the short term. And all of a sudden, you're at 420, 430 by …",
+   "clarity": "clear",
+   "clarity_reason": "breakout over 398.88 brings 420-430 by end of week",
+   "trigger": {
+    "level": 398.88,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -447,7 +486,10 @@
    "reason": "Cybersecurity leader steadily tracking into new highs; could accelerate.",
    "conviction": "low",
    "timestamp": "18:00",
-   "quote": "Looks like it wants new highs in the short term."
+   "quote": "Looks like it wants new highs in the short term.",
+   "clarity": "clear",
+   "clarity_reason": "looks like it wants new highs short term",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -517,7 +559,10 @@
    "reason": "Daily cloud just flipped green; expects a short-term move up, maybe a rejection and more base-building after.",
    "conviction": "low",
    "timestamp": "19:00",
-   "quote": "I wouldn't be surprised to at least in the short term start getting that move up"
+   "quote": "I wouldn't be surprised to at least in the short term start getting that move up",
+   "clarity": "vague",
+   "clarity_reason": "'wouldn't be surprised' to see a move up; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -556,7 +601,10 @@
    "reason": "Chart setting up for one of its big weekly candles toward all-time highs; he wants to be involved.",
    "conviction": "medium",
    "timestamp": "21:00",
-   "quote": "I'm going to say you're very likely going to take out 254.74 in in the short term and then above there all time highs"
+   "quote": "I'm going to say you're very likely going to take out 254.74 in in the short term and then above there all time highs",
+   "clarity": "clear",
+   "clarity_reason": "very likely takes out 254.74 short term",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -595,7 +643,13 @@
    "reason": "Swept the past two sessions' lows and closed above the 21 EMA; the sector leader that AXTI follows.",
    "conviction": "medium",
    "timestamp": "22:00",
-   "quote": "I'm watching for the break over 962.88 in the short term and then $1,000."
+   "quote": "I'm watching for the break over 962.88 in the short term and then $1,000.",
+   "clarity": "clear",
+   "clarity_reason": "break over 962.88 short term, then 1,000",
+   "trigger": {
+    "level": 962.88,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -633,7 +687,13 @@
    "reason": "Trades alongside the leader (LITE) and 'looks phenomenal'; he plans to trade it.",
    "conviction": "medium",
    "timestamp": "22:00",
-   "quote": "I'm looking for that move above 81.5 and then I'm looking to take it up to 97.79."
+   "quote": "I'm looking for that move above 81.5 and then I'm looking to take it up to 97.79.",
+   "clarity": "clear",
+   "clarity_reason": "move above 81.5 targets 97.79",
+   "trigger": {
+    "level": 81.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -668,7 +728,10 @@
    "reason": "Healthcare standing out; looks ready for a 1-2 point pop; something bigger may be starting over the next few months.",
    "conviction": "low",
    "timestamp": "23:00",
-   "quote": "Won't be surprised to see 2921 come."
+   "quote": "Won't be surprised to see 2921 come.",
+   "clarity": "vague",
+   "clarity_reason": "'won't be surprised' to see 29.21; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -740,7 +803,10 @@
    "reason": "On his watch list for a breakout.",
    "conviction": "low",
    "timestamp": "24:00",
-   "quote": "Watching HP for the break over 6565. I think we get 70 bucks going this week"
+   "quote": "Watching HP for the break over 6565. I think we get 70 bucks going this week",
+   "clarity": "unverifiable",
+   "clarity_reason": "ticker looks misheard ('HP', likely HPE)",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -777,7 +843,10 @@
    "reason": "Base breakout setup.",
    "conviction": "low",
    "timestamp": "24:00",
-   "quote": "CAT, I'm just watching for this base to be breaking out to the upside above 83050."
+   "quote": "CAT, I'm just watching for this base to be breaking out to the upside above 83050.",
+   "clarity": "vague",
+   "clarity_reason": "only watching for a base breakout; no target or commitment",
+   "trigger": null
   },
   {
    "group": "stocks",

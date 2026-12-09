@@ -1,0 +1,100 @@
+{
+ "video_id": "amWOe8IVt8k",
+ "channel": "Ricky Gutierrez",
+ "title": "WARNING: Stop Trading NVIDIA Until You Watch This!",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Nvidia CEO uncertainty",
+   "view": "Board not considering Jensen's return the day before earnings; guidance under the interim CEO and the internal probe are the real concerns despite a ~17.5 forward P/E."
+  },
+  {
+   "theme": "Fed preparing for AI bust",
+   "view": "Kevin Warsh said the Fed is preparing for scenarios where the AI boom fails and stocks fall, which is bearish sentiment."
+  },
+  {
+   "theme": "Position sizing",
+   "view": "Beginners shouldn't short oversold markets; size down, avoid leverage, hold cash for opportunities."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ rejected off its moving average in a pattern of lower highs and lower lows with negative news and weak sentiment ahead of Nvidia earnings and the Anthropic IPO.",
+   "conviction": "low",
+   "timestamp": "1:00",
+   "quote": "Direction is negative. Sentiment is negative. And at least for now, it looks like it can sustain for maybe a short period of time",
+   "clarity": "clear",
+   "clarity_reason": "Says direction negative, can sustain short period, markets look headed lower",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 155.44,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Fundamentally undervalued and a juggernaut that can thrive without its founder, but guidance without Jensen creates short-term volatility.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "Now, long term, do I really think this will be the determining factor for Nvidia? No."
+  }
+ ],
+ "notes": "Host says \"Happy Monday\" and that Nvidia reports \"tomorrow\" (Tuesday Nov 17), with the Anthropic IPO later this week: Monday Nov 16, 2026. He also says \"next week\" once at the start, contradicted later. Intraday trade recaps (MSTR, SNDK shorts, MU long) are closed trades, not calls."
+}

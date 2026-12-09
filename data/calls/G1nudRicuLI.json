@@ -1,0 +1,407 @@
+{
+ "video_id": "G1nudRicuLI",
+ "channel": "A1 Trading",
+ "title": "LIVE Trading Gold, Nasdaq, Forex | A1 Trading Show",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Marco and James (A1 Trading)",
+ "macro_themes": [
+  {
+   "theme": "Fed week",
+   "view": "Fed expected to hold (~90%); a hold after a hawkish path is mildly dollar-bearish, offset by month-end dollar buying."
+  },
+  {
+   "theme": "France debt",
+   "view": "Moody's no-downgrade and the Economist cover suggest peak French panic is past (Marco)."
+  },
+  {
+   "theme": "UK budget",
+   "view": "Wednesday's budget could shape the longer-term pound view; BoE hikes look overpriced (James)."
+  },
+  {
+   "theme": "Oil and metals",
+   "view": "Persistent Middle East supply shock keeps oil rising and pressures gold and silver."
+  }
+ ],
+ "calls": [
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 4000,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4100,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Medium-term move to 3,500 if the Fed is hawkish and the dollar strengthens; would avoid trading until after Wednesday's Fed",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "(James) Buyers stepping in at the 4,000 round number gives a likely small bounce toward 4,100, but rising oil and a likely hawkish hold keep pressure on gold.",
+   "conviction": "low",
+   "timestamp": "1:26",
+   "quote": "I would expect gold to catch a bid, maybe just back into 4,100 before then we maybe see it break lower. Um, but we could actually just see consolidation",
+   "clarity": "vague",
+   "clarity_reason": "Bounce to 4,100 hedged with consolidation; would avoid until Fed",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "(James) Silver hit hardest in the metals sell-off; ongoing Middle East conflict lifts oil and keeps a hawkish Fed, so sell small pullbacks (e.g. 50% fib retrace).",
+   "conviction": "medium",
+   "timestamp": "0:51",
+   "quote": "Shortterm, I still do not think that silver or gold are in a position to catch much of a bid ... I do think these markets will remain pressured",
+   "clarity": "clear",
+   "clarity_reason": "Short-term expects silver/gold to remain pressured",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil / Brent",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "(James and Marco) No shipping through the Strait, Russia-Ukraine energy strikes and a soaring tanker ETF; de-escalation headlines keep fading, so oil keeps climbing until a confirmed peace deal.",
+   "conviction": "medium",
+   "timestamp": "1:08",
+   "quote": "I'm fully in the view that oil will continue to climb higher",
+   "clarity": "clear",
+   "clarity_reason": "Fully expects oil to keep climbing",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "AUDNZD",
+   "instrument_quoted": "AUD/NZD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Considering a short with stop above 1.245-1.2525",
+   "action": "watch",
+   "entry": null,
+   "stop": 1.2525,
+   "method": "macro",
+   "reason": "(Marco) Bearish AUD/NZD seasonality in November-December, RBNZ hike priced and a likely National Party win in the Nov 7 NZ election are bullish NZD.",
+   "conviction": "low",
+   "timestamp": "0:18",
+   "quote": "selling Aussie NZD may not be that bad ... So, that's something that I'm considering to do. Uh, we will see.",
+   "clarity": "vague",
+   "clarity_reason": "Only considering a short, 'we will see'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "(Marco) Month-end corporate/real-money flows are dollar-bullish while a Fed hold after a hawkish path is dollar-bearish; the forces cancel, so no dollar trade this week. (James) bullish weekly trend-line pattern but waits for the Fed.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "if you have one force that is bullish dollar and the other force that is bearish dollar, they cancel out"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURUSD",
+   "instrument_quoted": "euro",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Speakers split: Marco fades the Economist's 'agony of liberal Europe' cover and Moody's no-downgrade as bullish for the euro; James is still looking to go short the euro.",
+   "conviction": "low",
+   "timestamp": "0:05",
+   "quote": "Usually when something hits the economist front cover, it's usually the peak panic and you should fade the cover."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "GBPUSD",
+   "instrument_quoted": "GBP/USD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Only after Wednesday's UK budget and Fed confirm the setup",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "(James) H4 50/200 cross bullish, break and retest of structure, EdgeFinder score +6; Wednesday could be the catalyst.",
+   "conviction": "low",
+   "timestamp": "0:43",
+   "quote": "I would be quite interested actually in going long pound dollar at some point",
+   "clarity": "vague",
+   "clarity_reason": "Interested in long 'at some point' after budget/Fed; no committed view",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "USDCAD",
+   "instrument_quoted": "USD/CAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy if the Fed supports dollar strength (and Bank of Canada outcome allows)",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "(James) Bullish trend, higher low, fib zone aligned with structure; won't hold it through Wednesday's Fed and Bank of Canada.",
+   "conviction": "low",
+   "timestamp": "0:45",
+   "quote": "if all goes well and the US dollar does continue to gain strength ... we could then look to be buyers of dollar CAD",
+   "clarity": "vague",
+   "clarity_reason": "Buy only if Fed supports dollar; condition without price level",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "EURCHF",
+   "instrument_quoted": "EUR/CHF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "(James) Euro weakness and French instability, EdgeFinder -3; Marco closed his EUR/CHF short because the French thesis faded.",
+   "conviction": "low",
+   "timestamp": "1:21",
+   "quote": "my take on Euro Swiss. Um, I would imagine that one's going lower, but let's see.",
+   "clarity": "clear",
+   "clarity_reason": "Expects EUR/CHF lower and wouldn't buy",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "(James) EdgeFinder slightly bearish (-4) and H4 moving averages just flipped bearish after a break below a level, but the daily trend is still bullish.",
+   "conviction": "low",
+   "timestamp": "1:19",
+   "quote": "we could be looking at actually a little bit more of a retest here than this rejection continuation to the downside",
+   "clarity": "vague",
+   "clarity_reason": "'Could be looking at' a retest; mixed daily/H4, not a great setup",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says 'I kind of came in fresh today on a Monday'; Monday resolves to 2026-10-26. Multi-speaker stream (Marco, then James); speaker noted in each reason. Allan segment not in transcript."
+}

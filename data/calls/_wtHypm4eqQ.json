@@ -1,0 +1,289 @@
+{
+ "video_id": "_wtHypm4eqQ",
+ "channel": "Meet Kevin",
+ "title": "The Collapse...",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Buy the panic",
+   "view": "Extreme fear readings (VIX, breadth, put/call near 1) are buying opportunities for people without debt; he bought ~24 stocks, diversifying."
+  },
+  {
+   "theme": "Fed tightening",
+   "view": "The Fed is engineering tighter financial conditions; the tech selloff raises the odds the Fed reconsiders a December hike."
+  },
+  {
+   "theme": "Oil and Hormuz",
+   "view": "Record crude flows through Hormuz and falling oil could ease Fed pressure, though new tanker/missile incidents add fear."
+  },
+  {
+   "theme": "Real estate as hedge",
+   "view": "Cash, low debt and supply-constrained real estate are the best hedges; Bitcoin and gold are not hedges in this market."
+  },
+  {
+   "theme": "AI bubble",
+   "view": "AI panic is overblown; he thinks the bubble is still ahead, not behind."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / NASDAQ 100",
+   "price_at_call": 627,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     627,
+     607
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Buying the dip amid extreme fear while NASDAQ 100 tests his 627 line (607 next); thinks AI fears and China fears are overblown and the bubble is still ahead.",
+   "conviction": "medium",
+   "timestamp": "1:27:40",
+   "quote": "I do think there's panic about AI, but I think we're going to get past this."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": 60000,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 102000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     57580
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "57,580 is his 'legendary' durable support; Bitcoin is a risk asset, not a hedge, but in the next AI-hardware bubble cycle could reach $102k or more.",
+   "conviction": "low",
+   "timestamp": "1:28:00",
+   "quote": "When the next bubble cycle comes for AI hardware, Bitcoin will probably get to $102,000 per coin or or more."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 3500,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Warsh Fed shrinking liquidity is disinflationary and bad for gold; 4,000 likely the ceiling and a sub-3,000 price more likely than 5,000.",
+   "conviction": "high",
+   "timestamp": "1:12:20",
+   "quote": "Four is probably its ceiling and I think it's more likely that we'll see a two in the front before we see a five in the front."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 300,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the Wachtell investigation (Feb-Apr) clears Nvidia and the board brings Jensen Huang back",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Predicts the worse NVDA performs, the likelier Jensen returns after the investigation, sending the stock to 300-400.",
+   "conviction": "medium",
+   "timestamp": "44:40",
+   "quote": "Let's bring the guy back. And the stock goes up to three or 400 bucks"
+  },
+  {
+   "group": "stocks",
+   "ticker": "HOOD",
+   "instrument_quoted": "HOOD",
+   "price_at_call": 65,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Event-contract revenue booming but crypto revenue down 45% and margins weakening; more pain until crypto and options reverse, then three tailwinds.",
+   "conviction": "low",
+   "timestamp": "1:01:00",
+   "quote": "yes, Robin Hood is at a a juicier position now, but you still have more pain ahead of you"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.27
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Called the top in 10-year yields at 5.27%; flight to safety into bonds now, and yields plummet eventually when the AI bubble pops or labor rolls over.",
+   "conviction": "low",
+   "timestamp": "1:17:50",
+   "quote": "we called for a top of bonds at 527 on the 10-year"
+  },
+  {
+   "group": "stocks",
+   "ticker": "CBRS",
+   "instrument_quoted": "Cerebras",
+   "price_at_call": 90,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 1000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Expects 2027 to be a great year once supply comes online; could be a $1,000 stock in the next bubble.",
+   "conviction": "low",
+   "timestamp": "1:29:55",
+   "quote": "I actually think 2027 is going to be a great year for Cerebrris... in the next bubble this could end up being $1,000 stock."
+  }
+ ],
+ "notes": "Date from context: Anthropic went public 'yesterday' (IPO day Thu Nov 19, 2026) and NASDAQ down >7% on the week, so Friday Nov 20, intraday (listing estimate Nov 19). Gold 'two in the front' = below 3,000, no exact target. Anthropic's 10-20% post-IPO decline call is mostly a recap (now at -10%, no ticker), not recorded. TNX bias is on yields (bearish = yields lower). MRNA, LLY, DIS, AAPL, RKT discussed as hedges without directional calls."
+}

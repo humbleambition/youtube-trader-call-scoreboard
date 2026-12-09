@@ -1,0 +1,266 @@
+{
+ "video_id": "fRLIBRsDng8",
+ "channel": "StockedUp",
+ "title": "Tomorrow Will Be Intense… (A Historic Market Setup)",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Mike and co-host (StockedUp)",
+ "macro_themes": [
+  {
+   "theme": "Midterms",
+   "view": "Democrats ~71% to sweep; every time a president lost both chambers the S&P was up 10%+ at 3, 6 and 12 months."
+  },
+  {
+   "theme": "Junk spread warning",
+   "view": "CCC vs higher-rated junk spread above 10 points has preceded major sell-offs."
+  },
+  {
+   "theme": "Iran",
+   "view": "US strikes on Qeshm Island and possible further strikes keep war risk alive."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "Entering the best six months of the year; VIX above 21 near highs has led to higher S&P four weeks later 15 of 17 times."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 762,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     750
+    ],
+    "resistance": [
+     758,
+     760,
+     762
+    ],
+    "invalidation": null
+   },
+   "condition": "Breakout above 758",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY bounced off the bottom of its down-channel near 750; a breakout above 758 could run to 760-762 toward the channel top; a 750 break would mean a larger sell-off.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "If we do see a good breakout above 758, I think that'll be a big level to watch to the upside. If we break that, I think the spy could run up to 760, potentially even 762",
+   "clarity": "clear",
+   "clarity_reason": "breakout above 758 could run to 760-762",
+   "trigger": {
+    "level": 758.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     340
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke out of its rising channel after earnings and looks overextended; may bounce over the next couple of days to ~340 resistance, which would be a better short entry.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "I will continue to watch Apple to the downside over the next few weeks."
+  },
+  {
+   "group": "stocks",
+   "ticker": "VGK",
+   "instrument_quoted": "VGK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     88,
+     90
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Europe weaker than the US with instability in France, Germany and the UK; stuck under 88-90 resistance; a downside hedge against a liquidity crisis.",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "This doesn't mean it has to fall tomorrow, but it definitely is on my macro radar in a downside sense as a potentially good way to hedge"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Energy pulled back on hopes of a war end, but without a real deal energy companies keep benefiting from high oil and supply disruption.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "So, XLE is still on my bullish radar. Expect there to be some good volatility with this one over these next couple of days though"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSOS",
+   "instrument_quoted": "MSOS / ACB / TLRY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Democrats win the House and Senate",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Cannabis stocks exploding as markets price a Democratic sweep; high short floats could squeeze.",
+   "conviction": "low",
+   "timestamp": "13:00",
+   "quote": "So, watch MSOS, ACB, Tilray, and more to the upside.",
+   "clarity": "vague",
+   "clarity_reason": "conditional on a Democratic sweep, no price level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "FRVO",
+   "instrument_quoted": "FRVO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 14,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     8
+    ],
+    "resistance": [
+     14,
+     14.5
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$2.29M of Jan 2027 10-strike calls; base forming near $8 and up 13% today; swing long with a stop under the recent low targeting 14-14.50.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "If you stop out under the recent low, um and you target just a very clear resistance in the short term right around $14 to $14.50."
+  }
+ ],
+ "notes": "Election day, Nov 3, 2026 (\"midterm elections are officially underway\", first results tonight). AMD and SMCI beat after hours."
+}

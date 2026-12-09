@@ -57,7 +57,10 @@
    "reason": "A US diesel export ban removes ~1.8m bpd from the world market, so European diesel (gasoil) should rise while US diesel falls.",
    "conviction": "high",
    "timestamp": "9:00",
-   "quote": "that, in all likelihood, makes European diesel go up"
+   "quote": "that, in all likelihood, makes European diesel go up",
+   "clarity": "clear",
+   "clarity_reason": "bought gasoil futures expecting European diesel to rise on the US export ban",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -92,7 +95,10 @@
    "reason": "Export ban keeps US diesel at home, so US diesel price should plummet; bid on Nov HO puts (likely unfilled, illiquid).",
    "conviction": "high",
    "timestamp": "7:45",
-   "quote": "if US refiners can't export diesel, the price per gallon here will plummet"
+   "quote": "if US refiners can't export diesel, the price per gallon here will plummet",
+   "clarity": "vague",
+   "clarity_reason": "conditional on a ban, via November puts that did not fill; no price level",
+   "trigger": null
   }
  ],
  "notes": "Date: host says 'yesterday, on September 23rd' -> recorded Thu 2026-09-24 (listing 09-25). Trade horizon ~6 weeks into midterms. Implied bearish on refiners (VLO, MPC, PSX) margins but no stock call made; not recorded. HO puts orders were resting, likely unfilled."

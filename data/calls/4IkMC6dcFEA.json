@@ -1,0 +1,395 @@
+{
+ "video_id": "4IkMC6dcFEA",
+ "channel": "Verified Investing",
+ "title": "Earnings Earthquake As GOOGL, NOW, CAT Collapse, PCE Inflation Data Hits, Panic Creeps Back In",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Inflation rising but in line",
+   "view": "PCE came in as expected, but every reading is above the prior month, so inflation is going up."
+  },
+  {
+   "theme": "GDP propped by AI capex",
+   "view": "GDP strength is driven by AI capex while the retail consumer struggles."
+  },
+  {
+   "theme": "Fed neutral before midterms",
+   "view": "Warsh toed the line to avoid moving markets a week before the midterms; a hike is expected in December."
+  },
+  {
+   "theme": "Rotation not exodus",
+   "view": "Money is rotating out of mega-cap tech into safer S&P names rather than leaving the market, which keeps the S&P resilient."
+  },
+  {
+   "theme": "SaaS apocalypse fears",
+   "view": "ServiceNow's drop revives fears AI lets customers replace software vendors."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 E-mini futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7620,
+     7580
+    ],
+    "resistance": [
+     7820
+    ],
+    "invalidation": 7580
+   },
+   "condition": "Break above 7820 opens the trendline above 8,000; a break below 7580-7620 would be a major breakdown.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "S&P had three up days and is still in its bullish zone, forming a bull flag despite the tech selloff.",
+   "conviction": "medium",
+   "timestamp": "6:05",
+   "quote": "as scared as tech is right now, the S&P just continues to basically put in a bull flag, which still to me implies further upside.",
+   "clarity": "clear",
+   "clarity_reason": "Bull flag still implies further upside in his view",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bear flag forming on the 10-year yield, hinting at a weaker jobs report next week.",
+   "conviction": "low",
+   "timestamp": "6:25",
+   "quote": "bear flag formation starting on the 10-year yield, that signals a potential for a move down.",
+   "clarity": "vague",
+   "clarity_reason": "Bear flag only signals a 'potential' move down",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT shares",
+   "price_at_call": 550,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     620
+    ],
+    "invalidation": null
+   },
+   "condition": "Would consider shorting only if MSFT pushes up into the ~620 trendline over the next week or two; will not short at 550.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Short-term trendline at 550 already violated after hours and on its fourth touch (50/50 odds).",
+   "conviction": "low",
+   "timestamp": "8:45",
+   "quote": "I will not be looking to short Microsoft at this 550 level... 620, guys, give or take."
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     274,
+     270,
+     261
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 272,
+   "stop": null,
+   "method": "mixed",
+   "reason": "50% fib, gap fill, pivot low and ascending trendline converge at 274-270; quality name discounted on ad-revenue worries.",
+   "conviction": "medium",
+   "timestamp": "9:55",
+   "quote": "I actually like this for a swing trade down here around 274 to 270, with additional support down to about 261."
+  },
+  {
+   "group": "stocks",
+   "ticker": "FTNT",
+   "instrument_quoted": "FTNT shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     117,
+     115
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 116,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ascending trendline and pivot at 117-115 after a ~30% earnings drop.",
+   "conviction": "low",
+   "timestamp": "10:55",
+   "quote": "There it is, 117 to 115. If it gets there today, that looks very, very intriguing."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NOW",
+   "instrument_quoted": "NOW shares",
+   "price_at_call": 120,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     114,
+     112
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 113,
+   "stop": null,
+   "method": "technical",
+   "reason": "0.618 Fibonacci at 114-112 near the current 120 after the earnings collapse.",
+   "conviction": "low",
+   "timestamp": "13:05",
+   "quote": "618 Fibonacci right here and look at this guys beautiful level around 114 to 112. It's at 120 right now"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 50,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50,
+     46,
+     45
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buyer below $50; accumulates more at 45-46.",
+   "action": "buy",
+   "entry": 50,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver is within ~$2.50 of his long-standing $50 call; he turns buyer below 50.",
+   "conviction": "medium",
+   "timestamp": "16:55",
+   "quote": "Silver is getting closer and closer to my $50 call... Below 50, I am a buyer. Absolutely a buyer.",
+   "clarity": "vague",
+   "clarity_reason": "Long-standing $50 call with no short-term horizon; he is a buyer below 50",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 2.47,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     2.47
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Price action points to the next technical support near 2.47.",
+   "conviction": "medium",
+   "timestamp": "17:30",
+   "quote": "This will be your next technical support around 247. That again looks more and more likely based on the price action.",
+   "clarity": "clear",
+   "clarity_reason": "Says move to 2.47 support looks more and more likely from price action",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC/USD spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     79400
+    ],
+    "resistance": [
+     81000
+    ],
+    "invalidation": null
+   },
+   "condition": "If it cannot get back above 81,000 and establish itself, odds heavily favor 75,500.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected again at 81,000 after closing there yesterday; only minor support at 79,400.",
+   "conviction": "medium",
+   "timestamp": "17:50",
+   "quote": "If it can't get it back above this 81 and establish itself, it has the odds again heavily favoring 75,5.",
+   "clarity": "clear",
+   "clarity_reason": "Odds heavily favor 75,500 if it can't get back above 81,000",
+   "trigger": {
+    "level": 81000,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Fed held 'yesterday' and PCE/GDP 'this morning': Thursday Oct 29, 2026, premarket. Natural gas '247' read as $2.47. CAT supports 625-623/600, MRVL ~204, LLY 1350 trendline: levels only. Gold: 'eventually will bottom', no short-term view."
+}

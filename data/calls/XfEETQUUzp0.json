@@ -1,0 +1,222 @@
+{
+ "video_id": "XfEETQUUzp0",
+ "channel": "Money Making Market",
+ "title": "😲MANY TRADERS WILL BE TAKEN OFF GUARD... WILL YOU?",
+ "video_date": "2026-11-18",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Money Making Market host",
+ "macro_themes": [
+  {
+   "theme": "Expected moves",
+   "view": "SPY is below its weekly expected move; options-implied ranges make further shorting low-probability, and an 85% bounce-probability signal is active for tomorrow."
+  },
+  {
+   "theme": "Nvidia earnings theta burn",
+   "view": "Nvidia's smaller-than-implied post-earnings move shows how option buyers get theta-burned around earnings."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     722.14,
+     719.71
+    ],
+    "resistance": [
+     740.89,
+     764
+    ],
+    "invalidation": null
+   },
+   "condition": "If the 2-hour curls up, bulls attempt 764; if it rolls short of that, test the low toward 722.14",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily very negative but a formed (unconfirmed) MACD/RSI divergence near the monthly expected move plus an 85% bounce-probability signal; any bounce likely a lower high.",
+   "conviction": "medium",
+   "timestamp": "9:45",
+   "quote": "if we bounce up to here and roll, I can take a short position. I can test the low. I have a very obvious target of that 722 14"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     644.37
+    ],
+    "resistance": [
+     674.65,
+     695,
+     696
+    ],
+    "invalidation": null
+   },
+   "condition": "If the 2-hour confirms a double bottom, bulls attempt 695-696; rolling means new lows",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "2-hour double bottom/higher-low setup near the center line; intends to play a daily dead-cat bounce that likely makes a lower high.",
+   "conviction": "medium",
+   "timestamp": "16:15",
+   "quote": "the intention behind this as of right now is a big daily dead cat bounce, a big daily move to make a lower high is the most probable thing"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     21.51
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "VIX in a positive trend on the 2-hour with no lower high or divergence yet, so continuation higher is favored.",
+   "conviction": "low",
+   "timestamp": "8:45",
+   "quote": "continuation here is the most probable according to volatility",
+   "clarity": "clear",
+   "clarity_reason": "'continuation here is the most probable' for VIX",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     571,
+     572
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Below weekly expected move with a potential double bottom/higher low on the 2-hour; a bounce is possible but more likely rolls into a new low.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "the more probable thing is you are going to see a daily move that is able to roll into negative territory again"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     266.09
+    ],
+    "resistance": [
+     274.15
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Flushed lower with no 2-hour divergence; a 30-minute roll tests 266.09, a higher low would open a 2-hour move; not his preferred vehicle.",
+   "conviction": "low",
+   "timestamp": "18:00",
+   "quote": "If that rolls easily, we can test the low and go make a new We'd look for that 26609"
+  }
+ ],
+ "notes": "Host says 'every single Wednesday' update was today; Wednesday resolved to Nov 18. Some QQQ levels transcribed as '6.95 6.96' interpreted as 695-696."
+}

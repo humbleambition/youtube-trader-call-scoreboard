@@ -1,0 +1,288 @@
+{
+ "video_id": "oYys3yQEZag",
+ "channel": "tastylive",
+ "title": "Tim Knight Says the Market Just Hit Control-Z on Its Own Rally",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight",
+ "macro_themes": [
+  {
+   "theme": "AI debt",
+   "view": "Mega-cap cash cows have shackled themselves to hundreds of billions of AI debt; Google's negative free cash flow is starting to show."
+  },
+  {
+   "theme": "Precious metals breaking",
+   "view": "Gold, silver, platinum and palladium are breaking down and his precious-metals ratio analogs are ruined."
+  },
+  {
+   "theme": "Bonds",
+   "view": "He wants bonds to reverse lower from a long topping pattern; short TLT and IEF with tight stops."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Wants a slice below last Friday's lows and below the magenta shaded area; a post-election blast higher would make it moot.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Four-day rally 'control-Z'd' back to Monday's close; the magenta area is the last best hope for a meaningful November drop.",
+   "conviction": "low",
+   "timestamp": "0:00",
+   "quote": "the last best hope for a meaningful drop in November is in the form of that cute little magenta shaded area that I've drawn there.",
+   "clarity": "vague",
+   "clarity_reason": "\"last best hope\" for a drop; says it could blast higher",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold futures",
+   "price_at_call": 4000,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A cut below the trend line near 4,000 could send gold to 3,500-3,600 on the futures.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold down 1.6%, barely above 4,000; the gold/S&P ratio breakout failed like silver's.",
+   "conviction": "medium",
+   "timestamp": "0:16",
+   "quote": "it would not take much to cut below that trend line and send this thing sailing down to 35 3600 uh on the futures.",
+   "clarity": "vague",
+   "clarity_reason": "\"would not take much\" to cut a trend line; level only approximate",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 30,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver down over 4% and much weaker than gold; nothing but hope holding it up.",
+   "conviction": "medium",
+   "timestamp": "0:16",
+   "quote": "this could crumble down back to 30 without um without too much effort. So, it's very sickly, very sickly looking.",
+   "clarity": "vague",
+   "clarity_reason": "\"this could crumble down back to 30\"",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT / IEF / ZB",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     91.46
+    ],
+    "invalidation": 91.46
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": 91.46,
+   "method": "technical",
+   "reason": "Bonds are pressed against the underbelly of a long topping pattern; he wants a hard reversal lower, stop on IEF at the 91.46 gap.",
+   "conviction": "medium",
+   "timestamp": "0:25",
+   "quote": "We need to see it drop tomorrow.",
+   "clarity": "vague",
+   "clarity_reason": "\"we need to see it drop tomorrow\" is a wish, not a forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CAT",
+   "instrument_quoted": "CAT shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Long-time short falling ~10% today from over $1,000 to the 600s.",
+   "conviction": "medium",
+   "timestamp": "0:19",
+   "quote": "We could get to be a 50% drop on this."
+  },
+  {
+   "group": "stocks",
+   "ticker": "TER",
+   "instrument_quoted": "TER shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Topping pattern looks complete at the lowest level since March; about $120 of room to firm trend-line support.",
+   "conviction": "medium",
+   "timestamp": "0:21",
+   "quote": "the pattern seems complete to me. So, there's a good few, you know, like a $120 between now and firm support at the trend line."
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWY",
+   "instrument_quoted": "EWY ETF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "South Korea down ~3.7% with the gap still wide open after a failed retest of the top.",
+   "conviction": "low",
+   "timestamp": "0:06",
+   "quote": "The gap is still wide open and we are seeing some weakness there."
+  }
+ ],
+ "notes": "Date from context: Google -13% overnight, Amazon reporting later, 'I'll see you tomorrow to wrap the week up ... See you Friday' -> Thursday Oct 29. Tim Knight's TLT short means bearish bonds (bullish yields). Carvana stop-out and other shorts (MU, CRDO, RGTI, AXTI, PINS) are position updates, not recorded."
+}

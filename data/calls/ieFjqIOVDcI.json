@@ -1,0 +1,276 @@
+{
+ "video_id": "ieFjqIOVDcI",
+ "channel": "tastylive",
+ "title": "Jim Welsh Says When Good News Makes a Stock Fall, That's the Signal",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Jim Welsh (Macro Tides), with Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Good news, stock falls",
+   "view": "When good earnings make AI stocks fall, it signals an over-owned sector becoming discriminating; more AI selling likely."
+  },
+  {
+   "theme": "Two markets",
+   "view": "Equal-weight S&P has rallied five weeks and is overbought while semis are still falling; either semis rebound or the broad market retraces."
+  },
+  {
+   "theme": "Fed hikes",
+   "view": "Warsh signals a December hike with a bias toward more; a strong jobs report reinforces it."
+  },
+  {
+   "theme": "AI revenue gap",
+   "view": "Hyperscalers need ~$300-600B/yr revenue to justify capex vs ~$70B now; the Anthropic IPO is a litmus test."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 475,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     503,
+     475
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Called a break below 503, which happened intraday; selling in the AI trade not finished and could reach ~475.",
+   "conviction": "medium",
+   "timestamp": "5:30",
+   "quote": "I think potentially it could make its way down towards about 475.",
+   "clarity": "clear",
+   "clarity_reason": "\"I don't think the sell-off in the semiconductor index is over\", toward 475",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (equal weight ref.)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Skeptical of the post-election knee-jerk rally; equal-weight S&P overbought near its August high, yields due to back up and semis weak, so a pullback is coming.",
+   "conviction": "medium",
+   "timestamp": "6:50",
+   "quote": "the technical background to me is set up more that this rally will run out of gas and then I think we're going to see another retrenchment.",
+   "clarity": "vague",
+   "clarity_reason": "rally will \"run out of gas\" then retrench; no timing",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq (~29,000)",
+   "price_at_call": 29000,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     29000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "sell",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nasdaq bounced to test the underside of its broken range (~29,000); more selling pressure on the AI trade coming.",
+   "conviction": "medium",
+   "timestamp": "24:50",
+   "quote": "Is this the place to sell? >> Uh well I think if you're short-term orientated, yes.",
+   "clarity": "clear",
+   "clarity_reason": "sell here \"if you're short-term orientated, yes\"",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": 4.75,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4.75
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Yields have dropped ~45bp since the Economist \"bonds crash\" cover; expects a bounce, then another decline (ABC) possibly to 4.75%, then higher highs in the major uptrend.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "I think we're going to see a bounce in yields before another decline takes place.",
+   "clarity": "clear",
+   "clarity_reason": "\"we're going to see a bounce in yields before another decline\"",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4200,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3771,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3945,
+     3771,
+     3500
+    ],
+    "resistance": [
+     4081,
+     4200
+    ],
+    "invalidation": 4200
+   },
+   "condition": "if gold gets above 4,081, next target 4,200; above 4,200 he rethinks the bearish view",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Downtrend of lower highs/lows; set up for a bounce, likely failing below 4,200, then another leg to ~3,771 with RSI divergence, a rally, then 3,500 as the dollar rallies.",
+   "conviction": "medium",
+   "timestamp": "15:20",
+   "quote": "I think the we're set up for a bounce. If it gets above 4,081, the next target is 4,200",
+   "clarity": "clear",
+   "clarity_reason": "\"set up for a bounce\" in gold",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "dollar index (cash)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": 101,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 103,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 106.5,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     101
+    ],
+    "resistance": [
+     102.99,
+     105,
+     107
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Pullback toward 101 completes wave four ABC; then one more rally above 102.99, a pullback, then 105-107 at the trend line from 114.77/110 highs.",
+   "conviction": "medium",
+   "timestamp": "16:40",
+   "quote": "I think the dollar is going to have one more rally above the recent high from two, three weeks ago."
+  }
+ ],
+ "notes": "Host states \"November the 4th, 2026\". Medium-term DXY target 103 approximates \"above the recent high\" of 102.99. Two-year yield watched at ~4.70 vs funds 3.88."
+}

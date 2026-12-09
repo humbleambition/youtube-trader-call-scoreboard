@@ -1,0 +1,171 @@
+{
+ "video_id": "yoUA7VG02W4",
+ "channel": "David Lin",
+ "title": "Buy The Dip Or Short? Trader Reveals Key Signals | Jason Shapiro",
+ "video_date": "2026-11-11",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Jason Shapiro (Crowded Market Report), interviewed by David Lin",
+ "macro_themes": [
+  {
+   "theme": "Buy-the-dip consensus",
+   "view": "Unlike the COVID, trade-war and summer dips, consensus and leveraged-ETF flows now favor buying the dip, so the risk-reward of buying is worse."
+  },
+  {
+   "theme": "Bear or bull market undecided",
+   "view": "A bear market shakes off good news; it had been, but stocks are now reacting well to earnings again, so he is at 'I don't know'."
+  },
+  {
+   "theme": "Rotation not crash",
+   "view": "Tech fell while the rest rotated up; the S&P is only ~3.5% off highs."
+  },
+  {
+   "theme": "Metals and dollar positioning",
+   "view": "Record short Aussie and 10-year-high euro shorts plus washed-out metals positioning set up an asymmetric dollar-down, metals-up trade."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Was short the Nasdaq on extreme long positioning; the bounce could be a bear-market squeeze or a new bull leg and they look identical until a new high.",
+   "conviction": "low",
+   "timestamp": "28:50",
+   "quote": "I'm I'm at a at an I don't know right now is where I'm at"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold and silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Long positioning in gold and silver has come off a lot since the Jan-Feb highs and a dollar drop would add fuel; looking for entries.",
+   "conviction": "medium",
+   "timestamp": "32:30",
+   "quote": "I'm starting to uh get a little excited about the metals ... has me looking very closely at places where I can enter that trade"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar (via AUD, EUR)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Largest Aussie-dollar short in history and largest euro short in 10 years create an asymmetric payout if the dollar falls.",
+   "conviction": "low",
+   "timestamp": "33:00",
+   "quote": "if there's a very big move up in the Aussie and or the euro, meaning the dollar was to go down big ... very bullish for the metals"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "Treasury bonds / TLT (bearish bonds = higher yields)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Admits he was wrong as bonds rallied from early-October lows, but still expects bonds to make a new low eventually, possibly 6-8 months away.",
+   "conviction": "low",
+   "timestamp": "36:50",
+   "quote": "I don't love the bonds here ... I do think that they are going to make a new low at some point"
+  }
+ ],
+ "notes": "CoreWeave 'up 20% today' on earnings matches Nov 11; no date or weekday stated, listing used. Bond view recorded on TNX with bias inverted (bearish bonds = bullish yields)."
+}

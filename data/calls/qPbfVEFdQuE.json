@@ -1,0 +1,191 @@
+{
+ "video_id": "qPbfVEFdQuE",
+ "channel": "Verified Investing",
+ "title": "Oil, Nat Gas, Gold And Silver: The Levels That Matter Now",
+ "video_date": "2026-10-29",
+ "date_source": "listing",
+ "recorded_when": "unknown",
+ "video_type": "metals",
+ "speaker": "Drew Dosek (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Oil inflation risk",
+   "view": "Stacked inverse head-and-shoulders on WTI could mean much higher gas prices, feeding inflation and Fed decisions."
+  },
+  {
+   "theme": "Precious metals eventually higher",
+   "view": "Expects gold and silver much higher than recent highs eventually; accumulate in stages with dry powder."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil (WTI)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 116,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 148,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     103.62,
+     116,
+     148
+    ],
+    "invalidation": null
+   },
+   "condition": "If WTI puts daily closes above the 103.62 trendline, it should march to 116; a hold above the larger neckline opens a measured move to ~148.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Active inverse head-and-shoulders targeting the 116 trendline, stacked inside a larger inverse H&S with a ~148-149 measured move near the 2008 high.",
+   "conviction": "medium",
+   "timestamp": "2:30",
+   "quote": "If and when we start putting daily closes above that, we're certainly going to then march up to the 116 level",
+   "clarity": "clear",
+   "clarity_reason": "Daily closes above 103.62 should march to 116; watch over next several days",
+   "trigger": {
+    "level": 103.62,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     3.19
+    ],
+    "invalidation": null
+   },
+   "condition": "Bulls need a move above the 3.19 declining trendline; repeated tests of the double support make a breakdown more likely.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breakout came back in but has not confirmed below the trendline; double-layer support (rising trendline plus breakout shelf) holding for four days; mild El Nino winter expected.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "the bulls as I stated, want to get above this declining trend line ASAP."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3650,
+     3500
+    ],
+    "resistance": [
+     4100,
+     4104
+    ],
+    "invalidation": null
+   },
+   "condition": "A break of the bear-flag consolidation opens 3,650 then 3,500.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell out of a rising parallel and below 4,100, now resistance; extending a bear flag with little shelf support below.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "that does leave gold vulnerable as long as price comes up and gets rejected by this 4,100.",
+   "clarity": "vague",
+   "clarity_reason": "\"Vulnerable\" if rejected at 4100; downside only if consolidation breaks",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     53.26,
+     49.96,
+     48.52,
+     32
+    ],
+    "resistance": [
+     59.15
+    ],
+    "invalidation": null
+   },
+   "condition": "Buyers need to push price up by tomorrow toward 59.15 (channel midline); otherwise the bear flag can take it to ~50-48.5, and he'd keep buying down to ~32.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Head-and-shoulders target of 53.26 hit with wicks showing buyers, but still a bear flag; long-term shortage and channel since 2008.",
+   "conviction": "medium",
+   "timestamp": "8:40",
+   "quote": "I do see a situation where silver could still go lower, all right?"
+  }
+ ],
+ "notes": "No date or weekday stated."
+}

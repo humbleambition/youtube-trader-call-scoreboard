@@ -42,7 +42,10 @@
    "reason": "Oversold bounce failing; trends, sentiment and money flows say step aside; risk of waterfall sell-off.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "The odds are pointing to lower pricing based on the short-term analysis and money flows."
+   "quote": "The odds are pointing to lower pricing based on the short-term analysis and money flows.",
+   "clarity": "vague",
+   "clarity_reason": "Calls it 'a real coin toss' before saying odds point lower.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -80,7 +83,10 @@
    "reason": "Bear flag targeting the 3900-4000 support; further potential to $3100 as a buying opportunity; strong long-term fundamentals.",
    "conviction": "medium",
    "timestamp": "0:01",
-   "quote": "for gold there's potential for $3100 ounce which will be a good opportunity"
+   "quote": "for gold there's potential for $3100 ounce which will be a good opportunity",
+   "clarity": "clear",
+   "clarity_reason": "Gold 'down 1.5% and it is headed down' toward the 3900-4000 bear-flag target.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -115,7 +121,10 @@
    "reason": "Silver down 3% to critical support; break opens measured move to $39; wants to rebuy lower for long term.",
    "conviction": "medium",
    "timestamp": "0:01",
-   "quote": "if it breaks we could really start to see a big run down to that $39 target for silver"
+   "quote": "if it breaks we could really start to see a big run down to that $39 target for silver",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on breaking 'critical support' with no price level given.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -150,7 +159,10 @@
    "reason": "Miners gapping sharply lower amid broad precious-metals liquidation.",
    "conviction": "low",
    "timestamp": "0:04",
-   "quote": "they are going to set the gap down sharply around $84 for GDX"
+   "quote": "they are going to set the gap down sharply around $84 for GDX",
+   "clarity": "unverifiable",
+   "clarity_reason": "Reports the premarket gap down to ~$84; describes the open, not a forecast.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -185,7 +197,10 @@
    "reason": "Oil keeps getting sold at the upper resistance zone; trim/lock gains there.",
    "conviction": "low",
    "timestamp": "0:04",
-   "quote": "Each time we see oil get up here, it gets hammered and sold off"
+   "quote": "Each time we see oil get up here, it gets hammered and sold off",
+   "clarity": "vague",
+   "clarity_reason": "Describes past rejections at resistance and trimming advice; no stated next-session direction.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -220,7 +235,10 @@
    "reason": "Momentum bull flag gives measured move from 107 to ~109 (+2.6%), into 150-day resistance; countertrend bounce in a bear market.",
    "conviction": "low",
    "timestamp": "0:06",
-   "quote": "the measured move is 107 all the way up then to uh about uh 109"
+   "quote": "the measured move is 107 all the way up then to uh about uh 109",
+   "clarity": "vague",
+   "clarity_reason": "'Potential' 2.6% more to ~109 but 'could reverse at any time'; not something to trade.",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -255,7 +273,10 @@
    "reason": "Lost tight bull flag, 5-day chopping through 20-day; susceptible when Nasdaq sells.",
    "conviction": "low",
    "timestamp": "0:07",
-   "quote": "it is kind of trendless and showing that it is susceptible to selling when the Nasdaq gets hit"
+   "quote": "it is kind of trendless and showing that it is susceptible to selling when the Nasdaq gets hit",
+   "clarity": "vague",
+   "clarity_reason": "'Trendless' and 'susceptible to selling'; no committed direction.",
+   "trigger": null
   }
  ],
  "notes": "Bond instrument not named; 107-109 levels likely TLT. BTC bias is weak/mixed (still 'holding up in a bullish pattern')."

@@ -1,0 +1,188 @@
+{
+ "video_id": "N06GwZMpsXE",
+ "channel": "tastylive",
+ "title": "The S&P Opened Flat and Fell 4%. History Says Watch for a Second One.",
+ "video_date": "2026-11-09",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio and Ilya Spivak (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Bad news surfacing as bubble drains",
+   "view": "NVDA CEO affair with an alleged Chinese spy, Anthropic IPO valuation cuts and stock-funded deals are the kind of news that appears when liquidity drains."
+  },
+  {
+   "theme": "Open-flat, close-down-4% signal",
+   "view": "Bespoke data: S&P was higher a year later all 10 times, but a second such day this week would mean the washout is not over."
+  },
+  {
+   "theme": "Directional neutrality",
+   "view": "With VIX above 25, neutral short-premium (iron condors) has historically worked better than directional bets."
+  },
+  {
+   "theme": "Iran war and oil",
+   "view": "A Democratic Congress will not end the war quickly; post-election oil selling was sentiment-driven."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA (Hyperliquid perps)",
+   "price_at_call": 186.68,
+   "short_term": {
+    "bias": "bearish",
+    "target": 183,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     188.7
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Jensen Huang confirmed the affair report; perps pointed to a 182-183 open.",
+   "conviction": "low",
+   "timestamp": "1:10",
+   "quote": "Those look like they're going to open up around 183, 182, so maybe a 3 or 4% loss",
+   "clarity": "unverifiable",
+   "clarity_reason": "Reports where perps already trade, not his own forecast",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     27493
+    ],
+    "invalidation": null
+   },
+   "condition": "Won't buy over the next week until 27,493 is cleared on a daily close.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Stair-step lower; history after a 13% drop shows choppy 1-3 month path; flat-open/4%-down signal positive a year out.",
+   "conviction": "low",
+   "timestamp": "20:40",
+   "quote": "As a bull, I have no proclivity to try to pick up the pieces at all over the next week until I see 27,493 cleared on a daily closing basis."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / ES",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7490
+    ],
+    "invalidation": null
+   },
+   "condition": "Reclaiming 7,490 would restore some technical levels.",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Holding three 39-DTE short iron condors; best case is a 50-100 point bounce and a stall for a week or two.",
+   "conviction": "low",
+   "timestamp": "28:30",
+   "quote": "the only thing that I'm really confident doing right here is looking at the directionally neutral things",
+   "clarity": "vague",
+   "clarity_reason": "Strategy choice (neutral trades), not a direction forecast",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "CLZ6 crude futures",
+   "price_at_call": 90.37,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 102,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     85
+    ],
+    "resistance": [],
+    "invalidation": 85
+   },
+   "condition": "A 4-hour close above the consolidation swing high is the trigger for a run to 102-103.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "85 has been a pivot the market won't break without a real Iran deal; Ilya got long; Chris holds a short put spread.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "I think this is probably more a buying opportunity than a sell, at least for now.",
+   "clarity": "clear",
+   "clarity_reason": "Got long; 'more a buying opportunity than a sell, for now'",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded the Monday after the Thursday crash (weekend Iran news, Friday's NVDA close, CPI/PPI this week), consistent with listing Nov 9; the trailing clip 'It is Friday, November 6th' belongs to a different appended segment, so not used. Ilya also long precious metals (position only)."
+}

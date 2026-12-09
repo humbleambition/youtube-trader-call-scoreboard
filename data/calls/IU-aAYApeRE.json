@@ -1,0 +1,267 @@
+{
+ "video_id": "IU-aAYApeRE",
+ "channel": "Geeks of Finance",
+ "title": "The Market Just Broke - Here's What Comes Next",
+ "video_date": "2026-11-06",
+ "date_source": "estimated",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Capitulation-like liquidation",
+   "view": "The S&P's 4.36% drop and QQQ's 6.37% fall feel like a capitulation day ending a five-to-six-week decline."
+  },
+  {
+   "theme": "Negative gamma snapbacks",
+   "view": "Deep below the largest negative-gamma strike, dealer hedging can drive sharp mean-reversion rallies as well as selloffs."
+  },
+  {
+   "theme": "AI data center moratorium",
+   "view": "Core AI infrastructure names were hit hardest; hyperscalers fell less as lower capex could help cash flow."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7353.79,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7300
+    ],
+    "resistance": [
+     7500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Far below the largest negative-gamma concentration at 7500, dealers buying into rallies could drive a quick mean-reversion bounce; 7300-7500 is the range for the next couple of sessions.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "we can often see a mean reversion trade right back up to that level... 7,300 on the downside and 7,500 on the upside.",
+   "clarity": "vague",
+   "clarity_reason": "Gives a 7300-7500 range; mean reversion 'can often' happen",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     637,
+     640
+    ],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at the 700 pivot and is about 1% from major multi-year support at the April breakout (~637-640), where buyers may step back in.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "we're going to be watching this to see if market participants also view that as support and start putting risk back on"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 27.79,
+   "short_term": {
+    "bias": "bullish",
+    "target": 30,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     30
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX closed up 66% at 27.79 with heavy gamma at the 30 strike and a still-intact series of higher lows.",
+   "conviction": "low",
+   "timestamp": "2:45",
+   "quote": "there is the potential that we could see a follow-through move up to that 30 strike",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'potential that we could see' a move to 30",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     400
+    ],
+    "resistance": [
+     500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down 17.65%, erasing the May breakout; support likely near the gap just below 400, then a mean-reversion move to the 500 gamma strike once momentum returns.",
+   "conviction": "low",
+   "timestamp": "6:30",
+   "quote": "Once we see some momentum reentering the name, we're going to be targeting a mean reversion move back up to that 500 level."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 181.59,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     180
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell back into its prior multi-month consolidation; buyers likely around 180 but issues mean no near-term rebound expected, so he favors consolidation strategies.",
+   "conviction": "low",
+   "timestamp": "8:15",
+   "quote": "this is not something that we're looking for necessarily in the near term, but we are looking to identify support at these levels"
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 300,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     280
+    ],
+    "resistance": [
+     300
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Down ~40% back into 2025 breakout/2026 pivot zones and at the bottom of the 280-300 gamma range; hyperscalers could benefit from lower capex.",
+   "conviction": "medium",
+   "timestamp": "9:45",
+   "quote": "I actually like Google here... This could be additional fuel for momentum back up to that 300 strike here in the near term.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'could be fuel' toward 300",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded after the close of the Nov 5, 2026 crash (S&P -4.36% to 7353.79; 'the worst single day loss since 2020'), but no date or weekday stated, so listing date (Nov 6) kept. GOOGL price_at_call left null: he says it is 'approaching 250' but also at the bottom of a 280-300 gamma range, so the current level is unclear."
+}

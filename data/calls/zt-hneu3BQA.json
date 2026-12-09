@@ -111,7 +111,10 @@
    "reason": "Broke a multi-year trend line and the recent low with confirmation; other chip names also breaking key levels.",
    "conviction": "medium",
    "timestamp": "10:00",
-   "quote": "I see a lot of potential for downside right now"
+   "quote": "I see a lot of potential for downside right now",
+   "clarity": "clear",
+   "clarity_reason": "Trend line broke with confirmation; sees downside now, recovery 'not likely'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -185,7 +188,10 @@
    "reason": "Up 3.5% with weekly 116 calls up 600%; closed August gap, strong momentum, low correlation to SPY as money rotates to staples.",
    "conviction": "medium",
    "timestamp": "13:20",
-   "quote": "I believe there is potential for a breakout"
+   "quote": "I believe there is potential for a breakout",
+   "clarity": "vague",
+   "clarity_reason": "'Potential for a breakout'; hedged, no committed move",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -220,7 +226,10 @@
    "reason": "Money rotating out of risky stocks into healthcare; XLV up 2.5%, could be a multi-month macro trend.",
    "conviction": "medium",
    "timestamp": "16:10",
-   "quote": "I wouldn't be surprised if the healthcare sector showed a macro trend that would last for several months"
+   "quote": "I wouldn't be surprised if the healthcare sector showed a macro trend that would last for several months",
+   "clarity": "vague",
+   "clarity_reason": "Multi-month macro trend, 'wouldn't be surprised'; longer horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -292,7 +301,13 @@
    "reason": "Momentum play for next-day continuation.",
    "conviction": "low",
    "timestamp": "17:20",
-   "quote": "If CVS can break through the $90.75 level, continue to watch its growth"
+   "quote": "If CVS can break through the $90.75 level, continue to watch its growth",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks through 90.75, keep watching it higher",
+   "trigger": {
+    "level": 90.75,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -329,7 +344,13 @@
    "reason": "Momentum play; fell 10% with AI/growth sell-off.",
    "conviction": "low",
    "timestamp": "17:30",
-   "quote": "if Neuvirth can fall below $182, continue to watch for its further decline"
+   "quote": "if Neuvirth can fall below $182, continue to watch for its further decline",
+   "clarity": "clear",
+   "clarity_reason": "If it falls below 182, watch for further decline",
+   "trigger": {
+    "level": 182,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -366,7 +387,13 @@
    "reason": "Momentum play; AI/space stock fell 2.8% with the market.",
    "conviction": "low",
    "timestamp": "17:50",
-   "quote": "If it falls below 151, expect SpaceX to continue its decline"
+   "quote": "If it falls below 151, expect SpaceX to continue its decline",
+   "clarity": "clear",
+   "clarity_reason": "If it falls below 151, expects SpaceX to keep declining",
+   "trigger": {
+    "level": 151,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",

@@ -1,0 +1,269 @@
+{
+ "video_id": "4-K6G8aAVBs",
+ "channel": "StockedUp",
+ "title": "This Is Insane: $1.3 Trillion Gained",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Tom and Mike (StockedUp)",
+ "macro_themes": [
+  {
+   "theme": "Post-midterm rally",
+   "view": "US stocks added $1.3T after the Democratic sweep; oil fell on expectations Trump will be pushed to end the Iran war."
+  },
+  {
+   "theme": "Divided government history",
+   "view": "Republican president with Democratic Congress has the weakest average S&P return (4.9%), though six-month returns after such midterms averaged 17.5%."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "Entering the best six months (November-April average +6.9%)."
+  },
+  {
+   "theme": "AI regulation risk",
+   "view": "AI stocks lagged on Democratic plans to investigate AI risks; semis trade at their widest discount to the S&P since 2018."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 775,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     763,
+     760
+    ],
+    "resistance": [
+     769,
+     770,
+     772,
+     775
+    ],
+    "invalidation": null
+   },
+   "condition": "A break above the 769-770 high of day targets 775 tomorrow; a break under 760-763 brings more selling",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY broke out of a multi-week down channel after the midterms; wants the old channel top to hold as support.",
+   "conviction": "medium",
+   "timestamp": "7:00",
+   "quote": "if we see a good break above this 769 to 770 high of day from today, I think that we could really continue the move higher",
+   "clarity": "clear",
+   "clarity_reason": "break above the 769-770 high of day continues higher, 775 tomorrow",
+   "trigger": {
+    "level": 770.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "TTWO",
+   "instrument_quoted": "TTWO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 265,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bouncing off key support, 21% below the 265 all-time high, with GTA VI hype as a catalyst.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "I'm going to go ahead and watch again for this stock to bounce off of this key support zone and once again get back up to test those 2025 highs."
+  },
+  {
+   "group": "stocks",
+   "ticker": "BSX",
+   "instrument_quoted": "BSX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     40,
+     42
+    ],
+    "resistance": [
+     46
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding $40-42 support, healthcare inflows, broke resistance near 46 after an earnings gap down.",
+   "conviction": "medium",
+   "timestamp": "11:40",
+   "quote": "it's definitely on the radar for a potential bounce not only in a shorter-term sense but potentially even a bounce in a longer-term sense",
+   "clarity": "vague",
+   "clarity_reason": "\"on the radar for a potential bounce... we shall see\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 315,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     270,
+     280
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": 268,
+   "method": "technical",
+   "reason": "Double bottom off the 270-280 support zone with an upside gap to fill at 315-320.",
+   "conviction": "medium",
+   "timestamp": "12:50",
+   "quote": "I think 315 would be a fantastic target for a trade like this."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     61,
+     62
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Hit hard as oil dropped on midterms, but Hormuz still closed and no deal, so energy still has a lot to gain.",
+   "conviction": "medium",
+   "timestamp": "14:30",
+   "quote": "unless a deal gets made, then it appears that energy companies still have a lot to gain."
+  },
+  {
+   "group": "stocks",
+   "ticker": "HSY",
+   "instrument_quoted": "HSY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$430K into 2028 185 calls as the stock bounces off a long-tested support range.",
+   "conviction": "medium",
+   "timestamp": "16:20",
+   "quote": "I do find it to be an interesting longer-term trade given this big support"
+  }
+ ],
+ "notes": "Day after the midterms (\"yesterday we covered JP Morgan's midterm cheat sheet\", jobs data Friday) = Wed Nov 4 close; no weekday said directly. Mike notes a 2018-style post-midterm pop then drop is possible (no call). Kalshi Hegseth trade not recorded."
+}

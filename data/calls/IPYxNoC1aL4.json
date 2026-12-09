@@ -1,0 +1,96 @@
+{
+ "video_id": "IPYxNoC1aL4",
+ "channel": "Meet Kevin",
+ "title": "RIP | GOOGLE STOCK CRASH",
+ "video_date": "2026-10-29",
+ "date_source": "listing",
+ "recorded_when": "after_close",
+ "video_type": "deep_dive_stock",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Google disrupted by AI",
+   "view": "Search ads missed; AI Mode chats carry no sponsored results, so Google may be cannibalizing search; negative free cash flow."
+  },
+  {
+   "theme": "AI boom intact",
+   "view": "Microsoft beat with its biggest segment growing; Google's miss is idiosyncratic, not an AI Armageddon; diversify across the AI enterprise basket."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": 293,
+   "short_term": {
+    "bias": "mixed",
+    "target": 296,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Down ~9% after hours on search and ad misses plus negative cash flow; hopes for a recapture of 296 tomorrow but sees Google being disrupted and owns none.",
+   "conviction": "low",
+   "timestamp": "14:40",
+   "quote": "We do have this hopeful line will recapture tomorrow at $296 for Google. Google has this chance of weighing on the broader market"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     562,
+     565
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Beat with core agents/infrastructure segment growing; hit their 565 target; owns it and bought the dip, while flagging cash-flow and depreciation accounting caveats.",
+   "conviction": "medium",
+   "timestamp": "15:20",
+   "quote": "I don't own Google stock. I own Microsoft stock. I bought the dip."
+  }
+ ],
+ "notes": "Recorded after MSFT/GOOGL reported (likely Wed Oct 28 evening) but no date or weekday stated, so listing date kept. GOOGL short-term label omitted (mixed)."
+}

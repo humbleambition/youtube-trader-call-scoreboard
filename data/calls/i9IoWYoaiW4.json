@@ -1,0 +1,274 @@
+{
+ "video_id": "i9IoWYoaiW4",
+ "channel": "StockedUp",
+ "title": "The AI Bubble Is Crashing ($500B Gone)",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Mike and co-host)",
+ "macro_themes": [
+  {
+   "theme": "Big-tech earnings selloff",
+   "view": "Google's record one-day loss and after-hours drops in Amazon and Intel weigh on the S&P and set up a volatile next day."
+  },
+  {
+   "theme": "Fed hike odds",
+   "view": "PCE at 3.6% and 3.4% GDP push December hike odds to ~78%; jobs (Nov 6) and CPI (Nov 10) are the next catalysts."
+  },
+  {
+   "theme": "Midterm seasonality",
+   "view": "S&P has historically been higher 6 months after every midterm and November is typically strong."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY (after hours)",
+   "price_at_call": 765,
+   "short_term": {
+    "bias": "bearish",
+    "target": 759,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     763,
+     762,
+     760,
+     758
+    ],
+    "resistance": [
+     768,
+     770
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY broke below the 768-770 hourly support range in after hours on Amazon/Intel earnings; 760-758 is the target as the downtrend continues.",
+   "conviction": "medium",
+   "timestamp": "0:07",
+   "quote": "I really like that 760 to 758 support. I think that will be a huge target for traders as we start to see the spy continue this downtrend.",
+   "clarity": "clear",
+   "clarity_reason": "760-758 the target as the SPY downtrend continues",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "VG",
+   "instrument_quoted": "VG shares",
+   "price_at_call": 15,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Venture Global LNG exporter benefits from Middle East supply disruption; raised EBITDA guidance, uptrend not overextended.",
+   "conviction": "low",
+   "timestamp": "0:09",
+   "quote": "Ticker symbol of VICI is on my upside radar. It was great to see this continuation of momentum today",
+   "clarity": "vague",
+   "clarity_reason": "on the upside radar; no expectation for a time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     193
+    ],
+    "resistance": [
+     200
+    ],
+    "invalidation": null
+   },
+   "condition": "If PLTR pulls down under 193 support, watch it to the downside; above 200 look at upside instead.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Wedge on the 15-minute chart under critical resistance, with negative after-hours earnings news from peers; prefers a downside break for tomorrow.",
+   "conviction": "medium",
+   "timestamp": "0:11",
+   "quote": "if Palantir ends up really pulling down under this 193 support, I'll be watching it to the downside.",
+   "clarity": "clear",
+   "clarity_reason": "under 193 support, watching to the downside for tomorrow",
+   "trigger": {
+    "level": 193.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "IBB",
+   "instrument_quoted": "IBB ETF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Biotech ETF pushed new highs on clinical progress, FDA approvals and M&A; mainly a broader-term trade.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "IBB is on the upside radar. This also is more of a broader-term trade, but it does have a lot of good short-term momentum as well.",
+   "clarity": "vague",
+   "clarity_reason": "\"more of a broader-term trade\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MA",
+   "instrument_quoted": "MA shares",
+   "price_at_call": 640,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     641.5
+    ],
+    "invalidation": null
+   },
+   "condition": "If the high of day around 641.50 breaks tomorrow, look for continuation.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong Q3 beat on resilient consumer spending, pushed to new highs of the year at 640.",
+   "conviction": "medium",
+   "timestamp": "0:14",
+   "quote": "if the high of day, which pushed just a little past 640, around 64150, breaks, I will look at this one for another good opportunity tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "break of the 641.50 high of day for continuation tomorrow",
+   "trigger": {
+    "level": 641.5,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMMT",
+   "instrument_quoted": "SMMT shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 22,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     12
+    ],
+    "resistance": [],
+    "invalidation": 14.5
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": 14.5,
+   "method": "options_flow",
+   "reason": "$1.35M flow in Jan 2027 22-strike calls; uptrend from a $12 base, higher lows and a gap fill acting as support; 22 would fill the gap.",
+   "conviction": "low",
+   "timestamp": "0:16",
+   "quote": "I wouldn't be surprised even if $22 came into play by the end of this year."
+  }
+ ],
+ "notes": "Date from context: Halloween 'this Saturday', oil earnings 'on Friday', Intel/Amazon/SanDisk reporting 'tonight' -> Thursday Oct 29. VG/VICI: host says VG then 'VICI' while describing Venture Global at ~$15; treated as VG."
+}

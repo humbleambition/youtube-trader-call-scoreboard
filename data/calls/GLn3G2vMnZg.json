@@ -59,7 +59,10 @@
    "reason": "Stocks fell hard on the hot CPI read as a cyclical-downturn signal.",
    "conviction": "medium",
    "timestamp": "0:16",
-   "quote": "Staying in the short on SPY. That's working"
+   "quote": "Staying in the short on SPY. That's working",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report ('staying in the short, that's working').",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -94,7 +97,10 @@
    "reason": "False breakout followed by another push lower, testing former resistance-turned-support; deeper losses if it breaks.",
    "conviction": "medium",
    "timestamp": "0:16",
-   "quote": "Added a short on the NASDAQ with a put vertical there"
+   "quote": "Added a short on the NASDAQ with a put vertical there",
+   "clarity": "vague",
+   "clarity_reason": "Added a put vertical; deeper losses only 'if it breaks' with no level.",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -129,7 +135,10 @@
    "reason": "Russell cleared a key level, opening the door to deeper losses.",
    "conviction": "medium",
    "timestamp": "0:16",
-   "quote": "I've added a short on the Russell today with a put vertical there"
+   "quote": "I've added a short on the Russell today with a put vertical there",
+   "clarity": "vague",
+   "clarity_reason": "Added a put vertical; break 'opens the door' to deeper losses; no committed move.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -164,7 +173,10 @@
    "reason": "Gold dipped on hot CPI but held the low it has been basing on for weeks.",
    "conviction": "medium",
    "timestamp": "0:15",
-   "quote": "I'm still holding long gold while it holds its low"
+   "quote": "I'm still holding long gold while it holds its low",
+   "clarity": "vague",
+   "clarity_reason": "Holding long 'while it holds its low'; no committed direction.",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -199,7 +211,10 @@
    "reason": "Silver is more risk-sensitive and got brutalized as risk appetite falls.",
    "conviction": "medium",
    "timestamp": "0:16",
-   "quote": "Staying in the put vertical in silver SLV because obviously that's working here"
+   "quote": "Staying in the put vertical in silver SLV because obviously that's working here",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report ('staying in the put vertical, that's working').",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -234,7 +249,10 @@
    "reason": "Bitcoin, like bonds and gold, didn't sell off on a hawkish-Fed story.",
    "conviction": "medium",
    "timestamp": "0:16",
-   "quote": "Still long Bitcoin via call verticals. That's holding"
+   "quote": "Still long Bitcoin via call verticals. That's holding",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report ('still long via call verticals, that's holding').",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -269,7 +287,10 @@
    "reason": "Dollar erased its intraday CPI gains; EUR, GBP and AUD held their ranges and look like bottoms to pick.",
    "conviction": "medium",
    "timestamp": "0:15",
-   "quote": "The price action in the dollar where it's erasing intraday gains is very encouraging. So, I'm going to stay short"
+   "quote": "The price action in the dollar where it's erasing intraday gains is very encouraging. So, I'm going to stay short",
+   "clarity": "vague",
+   "clarity_reason": "Price action 'encouraging', staying short; position-based, no committed expectation.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -304,7 +325,10 @@
    "reason": "Long end rallied and erased the CPI yield spike; growth worries outweigh inflation.",
    "conviction": "medium",
    "timestamp": "0:16",
-   "quote": "Staying in the long side of TLT with a call vertical there. That's working"
+   "quote": "Staying in the long side of TLT with a call vertical there. That's working",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report (long TLT call vertical, working).",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -339,7 +363,10 @@
    "reason": "Iran war and Strait of Hormuz issues keep energy elevated.",
    "conviction": "medium",
    "timestamp": "0:16",
-   "quote": "Staying on the long side of oil. That's working"
+   "quote": "Staying on the long side of oil. That's working",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report ('staying long oil, that's working').",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -374,7 +401,10 @@
    "reason": "Short European equities.",
    "conviction": "low",
    "timestamp": "0:15",
-   "quote": "Still short uh the European stock index here via the FEZ put vertical"
+   "quote": "Still short uh the European stock index here via the FEZ put vertical",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report (still short FEZ).",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -409,7 +439,10 @@
    "reason": "Short biotech ETF; position under pressure.",
    "conviction": "low",
    "timestamp": "0:16",
-   "quote": "still short XBI the biotech ETF via the put vertical there it's a little bit under the gun"
+   "quote": "still short XBI the biotech ETF via the put vertical there it's a little bit under the gun",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report; says the short is under pressure.",
+   "trigger": null
   }
  ],
  "notes": "Recorded intraday on CPI day (PPI 'tomorrow'); no explicit date, likely Wed Oct 14 vs listing Oct 15. Calls are his option positions; no price targets. TYX call is inferred from a long TLT position (bearish yields). DXY call is via short USD against AUD, GBP and EUR."

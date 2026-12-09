@@ -1,0 +1,219 @@
+{
+ "video_id": "xfF996RRcJg",
+ "channel": "Gareth Soloway",
+ "title": "Stocks Surge, Oil Crashes After Midterms: S&P 8,000 Next? (Oil, Gold, Silver, Bitcoin)",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Gridlock bullish",
+   "view": "A split government historically lifts markets; the Democratic sweep was priced in and overnight selling was emotional retail money."
+  },
+  {
+   "theme": "Iran and oil",
+   "view": "A more balanced government makes renewed Iran strikes less likely and a deal more likely, pushing oil lower."
+  },
+  {
+   "theme": "Data center fears overdone",
+   "view": "AI stocks hit on Texas data-center fears, but data centers will get built somewhere; he bought beaten-down names."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 8065,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8100,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7475,
+     7525
+    ],
+    "resistance": [
+     7820
+    ],
+    "invalidation": null
+   },
+   "condition": "If the S&P gets through ~7,820 short-term resistance, headed to the rising trend line near 8,065-8,100.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held the 7,475-7,525 support zone of a bull flag consolidating since August 2026; +1.8% post-midterm surge.",
+   "conviction": "high",
+   "timestamp": "4:30",
+   "quote": "This is your short-term resistance around 7820. If that does happen, then you're headed up here... closer and closer to 8100 as our upside target.",
+   "clarity": "clear",
+   "clarity_reason": "through 7,820 resistance headed to ~8,065-8,100",
+   "trigger": {
+    "level": 7820,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": 87.75,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 75,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke down from a wedge pattern (-9% today) into minor support; wedge breaks are rarely one-and-done; a deal is likely.",
+   "conviction": "high",
+   "timestamp": "8:30",
+   "quote": "yeah, you'll get bounces, but inevitably the odds favor further downside on oil... into year-end coming back to the '70s",
+   "clarity": "vague",
+   "clarity_reason": "allows bounces; downside framed into year-end",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 49.3,
+   "stop": null,
+   "method": "technical",
+   "reason": "Starter physical buy near 49.30 at the retest of the 1980/2011 highs zone; could still go lower; long-term targets far higher.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "this was just a starter buy position on silver. In other words, it's it is possible that silver goes even lower"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRVL",
+   "instrument_quoted": "MRVL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Hammered on data-center fears but sitting in a cluster of pivot-low technical support; he was buying.",
+   "conviction": "medium",
+   "timestamp": "15:15",
+   "quote": "they should get a bounce. And again, I say should cuz there's nothing in stone.",
+   "clarity": "vague",
+   "clarity_reason": "'should get a bounce... nothing in stone' - hedged",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Seasonality and money flow rotating from oil to nat gas as oil falls.",
+   "conviction": "low",
+   "timestamp": "13:00",
+   "quote": "I still think seasonality should should push it to the upside, but again, nothing crazy."
+  }
+ ],
+ "notes": "No date or weekday stated. Day after the midterms with ADP \"this morning\" points to Wed Nov 4, 2026, not the Nov 6 listing; listing date kept per spec. Gold +3.5% and BTC bounce from 75,500 to 81,000 are recaps. CBRS and INTC also bought as beaten-down names. Date set from context (CPI/ADP/jobs/election references)."
+}

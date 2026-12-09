@@ -1,0 +1,256 @@
+{
+ "video_id": "3WG4b1n1n8E",
+ "channel": "tastylive",
+ "title": "Tim Knight: The S&P Just Broke Its Trendline and the Selloff Is Here",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight",
+ "macro_themes": [
+  {
+   "theme": "Midterm election",
+   "view": "Markets are wildly underestimating the effect of Tuesday's election; it will be a game changer."
+  },
+  {
+   "theme": "AI trade",
+   "view": "The AI trade is showing its warts; he bets Anthropic pulls its IPO next month, which would be a five-alarm fire."
+  },
+  {
+   "theme": "Rates",
+   "view": "Bonds rallied as money leaves AI, but he expects interest rates to resume their climb."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Break of the trendline from the late-March Iran-war low plus a completed small head-and-shoulders top; lowest since Sep 17, with the election as a catalyst.",
+   "conviction": "high",
+   "timestamp": "1:00",
+   "quote": "we've got this darling little head and shoulders top right here... we are breaking... we've got the ES there with the head and shoulders complete",
+   "clarity": "clear",
+   "clarity_reason": "Trendline break and completed head-and-shoulders; expects selloff into the election",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "NQ keeps bouncing back after plunges; another bounce is plausible, but the AI trade is weakening.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "we're certainly within reason to think that it'll pull another bounce back. But the thing is that my perception in this month is that the whole AI trade is really showing its warts."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3500
+    ],
+    "resistance": [
+     4000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Right-triangle base failed and gold is below $4,000 at a new low for the year.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "We're below 4,000 now. Um it just opens up the trapdoor for 3,500 or so at this point",
+   "clarity": "clear",
+   "clarity_reason": "Gold below 4,000 'opens the trapdoor' toward 3,500",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver broke its right triangle and is down into the 40s.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "poor old silver, uh it's even uglier... It broke its right triangle, too. So, um yeah, precious metals no relief.",
+   "clarity": "clear",
+   "clarity_reason": "Silver broke its triangle; 'precious metals no relief'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "IEF (7-10y Treasury ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Expects rates to resume climbing; re-entered IEF as a simple short with a stop just above the gap level.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "IEF is not a dead duck. I still do think that it's a it's a quite interesting short position. So I actually reentered it just as a simple short",
+   "clarity": "clear",
+   "clarity_reason": "Re-entered IEF short expecting rates to resume climbing",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Equities should be lower and a resumption of rising rates would hit rate-sensitive small caps.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "I did short it in some size this morning... my view that equities should be lower",
+   "clarity": "clear",
+   "clarity_reason": "Shorted IWM in size; view that equities should be lower",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from 'today um it's it's Friday', Amazon fell 'yesterday', election 'on Tuesday' = Fri Oct 30, 2026. IEF kept as its own ticker (bearish on bond price = bullish yields). Pinterest short mentioned as a position already working; skipped."
+}

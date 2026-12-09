@@ -1,0 +1,68 @@
+{
+ "video_id": "J-LCT5qhk8s",
+ "channel": "ShadowTrader",
+ "title": "Live ES Futures Trade 11.10.26",
+ "video_date": "2026-11-10",
+ "date_source": "listing",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Scott Schneider (ShadowTrader)",
+ "macro_themes": [
+  {
+   "theme": "Rotational market",
+   "view": "ES and NQ are rotating inside the Nov 5 range; large structural excess on both sides means trade structure, not trend."
+  },
+  {
+   "theme": "CPI and bond auction",
+   "view": "CPI day with a 1 pm 10-year auction bid-to-cover that can change the tone."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": 7561,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7550,
+     7544,
+     7541,
+     7523
+    ],
+    "resistance": [
+     7571
+    ],
+    "invalidation": null
+   },
+   "condition": "Until price breaks above the Nov 5 high or below the Nov 6 overnight low it is one big rotation",
+   "action": "short",
+   "entry": 7561,
+   "stop": 7571,
+   "method": "technical",
+   "reason": "Structure-based intraday short to repair excess and single prints below 7550; not a bearish view, the market is rotating rather than trending.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "We're not trending, we're rotating. All we're doing is messing around and now we're coming down to yesterday's half back.",
+   "clarity": "clear",
+   "clarity_reason": "'we're not trending, we're rotating' - range until a break",
+   "trigger": null
+  }
+ ],
+ "notes": "Video title gives the date '11.10.26' (CPI day); host does not state it in the transcript, so date_source is listing (title). Intraday short closed same session (partials at 7553, 7551, trail out ~7547)."
+}

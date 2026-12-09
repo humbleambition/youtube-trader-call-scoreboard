@@ -59,7 +59,10 @@
    "reason": "Broke the downtrend on a gap-and-hold but printed a doji instead of an expansion bar; low-confidence, choppy market.",
    "conviction": "low",
    "timestamp": "0:07",
-   "quote": "You get a breakout over the trend line and you print a dogee. Not very convincing."
+   "quote": "You get a breakout over the trend line and you print a dogee. Not very convincing.",
+   "clarity": "vague",
+   "clarity_reason": "Observes an unconvincing doji breakout; no committed direction",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -131,7 +134,10 @@
    "reason": "Small caps most sensitive to higher rates; downtrend intact.",
    "conviction": "medium",
    "timestamp": "0:08",
-   "quote": "I think these small caps are going to be dead in the water"
+   "quote": "I think these small caps are going to be dead in the water",
+   "clarity": "vague",
+   "clarity_reason": "'Dead in the water' until a Fed shift or 2850 break; no short-term horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -205,7 +211,10 @@
    "reason": "Price action under the recent ~108 high looks bearish; needs a definitive Iran development to break the trend.",
    "conviction": "low",
    "timestamp": "0:24",
-   "quote": "This price action to me is bearish. So, it could break down."
+   "quote": "This price action to me is bearish. So, it could break down.",
+   "clarity": "vague",
+   "clarity_reason": "'It could break down'; hedged, needs Iran catalyst",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",

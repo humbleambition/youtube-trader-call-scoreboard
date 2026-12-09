@@ -141,7 +141,10 @@
    "reason": "D.A. Davidson raised target to $3,000; clear multi-month uptrend, memory-chip hype returning.",
    "conviction": "medium",
    "timestamp": "0:08",
-   "quote": "I want to see this clear zone of resistance break over the next few days, and I think that it could come pretty easily."
+   "quote": "I want to see this clear zone of resistance break over the next few days, and I think that it could come pretty easily.",
+   "clarity": "clear",
+   "clarity_reason": "Setup for tomorrow: continuation higher, resistance break 'pretty easily' in next few days",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -176,7 +179,10 @@
    "reason": "Lower highs, rich forward PE, fell ~5%, weak vs AI peers.",
    "conviction": "low",
    "timestamp": "0:09",
-   "quote": "I wouldn't be surprised if it offered a nice risk reward uh to the downside in a shorter-term sense."
+   "quote": "I wouldn't be surprised if it offered a nice risk reward uh to the downside in a shorter-term sense.",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't be surprised' if it offered downside; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -217,7 +223,10 @@
    "reason": "Bounced off 184-185 support, +4.8%; cancer-vaccine momentum.",
    "conviction": "low",
    "timestamp": "0:11",
-   "quote": "ideally we continue to the upside after today's momentum and push above $200 per share tomorrow."
+   "quote": "ideally we continue to the upside after today's momentum and push above $200 per share tomorrow.",
+   "clarity": "vague",
+   "clarity_reason": "'Ideally' pushes above 200 tomorrow; a hope rather than a call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -252,7 +261,10 @@
    "reason": "Global fuel/diesel shortage from refinery outages and Ukraine strikes on Russian refineries.",
    "conviction": "medium",
    "timestamp": "0:12",
-   "quote": "until the energy supply disruption ends, uh I expect these uh companies to continue to benefit from it."
+   "quote": "until the energy supply disruption ends, uh I expect these uh companies to continue to benefit from it.",
+   "clarity": "vague",
+   "clarity_reason": "Benefits until the supply disruption ends; no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -289,7 +301,13 @@
    "reason": "Momentum play; hot into the close.",
    "conviction": "low",
    "timestamp": "0:13",
-   "quote": "If it breaks out above $45.75, look for another push tomorrow."
+   "quote": "If it breaks out above $45.75, look for another push tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 45.75, look for another push tomorrow",
+   "trigger": {
+    "level": 45.75,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -326,7 +344,13 @@
    "reason": "Momentum play; starting to move higher again.",
    "conviction": "low",
    "timestamp": "0:13",
-   "quote": "If it breaks out above uh $70 per share even, watch it to the upside."
+   "quote": "If it breaks out above uh $70 per share even, watch it to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 70, watch it to the upside",
+   "trigger": {
+    "level": 70,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -363,7 +387,13 @@
    "reason": "Momentum play after a massive pullback.",
    "conviction": "low",
    "timestamp": "0:14",
-   "quote": "if we see another drop like that tomorrow and it breaks under $806, keep watching CAT to the downside."
+   "quote": "if we see another drop like that tomorrow and it breaks under $806, keep watching CAT to the downside.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 806, keep watching it down",
+   "trigger": {
+    "level": 806,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -405,7 +435,10 @@
    "reason": "$1.2M LEAP call buy; triple bottom at $5 support; prior bounce went to 7-7.50, gap fill to 8-8.30 possible.",
    "conviction": "low",
    "timestamp": "0:14",
-   "quote": "we could see it pop up to around 7 to $7.50 just like last time. If not even break it"
+   "quote": "we could see it pop up to around 7 to $7.50 just like last time. If not even break it",
+   "clarity": "vague",
+   "clarity_reason": "'Could' pop to 7-7.50, tied to Jan 2028 LEAP flow; long horizon",
+   "trigger": null
   }
  ],
  "notes": "Date: FOMC minutes 'today', Pepsi/jobless claims 'tomorrow' → Wednesday 2026-10-07 (listing said 10-08). MU ~$1,100 and NFLX ~$70 as spoken (2026 prices, possibly post-split). DCH ticker as spoken (automotive driveline supplier) — unverified."

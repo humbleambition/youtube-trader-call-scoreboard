@@ -1,0 +1,105 @@
+{
+ "video_id": "-CAeoNNghgI",
+ "channel": "Ricky Gutierrez",
+ "title": "The Fed Just Made A Move... Are You Ready?",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Hot CPI / Fed hike odds",
+   "view": "Hotter-than-expected CPI pushed December hike odds to 100% on FedWatch, which is unfortunate for the market."
+  },
+  {
+   "theme": "Anthropic IPO",
+   "view": "ANT IPO priced $70-78 next week (Nov 19) is a positive catalyst but trades at a huge premium; he would trade it, not invest at IPO price."
+  },
+  {
+   "theme": "Political/AI regulation risk",
+   "view": "Democrats taking the House and Senate likely means more AI regulation; Nvidia spy affair is a headwind."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 670,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     670,
+     660,
+     657,
+     650
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If QQQ breaks 670 support, gap down to 657-660 and the 650 lows",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong 670 support range after the CPI selloff, approaching oversold, and he sees markets as more bullish than bearish heading into the Anthropic news.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "Markets are more bullish than bearish, especially with the news that we have coming tomorrow.",
+   "clarity": "vague",
+   "clarity_reason": "Generic markets-more-bullish stance, no specific short-term expectation",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Added to his long-term Nvidia position on the 6.4% drop after the spy news, seeing it as a fair deal.",
+   "conviction": "low",
+   "timestamp": "0:03",
+   "quote": "I shared that I added more to my long-term account with for Nvidia. That doesn't mean that you should."
+  }
+ ],
+ "notes": "CPI release day (CPI 'one hour before markets opened today'); IPO said to be 'next week, November 19th'. No weekday or date stated, listing date kept. ANT IPO discussed but no directional call (won't short, won't invest at IPO price). Date from review: CPI report came out 'one hour before markets opened today' = Oct CPI release Tue Nov 10"
+}

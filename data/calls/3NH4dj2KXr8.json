@@ -1,0 +1,151 @@
+{
+ "video_id": "3NH4dj2KXr8",
+ "channel": "tastylive",
+ "title": "LANDMINE WEEK: Nvidia Earnings and the 2nd-Biggest IPO Ever | Nov 15 First Call",
+ "video_date": "2026-11-15",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio and Ilya Spivak (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Sentiment regime shift",
+   "view": "Since early October the market sells after event risk clears even when news is good, so the default after Nvidia earnings and the Anthropic IPO is likely to be selling."
+  },
+  {
+   "theme": "Fed hikes",
+   "view": "Markets expect a December hike and possibly more in January and March after a warm CPI."
+  },
+  {
+   "theme": "Nvidia put removed",
+   "view": "If Nvidia's new leadership tightens its ecosystem investments, credit and AI names could come under pressure; watch credit."
+  },
+  {
+   "theme": "Consumer weakness",
+   "view": "Election results show an unhappy consumer; a weak retail sales report could take rate hikes off the board and move gold, silver and bonds."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 futures / SPY put verticals",
+   "price_at_call": 7587,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lower highs and expanding downside swings since October, with a rejection at former support turned resistance, point to a possible cascade lower within a week or two.",
+   "conviction": "medium",
+   "timestamp": "24:40",
+   "quote": "this is a market that's looking increasingly like it might have one of these cascade down holy moly moments here at some point in the next week or two.",
+   "clarity": "vague",
+   "clarity_reason": "'Might' cascade 'at some point' in next week or two; hedged",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ put verticals",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ilya keeps adding to QQQ put verticals at each lower high as downside momentum grows.",
+   "conviction": "medium",
+   "timestamp": "24:05",
+   "quote": "I've been adding to put verticals in both the Qs, so NASDAQ and SPY ... The idea that we are in a down move seems to be building.",
+   "clarity": "clear",
+   "clarity_reason": "Adding QQQ put verticals; says down move is building",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150,
+     145
+    ],
+    "resistance": [
+     175,
+     180
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Earnings with about $13 priced in; a directionally neutral iron condor around the expected move (145/150 puts, 175/180 calls), though this is not a normal report.",
+   "conviction": "low",
+   "timestamp": "21:50",
+   "quote": "I have no recriminations as to pretend that this is going to be an event where we could predict with any sort of certitude where it's going to land",
+   "clarity": "vague",
+   "clarity_reason": "Says earnings outcome can't be predicted; neutral condor is a trade, not a view",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says 'It's now Sunday night' at the futures open; title says Nov 15 First Call, and Nov 15, 2026 is a Sunday. S&P level quoted as '4.7587', read as about 7,587. Chris expects Monday/Tuesday to 'trade sideways and chop around' and runs neutral SPX iron condors; ES bias reflects Ilya's bearish view. BTC call vertical and retail-sales scenarios for gold/bonds not recorded (no directional forecast)."
+}

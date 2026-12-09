@@ -1,0 +1,110 @@
+{
+ "video_id": "vrdUxiQeIOU",
+ "channel": "tastylive",
+ "title": "Brent Kochuba Says Put Positioning Hasn’t Been This Negative Since April 2025",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Brent Kochuba (SpotGamma), with tastylive host Jamal",
+ "macro_themes": [
+  {
+   "theme": "Gamma washout at OPEX",
+   "view": "Put positioning is the most negative since April 2025; with S&P in the 7,000s at the gamma-based lows and VIX over 30 peaking into OPEX, dealer selling pressure fades and upside negative gamma could fuel a violent rally."
+  },
+  {
+   "theme": "No leadership, nowhere to hide",
+   "view": "Multiple overlapping worries (Nvidia CEO scandal, cyber outages, a likely rate hike, weak Anthropic IPO) and no one stepping in to call value keep confidence low beyond a near-term bounce."
+  },
+  {
+   "theme": "Expensive volatility",
+   "view": "Implied vol is so high that outright calls or puts make little sense; use call spreads/flies or sell vol structures."
+  },
+  {
+   "theme": "Gold as liquidity source",
+   "view": "Gold is being sold to raise cash amid deleveraging, as in the early stages of 2000 and 2008, and may turn once liquidity eases."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX options)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7100,
+     7000
+    ],
+    "resistance": [
+     7500,
+     7600
+    ],
+    "invalidation": null
+   },
+   "condition": "If the market reverses lower into the 7,000s, downside selling pressure should fade near the 7,000 round number",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Market slid into the 7,000s gamma support zone with VIX over 30 peaking at OPEX and record-negative put positioning; removing that negative gamma should produce a flows-based oversold bounce into next week and possibly into FOMC, expressed with 7,500/7,600 call flies.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "I think still think we generate a bounce here in the next week. We're short-term oversold. I think we could rally into FOMC",
+   "clarity": "clear",
+   "clarity_reason": "expects an oversold bounce in the next week into FOMC",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 20000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Says he has been hating Bitcoin; the environment of deleveraging and no safe havens is the worst ever for it.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "I've been hating Bitcoin so much. I I think Bitcoin's probably going to like 20 grand."
+  }
+ ],
+ "notes": "Date: 'we have OPEX this morning' on a Friday, Anthropic 'printed yesterday' (Nov 19), and Thanksgiving week next, so Friday Nov 20 intraday. Host Jamal holds a 7150/7000/6850 SPX put fly for Monday as a hedge (not recorded as a call). BTC horizon unspecified; placed in medium term."
+}

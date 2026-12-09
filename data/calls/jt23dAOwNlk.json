@@ -1,0 +1,60 @@
+{
+ "video_id": "jt23dAOwNlk",
+ "channel": "tastylive",
+ "title": "Selling an Iron Condor on a Crude Oil Breakout",
+ "video_date": "2026-10-26",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "daily_market",
+ "speaker": "tastylive host (5-Minute Futures)",
+ "macro_themes": [
+  {
+   "theme": "Iran war headline risk",
+   "view": "Possible renewed US/Israel strikes keep a volatility premium in oil, but Middle East flows are back to pre-war levels, so an explosive move either way in the intermediate window seems unlikely."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "CL futures (CLF7 options)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     86.86,
+     84.66
+    ],
+    "resistance": [
+     119.48,
+     120.34
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Took profit on a 101-102 long call spread after the breakout and sold a 54-day 84/85-121/121 iron condor for 0.36 credit, betting oil stays between the October swing low and the March high.",
+   "conviction": "medium",
+   "timestamp": "1:30",
+   "quote": "in terms of getting that next explosive move to the upside or even collapse in the intermediate trading window, it's not something that seems all that likely."
+  }
+ ],
+ "notes": "Host refers to \"come Monday ... 22 days to expiration\", implying it was recorded before Monday Oct 26 (likely Fri Oct 23 or the weekend); no explicit date, so listing date kept per spec. Range view is ~54 days, so only medium term scored."
+}

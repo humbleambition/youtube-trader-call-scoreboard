@@ -1,0 +1,109 @@
+{
+ "video_id": "YzJ37jCDfNQ",
+ "channel": "tastylive",
+ "title": "Gamma Is Moving the Market and Most Traders Don't Know It",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Brent Kochuba (SpotGamma) with Errol",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma everywhere",
+   "view": "SPX is in negative gamma across strikes, so downside moves accelerate; 7,300 put wall gave a bounce."
+  },
+  {
+   "theme": "Event risk and outages",
+   "view": "Nvidia earnings, VIX expiry, Anthropic IPO and OpEx should calm vol, but repeated system outages are draining liquidity."
+  },
+  {
+   "theme": "Base case",
+   "view": "Low this week, then a rally over Thanksgiving toward 7,700 if outages stop."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7300,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 7700,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7300,
+     7000
+    ],
+    "resistance": [
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "if more bad news hits, the 7,000 zone-two washout comes into play",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Negative gamma across all strikes, rich vol and deteriorating liquidity make any bounce an illusion near term; bought 7,000/6,900 and 7,100/7,000/6,900 put flies. Still expects a market low this week and a Thanksgiving rally.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "any bounce in in in the market here I think is an illusion for the time being",
+   "clarity": "clear",
+   "clarity_reason": "Any bounce is an illusion near term; long put flies",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 25,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     19
+    ],
+    "resistance": [
+     30
+    ],
+    "invalidation": null
+   },
+   "condition": "if Nvidia earnings are good, VIX could contract toward 19; at SPX 7,000 VIX may exceed 30",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX term structure flattening like March, VIX expiry tomorrow adds jumpiness; dealer positioning centers near 19.",
+   "conviction": "low",
+   "timestamp": "12:00",
+   "quote": "if the Nvidia earnings were good, I was expecting the volatility in the VIX to actually contract and maybe even reach something like 19"
+  }
+ ],
+ "notes": "Host states Tuesday, November 17th, 11:00 Eastern. Errol (co-host) also bought a 7150/7068/6850-style put fly for Monday."
+}

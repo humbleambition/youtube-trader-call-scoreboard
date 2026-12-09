@@ -55,7 +55,10 @@
    "reason": "Markets oversold and rallying off the open, but hot PPI and Middle East risks mean the bounce is likely to be given back; long-term direction favors bulls.",
    "conviction": "medium",
    "timestamp": "2:00",
-   "quote": "I still think it's early. I still think that markets can actually technically get worse before they get better."
+   "quote": "I still think it's early. I still think that markets can actually technically get worse before they get better.",
+   "clarity": "vague",
+   "clarity_reason": "'Markets can technically get worse'; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -94,7 +97,10 @@
    "reason": "Oversold with low forward P/E; buy the dip in small size for the long term, but expect the 7% bounce to pull back.",
    "conviction": "medium",
    "timestamp": "3:00",
-   "quote": "Micron at the lows of like 900 or you know, 875... I want to buy maybe one share."
+   "quote": "Micron at the lows of like 900 or you know, 875... I want to buy maybe one share.",
+   "clarity": "unverifiable",
+   "clarity_reason": "bias misread",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -131,7 +137,13 @@
    "reason": "BTC briefly broke below 80k; a sustained break would drag MSTR much lower.",
    "conviction": "low",
    "timestamp": "6:00",
-   "quote": "if BTC breaks below that 80,000 mark again, maybe over the weekend, that's a big gap down. MSTR has a long way to go."
+   "quote": "if BTC breaks below that 80,000 mark again, maybe over the weekend, that's a big gap down. MSTR has a long way to go.",
+   "clarity": "clear",
+   "clarity_reason": "If BTC breaks below 80,000 again, expects a big gap down",
+   "trigger": {
+    "level": 80000.0,
+    "side": "below"
+   }
   }
  ],
  "notes": "Date not stated; 'today's PPI' suggests the PPI release day. MSTR downside folded into the BTC call (conditional). CRWV/NBIS called oversold but he doesn't believe in them, so skipped. Micron 1,000/1,100 take-profit figures were hypothetical examples, not targets."

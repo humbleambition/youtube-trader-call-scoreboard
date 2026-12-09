@@ -1,0 +1,137 @@
+{
+ "video_id": "Wx-iQkhT46M",
+ "channel": "Meet Kevin",
+ "title": "Prepare for the *MEGA* Flip THIS WEEK",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Neocloud shakeout, big-tech fundraising",
+   "view": "Debt markets have shut off for neoclouds without non-AI revenue, but SpaceX's $40B investment-grade raise and Meta's shelf show plenty of money still underwriting the AI chip boom."
+  },
+  {
+   "theme": "Iran deal window",
+   "view": "Puts ~95% odds on a deal ('taco') before the Israeli election Tuesday evening, 70% if that's missed, falling toward zero after the US election."
+  },
+  {
+   "theme": "Fed",
+   "view": "Wednesday's Fed meeting should be a relative nothingburger (95% hold); jobs and CPI reports will shape December."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "Meta",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     610
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Stock dipped to ~610 on the shelf-filing headline then turned positive; he reads the recovery as the market having priced in the fundraising, which is a good sign.",
+   "conviction": "low",
+   "timestamp": "12:55",
+   "quote": "So, no surprise here. The stock goes up, it's bullish. Big company fundraising.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of stock recovering on the filing news; no forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "AI chip boom (semis)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "SpaceX closing $40B of GPU debt at investment grade shows financing for the chip build-out is still available beyond neoclouds.",
+   "conviction": "medium",
+   "timestamp": "10:05",
+   "quote": "This chip boom is nowhere near over... But this boom is nowhere near over. It is just getting started."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOFI",
+   "instrument_quoted": "SoFi",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "once rates come down",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Rough patch from high rates and mortgage push, but he expects it to rally hard once rates fall.",
+   "conviction": "low",
+   "timestamp": "13:25",
+   "quote": "It's like, 'Oh, man, this is going to suck for a little while.' But I think they moon once rates come down."
+  }
+ ],
+ "notes": "Date: refers to Elon's post 'on Sunday', Tuesday catalysts ahead and 'we won't be live this morning', so Monday Oct 26 morning; Meta shelf headline moved the stock while recording (likely premarket). Holds SpaceX and Meta exposure; no neocloud positions. SMH used as proxy for the generic 'chip boom' view."
+}

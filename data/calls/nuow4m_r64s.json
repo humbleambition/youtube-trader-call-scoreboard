@@ -1,0 +1,291 @@
+{
+ "video_id": "nuow4m_r64s",
+ "channel": "Crypto World",
+ "title": "BITCOIN FLIPPED: New Price Targets Confirmed (Soon)!!! - Bitcoin News Today, Ethereum & Altcoins",
+ "video_date": "2026-11-23",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "crypto_daily",
+ "speaker": "Josh (GoodyTrades / Crypto World)",
+ "macro_themes": [
+  {
+   "theme": "Stock market relief",
+   "view": "Nasdaq-100 hit daily RSI oversold twice this month; overnight futures up ~3% from the low point to a short-term bounce this week, not a confirmed reversal."
+  },
+  {
+   "theme": "Crypto oversold bounce",
+   "view": "Bitcoin and altcoins bounced from major support with 3-day RSI oversold; expect short-term relief or chop, but the larger two-month downtrend is not reversed."
+  },
+  {
+   "theme": "Alt correlation",
+   "view": "Bitcoin dominance is range-bound, so altcoins should track Bitcoin."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100 (overnight trading)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq-100 daily RSI oversold on Friday (second time this month) and overnight trading up ~3% from the low; similar signals produced a bounce over the following week.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "at least some sort of a bounce very likely... in the coming week expect some form of a bounce or short-term relief",
+   "clarity": "clear",
+   "clarity_reason": "bounce \"very likely\" in the coming week",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 64500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     56000,
+     55000,
+     53000
+    ],
+    "resistance": [
+     61000,
+     62000,
+     65000,
+     67000
+    ],
+    "invalidation": null
+   },
+   "condition": "If BTC breaks and holds above 62,000, target 64.5k-65.5k",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced perfectly from 55-56k support with daily and 3-day RSI oversold; liquidity clusters at 64.1-64.7k and 65.5k; a stock bounce raises the odds of breaking 61-62k resistance this week. Holding spot bought at the lows for years.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "the moment we can break out past 62k and ideally hold above that area... the next target is around 64 to 65k",
+   "clarity": "clear",
+   "clarity_reason": "a break and hold above 62k targets 64-65k",
+   "trigger": {
+    "level": 62000,
+    "side": "above"
+   }
+  },
+  {
+   "group": "crypto",
+   "ticker": "ETH",
+   "instrument_quoted": "Ethereum",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     1510,
+     1570
+    ],
+    "resistance": [
+     1730,
+     1820,
+     1920,
+     1970
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 1820 targets 1920-1970",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced from long-held 1510-1570 support; testing 1730-1820 resistance where a short-term rejection is possible; a break above 1820 targets 1920-1970.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "potentially in the coming days, maybe for this week, we'll likely see a bit more of a relief here in the market.",
+   "clarity": "vague",
+   "clarity_reason": "\"potentially... maybe for this week... likely\" relief; stacked hedges, rejection also possible",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "XRP",
+   "instrument_quoted": "XRP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     0.93,
+     0.75,
+     0.7
+    ],
+    "resistance": [
+     0.99,
+     1.02
+    ],
+    "invalidation": null
+   },
+   "condition": "Weekly close below 0.93 targets 0.70-0.75",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Barely holding the 0.93 Fibonacci support on weekly closes; a confirmed break targets the low/mid 70 cents; weekly bullish divergence forming but unconfirmed.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "if the price of XRP actually confirms a break well below 93 cents... we could possibly see a move down towards around 75 to almost 70 cents"
+  },
+  {
+   "group": "crypto",
+   "ticker": "SOL",
+   "instrument_quoted": "Solana",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     67,
+     68,
+     61,
+     63
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "3-day RSI oversold, which marked local lows the last two times; holding 67-68 support.",
+   "conviction": "low",
+   "timestamp": "20:00",
+   "quote": "at least in the somewhat shorter term for the coming days to weeks, that sort of time frame, it's likely we could experience some form of a relief here.",
+   "clarity": "vague",
+   "clarity_reason": "\"likely we could experience some form of relief\" over days to weeks; hedged",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "LINK",
+   "instrument_quoted": "Chainlink",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7.9,
+     8.1,
+     8.5
+    ],
+    "resistance": [
+     9.5,
+     10
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced from ~8 support; expects a slight bounce or choppy range below 9.50-10 resistance for the next few days.",
+   "conviction": "low",
+   "timestamp": "21:00",
+   "quote": "likely at least for the coming days remaining in this range here... It's unlikely we'll break out past that area at least in the next few days.",
+   "clarity": "clear",
+   "clarity_reason": "expects it to stay in range; \"unlikely\" to break out in the next few days",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: host says 'we're now in Monday starting the new week' before the US open; with Friday's Nasdaq oversold signal and approx_date Nov 23, this is Monday Nov 23. Channel is Crypto World but host introduces himself as Josh of GoodyTrades."
+}

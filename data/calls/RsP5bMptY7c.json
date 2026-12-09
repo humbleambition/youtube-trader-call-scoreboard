@@ -1,0 +1,197 @@
+{
+ "video_id": "RsP5bMptY7c",
+ "channel": "Geeks of Finance",
+ "title": "How Market Gamma Looks Ahead of FOMC",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Gamma positioning into FOMC",
+   "view": "SPX flipped to positive gamma with wide dispersion skewed to the upside; bullish net flows at 7650/7700."
+  },
+  {
+   "theme": "Volatility selling works",
+   "view": "VIX keeps failing at 20 since May; vol sellers stepping in, VIX 17.66 down three sessions."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7722,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7650,
+     7700
+    ],
+    "resistance": [
+     7750,
+     7800
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPX reaches 7750 tomorrow or Thursday, breakout toward all-time highs above 7800.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Positive gamma, upside skew and big bullish flows at 7650/7700; W pattern with 7750 as the pivot, breakout could retest all-time highs above 7800.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "this is going to be an interesting pivot level if we can reach 7750 tomorrow or into Thursday. That could be a big breakout zone",
+   "clarity": "clear",
+   "clarity_reason": "Breakout toward highs if 7750 is reached",
+   "trigger": {
+    "level": 7750.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 721.24,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700
+    ],
+    "resistance": [
+     725
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 725 gamma skews to the upside.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "700 held; above 725 gamma skews to the upside and there are big bullish flows at the 750 strike.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "the fact that this 700 level has held is a key piece of evidence that the market thinks higher highs may be coming soon",
+   "clarity": "vague",
+   "clarity_reason": "Attributes view to 'the market'; 'may be coming soon'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PANW",
+   "instrument_quoted": "PANW",
+   "price_at_call": 401.71,
+   "short_term": {
+    "bias": "bullish",
+    "target": 420,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     400,
+     325
+    ],
+    "resistance": [
+     450
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Price gravitates to the big 400 gamma strike with skew up to 450; holding a 390/420 call debit spread aiming for 410-420 before Nov 20 expiration.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "looking for a continuation over the next week or so. We're aiming to get up to that 410 or 420 strike",
+   "clarity": "clear",
+   "clarity_reason": "Looking for continuation to 410-420 over the next week or so",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": 407.46,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     400
+    ],
+    "resistance": [
+     450
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Breakout after consolidation; expects a two-to-three-day consolidation around 400 with dealer buying on dips below the 400 gamma strike, then a stair-step higher.",
+   "conviction": "medium",
+   "timestamp": "7:00",
+   "quote": "I'm looking for a little consolidation, maybe a two, three-day consolidation around 400.",
+   "clarity": "clear",
+   "clarity_reason": "Expects a two-to-three-day consolidation around 400",
+   "trigger": null
+  }
+ ],
+ "notes": "Says \"FOMC coming up tomorrow\": Tuesday Oct 27, 2026, after the close (closing prices quoted). IWM back above 280 was a recap only."
+}

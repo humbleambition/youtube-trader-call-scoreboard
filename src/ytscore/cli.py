@@ -19,6 +19,14 @@ def _load_env(path: str = ".env"):
                 os.environ.setdefault(k.strip(), v.strip())
 
 
+def _scored(a) -> list[dict]:
+    scored = json.loads(Path(a.scored).read_text())
+    if getattr(a, "clear_only", False):
+        from .score import clear_only
+        scored = clear_only(scored)
+    return scored
+
+
 def cmd_ingest(a):
     from .config import load_channels
     from .ingest import ingest, list_channel_videos
@@ -62,7 +70,7 @@ def cmd_score(a):
 
 def cmd_leaderboard(a):
     from .leaderboard import build, to_markdown
-    rows = build(json.loads(Path(a.scored).read_text()), a.since, a.until, a.min_n)
+    rows = build(_scored(a), a.since, a.until, a.min_n)
     if a.json:
         Path(a.json).write_text(json.dumps(rows, indent=1))
     print(to_markdown(rows))
@@ -90,8 +98,9 @@ def cmd_twins(a):
     from .prices import fetch, load
     from .twins import pool_start, twin_test
     from .score import yahoo_symbol
-    scored = json.loads(Path(a.scored).read_text())
-    rows = build(scored, min_n=a.min_n)
+    scored = _scored(a)
+    rows = build(scored, a.since, a.until, a.min_n)
+    scored = [r for r in scored if a.since <= r["date"] <= a.until]
     chans = [r["channel"] for r in rows]
     if a.fetch:
         syms = {yahoo_symbol(r["ticker"], r["group"]) for r in scored
@@ -153,6 +162,7 @@ def main(argv=None):
     s.add_argument("--until", default="9999")
     s.add_argument("--min-n", type=int, default=15)
     s.add_argument("--json", help="also write rows as JSON here")
+    s.add_argument("--clear-only", action="store_true", help="count only calls labeled clear (docs/CALL_RUBRIC.md)")
     s.set_defaults(func=cmd_leaderboard)
 
     s = sub.add_parser("chart", help="session heatmap + leaderboard chart (PNG)")
@@ -170,6 +180,8 @@ def main(argv=None):
     s.add_argument("--fetch", action="store_true", help="download the history the twin pool needs first")
     s.add_argument("--until", default="2026-10-31", help="pool uses sessions before this date")
     s.add_argument("--sets", type=int, default=10_000)
+    s.add_argument("--since", default="0000", help="only calls made on or after this date")
+    s.add_argument("--clear-only", action="store_true", help="test only calls labeled clear")
     s.add_argument("--out", default="data/twins.json")
     s.set_defaults(func=cmd_twins)
 

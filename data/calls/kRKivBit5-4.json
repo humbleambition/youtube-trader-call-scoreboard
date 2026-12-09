@@ -1,0 +1,144 @@
+{
+ "video_id": "kRKivBit5-4",
+ "channel": "Arete Trading",
+ "title": "Is This a Stock Market Bottom? (Oil Crash!)",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Oil drives CPI",
+   "view": "Falling oil on Iran-Qatar deal hopes could make Tuesday's CPI a peak; peak CPI historically marks market bottoms."
+  },
+  {
+   "theme": "Equity risk premium",
+   "view": "Falling oil and yields raise the equity risk premium, allowing P/E expansion without earnings growth."
+  },
+  {
+   "theme": "Need a macro driver",
+   "view": "Technically nothing shows a bottom yet (below all MAs); a macro event is needed to turn the market."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "a hot or peak CPI that the market shrugs off would be the tell for a bottom",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Below the 3/5/8/12/22/55/200 MAs and rejected at the 38.2% fib on 15-minute, but VXN hit 38 with an inside-bar breakdown and VIX closed below 20, often bottom signals.",
+   "conviction": "low",
+   "timestamp": "12:10",
+   "quote": "The best tell for us tomorrow is going to be if we get a hot CPI and they blow it off."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Brent crude",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Brent imploding since Monday on Trump saying no escalation and reports Iran signed Qatar-brokered terms; airlines/cruise lines breaking out show institutions expect lower oil.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "So the market is expecting oil to come down or they would not be buying these names",
+   "clarity": "vague",
+   "clarity_reason": "reads what the market expects for oil, not his own call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOXX",
+   "instrument_quoted": "\"socks\" semiconductor index (quoted ~150)",
+   "price_at_call": 150,
+   "short_term": {
+    "bias": "bullish",
+    "target": 161,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     150,
+     161
+    ],
+    "invalidation": null
+   },
+   "condition": "if it gets above 150 and the short MAs turn green",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Overbought on 15-minute after a 6.5% semis bounce; above 150 opens the 161 level, otherwise stay careful.",
+   "conviction": "low",
+   "timestamp": "14:40",
+   "quote": "If we start getting above 150 and these start turning up and they start flipping to green, well, that does give me more of an area that I want to play in.",
+   "clarity": "clear",
+   "clarity_reason": "above 150 opens the 161 level",
+   "trigger": {
+    "level": 150.0,
+    "side": "above"
+   }
+  }
+ ],
+ "notes": "Date from context: CPI \"tomorrow\" (Tuesday Nov 10) and Jensen Huang news today -> Monday Nov 9 evening."
+}

@@ -1,0 +1,192 @@
+{
+ "video_id": "ojsrVj3SWuw",
+ "channel": "tastylive",
+ "title": "Danielle Shay Isn't Convinced This Low Is In",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Danielle Shay (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Holiday-week drift",
+   "view": "A low-volume Thanksgiving week with the Nasdaq on its lows and no catalyst favors continuation in the existing downtrend."
+  },
+  {
+   "theme": "Mega-cap breakdowns",
+   "view": "Nvidia, Google and Meta show broken technical patterns that point lower; Apple and Microsoft show relative strength for a possible later long."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 650,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 600,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650,
+     630,
+     620,
+     600
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the current low breaks, next target ~630, then 600",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ clinging to the lows into a low-volume holiday week with no catalyst, so it should keep going the way it's been going; holds a bearish 650 put butterfly and sees the 1.272 Fib extension near 630 then 600.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "if there's not a lot of incoming volume, where is it going to go? It's going to go in the direction it's been going, which is down.",
+   "clarity": "clear",
+   "clarity_reason": "low-volume holiday week: \"it's going to go... down\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 130,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150,
+     130
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rallied after earnings and gave it back, then broke the 150 psychological level, which typically leads to a continued flush toward 130.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "you do generally get the continued flush and that would lead into the 130 price point... So, I think NVIDIA is looking for more downside.",
+   "clarity": "clear",
+   "clarity_reason": "\"NVIDIA is looking for more downside\" toward 130",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 270,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 250,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     270,
+     250
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the ledge breaks, 270 then 250",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broke the 50, 100 and 200 SMAs after earnings and AI threatens search; path of least resistance lower, 270 then 250 if the ledge breaks.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "I think the path of least resistance is lower. So we have more downside in Google.",
+   "clarity": "clear",
+   "clarity_reason": "\"path of least resistance is lower\", more downside",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": 609.33,
+   "short_term": {
+    "bias": "bearish",
+    "target": 600,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 550,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     600,
+     575,
+     550
+    ],
+    "resistance": [
+     615
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Double top, high-volume break of the 50 SMA and 200 SMA, failed recovery, and a daily squeeze that usually fires with the downtrend; trade ideas are a 610/615 call credit spread and a 600/550/500 put butterfly.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "I think Meta is going to continue to the downside... I think 600 is the easy target.",
+   "clarity": "clear",
+   "clarity_reason": "\"Meta is going to continue to the downside\", 600 easy target",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: host says 'next week is going to be a shortened holiday week' and 'Friday is going to be the 27th', after Nvidia's earnings, and signs off 'see you next week', so recorded intraday Friday Nov 20 (she also mentions a butterfly 'for tomorrow', which could suggest Thursday Nov 19; Friday chosen from the weekend/next-week wording). Apple and Microsoft mentioned only as possible future longs if the market holds; no call recorded."
+}

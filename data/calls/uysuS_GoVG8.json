@@ -1,0 +1,641 @@
+{
+ "video_id": "uysuS_GoVG8",
+ "channel": "Trade Brigade",
+ "title": "Nvidia Earnings & Anthropic's IPO Rug Pull",
+ "video_date": "2026-11-14",
+ "date_source": "listing",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Matt (Trade Brigade)",
+ "macro_themes": [
+  {
+   "theme": "Lack of leadership",
+   "view": "Semis, memory and software charts are broken with overhead supply; leadership is weak, so he does not expect a V-shaped recovery to all-time highs, more likely a slow grind or sideways repair over months."
+  },
+  {
+   "theme": "Hawkish Fed and rising rates",
+   "view": "Waller floated a 50bp hike, rate-hike odds steepened and the dollar and yields ripped higher, which is bearish for equities (\"don't fight the Fed\")."
+  },
+  {
+   "theme": "Anthropic IPO liquidity",
+   "view": "316M insider shares unlock on day one vs 825M offered (~40% extra dilution); a massive liquidity event not in favor of initial longs."
+  },
+  {
+   "theme": "Earnings durability",
+   "view": "Earnings estimates are still rising; the selloff is multiple compression and leverage, not an earnings deterioration."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     751.25,
+     746.5,
+     738.95,
+     723,
+     700
+    ],
+    "resistance": [
+     760.25,
+     762,
+     769.79
+    ],
+    "invalidation": null
+   },
+   "condition": "Acceptance above 760.25 would flip him more constructive; losing 746.50 turns the hourly trend down and builds a head and shoulders",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weekly downtrend after a lower low, inside bar rejecting the declining 10/20-week MAs and anchored VWAPs; failed follow-through day, weak internals and lack of leadership. Weekly H&S risk could open 698-700, Fib 38.2 near 723.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "I'm still not convinced that this market's moving meaningfully higher.",
+   "clarity": "vague",
+   "clarity_reason": "'Not convinced it moves meaningfully higher' is not a call for lower",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     661.25,
+     650.75,
+     636
+    ],
+    "resistance": [
+     683.75,
+     697.73,
+     700,
+     702.5
+    ],
+    "invalidation": null
+   },
+   "condition": "If QQQ looks above and fails, builds a right shoulder and breaks the lows, he thinks it goes lower; a hold of the 661.25 Leo low and reclaim would be a long",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weaker than the S&P: weekly lower high rejecting the Fib 38.2, below all weekly anchored VWAPs, daily bear flag; weekly breakdown would target a retest of the prior all-time high near 636.",
+   "conviction": "medium",
+   "timestamp": "26:55",
+   "quote": "this just builds out a right shoulder, descending triangle, break the lows. I think it's lower. I think it's lower.",
+   "clarity": "clear",
+   "clarity_reason": "'I think it's lower' stated twice for QQQ this week",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     277.15,
+     271.19
+    ],
+    "resistance": [
+     283.89
+    ],
+    "invalidation": null
+   },
+   "condition": "Falling out of the box (below ~277.15) would be an H pattern targeting the equal low",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weekly bearish inside inverted hammer rejecting the Fib 38.2 (bear flag); daily back under key MAs after a weak Friday; inside the box he is neutral with low expectations.",
+   "conviction": "low",
+   "timestamp": "33:30",
+   "quote": "for now in inside of this area I would be more so neutral than anything else.",
+   "clarity": "clear",
+   "clarity_reason": "Neutral inside the box, low expectations, day by day",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bear flag below declining 50/20/200-day MAs, rejecting the Leo low with a terrible Friday close; semis are not leading.",
+   "conviction": "medium",
+   "timestamp": "38:50",
+   "quote": "The pressure seems like it's to the downside here. You're underneath all key moving averages. I just don't know how you can argue about a big long here.",
+   "clarity": "clear",
+   "clarity_reason": "Pressure to the downside, can't argue for a long",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     850
+    ],
+    "invalidation": null
+   },
+   "condition": "If MU overshoots the 20-day into the 850 overhead supply, he looks for a lower high and then down",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Memory names (DRAM) look like a breakdown and counter-trend bounce into overhead supply; he is looking for shorts in memory names, with a lower high expected at 850.",
+   "conviction": "medium",
+   "timestamp": "65:05",
+   "quote": "tag this overhead supply 850 level and then down out of MU.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged ('don't know what to make of this'); lower high only if it reaches 850",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     160
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Remount and test the gap is bullish; losing 160 (the \"Jensen out\" low) means more pain for the market",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broken chart that needs a durable low; earnings Tuesday will change the chart; if management stays professional about the investigation and numbers are in line, a big gap up is possible.",
+   "conviction": "low",
+   "timestamp": "60:00",
+   "quote": "You can solidify and lose that. That's just night night. Nice knowing you underneath 160."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     348.25
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Wants a higher low near 348.25 before participating long",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Chart looks like it wants a pullback; a higher low around 348.25 would show the flight to quality is still on.",
+   "conviction": "low",
+   "timestamp": "61:20",
+   "quote": "Let's go over to this Apple chart. Looks like it wants a pullback.",
+   "clarity": "clear",
+   "clarity_reason": "Chart looks like it wants a pullback before a higher low",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     529.15
+    ],
+    "invalidation": null
+   },
+   "condition": "Up and out over 529.15 multi-day highs for longs",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Remounted the 50-day despite Friday's outage, holding near all-time highs as a market leader; would like a move up through 529.15.",
+   "conviction": "low",
+   "timestamp": "61:35",
+   "quote": "I'd love to see this 529.15 and then up out of Microsoft.",
+   "clarity": "vague",
+   "clarity_reason": "'I'd love to see' a break of 529.15; may go sideways first",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lower wick off the moving average on Friday with a late ramp into a gap; sees no big bear argument and favors upward continuation.",
+   "conviction": "medium",
+   "timestamp": "62:30",
+   "quote": "Those opportunities look right to me for Amazon for an upward continuation move",
+   "clarity": "clear",
+   "clarity_reason": "Sees upward continuation, no big bear argument",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AVGO",
+   "instrument_quoted": "AVGO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     320,
+     340
+    ],
+    "resistance": [
+     348
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Acting as a leader with AMD, defying the market with a Google TPU deal; above 348 looks back to the 200-day, flipping into an uptrend.",
+   "conviction": "low",
+   "timestamp": "64:00",
+   "quote": "This is flipping into an uptrend here on this Broadcom.",
+   "clarity": "clear",
+   "clarity_reason": "Says it is flipping into an uptrend; main idea this week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     648
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed breakdown with a lower wick, higher low remounting the moving averages and a strong Friday close; watching for up and out to the 50-day.",
+   "conviction": "medium",
+   "timestamp": "64:55",
+   "quote": "Let's see if we can go up and out, tag that uh 50 day. So, meta up.",
+   "clarity": "clear",
+   "clarity_reason": "'Meta up' toward the 50-day",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     380.25
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Big V-reversal on SpaceX merger rumors; looking for a higher low over the 200-day and 380.25 and then up.",
+   "conviction": "low",
+   "timestamp": "65:55",
+   "quote": "Not married to the idea cuz this is not fully formed as a trend, but I would be open-minded to higher lows",
+   "clarity": "vague",
+   "clarity_reason": "'Not married to the idea', open-minded to higher lows",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     513.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Clear leader after a ~50% move in five sessions; a higher low over the 513.50 neckline retest is a top long idea for the week.",
+   "conviction": "medium",
+   "timestamp": "66:20",
+   "quote": "If this thing could catch a higher low in here over the neckline retest at 513 50, I think we should keep an open mind to it.",
+   "clarity": "vague",
+   "clarity_reason": "'Keep an open mind' to a higher low, risk framing",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "RKLB",
+   "instrument_quoted": "RKLB",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Flag on the remount of the 50-day with strong relative strength, holding the 8 EMA and prior peak.",
+   "conviction": "low",
+   "timestamp": "69:20",
+   "quote": "you're going to get something that's up. Maybe. Maybe. That's Rocket Lab in a nutshell. Looking for that one higher.",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe. Maybe.' hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANT",
+   "instrument_quoted": "ANT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Day-one unlock of 316M insider shares vs 825M offered (~40% extra supply) makes the IPO a big liquidity event against initial longs.",
+   "conviction": "low",
+   "timestamp": "0:35",
+   "quote": "It seems like a massive liquidity event to me and not in favor of initial longs.",
+   "clarity": "clear",
+   "clarity_reason": "Day-one unlock makes IPO unfavorable for initial longs",
+   "trigger": null
+  }
+ ],
+ "notes": "Weekend show before Nvidia earnings (Tuesday after close) and the Anthropic IPO (\"Thursday or Friday\"); no exact date stated, so listing date Nov 14 (rss, a Saturday) kept. \"Aemet\" (support 189) is a misheard ticker and was not recorded. Other watchlist mentions (APP, ZS, SATS, TLN, BB, FLY, GKOS, GOOGL, XLE, PLTR) were brief and not recorded."
+}

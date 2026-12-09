@@ -64,7 +64,13 @@
    "reason": "SPY broke its downtrend and is building bullish structure; rare pattern stats and Halloween seasonality are bullish.",
    "conviction": "medium",
    "timestamp": "6:00",
-   "quote": "We need to see a clear breakout past 775 for this overall bullish momentum to really continue"
+   "quote": "We need to see a clear breakout past 775 for this overall bullish momentum to really continue",
+   "clarity": "clear",
+   "clarity_reason": "Needs a clear break above 775 for bullish momentum to continue tomorrow toward the ATH",
+   "trigger": {
+    "level": 775,
+    "side": "above"
+   }
   },
   {
    "group": "crypto",
@@ -99,7 +105,10 @@
    "reason": "Daily stair-step pattern at the end of its second step with breakout potential.",
    "conviction": "low",
    "timestamp": "9:00",
-   "quote": "it's at the very end of this second stair step here where we might be getting the breakout potential"
+   "quote": "it's at the very end of this second stair step here where we might be getting the breakout potential",
+   "clarity": "vague",
+   "clarity_reason": "'Might be getting' breakout potential; just keep eyes on it",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -134,7 +143,10 @@
    "reason": "Upside setup tied to Bitcoin coming off its lows.",
    "conviction": "low",
    "timestamp": "8:40",
-   "quote": "I'm looking at Coinbase and strategy to the upside again"
+   "quote": "I'm looking at Coinbase and strategy to the upside again",
+   "clarity": "clear",
+   "clarity_reason": "Setup for tomorrow: looking at Coinbase to the upside again",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -169,7 +181,10 @@
    "reason": "Up 7.5% leading crypto stocks as Bitcoin lifts off its lows.",
    "conviction": "low",
    "timestamp": "8:40",
-   "quote": "I'm looking at Coinbase and strategy to the upside again"
+   "quote": "I'm looking at Coinbase and strategy to the upside again",
+   "clarity": "clear",
+   "clarity_reason": "Setup for tomorrow: looking at Strategy to the upside again",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -204,7 +219,10 @@
    "reason": "Healthcare getting inflows on AI-trade worries, defensive and with good momentum.",
    "conviction": "low",
    "timestamp": "9:50",
-   "quote": "It does have good shorter term momentum, but it's also on the radar for a broader longer term sense"
+   "quote": "It does have good shorter term momentum, but it's also on the radar for a broader longer term sense",
+   "clarity": "vague",
+   "clarity_reason": "Short-term momentum plus longer-term radar; no committed short-term call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -242,7 +260,10 @@
    "reason": "Filled the September gap and is testing/breaking its downtrend, forming a base.",
    "conviction": "medium",
    "timestamp": "11:30",
-   "quote": "coming up to test this recent double top closer to 310 if not even $300 over the next couple to few weeks"
+   "quote": "coming up to test this recent double top closer to 310 if not even $300 over the next couple to few weeks",
+   "clarity": "vague",
+   "clarity_reason": "Target over the next couple to few weeks, condition with no price level",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -277,7 +298,10 @@
    "reason": "Historic Middle East supply disruption not improving.",
    "conviction": "medium",
    "timestamp": "12:30",
-   "quote": "energy companies are going to continue to benefit from this until that changes"
+   "quote": "energy companies are going to continue to benefit from this until that changes",
+   "clarity": "vague",
+   "clarity_reason": "Energy benefits 'until that changes'; no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -312,7 +336,10 @@
    "reason": "Refiners benefiting from the disruption; recent pullback is a buy-the-dip spot.",
    "conviction": "low",
    "timestamp": "12:50",
-   "quote": "it has provided some good buy-the-dip opportunities"
+   "quote": "it has provided some good buy-the-dip opportunities",
+   "clarity": "vague",
+   "clarity_reason": "Describes past buy-the-dip opportunities; no forecast for next session",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -349,7 +376,13 @@
    "reason": "Momentum play.",
    "conviction": "low",
    "timestamp": "13:20",
-   "quote": "If Navitas semiconductor breaks out above $9.30, look for another upside move tomorrow"
+   "quote": "If Navitas semiconductor breaks out above $9.30, look for another upside move tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 9.30, look for another upside move tomorrow",
+   "trigger": {
+    "level": 9.3,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -386,7 +419,13 @@
    "reason": "Momentum play after a 5% gain.",
    "conviction": "low",
    "timestamp": "13:30",
-   "quote": "If CrowdStrike is able to break above $244 resistance, continue watching it up"
+   "quote": "If CrowdStrike is able to break above $244 resistance, continue watching it up",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 244, keep watching it up",
+   "trigger": {
+    "level": 244,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -423,7 +462,13 @@
    "reason": "Rough downtrend over the past week.",
    "conviction": "low",
    "timestamp": "13:40",
-   "quote": "If it breaks down under $67.35, look for another downside move tomorrow"
+   "quote": "If it breaks down under $67.35, look for another downside move tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 67.35, look for another downside move tomorrow",
+   "trigger": {
+    "level": 67.35,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -464,7 +509,10 @@
    "reason": "$1.42M of June 2027 70-strike calls; stock breaking above 52.50-54 resistance on its trend line.",
    "conviction": "medium",
    "timestamp": "15:30",
-   "quote": "I wouldn't be surprised if GitLab can get above 70"
+   "quote": "I wouldn't be surprised if GitLab can get above 70",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't be surprised' above 70, tied to June 2027 calls; long horizon",
+   "trigger": null
   }
  ],
  "notes": "SPY price_at_call derived from \"1.08% off\" the 781.62 ATH. JP Morgan SpaceX target of $500 is an analyst figure, not the hosts' call; not recorded. UNH mentioned in passing."

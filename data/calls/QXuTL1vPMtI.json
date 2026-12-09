@@ -1,0 +1,246 @@
+{
+ "video_id": "QXuTL1vPMtI",
+ "channel": "Click Capital",
+ "title": "The KING Has Fallen...",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Click Capital host",
+ "macro_themes": [
+  {
+   "theme": "Sentiment washout",
+   "view": "VIX ~35 in backwardation, fear & greed at 10 and single-digit breadth signal a leverage-driven flush rather than economic deterioration; the VIX usually tops before the market bottoms."
+  },
+  {
+   "theme": "Tech cheaper than staples",
+   "view": "Tech forward P/E ~15-16 vs staples ~24 is the opposite of 1999; Nvidia at ~9x forward earnings."
+  },
+  {
+   "theme": "New headwinds",
+   "view": "Democratic midterm gains, data-center politics, Anthropic IPO supply, rising cyber attacks and the Jensen Huang chip-diversion story weigh on AI stocks."
+  },
+  {
+   "theme": "Fed",
+   "view": "December hike still ~91% priced; the Fed may signal support if markets keep unraveling."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "US stocks (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Characteristics of a washout; a fire sale for long-term buyers, but the market could still go lower next week.",
+   "conviction": "medium",
+   "timestamp": "17:10",
+   "quote": "we could indeed go lower next week, which again in my opinion, if you got the capital, it's just a massive fire sale on stocks"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 233,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Stock nearly halved from 243 in six weeks, forward P/E 9 with 70%+ expected revenue growth, $230B buyback; bought today and holds to Gecko fair value ~233.",
+   "conviction": "medium",
+   "timestamp": "4:45",
+   "quote": "I bought Nvidia shares today and I plan on holding them until they get back to fair value as shown in Geko here, currently at 233"
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANT",
+   "instrument_quoted": "ANT (Anthropic)",
+   "price_at_call": 88.91,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Fastest-growing company ever (~$81B ARR) but IPOs average a 55% max drawdown in year one; would buy below a $1T market cap, ideally $800-900B, and it could go below $500B.",
+   "conviction": "medium",
+   "timestamp": "10:55",
+   "quote": "If it got below a trillion, even 900 800 billion, that's when I would most likely initiate a position because I do believe in this company."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin / IBIT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     60000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell below $60k into a key support zone with bottoming signals in IBIT and ETH.",
+   "conviction": "low",
+   "timestamp": "15:00",
+   "quote": "I do think we are likely at or very close to a bottom. And I know that's easy to say.",
+   "clarity": "vague",
+   "clarity_reason": "likely near a bottom but 'could indeed go lower next week'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TTWO",
+   "instrument_quoted": "Take-Two Interactive",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "GTA VI made nearly $4B on day one; stock pulled back to its 50-day MA and appears to be accumulating.",
+   "conviction": "low",
+   "timestamp": "22:55",
+   "quote": "could very well resume its uptrend once the market stabilizes"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MP",
+   "instrument_quoted": "MP Materials",
+   "price_at_call": 35,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 48,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Only active US rare earth mine, 15% government stake, insiders buying at ~35 after buying at 53-55; analyst target $48, Gecko fair value $51; China hinting at new export curbs.",
+   "conviction": "medium",
+   "timestamp": "24:55",
+   "quote": "I think once the market stabilizes itself, investors will come back to this stock."
+  }
+ ],
+ "notes": "Anthropic 'opened up at 111.50 yesterday' and Thanksgiving is 'Thursday' next week, so Friday 2026-11-20 from transcript. MP target 48 is an analyst's target the host cites approvingly."
+}

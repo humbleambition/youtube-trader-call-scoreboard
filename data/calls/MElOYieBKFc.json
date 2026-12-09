@@ -1,0 +1,58 @@
+{
+ "video_id": "MElOYieBKFc",
+ "channel": "tastylive",
+ "title": "19 for 19: The Most Consistent Six-Month Stretch in Market History",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Post-midterm seasonality",
+   "view": "Since 1950 the S&P rose in all 19 November-April windows after midterms (avg 14.79%), slightly better under divided government, but it is a framework, not a mechanical forecast."
+  },
+  {
+   "theme": "Path risk",
+   "view": "A positive 6-month outcome can include sharp drawdowns (Dec 2018 -9%), so use defined-risk structures."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "cycles",
+   "reason": "19 of 19 post-midterm Nov-Apr windows positive; gridlock (likely Democratic House) historically slightly stronger.",
+   "conviction": "low",
+   "timestamp": "12:50",
+   "quote": "So, we're not really looking at that negative of a situation around the corner if you're thinking about it in these pure terms."
+  }
+ ],
+ "notes": "'Midterms are tomorrow' (Election Day Nov 3, 2026) places this on Monday Nov 2. He stresses it is not a mechanical forecast, so only a low-conviction medium-term lean is recorded."
+}

@@ -1,0 +1,136 @@
+{
+ "video_id": "8DKBCljf_OA",
+ "channel": "A1 Trading",
+ "title": "Is the AI Trade Collapsing?",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris and Nick (A1 Trading)",
+ "macro_themes": [
+  {
+   "theme": "Sticky inflation / Fed",
+   "view": "PPI came in a bit softer but inflation is still sticky; a December 9 hike is likely."
+  },
+  {
+   "theme": "Weak December seasonality",
+   "view": "Over the last 10 years December has been roughly flat for the S&P; November pulls the Santa rally forward."
+  },
+  {
+   "theme": "Sideways market",
+   "view": "Hyperscaler growth plateauing could leave a market that goes nowhere (10% S&P / 20% Nasdaq peak to trough) like 2015-16."
+  },
+  {
+   "theme": "Nvidia CEO drama",
+   "view": "Jensen's exit is executive drama that doesn't change the fundamentals; talent may be poached."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Plateauing hyperscaler earnings and Fed uncertainty argue for a range-bound, sideways market rather than a strong directional move.",
+   "conviction": "medium",
+   "timestamp": "8:30",
+   "quote": "I just think traders need to be a little bit more prepared for a sideways market."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bought the energy dip; Iran resolution hopes were unrealistic and year-end tax mechanics favor holding YTD winners.",
+   "conviction": "medium",
+   "timestamp": "12:30",
+   "quote": "I do like energy. For example, XLE. I bought the dip on energy. So far this is working well."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Selloff on CEO news plus tax-loss selling looks overdone; sold Dec 18 189 puts and stays a longer-term bull.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "I'm I'm going to continue to be a longer term bull on NVIDIA. I think uh you know, it could get uglier"
+  }
+ ],
+ "notes": "PPI release day and Jensen 'officially resigning yesterday' suggest Fri Nov 13, 2026, but no date or weekday is stated for today; listing date (Nov 18) kept. Options positions (QQQ collar, NQ ratio spread, GLD hedges) are position reports, not recorded as calls. Date from review: 'PPI came a little bit softer ... this morning': October PPI release is Fri Nov 13 (EVENTS)."
+}

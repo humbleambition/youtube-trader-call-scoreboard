@@ -1,0 +1,97 @@
+{
+ "video_id": "rCDrmZWb0uM",
+ "channel": "VRIC Media",
+ "title": "Jon Bey: The World Is Running Out of Time to Secure Uranium Supply",
+ "video_date": "2026-11-23",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "macro_interview",
+ "speaker": "Jon Bey (CEO, Standard Uranium)",
+ "macro_themes": [
+  {
+   "theme": "Uranium price vs equities disconnect",
+   "view": "Spot near $92 and term near $99 are strong, yet uranium equities are down 20-80% on the broader AI/tech risk-off and higher input costs from the Iran war."
+  },
+  {
+   "theme": "Long-term supply gap",
+   "view": "Past 2030-2031 mine supply will not meet nuclear build-out demand from China, Europe and the US goal to quadruple nuclear by 2050."
+  },
+  {
+   "theme": "Data centers need baseload",
+   "view": "Despite political pushback, data centers will need nuclear or gas baseload power."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "U3O8",
+   "instrument_quoted": "uranium spot / term price",
+   "price_at_call": 92,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Term price holding and ticking up to ~$99 signals utilities cannot expect cheap uranium; structural deficit after 2030.",
+   "conviction": "medium",
+   "timestamp": "21:30",
+   "quote": "as that long-term price continues to hold or move up, that's a very positive sign for the nuclear and uranium market"
+  },
+  {
+   "group": "stocks",
+   "ticker": "URA",
+   "instrument_quoted": "uranium equities (sector)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Equities have sold off far more than the commodity; he thinks they may be at or near the bottom with buyers returning (his own financing upsized).",
+   "conviction": "low",
+   "timestamp": "24:15",
+   "quote": "maybe we've hit the bottom right now or we're close to it... start to put some bids in"
+  }
+ ],
+ "notes": "No date stated; listing date used. Guest is CEO of Standard Uranium (talking his own book). Uranium spot has no canonical ticker in the spec; 'U3O8' and 'URA' (sector proxy) used."
+}

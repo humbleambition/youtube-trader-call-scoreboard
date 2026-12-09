@@ -61,7 +61,10 @@
    "reason": "Still above the neutral zone and only 1-1.5% from all-time highs despite the CPI selloff.",
    "conviction": "medium",
    "timestamp": "2:30",
-   "quote": "I actually still think the S&P will have one more push up to 8,000, then I'll start going more bearish on the S&P."
+   "quote": "I actually still think the S&P will have one more push up to 8,000, then I'll start going more bearish on the S&P.",
+   "clarity": "vague",
+   "clarity_reason": "Own words 'neutral to bullish bias' above 7575; one more push to 8000 with no time frame",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -96,7 +99,10 @@
    "reason": "Nasdaq down 4.3% from its high in about seven sessions as the AI trade falters.",
    "conviction": "medium",
    "timestamp": "10:20",
-   "quote": "The Nasdaq very likely topped, especially if the AI trade has topped."
+   "quote": "The Nasdaq very likely topped, especially if the AI trade has topped.",
+   "clarity": "vague",
+   "clarity_reason": "'Very likely topped' is a multi-year top view, not a near-term call",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -134,7 +140,13 @@
    "reason": "Bear flag chopping against major support as yields and the dollar rise.",
    "conviction": "medium",
    "timestamp": "6:00",
-   "quote": "if that breaks, we're going down to this level here on the gold trade, and that's around 3,500 give or take."
+   "quote": "if that breaks, we're going down to this level here on the gold trade, and that's around 3,500 give or take.",
+   "clarity": "clear",
+   "clarity_reason": "Bear flag; if the ~3950 lows break, heads to ~3500",
+   "trigger": {
+    "level": 3950,
+    "side": "below"
+   }
   },
   {
    "group": "metals",
@@ -175,7 +187,10 @@
    "reason": "Closed below trendline confirming breakdown; slowing economy cuts industrial demand; buys physical below 50.",
    "conviction": "high",
    "timestamp": "8:50",
-   "quote": "I think we're still going to 50 or sub-50 on silver."
+   "quote": "I think we're still going to 50 or sub-50 on silver.",
+   "clarity": "clear",
+   "clarity_reason": "'Very likely headed down' to 50-48 after confirmed breakdown",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -249,7 +264,10 @@
    "reason": "Micron broke massive support amid the AI selloff.",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "Micron has broken massive support. It continues to look like it wants to go lower."
+   "quote": "Micron has broken massive support. It continues to look like it wants to go lower.",
+   "clarity": "clear",
+   "clarity_reason": "Broke massive support, 'continues to look like it wants to go lower'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -284,7 +302,10 @@
    "reason": "Beaten-down defensive dividend name benefiting from rotation out of AI.",
    "conviction": "low",
    "timestamp": "4:20",
-   "quote": "Look at Clorox. Over the same 7-day stretch, it's beginning to push up."
+   "quote": "Look at Clorox. Over the same 7-day stretch, it's beginning to push up.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap: Clorox has been pushing up over 7 days",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -319,7 +340,10 @@
    "reason": "Oil holding near highs of the day every session, adding inflation pressure.",
    "conviction": "low",
    "timestamp": "9:40",
-   "quote": "Oil continues to move up."
+   "quote": "Oil continues to move up.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap: oil has kept moving up",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -354,7 +378,10 @@
    "reason": "Dollar surging on hot CPI, pressuring gold.",
    "conviction": "low",
    "timestamp": "5:20",
-   "quote": "The dollar surging today, and this is putting major pressure on gold."
+   "quote": "The dollar surging today, and this is putting major pressure on gold.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap: dollar surging today",
+   "trigger": null
   }
  ],
  "notes": "Recorded on CPI day after the release with cash market open. GDX entry uses top of the 76-80 buy zone. Gold '39.50' read as 3950."

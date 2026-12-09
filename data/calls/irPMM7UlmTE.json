@@ -1,0 +1,471 @@
+{
+ "video_id": "irPMM7UlmTE",
+ "channel": "tastylive",
+ "title": "Markets Brace for Impact With All Eyes on the Fed and Big Tech",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak (tastytrade Macro Money)",
+ "macro_themes": [
+  {
+   "theme": "Consolidation before event risk",
+   "view": "Markets across assets are digesting ahead of a Wednesday-Thursday cluster: Fed, BoC, ECB, BoJ, GDP, PCE and mega-cap earnings."
+  },
+  {
+   "theme": "Fed vs market on hikes",
+   "view": "Fed signals two hikes this year then a standstill; markets price a December hike plus at least one more by April, though that has softened as data edges lower."
+  },
+  {
+   "theme": "Narrow growth",
+   "view": "GDP tracking slid to 3.5%; growth is narrow (AI build-out, defense) while consumer pressure spreads to middle incomes, which could drown out data-center investment."
+  },
+  {
+   "theme": "Earnings in line isn't enough",
+   "view": "In-line earnings have sapped speculative juice; October stocks turned soggy despite strong tech growth."
+  },
+  {
+   "theme": "Dollar weakness",
+   "view": "Euro resilience despite European bond stress reveals underlying dollar weakness; GBP, AUD, CAD breaking out."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (put verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gap-up bounce on steady oil but the downward-sloping dynamic since early October is intact; last week's pattern of an early rebound then a lower default after earnings looks to repeat.",
+   "conviction": "medium",
+   "timestamp": "3:05",
+   "quote": "this move doesn't really have legs to keep going in a meaningful upside break",
+   "clarity": "clear",
+   "clarity_reason": "\"this move doesn't really have legs\"; downtrend intact",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100 (put verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     29000,
+     28700,
+     27500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Shallow bounce off a dense pocket of former lows near 29,000; below ~28,700 an air pocket to ~27,500; downtrend since early October intact.",
+   "conviction": "medium",
+   "timestamp": "3:30",
+   "quote": "A shallow bounce, but ultimately nothing that alters the downward sloping dynamic we've been developing since the beginning of October.",
+   "clarity": "clear",
+   "clarity_reason": "shallow bounce that doesn't alter the downtrend",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "Russell 2000 (put vertical)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     2815,
+     2820
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breakout attempt failed below former support turned resistance near 2815-2820; still holding the trendline lower.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "we're still holding the trend line guiding this move lower",
+   "clarity": "vague",
+   "clarity_reason": "\"at the deciding line\"; trend holding \"for now\"",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold made a key break last week and is digesting; staying short.",
+   "conviction": "medium",
+   "timestamp": "19:35",
+   "quote": "staying on the short side of gold, which seems to be digesting but ultimately seems to have made a key break"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "100 oz silver futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Like gold, silver broke last week; staying short.",
+   "conviction": "medium",
+   "timestamp": "19:50",
+   "quote": "Staying short the silver contract here, the 100 oz silver contract, much the same as with gold."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "USD vs AUD, GBP, EUR, CAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Euro holds its range despite European bond stress; GBP rounding a bottom, AUD and CAD breakouts in place.",
+   "conviction": "medium",
+   "timestamp": "19:45",
+   "quote": "Staying short the dollar against the Aussie, the pound, the euro, the Canadian dollar."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding the bottom of its range by the skin of its teeth; long position with 25 days to expiry.",
+   "conviction": "low",
+   "timestamp": "21:55",
+   "quote": "Still long Bitcoin, which uh frustratingly won't rally but also refuses to break down."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT / 30-year bond futures (call verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bonds consolidating after last week's break higher; position working.",
+   "conviction": "medium",
+   "timestamp": "22:15",
+   "quote": "still on the long side of the bonds... In fact, the bonds are working."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "USO (call verticals)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oil uptrend since early October not unwinding; looking to add on a pullback that holds.",
+   "conviction": "low",
+   "timestamp": "22:30",
+   "quote": "call verticals in USO, looking to maybe add this week if uh we get a little bit of a pullback that holds"
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWZ",
+   "instrument_quoted": "EWZ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Lula's surprise runoff win gapped EWZ down ~26% then ~19-20%, but a right-wing legislature limits him; long Brazil thesis intact.",
+   "conviction": "low",
+   "timestamp": "20:05",
+   "quote": "it doesn't seem like the long Brazil trade we've had on for basically the past year... has been materially changed thematically"
+  },
+  {
+   "group": "stocks",
+   "ticker": "FEZ",
+   "instrument_quoted": "FEZ (Euro Stoxx 50, put vertical)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bond stress in France spreading to Italy and Portugal; still short European stocks.",
+   "conviction": "low",
+   "timestamp": "21:50",
+   "quote": "still short the European markets, the FEZ um ETF there"
+  },
+  {
+   "group": "stocks",
+   "ticker": "XBI",
+   "instrument_quoted": "XBI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Short biotech trade flirting with profit after 20 days, 25 days to go.",
+   "conviction": "low",
+   "timestamp": "22:50",
+   "quote": "still in this short trade on XBI... we'll let it develop here"
+  }
+ ],
+ "notes": "Speaker name transcribed as 'Elias Beeckman'; this is Ilya Spivak's Macro Money. Date: 'start of this week', data begins 'on Tuesday' with Australian CPI, so recorded Monday Oct 26."
+}

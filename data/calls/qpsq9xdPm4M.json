@@ -1,0 +1,231 @@
+{
+ "video_id": "qpsq9xdPm4M",
+ "channel": "Geeks of Finance",
+ "title": "Something Just Changed in the Options Market",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Options gamma positioning",
+   "view": "Largest gamma exposure sits above price (7500 SPX, 680 QQQ), signalling an overextended decline and a pull toward mean reversion into November OPEX."
+  },
+  {
+   "theme": "VIX divergence",
+   "view": "VIX failed to make a higher high while SPX made a lower low, and VIX options show little positioning above 25-35, so vol spikes are being sold."
+  },
+  {
+   "theme": "Negative Nvidia news priced in",
+   "view": "The decline before earnings and amid the Jensen scandal looks to have baked in most bad news; a Jensen return would be upside risk."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7300,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7300
+    ],
+    "resistance": [
+     7500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "SPX tagged 7300 where buyers stepped in at that strike and bounced twice; gamma exposure concentrated at 7500 above, giving some confidence into OPEX week.",
+   "conviction": "low",
+   "timestamp": "0:30",
+   "quote": "hitting this 7300 level today and bouncing a couple of times actually gives us a little bit of confidence heading into this OPEX week",
+   "clarity": "vague",
+   "clarity_reason": "Only 'a little bit of confidence' into OPEX; no firm directional commitment",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 680,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650
+    ],
+    "resistance": [
+     670,
+     680
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Big daily wick where buyers stepped in below 650, post-market up over 1% toward a ~670 open; largest GEX concentration at 680 this week.",
+   "conviction": "low",
+   "timestamp": "1:45",
+   "quote": "this is a potential mean reversion move in the making. We're going to watch this very closely, getting back into this 680 level",
+   "clarity": "vague",
+   "clarity_reason": "'Potential mean reversion move', 'we're going to watch'; hedged",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 27.73,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     25,
+     30,
+     35
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX failed to exceed the Nov 5 high (bearish divergence vs SPX lower low) and options gamma shows no belief in a vol blow-up, so spikes above 25 get sold.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "both of these VIX spikes up here above 25 were immediately sold off and so it looks like that's what's going to be happening tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "Says VIX spikes above 25 get sold and that's what looks to happen tomorrow",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 200,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     200
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Blowout beat with stock up ~5% after hours after falling from 240 to 150; negative news looks baked in and a Jensen return would make 200 the first target.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "We're going to see if this bounce has some staying power and can make it back up to that 200 level by the end of the year."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": 500,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 550,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     500
+    ],
+    "resistance": [
+     550,
+     600
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Near 20% pullback in four sessions is overdone; buyers returned above 500 and gamma suggests consolidation 500-600, so he considers an OTM call debit spread targeting 550-600 by year end.",
+   "conviction": "medium",
+   "timestamp": "7:15",
+   "quote": "I think 550 to 600 is a likely target for the end of the year"
+  }
+ ],
+ "notes": "Date from transcript: Nvidia reported 'after the bell', Anthropic IPO trades Thursday and OPEX Friday => Tuesday Nov 17 (matches the Nov 17 Nvidia call). Recorded after the close."
+}

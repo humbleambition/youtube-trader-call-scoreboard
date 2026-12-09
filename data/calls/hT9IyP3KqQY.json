@@ -1,0 +1,106 @@
+{
+ "video_id": "hT9IyP3KqQY",
+ "channel": "tastylive",
+ "title": "Jeff Holden Says the Earnings Were Great and We're Still Not Bouncing",
+ "video_date": "2026-11-18",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Jeff Holden (SMB Capital)",
+ "macro_themes": [
+  {
+   "theme": "Post-earnings failure to bounce",
+   "view": "Nvidia's earnings were very good and removed worst-case risks, yet the stock and AI names are not bouncing, which 'probably tells us something for now'."
+  },
+  {
+   "theme": "Low valuations not being bought",
+   "view": "Some AI/memory names trade at very low forward PEs but buyers are not stepping in; value-trap risk."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 155,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     153.5,
+     152.5
+    ],
+    "resistance": [
+     155,
+     155.8,
+     161,
+     162
+    ],
+    "invalidation": null
+   },
+   "condition": "only a trade if it holds cleanly above ~155.80; measured-move target 161-162 (pre-market high)",
+   "action": "hold",
+   "entry": 155.8,
+   "stop": 153.5,
+   "method": "technical",
+   "reason": "Long against ~152.5 after strong earnings, but holding below 155 with the market bouncing is concerning; uses VWAP and 9 EMA for direction and calls it a 50/50.",
+   "conviction": "low",
+   "timestamp": "0:00",
+   "quote": "it does feel a little more like a 50/50, you're not going to want to size up."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": 48,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     46,
+     47
+    ],
+    "resistance": [
+     50
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 47,
+   "stop": 46,
+   "method": "technical",
+   "reason": "Sold ~10% off the open through yesterday's low; illustrative reclaim trade buying 47 risking 46 toward 50, with the host saying 56 or 42 by the close would not surprise.",
+   "conviction": "low",
+   "timestamp": "0:08",
+   "quote": "I'll buy $47 risking 46. I'll be targeting you know we call it $50"
+  }
+ ],
+ "notes": "Date: \"day one\" reaction to Nvidia earnings (reported Tue Nov 17 after the close) and \"the IPO tomorrow\" (Anthropic, Nov 19) -> Wednesday 2026-11-18. NVDA trade levels are partly an illustration of his ASET protocol; no committed direction."
+}

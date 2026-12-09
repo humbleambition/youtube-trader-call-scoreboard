@@ -1,0 +1,439 @@
+{
+ "video_id": "vAv3tAU8tlA",
+ "channel": "tastylive",
+ "title": "Tim Knight Thinks the Peak of the AI Bubble May Have Already Passed",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "AI bubble may have peaked",
+   "view": "Damage in CoreWeave, Oracle, semis and memory stocks resembles 2007; a burst would dwarf past bubbles, timing unknown."
+  },
+  {
+   "theme": "Stealth bear market",
+   "view": "About 60% of stocks are down 20%+ from highs while a few mega-caps prop up indices."
+  },
+  {
+   "theme": "Election oil shenanigans",
+   "view": "Iran talk chatter that sank oil should fade once the election passes."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holds aggressive SPY Nov 20 756 puts among 37 shorts; SPY reversed off today's high and is trending lower; would take some profit on weakness tomorrow as post-election vol crush hits.",
+   "conviction": "medium",
+   "timestamp": "0:45",
+   "quote": "We are trending lower. And my stupid plan is probably if if we if we're if we're weak tomorrow and we're really selling off, I'll probably take some of this off.",
+   "clarity": "clear",
+   "clarity_reason": "\"we are trending lower\"; holds SPY puts into tomorrow",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "YM",
+   "instrument_quoted": "Dow (DIA)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "would need to break below the neckline level",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Left shoulder, head and most of a right shoulder of a possible head and shoulders top, though thousands of points from completing.",
+   "conviction": "low",
+   "timestamp": "2:15",
+   "quote": "this could ultimately form a head and shoulders top. It's thousands of points away from doing so"
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLK",
+   "instrument_quoted": "XLK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Damage at CoreWeave, Oracle and hyperscaler spenders resembles 2007's warning signs; the AI bubble peak may already have passed, though it will take months to know.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "it'll be months before we know this for sure. It will be months, but the peak of the AI bubble may have already passed."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Semis channel has broken and SMH continues to break down; he stays short.",
+   "conviction": "medium",
+   "timestamp": "23:45",
+   "quote": "SMH continues to break down. I continue to be short this.",
+   "clarity": "clear",
+   "clarity_reason": "SMH continues to break down, staying short",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "GLD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Right triangle, symmetric triangle and a price gap; precious metals in dreadful shape, so he finally shorted GLD with a stop just above resistance.",
+   "conviction": "medium",
+   "timestamp": "12:45",
+   "quote": "I finally shorted it... So, I shorted my friend gold GLD with a stop uh right above that level there.",
+   "clarity": "clear",
+   "clarity_reason": "shorted GLD",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver and miners are up today but he calls them dead cat bounces in a broken metals complex.",
+   "conviction": "low",
+   "timestamp": "13:15",
+   "quote": "silver is up over 2%, but these are all dead cat bounces.",
+   "clarity": "clear",
+   "clarity_reason": "silver's rise is a dead cat bounce",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell from about 87K to about 77K; chart could go either way but the easier path looks down.",
+   "conviction": "low",
+   "timestamp": "14:30",
+   "quote": "I'm inclined to think it's going to go lower in the next 48 hours as opposed to higher.",
+   "clarity": "clear",
+   "clarity_reason": "\"inclined to think it's going to go lower in the next 48 hours\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 600,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Short; working lower with a breakdown pattern whose measured move points to about 600.",
+   "conviction": "low",
+   "timestamp": "16:15",
+   "quote": "a measured move on this would be like um down to 600, something like that, which would be extraordinary.",
+   "clarity": "clear",
+   "clarity_reason": "short MU working lower, measured move ~600",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Completed an exceptional top pattern on Thursday and kept falling, down almost 8% today; held short.",
+   "conviction": "low",
+   "timestamp": "19:45",
+   "quote": "continuing to to uh fall away from that exceptional top that's formed up in pink... That's what we want to see.",
+   "clarity": "clear",
+   "clarity_reason": "held short, falling from a completed top",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "IEF (7-10y Treasury ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Interest-sensitive ETFs have well-formed tops; IEF is the nicest right triangle top and he is short in size.",
+   "conviction": "medium",
+   "timestamp": "21:00",
+   "quote": "I'm short IEF right here uh in size... that's still a very well-formed right triangle top.",
+   "clarity": "clear",
+   "clarity_reason": "short IEF in size on a right triangle top",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "The steadiest, best-managed company, does nothing but go up; reports this afternoon and a drop would be shocking.",
+   "conviction": "medium",
+   "timestamp": "24:45",
+   "quote": "I fully expect this thing to just sache its way to another lifetime high cuz it's dull.",
+   "clarity": "clear",
+   "clarity_reason": "\"I fully expect this thing to just sashay its way to another lifetime high\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Signs off \"see you on voting day and probably the day after\" and Apple reports \"this afternoon\", so recorded Monday 2026-11-02, the day before the Nov 3 election (weekday implied). Many other short positions (AAOI, Credo, IonQ, IREN, Rocket Lab, KORU, Shopify) mentioned briefly as holdings and skipped."
+}

@@ -112,7 +112,10 @@
    "reason": "Crude bouncing off its uptrend line after a measured pullback; Iran news could lift oil stocks.",
    "conviction": "medium",
    "timestamp": "0:10",
-   "quote": "I'll be watching for ZOM to get a breakout up to 165, if not even past it tomorrow"
+   "quote": "I'll be watching for ZOM to get a breakout up to 165, if not even past it tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "Watching for a breakout up to 165 or past it tomorrow",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -147,7 +150,10 @@
    "reason": "Pullback matches prior pullback depth and sits on the trend line in a multi-month uptrend.",
    "conviction": "medium",
    "timestamp": "0:10",
-   "quote": "if we start to see crude oil make a bounce off of this line over the next two to three trading days or so, I …"
+   "quote": "if we start to see crude oil make a bounce off of this line over the next two to three trading days or so, I …",
+   "clarity": "vague",
+   "clarity_reason": "Only if crude bounces off the trend line over 2-3 sessions; no price level",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -185,7 +191,10 @@
    "reason": "Biotech resilient all year; bouncing off key support; wants retest of 159-160.",
    "conviction": "low",
    "timestamp": "0:11",
-   "quote": "It's on my bullish radar for a potential continuation up"
+   "quote": "It's on my bullish radar for a potential continuation up",
+   "clarity": "vague",
+   "clarity_reason": "'Bullish radar for a potential continuation', 'assuming' momentum holds",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -220,7 +229,10 @@
    "reason": "Recovering after last week's downtrend; TD Cowen buy initiation ($200 PT, analyst's); launch catalyst tomorrow night.",
    "conviction": "medium",
    "timestamp": "0:12",
-   "quote": "I'm looking at SPC-X or SpaceX to the upside yet again."
+   "quote": "I'm looking at SPC-X or SpaceX to the upside yet again.",
+   "clarity": "clear",
+   "clarity_reason": "Setup for tomorrow: looking at SpaceX to the upside again ahead of the launch",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -257,7 +269,13 @@
    "reason": "Momentum play that held up despite late selloff.",
    "conviction": "low",
    "timestamp": "0:15",
-   "quote": "If it breaks out above $11.05, continue watching for another upside push."
+   "quote": "If it breaks out above $11.05, continue watching for another upside push.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 11.05, watch for another upside push",
+   "trigger": {
+    "level": 11.05,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -294,7 +312,13 @@
    "reason": "Momentum continuation setup.",
    "conviction": "low",
    "timestamp": "0:15",
-   "quote": "If ZM breaks out above 9165, continue watching it up as well."
+   "quote": "If ZM breaks out above 9165, continue watching it up as well.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 91.65, keep watching it up",
+   "trigger": {
+    "level": 91.65,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -331,7 +355,13 @@
    "reason": "Fell through $80 support, closed down 4%.",
    "conviction": "low",
    "timestamp": "0:15",
-   "quote": "General Motors really fell through that $80 support range today ... If it breaks down under 7690, continue watching it lower."
+   "quote": "General Motors really fell through that $80 support range today ... If it breaks down under 7690, continue watching it lower.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 76.90, keep watching it lower",
+   "trigger": {
+    "level": 76.9,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",

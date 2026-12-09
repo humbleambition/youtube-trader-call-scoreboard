@@ -1,0 +1,147 @@
+{
+ "video_id": "Az9wFHcp8_g",
+ "channel": "David Lin",
+ "title": "Bond Yields Spike Again: Where Will Stocks, Interest Rates Go? | Peter Boockvar",
+ "video_date": "2026-11-14",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "macro_interview",
+ "speaker": "Peter Boockvar (One Point BFG Wealth Partners), host David Lin",
+ "macro_themes": [
+  {
+   "theme": "Yields trend higher",
+   "view": "Inflation, oil, deficits and AI hyperscaler financing push long rates up over the coming years even after a likely short-term peak near 5.05%."
+  },
+  {
+   "theme": "Fed rate tweaking",
+   "view": "CPI clinched a December hike, but he sees a tweaking cycle and December possibly the last hike given the Fed's sensitivity to AI capex."
+  },
+  {
+   "theme": "Peak AI capex",
+   "view": "2027 likely peak capex; shareholder pressure and data-center moratoriums will slow spending, which would hit GDP and the stock market."
+  },
+  {
+   "theme": "Nvidia after Jensen",
+   "view": "Nvidia remains a strong company but will never be as dominant without Jensen Huang; less aggressive circular financing."
+  },
+  {
+   "theme": "Gold drivers",
+   "view": "Real rates and the dollar drive gold; central bank buying (~320 tons in Q3) remains a support; bottom call put aside after hot CPI."
+  },
+  {
+   "theme": "Tech and the dollar",
+   "view": "Foreign ownership of US tech means a tech selloff could be dollar bearish."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": 5.05,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bearish sentiment at 5.30% produced a contrarian bond rally to 4.85%; now ~5.05% after hot CPI, a probable short-term peak, but persistent inflation and financing needs keep the long-run trend up.",
+   "conviction": "medium",
+   "timestamp": "2:55",
+   "quote": "I think for now we've seen probably a short-term peak in yields, but I think overall rates are going to be trending higher.",
+   "clarity": "clear",
+   "clarity_reason": "probably a short-term peak in yields",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Iran dug in after the election and Red Sea issues persist; inventories need rebuilding.",
+   "conviction": "medium",
+   "timestamp": "19:45",
+   "quote": "this is still going to be an ongoing thing and to me is going to keep a bid under the price of crude oil"
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLP",
+   "instrument_quoted": "Consumer staples stocks",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Beaten-down staples are dirt cheap with fundamentals bottoming and price increases sticking; he is long a bunch of them.",
+   "conviction": "medium",
+   "timestamp": "25:00",
+   "quote": "some of these stocks have gotten so dirt cheap that um we're seeing a bottoming... we're long a bunch of stocks in that space."
+  }
+ ],
+ "notes": "Interview recorded within days of the October CPI release and right after Jensen Huang's resignation (Nov 12); guest's Nov 12 Book Report quoted. No weekday stated, so listing approx 2026-11-14 kept. Gold bottom view withdrawn ('not so sure'), not recorded as a call. About a third of his portfolio in commodities and commodity stocks."
+}

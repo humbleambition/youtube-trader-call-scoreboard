@@ -1,0 +1,70 @@
+{
+ "video_id": "pET062Utzms",
+ "channel": "VRIC Media",
+ "title": "Oil Expert Rory Johnson: Oil Prices Could Drop to $50 — Here's How",
+ "video_date": "2026-10-26",
+ "date_source": "listing",
+ "recorded_when": "unknown",
+ "video_type": "macro_interview",
+ "speaker": "Rory Johnston",
+ "macro_themes": [
+  {
+   "theme": "Iran war oil disruption",
+   "view": "Largest disruption in oil market history drew stocks down at a record pace; Hormuz flows recovered toward ~12-14 mb/d but at $20-30/bbl shipping costs and with renewed attacks."
+  },
+  {
+   "theme": "Diesel crisis",
+   "view": "Diesel above $200/bbl (~double crude) after losing 1-1.5 mb/d of supply from Gulf refinery attacks, Houthi strikes and Ukrainian hits on Russian refineries; it is the main inflation driver."
+  },
+  {
+   "theme": "White House diesel desperation",
+   "view": "The Russia diesel deal and other measures barely move supply; they are midterm messaging."
+  },
+  {
+   "theme": "Post-war outlook",
+   "view": "When the war ends the market returns to surplus, but low inventories keep Brent around $80 through 2027; the deep bear market to $50-60 is more a 2028 story."
+  },
+  {
+   "theme": "Venezuela and shale",
+   "view": "Venezuelan heavy crude widens Canadian heavy differentials by ~$3-4; US shale keeps setting records above $100 and will only peak once prices fall."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Brent crude",
+   "price_at_call": 100,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 80,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Bearish path resumes only once the Iran war ends through a diplomatic resolution, which does not appear imminent",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Near term the volatile war status quo grinds on with very low inventories; once the war ends the structural surplus returns, but restocking keeps Brent near $80 in 2027 and $50-60 likely only by 2028.",
+   "conviction": "medium",
+   "timestamp": "35:30",
+   "quote": "I think that we could very easily end up in a situation where oil, say, hangs out around 80 bucks a barrel um for all of next year"
+  }
+ ],
+ "notes": "No explicit recording date; he refers to Trump's announcement \"two Fridays ago... on the 9th\" of October, suggesting recording around Oct 20-23; listing date kept per spec. Price_at_call 100 is his \"crude just above 100\" remark."
+}

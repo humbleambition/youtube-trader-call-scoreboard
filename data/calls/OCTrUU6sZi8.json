@@ -1,0 +1,224 @@
+{
+ "video_id": "OCTrUU6sZi8",
+ "channel": "Gareth Soloway",
+ "title": "Nvidia (NVDA) Friday Rug Pull Exactly As I Said, Elite + Institutional Share Grab On Insider Info",
+ "video_date": "2026-11-23",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Nvidia shakeout",
+   "view": "Friday 2pm SEC-probe news was a deliberate panic to let big players accumulate; Jensen's reinstatement sent NVDA up 33%."
+  },
+  {
+   "theme": "Rally into Thanksgiving",
+   "view": "Political elites dislike markets falling into Thanksgiving, setting up a rally this week; he remains a midterm bear into January."
+  },
+  {
+   "theme": "Metals at support",
+   "view": "Silver bought physically below 50, 45 and ~41; gold reached his 3,500 target."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7475,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7000,
+     6900
+    ],
+    "resistance": [
+     7450,
+     7500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Panic pierced the 7,000 target to 6,900 into broad technical support; snapback should retrace to the broken trend line \"scene of the crime\" around 7,450-7,500, then watch for renewed selling into January.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "this is where you likely are headed back up to this level around 7450 7500 retrace to the scene of the crime",
+   "clarity": "clear",
+   "clarity_reason": "Likely headed back up to 7450-7500 after snapback",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced from the prior sideways chop zone back to the broken level; expects it to get back above.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "We'll see again if we can puncture through. You should be able to get above, especially",
+   "clarity": "vague",
+   "clarity_reason": "'We'll see if we can puncture through'; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Daily RSI hit 15 on Friday, the most oversold since the 2008 financial crisis, after which markets ripped; he is very long.",
+   "conviction": "medium",
+   "timestamp": "0:07",
+   "quote": "The last time Nvidia was this oversold on the RSI, the fi great financial crisis ... What happened after the financial crisis? Markets ripped.",
+   "clarity": "vague",
+   "clarity_reason": "RSI oversold analogy to 2008, markets ripped later; no short horizon",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": 43.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": 50,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     50
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "In his buy zone between the 1980 and 2011 highs after a panic pierce below 50; bounced ~5% today.",
+   "conviction": "medium",
+   "timestamp": "0:10",
+   "quote": "Now we should trade back to 50/50 will be our first level of resistance",
+   "clarity": "clear",
+   "clarity_reason": "Says silver should trade back to 50",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 3500,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Hit his 3,500 high-pivot target; does not know if the downside is over.",
+   "conviction": "low",
+   "timestamp": "0:10",
+   "quote": "do I know if gold and silver are are bottomed have bottomed officially? ... No"
+  }
+ ],
+ "notes": "Jensen reinstated \"today\", Friday's SEC news, rally \"this week\" into Thanksgiving: Mon Nov 23, 2026."
+}

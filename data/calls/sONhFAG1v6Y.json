@@ -62,7 +62,10 @@
    "reason": "Broke declining trend line after bottoming tail at prior ATH 760.40.",
    "conviction": "medium",
    "timestamp": "2:15",
-   "quote": "triggering what could be a measured move up here guys to $800 and 92 cents."
+   "quote": "triggering what could be a measured move up here guys to $800 and 92 cents.",
+   "clarity": "vague",
+   "clarity_reason": "Inverse H&S not triggered; measured move \"could be\"; no neckline level given",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -100,7 +103,10 @@
    "reason": "New all-time highs after extending away from declining trend line; next resistance ~28,000-28,200.",
    "conviction": "medium",
    "timestamp": "3:15",
-   "quote": "that gets us right here just at 28,000, upwards of 28,200 points for the next key level of resistance"
+   "quote": "that gets us right here just at 28,000, upwards of 28,200 points for the next key level of resistance",
+   "clarity": "vague",
+   "clarity_reason": "Names next resistance after new highs; no committed call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -139,7 +145,10 @@
    "reason": "Stair-stepping but extended; needs consolidation before testing ATH ~670.",
    "conviction": "low",
    "timestamp": "4:15",
-   "quote": "I anticipate more consolidation is needed before we start erupting and pushing up and testing the all-time highs"
+   "quote": "I anticipate more consolidation is needed before we start erupting and pushing up and testing the all-time highs",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates more consolidation before testing highs",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -174,7 +183,10 @@
    "reason": "Moved up too far too fast; due for sideways chop/healthy pullback.",
    "conviction": "low",
    "timestamp": "5:00",
-   "quote": "we likely still are going to be due more sideways chop"
+   "quote": "we likely still are going to be due more sideways chop",
+   "clarity": "clear",
+   "clarity_reason": "\"Likely still due more sideways chop\"",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -209,7 +221,10 @@
    "reason": "Pushed near highs on safe-haven flows from European unrest.",
    "conviction": "low",
    "timestamp": "6:05",
-   "quote": "The dollar is is doing fantastic, too."
+   "quote": "The dollar is is doing fantastic, too.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap: \"the dollar is doing fantastic\", no forecast",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -246,7 +261,10 @@
    "reason": "Bear flag consolidation; wants lower prices near 4,000 to buy.",
    "conviction": "medium",
    "timestamp": "7:40",
-   "quote": "long-term I'm a bull on gold near term I want to see price action come down a little bit more"
+   "quote": "long-term I'm a bull on gold near term I want to see price action come down a little bit more",
+   "clarity": "vague",
+   "clarity_reason": "Wants lower prices to buy; a wish, not a forecast",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -283,7 +301,10 @@
    "reason": "Already broke a head-and-shoulders down; target low $55s; would buy there.",
    "conviction": "low",
    "timestamp": "8:15",
-   "quote": "That's head and shoulder pattern target is actually going to be down in the low range of the $55 price point."
+   "quote": "That's head and shoulder pattern target is actually going to be down in the low range of the $55 price point.",
+   "clarity": "vague",
+   "clarity_reason": "Asks \"which way is silver going to go?\"; H&S target only hoped for",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -320,7 +341,10 @@
    "reason": "Short-term cup and handle around 86,500; big H&S neckline overhead.",
    "conviction": "low",
    "timestamp": "9:00",
-   "quote": "89,543, get above that level with some staying power... and then I'm a buyer"
+   "quote": "89,543, get above that level with some staying power... and then I'm a buyer",
+   "clarity": "vague",
+   "clarity_reason": "Bullish only above 89,543; otherwise watching",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -360,7 +384,10 @@
    "reason": "Bear flag in lower range near term; inverse H&S neckline still intact.",
    "conviction": "low",
    "timestamp": "10:30",
-   "quote": "in the near term US oil does not look like it wants to get there. Next support, 86.90."
+   "quote": "in the near term US oil does not look like it wants to get there. Next support, 86.90.",
+   "clarity": "clear",
+   "clarity_reason": "Near term oil \"does not look like it wants to\" rally; next support 86.90",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -398,7 +425,10 @@
    "reason": "Failed breakdown, bounced back above support; key test at 3.23-3.24.",
    "conviction": "low",
    "timestamp": "11:30",
-   "quote": "the key level to beat for Nat Gas is $3.23."
+   "quote": "the key level to beat for Nat Gas is $3.23.",
+   "clarity": "vague",
+   "clarity_reason": "Names a key level to beat, no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -437,7 +467,10 @@
    "reason": "Weekly H&S target 30.26 nearly hit; sharp drop needs a technical bounce.",
    "conviction": "low",
    "timestamp": "14:15",
-   "quote": "in need of a technical near-term bounce, one that could take price up here to $35. and $0.54."
+   "quote": "in need of a technical near-term bounce, one that could take price up here to $35. and $0.54.",
+   "clarity": "clear",
+   "clarity_reason": "Sharp drop \"in need of a technical near-term bounce\" toward 35.54",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -472,7 +505,10 @@
    "reason": "Broke out; inverse H&S targets ~217, may reverse near 179.49 fib first.",
    "conviction": "medium",
    "timestamp": "16:00",
-   "quote": "an inverse head and shoulders pattern that does and can take price up here to this $217 range."
+   "quote": "an inverse head and shoulders pattern that does and can take price up here to this $217 range.",
+   "clarity": "vague",
+   "clarity_reason": "H&S \"can\" take it to 217 but may reverse at 179; mixed",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -510,7 +546,10 @@
    "reason": "Musk Terafab talks; inverse H&S target at top of channel; RSI 75 extended.",
    "conviction": "medium",
    "timestamp": "17:45",
-   "quote": "there's no reason it can't go up to 530 and 49 cents."
+   "quote": "there's no reason it can't go up to 530 and 49 cents.",
+   "clarity": "vague",
+   "clarity_reason": "\"No reason it can't\" reach 530; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -549,7 +588,10 @@
    "reason": "Inflection point between rising and declining trend lines; leans breakout.",
    "conviction": "low",
    "timestamp": "20:00",
-   "quote": "I'm leaning more it should break out."
+   "quote": "I'm leaning more it should break out.",
+   "clarity": "unverifiable",
+   "clarity_reason": "bias misread: speaker leans bullish (\"should break out\"), extracted neutral",
+   "trigger": null
   }
  ],
  "notes": "Monday 'welcome back from the weekend' -> 2026-10-05 (listing approx 2026-10-06). S&P levels appear SPY-like (760.40 prior ATH). SpaceX near-term 179.49 then pullback expected."

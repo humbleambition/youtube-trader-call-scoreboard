@@ -1,0 +1,144 @@
+{
+ "video_id": "LJwbZAxZWNQ",
+ "channel": "Arete Trading",
+ "title": "The Bears Just Got Crushed. Is the Market Bottom In?",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Short squeeze, not real buying",
+   "view": "Gap-ups trapping shorts drove the rally; defensives were not sold for tech, so no substantial rally signal yet."
+  },
+  {
+   "theme": "Neocloud earnings as stabilizer",
+   "view": "CoreWeave's well-received report (CDS spreads eased) and Nebius tomorrow could stabilize the AI trade."
+  },
+  {
+   "theme": "30-year auction",
+   "view": "Tomorrow's 1pm 30-year auction is an underrated equity catalyst after the 10-year auction marked Tuesday's low."
+  },
+  {
+   "theme": "Nvidia overhang",
+   "view": "Leadership uncertainty at 9% of the semiconductor index stays an overhang until resolved."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / NQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     680
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed over the 200-day but with zero follow-through, overbought on the hourly at the post-midterm island level; moves look like bear rallies/short covering.",
+   "conviction": "medium",
+   "timestamp": "4:50",
+   "quote": "it doesn't mean that we still can't lift. I want to be real clear about that, but you just don't have that umph."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Crushed the last two quarters (+15% each); setup suggests shorts will be uncomfortable after tomorrow morning's earnings, following CoreWeave.",
+   "conviction": "low",
+   "timestamp": "10:00",
+   "quote": "I would think that people that are short this are going to be very uncomfortable tomorrow.",
+   "clarity": "vague",
+   "clarity_reason": "Says shorts uncomfortable, then says he wouldn't be sure",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "COST",
+   "instrument_quoted": "COST",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "$30 special dividend and big buyback, closing near all-time highs; value/defensive names being rewarded.",
+   "conviction": "low",
+   "timestamp": "16:30",
+   "quote": "Those kinds of names are going to be rewarded in this market.",
+   "clarity": "vague",
+   "clarity_reason": "General 'names will be rewarded', no time frame",
+   "trigger": null
+  }
+ ],
+ "notes": "\"We also have Veterans Day, so we don't have the bond market today\", CoreWeave earnings \"last night\", and NBIS earnings / 30-year auction \"tomorrow\" pin Wed Nov 11, after the close."
+}

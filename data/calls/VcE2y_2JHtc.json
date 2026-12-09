@@ -1,0 +1,334 @@
+{
+ "video_id": "VcE2y_2JHtc",
+ "channel": "tastylive",
+ "title": "The Trade That Took the Wind Out of His Sails",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (Slope of Hope) on tastylive",
+ "macro_themes": [
+  {
+   "theme": "Bear-market countertrend rally",
+   "view": "Since the Oct 6 peak the market has made a series of lower highs; today's Anthropic-fueled tech rally is a violent countertrend move that chews up bears."
+  },
+  {
+   "theme": "Anthropic IPO as sell-the-news",
+   "view": "The Anthropic IPO could be the ultimate buy-the-rumor, sell-the-news inflection for the AI bubble; he doubts it does well as a public company."
+  },
+  {
+   "theme": "Precious metals ill",
+   "view": "Gold is breaking its trendline again and could fall to $3,500; silver is more vulnerable."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES continuous contract / SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 7241,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7241
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "The ES pierced its trendline from the April 2025 low, and lower highs since Oct 6 make this a countertrend rally; a renewed fall tests the June low near 7,241. He holds 30 shorts.",
+   "conviction": "medium",
+   "timestamp": "23:50",
+   "quote": "I'll see you here tomorrow and it'll probably be down because we're in toggle mode.",
+   "clarity": "vague",
+   "clarity_reason": "Offhand sign-off quip about 'toggle mode', not a committed call",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / NQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     711.62
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ bounced off its multi-decade wedge line and broke above his red trendline; the risk for bears is a climb to the 711.62 gap, though overhead supply should slow it.",
+   "conviction": "low",
+   "timestamp": "20:20",
+   "quote": "So the risk we're exposed to is a a climb to uh that gap perhaps. That's at 711.62."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Semis show a top, plunge and retrace; if the Anthropic IPO is a sell-the-news event, the next step is a harder fall below last Thursday's lows by around next Friday.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "Let's just fantasize for a minute ... The next step should be a harder fall below the lows we saw on last Thursday.",
+   "clarity": "vague",
+   "clarity_reason": "Framed as 'let's fantasize'; conditional on IPO being sell-the-news",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "After a near-$100 rally Micron shows a top-plunge-retrace; he re-shorted with a stop at the red dashed line.",
+   "conviction": "low",
+   "timestamp": "10:50",
+   "quote": "Micron, um up almost $100. Um kind of an interesting short idea though, not terrible. In fact, I'm in it.",
+   "clarity": "clear",
+   "clarity_reason": "In a Micron short after top-plunge-retrace",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CIEN",
+   "instrument_quoted": "CIEN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ciena has formed a clean right-triangle setup he would consider shorting.",
+   "conviction": "low",
+   "timestamp": "12:30",
+   "quote": "I would certainly consider going into Sienna. Uh this is a really good looking right triangle setup.",
+   "clarity": "vague",
+   "clarity_reason": "Only 'would consider' shorting",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GLW",
+   "instrument_quoted": "GLW",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Corning rallied hard since last Thursday into what he sees as a formidable top.",
+   "conviction": "low",
+   "timestamp": "13:00",
+   "quote": "Uh big big rally since last Thursday, but goodness gracious I don't think it's going to go much higher.",
+   "clarity": "clear",
+   "clarity_reason": "Doesn't think Corning goes much higher",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "GLD / gold continuous contract",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold is back below its broken symmetric triangle and trendline, threatening a horizontal; it could fall to ~3,500, which he sees as about the floor.",
+   "conviction": "medium",
+   "timestamp": "14:40",
+   "quote": "as I've said all year long, we could well bang way down to 3,500 again ... I would be flabbergasted if we got below 3,500",
+   "clarity": "vague",
+   "clarity_reason": "'Could well' fall to 3,500, year-long view",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver is far more vulnerable than gold; if forced to short a precious metal he would pick silver.",
+   "conviction": "low",
+   "timestamp": "14:20",
+   "quote": "if you said you got to short a precious metal, gold or silver ... I would pick silver. Uh, silver looks really uh really nasty and vulnerable.",
+   "clarity": "vague",
+   "clarity_reason": "Relative pick if forced to short; not a timed call",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says it's Veterans Day with the bond market closed and PPI is 'Friday morning', so Wednesday Nov 11 intraday. Other long-term shorts mentioned (ABT, ACN, AZO, IONQ, PLTR, RIVN, SATS, INTU) not recorded as calls; IEF called a terrific long-term setup."
+}

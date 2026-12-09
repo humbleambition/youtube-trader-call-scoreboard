@@ -1,0 +1,354 @@
+{
+ "video_id": "i6y4uQoT4VA",
+ "channel": "tastylive",
+ "title": "Tim Knight Called 736, Hit It, Then Sold Within Seconds of the Top",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Tim Knight",
+ "macro_themes": [
+  {
+   "theme": "Top is in",
+   "view": "Thinks lifetime highs from a month ago are the top; bear markets bring vicious countertrend rallies."
+  },
+  {
+   "theme": "No political rescue",
+   "view": "After the midterm wipeout the president has no incentive to support markets, so no bailouts."
+  },
+  {
+   "theme": "Anthropic IPO",
+   "view": "Predicts the Anthropic IPO may be scuttled in November if conditions stay shaky."
+  },
+  {
+   "theme": "Ignore seasonality",
+   "view": "Post-midterm bullish seasonality should not be relied on."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY / S&P",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": 760,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     760
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off a channel line from the 2009 low; bounce could be just today or extend to below 760 into gaps and overhead supply, but he thinks a top is in.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "Pushing back maybe even as high as um yeah, below 760 on the S&P. I'm fairly confident... maybe the lifetime highs are really in place"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / NQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "NQ broke its uptrend from the trade-war low, which is now resistance; overhead supply, gap and broken trend line cap rallies.",
+   "conviction": "medium",
+   "timestamp": "9:00",
+   "quote": "So, the I think the bearish pattern is set. It's a question of how big will the recovery be."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "IEF (March puts)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New big short in IEF; thinks the bond rally and drop in rates are done (Lennar rolling over as confirmation).",
+   "conviction": "medium",
+   "timestamp": "7:30",
+   "quote": "IEF, which is my my buddy, this is my uh new big short."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE / XOP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Prefers energy longs with today's low as a stop, helped by Trump war talk.",
+   "conviction": "low",
+   "timestamp": "17:10",
+   "quote": "you want a long? I kind of go for energy... we've got a nice I think today's low is a nice easy stop for that.",
+   "clarity": "clear",
+   "clarity_reason": "prefers energy longs now, today's low as the stop",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold held this week instead of sinking to 3,500; ratio charts (S&P/gold) still favor metals over equities.",
+   "conviction": "low",
+   "timestamp": "17:40",
+   "quote": "I think gold is gone from goner to like maybe he'll be okay."
+  },
+  {
+   "group": "stocks",
+   "ticker": "COIN",
+   "instrument_quoted": "COIN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Crypto malaise and a strong bearish pattern; keeping the short even as Nasdaq bounces.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "this is a honey of a pattern. It is a beauty. And I'm sticking with it."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SanDisk",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Already lost two-thirds of its value, so short term could bounce ~200 points, but expects much lower in coming months.",
+   "conviction": "low",
+   "timestamp": "16:20",
+   "quote": "like SanDisk. But short short term, could easily bounce 200 points.",
+   "clarity": "vague",
+   "clarity_reason": "\"could easily bounce 200 points\"; expects much lower later",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "LEN",
+   "instrument_quoted": "LEN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Head and shoulders after a rally from $71 to the mid-90s; thinks rate declines are done.",
+   "conviction": "low",
+   "timestamp": "21:00",
+   "quote": "Uh Lennar turning around down 2 and 2/3% beautiful head and shoulders pattern on that one."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AZO",
+   "instrument_quoted": "AZO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Shorted as a non-tech short; plenty of room above major support.",
+   "conviction": "low",
+   "timestamp": "20:40",
+   "quote": "so far so good on that and plenty of room between present price levels and major support."
+  }
+ ],
+ "notes": "Date from context: jobs report \"today\", biggest nominal drop \"Thursday\"/\"yesterday\", \"3 days after\" midterms, \"rest up this weekend\" -> Friday Nov 6. Tim Knight is \"64%\" committed short with 30 small shorts; also short ACN, LMND, BBWI, INTU (position reports, not separately recorded). Sold 0DTE SPY calls near the top of day."
+}

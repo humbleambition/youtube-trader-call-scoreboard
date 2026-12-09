@@ -1,0 +1,131 @@
+{
+ "video_id": "g0TN6sonENg",
+ "channel": "tastylive",
+ "title": "Nvidia's CEO Resigned and He's Not Buying Any Protection",
+ "video_date": "2026-11-14",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Noe Smith (guest) with tastylive host",
+ "macro_themes": [
+  {
+   "theme": "VIX crash convexity",
+   "view": "The Vega that fuels a VIX explosion was de-risked around Nov 5; a large VIX shock relative to the index decline is not set up, so he is not buying VIX hedges."
+  },
+  {
+   "theme": "Realized vol vs implied",
+   "view": "Realized volatility is high and implieds not high enough, so long gamma carries well; he expects that into next week."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Gut view that the post-resignation selloff is a buying opportunity; PE as low as in years and vol not high relative to events.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "I I probably think it's probably a buying opportunity."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "index (S&P/Nasdaq beta)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Wants to buy the dip in the indexes, where Nvidia is a heavy weight, financing it by selling OTM VIX puts.",
+   "conviction": "low",
+   "timestamp": "0:05",
+   "quote": "I do want to buy this dip, not necessarily specifically in NVIDIA cuz I do typically traffic an index"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX (out-of-the-money puts)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "No conditions for a VIX explosion, but realized vol stays high so VIX should not collapse; sells OTM VIX puts expecting them to carry for about a week and a half.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "I think those will carry in my favor for the next, you know, week and a half or so.",
+   "clarity": "clear",
+   "clarity_reason": "sells OTM VIX puts expecting them to carry for the next week and a half",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded the morning of the Jensen Huang resignation day; \"November 5th... last week\" puts it in the week of Nov 9-13 but no weekday is stated, so the listing date (a Saturday) is kept; actual recording likely Nov 12 or 13."
+}

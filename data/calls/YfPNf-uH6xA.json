@@ -59,7 +59,10 @@
    "reason": "Markets very elevated after a big week; red flags from the bond market; expects pullback risk to outweigh short-term upside.",
    "conviction": "medium",
    "timestamp": "5:00",
-   "quote": "markets are elevated and likely to to to pull back in the short term"
+   "quote": "markets are elevated and likely to to to pull back in the short term",
+   "clarity": "vague",
+   "clarity_reason": "'Could pull back'; admits it could go higher short term",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -94,7 +97,10 @@
    "reason": "Nasdaq down ~1% after an attempted recovery, testing support.",
    "conviction": "low",
    "timestamp": "8:00",
-   "quote": "if it does break the support, we have another leg down."
+   "quote": "if it does break the support, we have another leg down.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on support break, no level",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -129,7 +135,10 @@
    "reason": "Near all-time highs after a big buyback announcement; not a good deal short term but he stays invested long term.",
    "conviction": "low",
    "timestamp": "5:00",
-   "quote": "there's no question in my mind that we could pull back more than we're expected to rally in the short term"
+   "quote": "there's no question in my mind that we could pull back more than we're expected to rally in the short term",
+   "clarity": "vague",
+   "clarity_reason": "Not a good deal at highs; 'could pull back'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -164,7 +173,10 @@
    "reason": "Took profit on a small long and went short on an overbought reversal intraday.",
    "conviction": "low",
    "timestamp": "0:00",
-   "quote": "I closed it out, then I opened up short right now."
+   "quote": "I closed it out, then I opened up short right now.",
+   "clarity": "clear",
+   "clarity_reason": "Opened an intraday MSTR short on an overbought reversal",
+   "trigger": null
   }
  ],
  "notes": "Date inferred: 'this week we have the PCE report', next FOMC 'in 4 weeks and 2 days' (Oct 28) and month-end sale -> Mon 2026-09-28; listing said 09-29. '749' close last week is unclear (possibly QQQ). recorded 9:43am Arizona time."

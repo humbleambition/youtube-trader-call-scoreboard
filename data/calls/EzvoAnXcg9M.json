@@ -1,0 +1,233 @@
+{
+ "video_id": "EzvoAnXcg9M",
+ "channel": "Geeks of Finance",
+ "title": "This Week Could Catch Traders Off Guard",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Anthony and Shawn (Geeks of Finance)",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma regime",
+   "view": "SPX remains in negative gamma exposure at a key 7600 pivot, leaving the market at a big decision point into the election and AMD earnings."
+  },
+  {
+   "theme": "Rising volatility trend",
+   "view": "VIX trend remains higher with strongly positive VIX GEX; respect upside risk while looking for contrarian bottom signs."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7568.96,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7600,
+     7500
+    ],
+    "resistance": [
+     7650,
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Second inside day after Friday's sell-off; below the 50-day EMA at the 2026 pivot near 7600 with negative GEX down below 7500.",
+   "conviction": "medium",
+   "timestamp": "0:25",
+   "quote": "the market is clearly at a big decision point"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     20,
+     18
+    ],
+    "resistance": [
+     22,
+     25,
+     30
+    ],
+    "invalidation": null
+   },
+   "condition": "If VIX gets above 22, momentum move to 25-30 possible; losing 18 could end the spike toward 15-16.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Series of higher lows, highest close since June 10, strongly positive GEX and option activity at 25.",
+   "conviction": "medium",
+   "timestamp": "2:40",
+   "quote": "current trend remains higher for volatility and I think we have to respect that",
+   "clarity": "vague",
+   "clarity_reason": "'Respect the trend' framing with conditional levels both ways",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": 484.47,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     500
+    ],
+    "resistance": [
+     600
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Blowout quarter beating EPS and revenue near 2026 support after a ~150-point selloff; bullish net flows and GEX skewed upside.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "I think AMD is set up relatively well here. We're going to be looking at adding AMD to our portfolio at some point this week",
+   "clarity": "clear",
+   "clarity_reason": "Says AMD is set up well and they plan to add this week",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     675
+    ],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "If QQQ rebounds it must overcome the 700 GEX ceiling; a washout below 675 could be a dip-buy depending on GEX.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Negative GEX, moving averages and Keltner channels pointing down, but oversold so a bounce wouldn't surprise.",
+   "conviction": "medium",
+   "timestamp": "5:45",
+   "quote": "it still looks like QQQ's momentum is to the downside. We do see oversold conditions by a number of metrics, so a bounce wouldn't surprise me"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": 250.74,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     230,
+     250
+    ],
+    "resistance": [
+     275
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Back at the major GEX level with moving averages clustered at 250; positive GEX skewed 250-275; fairly valued at ~253.75 model value.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "some additional consolidation is likely to take place with a slight bias to the upside",
+   "clarity": "vague",
+   "clarity_reason": "Consolidation 'with a slight bias to the upside'",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: 'we don't know the outcome of the elections tonight' = election day Tue Nov 3, 2026; recorded after close with AMD after hours above 500."
+}

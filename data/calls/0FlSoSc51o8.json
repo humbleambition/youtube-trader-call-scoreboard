@@ -1,0 +1,144 @@
+{
+ "video_id": "0FlSoSc51o8",
+ "channel": "CPM Group",
+ "title": "Silver Price Below $50: Can $48 Hold?",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "metals",
+ "speaker": "Jeffrey Christian (CPM Group)",
+ "macro_themes": [
+  {
+   "theme": "Broad deleveraging",
+   "view": "Precious metals are falling with stocks and corporate bonds on worries about higher rates, higher inflation and weaker growth; nothing specific to gold or silver."
+  },
+  {
+   "theme": "Treasury demand",
+   "view": "Demand for US Treasuries is not collapsing; bid-to-cover ratios are high and foreign holdings are at records."
+  },
+  {
+   "theme": "Inflation / PPI",
+   "view": "PPI near 6.5% y/y signals continued high inflation and higher rates, though October month-over-month eased."
+  }
+ ],
+ "calls": [
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold spot",
+   "price_at_call": 3880,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3800,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3871,
+     3800
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Market-wide liquidation on rate and growth worries is pushing gold toward the $3,800 low CPM has flagged; longer term investors should rotate into gold as economic problems mount.",
+   "conviction": "medium",
+   "timestamp": "8:10",
+   "quote": "There are people who are looking at $3,800 as a low. And we're moving in that direction. We still have a longer-term optimistic view",
+   "clarity": "clear",
+   "clarity_reason": "Says gold is moving toward the 3,800 low now",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "December COMEX silver futures",
+   "price_at_call": 49.01,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     48.56,
+     48
+    ],
+    "resistance": [
+     50,
+     50.73
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Silver is volatile around $50 with traders split between $48 holding and the bull market being over; CPM's longer-term view on gold and silver is optimistic.",
+   "conviction": "low",
+   "timestamp": "9:20",
+   "quote": "A lot of people saying, hey, $50 is holding. $48 is a good price. And other people are saying, no, I think that it's going down."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": 5.3,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "PPI-driven inflation pressure and heavy Treasury deficit financing point to higher short and long rates.",
+   "conviction": "medium",
+   "timestamp": "23:00",
+   "quote": "there are inflationary pressures which suggest higher interest rates both on the short end from the Fed ... And on the longer end"
+  }
+ ],
+ "notes": "Host states 'Friday the 13th of November', about 12:06 pm New York. Silver call is both-sides reporting, recorded as mixed. TNX price_at_call is approximate ('around 5.3%' on chart)."
+}

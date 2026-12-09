@@ -57,7 +57,10 @@
    "reason": "Bounce off Nov-wick/May-high range with oversold 15m RSI; BTC priced in gold bottomed after the same ~62-week decline as prior cycles, historically followed by multi-year outperformance vs gold.",
    "conviction": "medium",
    "timestamp": "0:05",
-   "quote": "So Bitcoin, you know, as far as gold is concerned, starting to look a little bit bullish."
+   "quote": "So Bitcoin, you know, as far as gold is concerned, starting to look a little bit bullish.",
+   "clarity": "vague",
+   "clarity_reason": "'Starting to look a little bit bullish'; may flush first",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -92,7 +95,10 @@
    "reason": "Trend line from prior wicks has repeatedly held as support.",
    "conviction": "low",
    "timestamp": "0:10",
-   "quote": "this is the level that I'm expecting some relief for ex uh ETH"
+   "quote": "this is the level that I'm expecting some relief for ex uh ETH",
+   "clarity": "vague",
+   "clarity_reason": "Relief only 'if we continue to fall' to the trend line",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -129,7 +135,13 @@
    "reason": "Big pump piggybacking the ISO 20022 altcoin pump; fading the extension.",
    "conviction": "low",
    "timestamp": "0:11",
-   "quote": "I like a short right around 180."
+   "quote": "I like a short right around 180.",
+   "clarity": "clear",
+   "clarity_reason": "Likes a short around 180 if it pushes up again",
+   "trigger": {
+    "level": 180,
+    "side": "above"
+   }
   },
   {
    "group": "crypto",
@@ -164,7 +176,10 @@
    "reason": "Bearish RSI divergence on the daily (higher price highs, lower RSI highs); among biggest losers.",
    "conviction": "low",
    "timestamp": "0:11",
-   "quote": "We talked about Zcash looking terrible on the daily RSI. These are called bear diversions"
+   "quote": "We talked about Zcash looking terrible on the daily RSI. These are called bear diversions",
+   "clarity": "vague",
+   "clarity_reason": "Refers back to earlier bear divergence; no fresh committed call",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -199,7 +214,10 @@
    "reason": "Limit long orders lower near the Sep 24 wick and nearby wicks as a potential long area; closed most of overnight long for profit.",
    "conviction": "low",
    "timestamp": "0:13",
-   "quote": "So, it's going to be a maybe a nice potential long area for XRP."
+   "quote": "So, it's going to be a maybe a nice potential long area for XRP.",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe a nice potential long area'",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -234,7 +252,10 @@
    "reason": "Major pump into a tradeable hourly trend line.",
    "conviction": "low",
    "timestamp": "0:14",
-   "quote": "But I do like a short if we interact with this level again."
+   "quote": "But I do like a short if we interact with this level again.",
+   "clarity": "vague",
+   "clarity_reason": "Short only if it interacts with an unnamed level",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -269,7 +290,10 @@
    "reason": "Looks like a bear flag while tapping liquidation levels; avoid new positions.",
    "conviction": "low",
    "timestamp": "0:15",
-   "quote": "right now, that's looking like a bear flag. So, you might not want to get into a position on that one"
+   "quote": "right now, that's looking like a bear flag. So, you might not want to get into a position on that one",
+   "clarity": "vague",
+   "clarity_reason": "Looks like a bear flag; advice to avoid positions",
+   "trigger": null
   }
  ],
  "notes": "Date implied: JOLTS and consumer confidence released at 10am today (Tuesday) and 'knocking on the door of October' -> 2026-09-29 (listing approx 2026-09-30); Bitcoin Revealed streams 1:30pm ET. ADA small long mostly closed, HBAR scalp ambiguous -> not recorded. BTC/gold ratio ~20 oz."

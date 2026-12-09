@@ -1,0 +1,297 @@
+{
+ "video_id": "Wa0RmJZETbg",
+ "channel": "TheTechnicalTraders",
+ "title": "Stock Market Warning: The Selloff Is Spreading Fast",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Chris Vermeulen (TheTechnicalTraders)",
+ "macro_themes": [
+  {
+   "theme": "Broad liquidation",
+   "view": "Today was broad distribution with everything sold, a shift from sector rotation to cashing out."
+  },
+  {
+   "theme": "Margin-call cascade",
+   "view": "A break of the Nasdaq low from ~1.5 weeks ago would trigger a new wave of margin calls, dragging gold and silver down too."
+  },
+  {
+   "theme": "Dollar up, yields up",
+   "view": "Rising yields and a bull-flag dollar point to more pressure on stocks, bonds and metals."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the low from about a week and a half ago breaks, new margin calls could make things ugly.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Panic selling inside a downtrend is distribution, not opportunity; Nasdaq down 8.3% from his exit with heavy selling volume; expects the year's gap to fill toward break-even.",
+   "conviction": "medium",
+   "timestamp": "2:50",
+   "quote": "when we see panic selling in a downtrend, that is not an opportunity... sellers are naturally going to step back in.",
+   "clarity": "vague",
+   "clarity_reason": "general downtrend commentary; short-lived bounce allowed, no session-level call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "On-balance volume shows renewed heavy institutional selling after a bounce, pointing to another leg down.",
+   "conviction": "medium",
+   "timestamp": "15:20",
+   "quote": "now we're starting to see on-balance volume picking up speed and we could see another leg down.",
+   "clarity": "vague",
+   "clarity_reason": "'we could see another leg down'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar index",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 105,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bull flag with higher highs/lows; Fibonacci extensions point to ~105 as money flees other currencies.",
+   "conviction": "medium",
+   "timestamp": "6:20",
+   "quote": "The dollar could continue to run to about 105",
+   "clarity": "vague",
+   "clarity_reason": "'could continue to run to about 105'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3600,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3150,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3700,
+     3600,
+     3150
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breaking free below the 61.8% level; top-down measured move and 50% retracement both point to ~3,600, then 3,150.",
+   "conviction": "medium",
+   "timestamp": "17:00",
+   "quote": "that 36 downside target which we've talked about for months is starting to look like we are a few days away from potentially reaching that",
+   "clarity": "clear",
+   "clarity_reason": "3,600 downside target looks 'a few days away'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 39,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 36,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     39,
+     36
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SLV on-balance volume shows retail has not capitulated yet while leveraged AGQ holders have; one more precipitous drop to 39-36 could mark the bottom.",
+   "conviction": "medium",
+   "timestamp": "26:00",
+   "quote": "we might still have one precipitous drop down to 39, 36, maybe it even flushes lower",
+   "clarity": "vague",
+   "clarity_reason": "'might still have one precipitous drop', no time frame",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 15000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed bull-flag breakout and waterfall selling; weekly bear flag could point toward ~15K if support fails; no clean setup.",
+   "conviction": "low",
+   "timestamp": "5:40",
+   "quote": "overall the bias here looks pretty bearish. It looks pretty mixed and it's best to steer clear."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Yields in a bullish environment above a rising 150-day MA; bonds turning lower.",
+   "conviction": "low",
+   "timestamp": "11:40",
+   "quote": "We might continue to see yields push higher, which means bonds are going to move lower.",
+   "clarity": "vague",
+   "clarity_reason": "'might continue to see yields push higher'",
+   "trigger": null
+  }
+ ],
+ "notes": "\"Good evening, investors. It's Monday, November 16th\": 2026-11-16 after close (listing approx 11-15). Gold/silver \"36\"/\"39\" targets read as 3,600 gold and $36/$39 silver."
+}

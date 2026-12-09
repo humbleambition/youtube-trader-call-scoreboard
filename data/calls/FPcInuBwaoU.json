@@ -1,0 +1,333 @@
+{
+ "video_id": "FPcInuBwaoU",
+ "channel": "TheTechnicalTraders",
+ "title": "Markets Are Starting To Stabilize But Its Not Over Yet",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "TheTechnicalTraders host",
+ "macro_themes": [
+  {
+   "theme": "Bounce within a downtrend",
+   "view": "Yesterday's panic selling likely set a short-term pivot low and the AI space is rebounding, but it's still a bounce in a downtrend that needs time to heal."
+  },
+  {
+   "theme": "Rising yields and dollar",
+   "view": "Yields and the dollar may push higher, pressuring stocks and metals."
+  },
+  {
+   "theme": "Defensive rotation",
+   "view": "Money has moved into real estate, dividend, utility and staples names while tech crashed; a reversion is possible."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq up 2% premarket and the trend may shift over the next sessions after panic selling, but it remains a bounce within a downtrend.",
+   "conviction": "low",
+   "timestamp": "1:00",
+   "quote": "overall, it is still just a bounce within a downtrend at this point"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "With yields and the dollar starting to rise, the general market could struggle.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "it looks like we could potentially start to see the general stock market potentially struggle and maybe move down.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'could potentially... maybe move down'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US yields",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "A one-day pop in yields with bond futures starting to roll over.",
+   "conviction": "low",
+   "timestamp": "3:15",
+   "quote": "We might start to see yields move higher. We might see the bond market move lower.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'might start to see yields move higher'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar index",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 105,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     105
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Dollar index up 0.4% and about to break out of a bull flag; a Fibonacci extension points to ~105 (~2.5% higher), which would pressure gold, silver and commodities.",
+   "conviction": "medium",
+   "timestamp": "3:45",
+   "quote": "You can see there's quite a bit of upside potential from where that is today to 105.",
+   "clarity": "vague",
+   "clarity_reason": "'Upside potential' to 105 via Fibonacci, no timing commitment",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "USDCAD",
+   "instrument_quoted": "USD/CAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 1.46,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 1.73,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "The Canadian dollar has collapsed; he is positioned in USD and sees a sharp rally to ~1.46 and a monthly-chart projection to ~1.73-1.74.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "So one US dollar could be back at about a buck 46 very quickly here exchange.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'could be back at 1.46 very quickly'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "A stronger dollar could put pressure on metals; gold gapped up and sold off yesterday within a downtrend.",
+   "conviction": "low",
+   "timestamp": "3:30",
+   "quote": "that could put pressure on metals. We might see metals pull back here.",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'might see metals pull back'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver's rebound is a pause/bear flag within a downtrend until moving averages turn; don't pick bottoms.",
+   "conviction": "low",
+   "timestamp": "6:45",
+   "quote": "this is a pause, a bear flag within a downtrend still until proven otherwise",
+   "clarity": "vague",
+   "clarity_reason": "Bear flag 'until proven otherwise'; no forecast commitment",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 100,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     100,
+     105
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Middle East risk is stalling; oil will probably drift back up into the range toward 100-105 and chop until the conflict resolves, a low-probability trade he avoids.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "we'll probably see the see oil eventually kind of drift right back up into this range up to the 100, potentially back up to 105",
+   "clarity": "vague",
+   "clarity_reason": "Oil 'eventually' drifts up, no short horizon",
+   "trigger": null
+  }
+ ],
+ "notes": "Host states 'Wednesday, November 11th' (Veterans Day). He contradicts himself between a possible trend shift higher and the market struggling; both recorded."
+}

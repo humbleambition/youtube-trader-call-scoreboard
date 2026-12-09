@@ -1,0 +1,58 @@
+{
+ "video_id": "BStVkc3yQu4",
+ "channel": "tastylive",
+ "title": "Nvidia Is Down 37% and Traders Can’t Agree What Happens Next",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "tastylive Signal vs Noise host",
+ "macro_themes": [
+  {
+   "theme": "Post-Jensen valuation reset",
+   "view": "Options traders are pricing succession, export and financing risk into Nvidia's first earnings without Jensen Huang; analysts cut targets but mostly keep bullish ratings."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA options",
+   "price_at_call": 159,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     148.8
+    ],
+    "resistance": [
+     160
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "At-the-ask December 160 and January 180 put buying signals another leg lower after earnings, but the same 160 strike is being sold and analysts still rate it bullish; the host poses both readings without choosing.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "Are the at the ask December and January puts warning that traders still expect another leg lower ... or is the market overpaying for protection"
+  }
+ ],
+ "notes": "Date from context: November 16th expiry options 'traded here today', the December puts traded 'on Friday', and earnings are 'Tuesday night', so Monday Nov 16, intraday. Price_at_call approximate: 148.80 break-even described as roughly 6.5% below spot. Host reports flow both ways and gives no own view."
+}

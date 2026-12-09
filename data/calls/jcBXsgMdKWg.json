@@ -1,0 +1,113 @@
+{
+ "video_id": "jcBXsgMdKWg",
+ "channel": "Figuring Out Money",
+ "title": "Fear Usually Looks Like This",
+ "video_date": "2026-11-18",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Market Mike (Figuring Out Money)",
+ "macro_themes": [
+  {
+   "theme": "Extreme fear",
+   "view": "His sentiment index read 14.5-16, levels last seen in March; three straight distribution days after a 3% drop often mark short-term bottoms, though not in crisis-type volatility."
+  },
+  {
+   "theme": "Midterm-year seasonality",
+   "view": "2026 tracks the 2018 midterm analog; November is near the seasonal bottom area."
+  },
+  {
+   "theme": "Commodities and dollar",
+   "view": "Gold, silver, oil and copper are falling off a cliff while the dollar rises; Fed hiking into commodities rolling over."
+  },
+  {
+   "theme": "Monthly OpEx",
+   "view": "Friday's monthly expiration may free dealer selling pressure and let volatility come in into the holiday weeks."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     729,
+     722,
+     723,
+     721.7
+    ],
+    "resistance": [
+     735,
+     739,
+     743
+    ],
+    "invalidation": null
+   },
+   "condition": "Holding 729 opens a move to 735; through 735 opens 739 and the weekly expected move; below 729 look for 722-723",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "GEX levels for tomorrow: call wall 743, key level 729 with 735 above; bear-strong environment (declining Nasdaq 10-day MA, below gamma flip).",
+   "conviction": "medium",
+   "timestamp": "18:00",
+   "quote": "as long as that can hold, it opens the door to head higher in tomorrow's trading session"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "trade-weighted dollar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Dollar at the upper bound of its year-to-date channel with RSI near overbought and a subtle bearish divergence; looking for consolidation or a pullback.",
+   "conviction": "low",
+   "timestamp": "9:30",
+   "quote": "We've been looking for some sort of consolidation or pullback these last three trading sessions here on the trade-weighted dollar. That's still I'm looking for",
+   "clarity": "vague",
+   "clarity_reason": "looking for consolidation or pullback, still watching to confirm",
+   "trigger": null
+  }
+ ],
+ "notes": "Host states 'Wednesday, November 18th'. Gold, silver, copper, oil and Bitcoin declines are recaps, not forecasts."
+}

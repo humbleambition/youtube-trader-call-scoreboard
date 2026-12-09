@@ -1,0 +1,173 @@
+{
+ "video_id": "88KYyPLQDfk",
+ "channel": "tastylive",
+ "title": "Danielle Shay on How to Spot Earnings Destruction Before It Happens",
+ "video_date": "2026-11-08",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Danielle Shay",
+ "macro_themes": [
+  {
+   "theme": "Put/call ratio bounce",
+   "view": "A put/call ratio above one means too many shorts and can spark a rally, but it needs follow-through from relative-strength leaders."
+  },
+  {
+   "theme": "Earnings destruction",
+   "view": "Stocks that move 1.5-2x the expected move after earnings usually keep falling; avoid buying them."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Worst day of the year yesterday; today's 1.5% bounce is not enough for a short-covering rally without follow-through.",
+   "conviction": "medium",
+   "timestamp": "0:40",
+   "quote": "Nasdaq is up 1.5% which is good, but it's not really good enough for a massive short covering rally."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": 532,
+   "short_term": {
+    "bias": "bullish",
+    "target": 550,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     550
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong daily uptrend with stacked moving averages and a squeeze; bought a 530/550/570 call butterfly targeting prior resistance and heavy open interest at 550; would add near the 50-day.",
+   "conviction": "medium",
+   "timestamp": "3:30",
+   "quote": "I'll take a buy now, and if it falls a little bit further down into this zone at the 50 simple ... that's a spot where I would add",
+   "clarity": "clear",
+   "clarity_reason": "Buying now with a butterfly targeting 550",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MCHP",
+   "instrument_quoted": "MCHP",
+   "price_at_call": 55,
+   "short_term": {
+    "bias": "bearish",
+    "target": 50,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down twice the expected move after earnings on high volume, breaking support zones; puts targeting the prior low near 50.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "the next price target is now going to be this prior low and that's going to come in right around 50.",
+   "clarity": "clear",
+   "clarity_reason": "Next price target the prior low near 50",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Earnings destruction and below the daily 200 SMA.",
+   "conviction": "medium",
+   "timestamp": "2:10",
+   "quote": "Anytime a stock is below that zone, it's pretty much dead to me."
+  }
+ ],
+ "notes": "Recorded the day after \"one of the worst days that we have seen in years\" with a slight bounce (likely Fri Nov 6); no date stated. GOOGL, INTC, SMH discussed as earnings-destruction recaps."
+}

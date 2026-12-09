@@ -1,0 +1,222 @@
+{
+ "video_id": "yzyJGkirnOk",
+ "channel": "Money Making Market",
+ "title": "Everyone screaming \"STOCK MARKET CRASH\"... but they're ignoring this signal",
+ "video_date": "2026-11-03",
+ "date_source": "estimated",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Money Making Market host",
+ "macro_themes": [
+  {
+   "theme": "Huge expected moves",
+   "view": "Implied vol near 25% on SPY and 36% on QQQ prices roughly 1.5-2.4% daily moves around AMD earnings and the election wrap-up."
+  },
+  {
+   "theme": "Trade both cases",
+   "view": "Bear case is more probable on the 2-hour charts, but stay ready for a squeeze; manage risk."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     743.38
+    ],
+    "resistance": [
+     765.32
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "2-hour MACD still negative; the more probable path is a bounce toward the center line that fails and rolls down toward the 743.38 daily expected-move low, though an AMD-driven squeeze through the high would flip it bullish.",
+   "conviction": "low",
+   "timestamp": "6:45",
+   "quote": "the bear case is still the more probable thing to watch for",
+   "clarity": "clear",
+   "clarity_reason": "'the bear case is still the more probable'",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     668.74
+    ],
+    "resistance": [
+     701.82
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "30-minute bullish divergence suggests a 2-hour bounce first; the more probable outcome is that bounce failing toward the weekly expected move by Friday.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "The more probable thing is the bearish one, right?... we have confirmed a 30-minute divergence, which suggests we should be watching for some kind of 2-hour bounce"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 296,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     274.44
+    ],
+    "resistance": [
+     285.14,
+     296
+    ],
+    "invalidation": null
+   },
+   "condition": "if the 30-minute curls up and breaks resistance",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "IWM took out its prior daily high unlike other indices and is tight in its Bollinger Bands, setting up a possible inverse head and shoulders and an explosive move.",
+   "conviction": "low",
+   "timestamp": "15:00",
+   "quote": "I do believe IWM has the opportunity now. If it's able to see that positivity come in, I think it will try to go up and try to beat out that 296.",
+   "clarity": "vague",
+   "clarity_reason": "'if it's able to see that positivity come in' - no price trigger",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held a divergence point forming a potential triple divergence on MACD and RSI and an inverse head-and-shoulders structure; a good AMD print could lift semis.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "this is forming a potential triple divergence and this can lead to a daily move to the upside.",
+   "clarity": "vague",
+   "clarity_reason": "'potential' triple divergence 'can lead to' an up move",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     15.04
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily RSI divergence opens the door to a VIX crush toward 15.04, but MACD has room and vol could keep rising.",
+   "conviction": "low",
+   "timestamp": "16:30",
+   "quote": "we need to consider if the VIX gets crushed here down to that 1504."
+  }
+ ],
+ "notes": "No date or weekday stated; recorded after the close during AMD earnings with election results \"finishing up over the next couple of days\", which suggests Nov 3 or 4; listing date kept. Patreon promo ignored."
+}

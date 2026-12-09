@@ -1,0 +1,133 @@
+{
+ "video_id": "rG2fp6ouhfA",
+ "channel": "Ricky Gutierrez",
+ "title": "Is This The Bottom Of The Market Or A BULL TRAP?",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Markets recover from panic",
+   "view": "S&P and Nasdaq fully recovered last Thursday's sell-off; S&P is 3% from record highs; markets are always looking for a reason to recover."
+  },
+  {
+   "theme": "Concerns remain",
+   "view": "Fed hike, Middle East tensions and oil, AI regulation after the midterms and the Jensen situation are still present."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Intraday slightly overbought after a big recovery; 700 former support likely becomes resistance; trimmed MU and CRWV in case of a pullback.",
+   "conviction": "low",
+   "timestamp": "7:20",
+   "quote": "I do think intraday, just in the shorter time frame, markets are slightly overbought and I do believe that there is some room for pullback, but that's if the selling pressure begins to kick in",
+   "clarity": "vague",
+   "clarity_reason": "Room for pullback only if selling pressure kicks in; no level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 175,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Lagging the recovery at ~175 versus sub-200 before the sell-off, still trading at a discount with uncertainty around Jensen.",
+   "conviction": "low",
+   "timestamp": "5:30",
+   "quote": "So still trading at a discount"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": 800,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Recovered from 650 lows to above 800 (+13% today); trimmed shares bought in the 600s to prepare for a possible pullback.",
+   "conviction": "low",
+   "timestamp": "3:40",
+   "quote": "I trimmed a little bit of it just in case markets do pull back again"
+  }
+ ],
+ "notes": "Host says 'Happy Veterans Day' and 'happy Wednesday', so Nov 11."
+}

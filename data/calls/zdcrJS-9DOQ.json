@@ -1,0 +1,374 @@
+{
+ "video_id": "zdcrJS-9DOQ",
+ "channel": "David Lin",
+ "title": "50% Market Crash In 2027: Investor Called Top, Now Has Dire Warning | Felix Zulauf",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Felix Zulauf (guest) with David Lin",
+ "macro_themes": [
+  {
+   "theme": "AI shakeout, not bust",
+   "view": "The tech sell-off is a normal correction from complacency to fear; AI capex continues but slows in 2027, with earnings problems in late 2027-28."
+  },
+  {
+   "theme": "Roller-coaster 2027",
+   "view": "Medium-term low within weeks, rally into Q1/Q2 possibly to new unconfirmed highs (~8,000 S&P), then a panic decline (S&P -30%, Nasdaq -50%) toward ~5,000, then massive stimulus and ~10,000 by 2029."
+  },
+  {
+   "theme": "Bond yields peaked",
+   "view": "10-year yields hit his 5.25-5.50% buying zone; expects a 150-200bp decline over ~12 months as credit demand, oil (~$60) and inflation fall and central banks return to QE."
+  },
+  {
+   "theme": "Multipolar disorder",
+   "view": "Cyber incidents and conflicts are part of a power struggle as the West loses dominance; more tariffs, sanctions and volatility."
+  },
+  {
+   "theme": "Dollar on borrowed time",
+   "view": "Dollar supported by Fed hikes for now, but a nasty decline next year once stocks fall, bullish for gold."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 5000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7200,
+     7100,
+     6900
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Expected ~10% S&P correction nearly done; medium-term bottom in 6900-7200 within weeks, then a rally into Q1/Q2 to possibly new highs near 8,000, setting up a 30% panic decline later in 2027 toward 5,000.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "My target range was 6900 to 7200 in the S&P. So if you want to work with a ballpark number, it's 7100 or so and we are not very far from that"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     26000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Expected ~15% Nasdaq-100 correction; below 26,000 is a good bottom area, then a rally, then up to a 50% decline in 2027 given market-cap concentration.",
+   "conviction": "medium",
+   "timestamp": "5:30",
+   "quote": "in the Nasdaq below 26,000 will be a good number"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 150,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "His NVDA target of 150 has been reached ahead of the pack due to the Huang news; expects a good bottom there and a reversal higher.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "I think we are going to make a good bottom here in this area around 150 or so and then reverse and go up again",
+   "clarity": "vague",
+   "clarity_reason": "Bottom then reversal over coming weeks; no short-term horizon",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.25,
+     5.5
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Yields hit his 5.25-5.50% high zone; bonds rebounding and he plans to go long 10-year Treasuries, Bunds and JGBs in coming weeks for a 150-200bp yield drop over ~12 months, with bounces along the way.",
+   "conviction": "medium",
+   "timestamp": "26:30",
+   "quote": "I think we could see 150 to 200 basis points for Treasuries, for 10-year Treasuries"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 60,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "No major Middle East escalation or full Hormuz closure expected, so oil declines to ~$60 next year; a bounce over the next two weeks after the Iranian strike on Bahrain would not surprise him.",
+   "conviction": "medium",
+   "timestamp": "29:55",
+   "quote": "the price of oil has not bounced but it may may may be over the next two weeks it has a bounce that would not surprise me at all",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'may may may' bounce over two weeks",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000,
+     3800
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Called the climactic top and a correction to 3,800-4,000; real and nominal yields should soon turn down and the dollar fall next year, bullish for gold; owns a lot of gold.",
+   "conviction": "medium",
+   "timestamp": "35:00",
+   "quote": "Below 4,000 you can buy gold and below 50 you can buy silver and my target points were actually 3,800 and 45 or $44 for silver"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50,
+     45,
+     44
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Buy below $50; correction targets 44-45 nearly reached; falling real yields bullish for precious metals.",
+   "conviction": "medium",
+   "timestamp": "35:10",
+   "quote": "below 50 you can buy silver"
+  },
+  {
+   "group": "metals",
+   "ticker": "GDX",
+   "instrument_quoted": "gold mining stocks",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Accumulating gold mining stocks at what he sees as good levels.",
+   "conviction": "medium",
+   "timestamp": "42:00",
+   "quote": "I'm in the process of accumulating gold mining stocks at the present time. I think they are at a good level."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Fed funds catching up to the 2-year yield supports the dollar a while longer; once stocks decline next year, a nasty dollar decline.",
+   "conviction": "medium",
+   "timestamp": "37:40",
+   "quote": "It will help the the US dollar to stay up a while longer, but I think the US dollar is also on borrowed time."
+  }
+ ],
+ "notes": "Date pinned: 'We're speaking right before Nvidia's earnings... in a few hours' (Nvidia reported Tue Nov 17) -> Tuesday Nov 17, 2026. Title's '50% crash' refers to his Nasdaq scenario for later 2027."
+}

@@ -1,0 +1,260 @@
+{
+ "video_id": "vzWMD7uioew",
+ "channel": "StockedUp",
+ "title": "Nvidia Reinstates Jensen Huang as CEO: Get Ready For Tomorrow",
+ "video_date": "2026-11-23",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (two co-hosts, incl. Mike)",
+ "macro_themes": [
+  {
+   "theme": "Jensen reinstated",
+   "view": "Nvidia's reinstatement of Jensen added ~$3.5T to market value and triggered a Nasdaq futures circuit breaker; he still faces Senate testimony Dec 3."
+  },
+  {
+   "theme": "Bear-market rallies",
+   "view": "Big gap-ups like this have rarely marked bottoms (S&P positive 10 days later only 14.3% of the last seven times); best green days occur in downtrends."
+  },
+  {
+   "theme": "Geopolitics and energy",
+   "view": "Escalation with Iran, Houthi attacks and the Russia-Ukraine war suggest markets underestimate prolonged energy disruption."
+  },
+  {
+   "theme": "Holiday week calendar",
+   "view": "Nov 24 historically bullish (+1.1% avg, 93% positive); Wednesday brings October PCE, GDP and durable goods; markets shut Thursday."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     713.5,
+     705,
+     700
+    ],
+    "resistance": [
+     728
+    ],
+    "invalidation": null
+   },
+   "condition": "Bullish confirmation above 728; a break of 713.50 could send SPY to 705-700 to fill the gap",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY tested its long-term trend line from the 2025 Liberation Day lows; resistance at 728 and support at the 713.50 opening wick.",
+   "conviction": "low",
+   "timestamp": "4:30",
+   "quote": "I would love to see 728 break tomorrow before I become overly bullish... If we see that break, I think that we could start to see spy fall lower towards 705"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA / NVDL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     171.5
+    ],
+    "invalidation": null
+   },
+   "condition": "If NVDA breaks today's high of 171.50, play NVDL for continuation",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Doesn't think the Nvidia pop is done after a 36% day, though a slight pullback is possible; a break of 171.50 would signal continuation.",
+   "conviction": "medium",
+   "timestamp": "9:00",
+   "quote": "if it's able to break its high of the trading day from today at 171.50, I think that NVDL could be awesome to play",
+   "clarity": "clear",
+   "clarity_reason": "Continuation play conditional on breaking today's high of 171.50",
+   "trigger": {
+    "level": 171.5,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CRAK",
+   "instrument_quoted": "CRAK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Top energy ETF in a substantial pullback on a long-term trend line while the market underestimates how long energy disruption from Iran and Russia lasts.",
+   "conviction": "low",
+   "timestamp": "10:00",
+   "quote": "I'm looking at CRAK in this major dip... they're definitely close on the upside radar.",
+   "clarity": "vague",
+   "clarity_reason": "'On the upside radar' watchlist dip idea, no committed short-term direction",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     340
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Watching for a break of a year-long descending channel helped by the FSD V15 release; shares or cash-secured puts near 340, as a swing trade that may take time.",
+   "conviction": "low",
+   "timestamp": "10:45",
+   "quote": "I like Tesla for a potential break here, but just realize that it's more of a swing trade and it will take some time"
+  },
+  {
+   "group": "stocks",
+   "ticker": "XBI",
+   "instrument_quoted": "XBI / IBB",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Biotech rebounded with XBI back above old support and IBB holding support; real long-term innovation potential and less hype than other sectors.",
+   "conviction": "low",
+   "timestamp": "12:15",
+   "quote": "I think that biotechnology stocks have a lot to gain as their as technology just continues to improve"
+  },
+  {
+   "group": "stocks",
+   "ticker": "GPN",
+   "instrument_quoted": "GPN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 97.5,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$13.6M bought in June 17, 2027 97.5-strike calls as the stock breaks a long-term downtrend from 2021.",
+   "conviction": "low",
+   "timestamp": "13:45",
+   "quote": "with it breaking that longer-term downtrend, it has some good potential to continue up into 2027"
+  }
+ ],
+ "notes": "Date from transcript: Jensen reinstated 'today' and 'tomorrow' is November 24th => Monday Nov 23; recorded after the close. 97.5 for GPN is the call strike, not a stated target."
+}

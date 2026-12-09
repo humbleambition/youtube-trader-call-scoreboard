@@ -1,0 +1,144 @@
+{
+ "video_id": "nbUlTRaqsuY",
+ "channel": "tastylive",
+ "title": "Why He Says the IPO Matters More Than Earnings",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (guest) with Jamal",
+ "macro_themes": [
+  {
+   "theme": "AI bubble deflating",
+   "view": "Longer-term breaks in semiconductors reflect the AI bubble starting to deflate; Anthropic's IPO will matter more than Nvidia earnings."
+  },
+  {
+   "theme": "Anthropic IPO",
+   "view": "Expects a SpaceX-like pattern: strong open and a day or two of follow-through, then selling."
+  },
+  {
+   "theme": "Post-election policy",
+   "view": "With the election past, the political impetus to prop up markets is gone."
+  },
+  {
+   "theme": "Catalyst-heavy week",
+   "view": "Nvidia earnings, VIX expiration, options expiry and a Trump-Xi meeting this week."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "ES reversed after three days pressing an overhead-supply zone; the broken support opens more weakness.",
+   "conviction": "medium",
+   "timestamp": "4:55",
+   "quote": "in the short term the support we have seen in the likes of the ES which has been broken kind of opens things up to uh to more uh to more weakness",
+   "clarity": "clear",
+   "clarity_reason": "Broken support opens more weakness short term",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     62000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell from ~87k to 62k and looks very oversold; a $10k rally would not break the bearish setup.",
+   "conviction": "medium",
+   "timestamp": "6:20",
+   "quote": "Bitcoin could easily rally $10,000, and I mean that, $10,000 from here without breaking anything about its bearish setup",
+   "clarity": "vague",
+   "clarity_reason": "'Could easily rally' while setup stays bearish; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "COIN",
+   "instrument_quoted": "COIN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Covered the Coinbase short because Bitcoin is so battered; still a sensational bearish chart long term.",
+   "conviction": "medium",
+   "timestamp": "6:55",
+   "quote": "Long term, I still think it's a sensational uh bearish chart"
+  }
+ ],
+ "notes": "Date pinned: Nvidia earnings 'tomorrow' (Tue Nov 17) and 'yesterday when we did pop on the futures' (Sunday) -> Monday Nov 16, 2026. Skipped the Anthropic IPO view (pre-IPO, no ticker) and a SpaceX 'not well positioned short term' remark (ticker not given)."
+}

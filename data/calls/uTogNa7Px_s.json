@@ -1,0 +1,96 @@
+{
+ "video_id": "uTogNa7Px_s",
+ "channel": "tastylive",
+ "title": "Three Signals Pointing Back Toward All-Time Highs",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive host (Options Math Check)",
+ "macro_themes": [
+  {
+   "theme": "Midterm sweep not bearish",
+   "view": "A Democratic sweep flipped from a 2% overnight Nasdaq drop to a broad rally; S&P has been higher a year after every midterm since 1950."
+  },
+  {
+   "theme": "8,200 year-end",
+   "view": "Probability of SPX at 8,200 by year end (old Tom Lee call) rose from about 5% to 7-8%."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "After a Democratic sweep, vol futures crushed back into contango, crude oil fell 8.5% with backwardation gone, equal-weight RSP is at all-time highs and 73% of S&P stocks are above their 50-day; points to a calmer market that wants to rally.",
+   "conviction": "low",
+   "timestamp": "1:00",
+   "quote": "I think this is looking like, at least right now, maybe a recovery to all-time highs.",
+   "clarity": "vague",
+   "clarity_reason": "\"at least right now, maybe a recovery to all-time highs\"",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX futures (/VX)",
+   "price_at_call": 17.76,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Front VX contract crushed over 10% to 17.76 with healthy contango through M27, read as calm returning (recap of today).",
+   "conviction": "low",
+   "timestamp": "1:30",
+   "quote": "10% over 10% crush in the X contract, the nearest one, down to 1776."
+  }
+ ],
+ "notes": "Opens \"Last night, Democrats swept both chambers\" and refers to \"yesterday pre-election\", so recorded the day after the Nov 3 election: Wednesday 2026-11-04 (3 days before listing estimate). No weekday said; date from the election context."
+}

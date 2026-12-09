@@ -1,0 +1,265 @@
+{
+ "video_id": "9ju3m-SxK8Y",
+ "channel": "StockedUp",
+ "title": "It’s About To Get A Lot Crazier From Here…",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Mike and Tom)",
+ "macro_themes": [
+  {
+   "theme": "Iran",
+   "view": "Trump says no new strike; oil collapsed on hopes of a deal, though he has reversed before."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "November to April is historically strongest, especially in midterm years; November has been green 78.9% of the time since 1950."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     750,
+     745,
+     740
+    ],
+    "resistance": [
+     755,
+     756
+    ],
+    "invalidation": null
+   },
+   "condition": "Bearish if SPY falls under 750; a break back above 755-756 would be a significant bullish shift",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY is in a falling channel testing Friday's low at 750; strong midterm-year seasonality supports the medium term.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "If we see the SPY fall under this, I think that it would be an extremely large warning sign in the short term",
+   "clarity": "clear",
+   "clarity_reason": "SPY under 750 is a large short-term warning sign",
+   "trigger": {
+    "level": 750.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "VG",
+   "instrument_quoted": "VG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Selloff on Iran-deal optimism and Russian gas talk is an opportunity; LNG exports to markets in need.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "I'm looking at the stock in an upward sense, but it's also a broader upside sense. It doesn't have to rise only tomorrow."
+  },
+  {
+   "group": "stocks",
+   "ticker": "FLUT",
+   "instrument_quoted": "FLUT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Strong price action with DraftKings; big-money buyer of June 2027 95 calls; earnings Wednesday.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "I'm still going to be looking for another good rise tomorrow... I'm looking at this one for a move tomorrow specifically.",
+   "clarity": "clear",
+   "clarity_reason": "\"looking for another good rise tomorrow\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "BSX",
+   "instrument_quoted": "BSX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     40,
+     42
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "About 60% off highs in healthcare, which is receiving rotation flows away from AI names.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "So BSX is on my upside radar."
+  },
+  {
+   "group": "stocks",
+   "ticker": "TEM",
+   "instrument_quoted": "TEM (Tempus AI, heard as 'Tempest')",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     60
+    ],
+    "resistance": [
+     80
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong Q3 (revenue +23%), bounce off the $60 support after testing a major uptrend; low correlation to SPY.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "I'm going to keep watching it to the upside, at least in the immediate short term... especially if it can rebreak back above $80 tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "watching it higher in the immediate short term, confirmation above 80",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SDRL",
+   "instrument_quoted": "SDRL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 45,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     45,
+     38
+    ],
+    "resistance": [
+     54.5,
+     55
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$400K buyer of Jan 2027 45 puts; rejection at the $54.50-55 resistance and weaker than peers; energy profit-taking possible.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "I'm going to be watching SDRL to potentially drop back down at least to this $45 support range."
+  }
+ ],
+ "notes": "Date from 'midterm elections are tomorrow' and Iranian diplomat 'on Monday' = Mon Nov 2, 2026. BSX $40-42 support as stated, may actually refer to VG (the next speaker ties VG to the $40 range). PLTR/AAPL/AMD mentioned only as stocks to watch."
+}

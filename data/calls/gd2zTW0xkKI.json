@@ -72,7 +72,13 @@
    "reason": "Monthly inside bar in an uptrend favors upside breakout; weekly hammer reclaimed anchored VWAPs; monthly bull-flag measured move ~850, expected move 790, round number 800.",
    "conviction": "medium",
    "timestamp": "0:09",
-   "quote": "If that's the case and we can go sideways and then go up and out over 774.85, then the all-time high retest is the target."
+   "quote": "If that's the case and we can go sideways and then go up and out over 774.85, then the all-time high retest is the target.",
+   "clarity": "clear",
+   "clarity_reason": "Up and out over 774.85 targets the all-time high retest",
+   "trigger": {
+    "level": 774.85,
+    "side": "above"
+   }
   },
   {
    "group": "indices_futures",
@@ -115,7 +121,10 @@
    "reason": "New all-time high from a monthly bull-flag breakout with strong monthly bar; weekly higher low; expected move skewed up. 800 within striking distance in October.",
    "conviction": "high",
    "timestamp": "0:18",
-   "quote": "So, 800 Qs could be the monthly measured move that we're looking for in the upward direction."
+   "quote": "So, 800 Qs could be the monthly measured move that we're looking for in the upward direction.",
+   "clarity": "clear",
+   "clarity_reason": "Bullish while QQQ holds 734.25 after the monthly bull-flag breakout",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -159,7 +168,10 @@
    "reason": "Long small caps from near capitulatory lows, betting on midterm-year rates topping; but still a daily downtrend, so playing a counter-trend bounce into a weekly lower high and trimming aggressively near 290-292.50.",
    "conviction": "medium",
    "timestamp": "0:26",
-   "quote": "I'm technically long just to be transparent. I'm long small caps from pretty close to the lows actually."
+   "quote": "I'm technically long just to be transparent. I'm long small caps from pretty close to the lows actually.",
+   "clarity": "clear",
+   "clarity_reason": "Long small caps for a counter-trend bounce toward 287-292",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -229,7 +241,10 @@
    "reason": "Long TLT via short puts off the lows expecting rates to top, but Friday's weak close questions whether the low is in.",
    "conviction": "low",
    "timestamp": "0:32",
-   "quote": "I'm I'm long via short puts TLT off the lows and whatnot, but why are we back here?"
+   "quote": "I'm I'm long via short puts TLT off the lows and whatnot, but why are we back here?",
+   "clarity": "vague",
+   "clarity_reason": "Long via short puts but questions whether the low is in",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -266,7 +281,10 @@
    "reason": "Semis leading; continuation out of a flag, could revisit all-time high soon.",
    "conviction": "medium",
    "timestamp": "0:38",
-   "quote": "any higher lows basically over 610 the breakout point look really good."
+   "quote": "any higher lows basically over 610 the breakout point look really good.",
+   "clarity": "clear",
+   "clarity_reason": "Semis leading; higher lows over 610 'look really good'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -301,7 +319,10 @@
    "reason": "Back at all-time highs; host long from ~222.",
    "conviction": "medium",
    "timestamp": "0:57",
-   "quote": "Let's see if we can't rocket into blue skies."
+   "quote": "Let's see if we can't rocket into blue skies.",
+   "clarity": "clear",
+   "clarity_reason": "Long; 'let's see if we can't rocket into blue skies'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -336,7 +357,10 @@
    "reason": "Building higher lows up the right side of the range.",
    "conviction": "medium",
    "timestamp": "0:58",
-   "quote": "I like this Microsoft chart for higher."
+   "quote": "I like this Microsoft chart for higher.",
+   "clarity": "clear",
+   "clarity_reason": "'I like this Microsoft chart for higher'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -373,7 +397,10 @@
    "reason": "Wants to be bullish on AI infrastructure but price action is poor.",
    "conviction": "low",
    "timestamp": "0:58",
-   "quote": "I want to be bullish Amazon, but the price action's making it incredibly difficult to do so."
+   "quote": "I want to be bullish Amazon, but the price action's making it incredibly difficult to do so.",
+   "clarity": "vague",
+   "clarity_reason": "'Want to be bullish' but price action makes it difficult",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -408,7 +435,10 @@
    "reason": "Kill bar Thursday, stuck in chop; would avoid until earnings.",
    "conviction": "low",
    "timestamp": "0:59",
-   "quote": "wouldn't touch that with a 10-ft pole for now."
+   "quote": "wouldn't touch that with a 10-ft pole for now.",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't touch that'; avoidance, not a forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -443,7 +473,10 @@
    "reason": "Rolling top / unclear structure; not tradeable.",
    "conviction": "low",
    "timestamp": "0:58",
-   "quote": "Don't like Apple. I don't think there's anything to do here."
+   "quote": "Don't like Apple. I don't think there's anything to do here.",
+   "clarity": "vague",
+   "clarity_reason": "'Nothing to do here'; no forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -478,7 +511,10 @@
    "reason": "Under overhead supply and declining 50/200-day, though a higher low.",
    "conviction": "low",
    "timestamp": "0:59",
-   "quote": "It's not my favorite chart."
+   "quote": "It's not my favorite chart.",
+   "clarity": "vague",
+   "clarity_reason": "'Not my favorite chart'; no direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -515,7 +551,10 @@
    "reason": "High tight flag near all-time highs.",
    "conviction": "medium",
    "timestamp": "1:00",
-   "quote": "I think Meta's got a date with the all-time high in the near term future."
+   "quote": "I think Meta's got a date with the all-time high in the near term future.",
+   "clarity": "clear",
+   "clarity_reason": "'Date with the all-time high in the near term'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -552,7 +591,10 @@
    "reason": "Base with higher lows over rising MAs after strong earnings; seems a matter of time before higher.",
    "conviction": "medium",
    "timestamp": "1:01",
-   "quote": "I'm watching 1107 on MU."
+   "quote": "I'm watching 1107 on MU.",
+   "clarity": "vague",
+   "clarity_reason": "Just watching 1107 as a breakout trigger; no committed view",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -589,7 +631,10 @@
    "reason": "Long from the 50-day; strong Friday close reclaimed range low.",
    "conviction": "medium",
    "timestamp": "1:01",
-   "quote": "I want to hold this thing for higher at this point."
+   "quote": "I want to hold this thing for higher at this point.",
+   "clarity": "clear",
+   "clarity_reason": "'I want to hold this thing for higher'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -624,7 +669,10 @@
    "reason": "5 ATRs extended from 50-day after three big up weeks; flag at highs but weak breakout.",
    "conviction": "low",
    "timestamp": "1:02",
-   "quote": "I think AMD wants to go sideways a little bit longer."
+   "quote": "I think AMD wants to go sideways a little bit longer.",
+   "clarity": "clear",
+   "clarity_reason": "'AMD wants to go sideways a little bit longer'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -661,7 +709,10 @@
    "reason": "Needs time to build a new range.",
    "conviction": "low",
    "timestamp": "1:04",
-   "quote": "Intel, another culprit that needs some time."
+   "quote": "Intel, another culprit that needs some time.",
+   "clarity": "vague",
+   "clarity_reason": "'Needs some time'; no clear direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -698,7 +749,10 @@
    "reason": "Balanced range.",
    "conviction": "low",
    "timestamp": "1:04",
-   "quote": "I wouldn't look to get that active in this range yet."
+   "quote": "I wouldn't look to get that active in this range yet.",
+   "clarity": "vague",
+   "clarity_reason": "Range-bound; wouldn't get active yet",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -735,7 +789,10 @@
    "reason": "Cybersecurity strong; emerging from a basin.",
    "conviction": "low",
    "timestamp": "1:05",
-   "quote": "if this wants to wick into the eight and continue to build out a higher low over this... 397"
+   "quote": "if this wants to wick into the eight and continue to build out a higher low over this... 397",
+   "clarity": "vague",
+   "clarity_reason": "'If this wants to' build a higher low; not buyable yet",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -772,7 +829,13 @@
    "reason": "Bull flag against MAs over a left-side peak; cyber strong.",
    "conviction": "medium",
    "timestamp": "1:05",
-   "quote": "Looking for some upside on NET headed into the early stages of this week to play it as a bull flag."
+   "quote": "Looking for some upside on NET headed into the early stages of this week to play it as a bull flag.",
+   "clarity": "clear",
+   "clarity_reason": "Looking for upside early this week over 354 as a bull flag",
+   "trigger": {
+    "level": 354,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -807,7 +870,10 @@
    "reason": "Software leader basing near highs after ignition move.",
    "conviction": "low",
    "timestamp": "1:06",
-   "quote": "Frog looks good."
+   "quote": "Frog looks good.",
+   "clarity": "vague",
+   "clarity_reason": "'Looks good'; a higher low 'could be' a long",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -844,7 +910,13 @@
    "reason": "Tightness over moving-average cluster, higher lows.",
    "conviction": "low",
    "timestamp": "1:07",
-   "quote": "If breakouts are going to be rewarded through 249, that looks pretty good to me."
+   "quote": "If breakouts are going to be rewarded through 249, that looks pretty good to me.",
+   "clarity": "clear",
+   "clarity_reason": "Breakout through 249 looks good, targets left-side peak",
+   "trigger": {
+    "level": 249,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -881,7 +953,13 @@
    "reason": "Bull flag, though Friday close weak.",
    "conviction": "low",
    "timestamp": "1:07",
-   "quote": "ALAB looks pretty damn good uh in this little bull flag."
+   "quote": "ALAB looks pretty damn good uh in this little bull flag.",
+   "clarity": "clear",
+   "clarity_reason": "Bull flag 'looks pretty damn good'; look below and fail of 341.5 then up",
+   "trigger": {
+    "level": 341.5,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -920,7 +998,13 @@
    "reason": "Bought off 334; flat-top base breakout setup.",
    "conviction": "low",
    "timestamp": "1:08",
-   "quote": "it's through the flat top base at 347.50 and see if we can't go back up here."
+   "quote": "it's through the flat top base at 347.50 and see if we can't go back up here.",
+   "clarity": "clear",
+   "clarity_reason": "Long through the flat-top base at 347.50",
+   "trigger": {
+    "level": 347.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -957,7 +1041,13 @@
    "reason": "Tight base with higher lows over MAs.",
    "conviction": "low",
    "timestamp": "1:08",
-   "quote": "can we go up and out through this 285?"
+   "quote": "can we go up and out through this 285?",
+   "clarity": "clear",
+   "clarity_reason": "Long up and out through 285",
+   "trigger": {
+    "level": 285,
+    "side": "above"
+   }
   }
  ],
  "notes": "Weekend Show after Friday Oct 2, 2026 NFP (host references Thursday as 2026-10-01); exact recording day not stated, approx_date 2026-10-04 kept. Index levels quoted in SPY/QQQ/IWM ETF units. Final idea '10B' (trigger 37.20, read as '3720') is a garbled ticker and was not recorded. 'Light' = LITE and 'Coherent' = COHR mentioned in passing; PENG and APLD only as earnings watch. Sector ETFs (IGV, XLU, XLF, etc.) commentary not recorded as calls except SMH."

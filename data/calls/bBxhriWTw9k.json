@@ -1,0 +1,145 @@
+{
+ "video_id": "bBxhriWTw9k",
+ "channel": "tastylive",
+ "title": "Todd Horowitz Is Dead Bearish and Waiting to Sell Into the Next Rally",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Todd Horowitz (with Jermal Chandler, tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Overvalued market, warning signs",
+   "view": "Valuations remain too high; a 50bp December hike, rising consumer delinquencies, a strong 'fear' dollar and copper falling below $6 point to a breakdown, possibly a 2018-style Black Christmas."
+  },
+  {
+   "theme": "Anthropic IPO",
+   "view": "Anthropic may struggle to reach its target price and could disappoint like Facebook's IPO, pushing markets lower after Nvidia."
+  },
+  {
+   "theme": "Gold in no-man's land",
+   "view": "Gold is a long-term buy but a trading sell near $4,000, with a likely bottom around $3,600."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Down almost 40% from its highs and oversold, Nvidia should get a short-covering rally beyond its 8-9% expected move whatever the earnings news; he holds a risk reversal for tomorrow.",
+   "conviction": "medium",
+   "timestamp": "0:50",
+   "quote": "I think it goes outside the range and the expected move is around 8 9%. I think it pops out of that expected move to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "Expects NVDA to pop above its expected move on earnings",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100 futures",
+   "price_at_call": 27200,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 26000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     27000,
+     26000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Expects a 'rip your face off' rally on Nvidia earnings (possibly 400-500 NQ points after the close) to be sold, with the Nasdaq breaking down to ~26,000 by year end on valuations and macro warning signs.",
+   "conviction": "medium",
+   "timestamp": "3:40",
+   "quote": "I think we have a a rip your face off rally coming off this Nvidia news. And then I think we look for a spot to sell ... Nasdaq by the end of the year to be in the uh in the $26,000 range.",
+   "clarity": "clear",
+   "clarity_reason": "Expects a 'rip your face off' rally on the Nvidia news before selling",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3600,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3600
+    ],
+    "resistance": [
+     4000
+    ],
+    "invalidation": null
+   },
+   "condition": "Buyer above 4,000 if it shows strength; seller on a breakdown with a cover near 3,600.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "After a 30% fall from the highs gold is 'in the middle of nowhere'; the break of 4,000 put 3,500-3,600 in play, where he expects a bottom.",
+   "conviction": "medium",
+   "timestamp": "10:20",
+   "quote": "it'll find a bottom, and I think that bottom will probably come in probably around 3,600 ... But here we're kind of in the middle of wishy washy of nowhere."
+  }
+ ],
+ "notes": "Date from context: 'Nvidia earnings after the close' today (Nvidia reports Tuesday), with the FAA shutdown 'Friday' and banks 'yesterday', so Tuesday Nov 17 intraday. NQ price_at_call from host: 'only 200 points above 27k'. Horowitz also says the Nasdaq could move 400-500 points either way after the close but he thinks upside."
+}

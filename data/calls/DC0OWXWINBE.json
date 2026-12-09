@@ -1,0 +1,101 @@
+{
+ "video_id": "DC0OWXWINBE",
+ "channel": "Sean Foo",
+ "title": "Jensen Huang BACK as Nvidia CEO after Trump Intervenes; China Dumps $26.8B US Bonds",
+ "video_date": "2026-11-23",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "macro_interview",
+ "speaker": "Sean Foo",
+ "macro_themes": [
+  {
+   "theme": "AI build-out fragility",
+   "view": "Nvidia's circular AI deals and $1.4-1.8T of projected AI capex hang on Jensen Huang; any drop in spending forces stocks lower."
+  },
+  {
+   "theme": "Global stock support",
+   "view": "Korea's stabilization fund, Taiwan short limits and China's margin cuts show governments fear a global meltdown; QE may return."
+  },
+  {
+   "theme": "Fed hike risk",
+   "view": "A December hike, possibly 50bp per Waller, could push yields higher and trigger more Treasury dumping."
+  },
+  {
+   "theme": "De-dollarization",
+   "view": "China keeps cutting Treasuries (-$26.8B), borrows in dollars at Treasury-like yields, and buys gold on dips."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Rebound follows a 20% Nasdaq crash but AI spending expectations are falling, valuations stretched and a Fed hike looms, so the bounce probably fails.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "Rebounds after these big crashes they are common, but probably won't last."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "The PBOC keeps importing record gold and buys more the lower it goes, building a Hong Kong gold hub.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "And if you're worried that gold is going to keep plunging, it probably won't, thanks to China."
+  }
+ ],
+ "notes": "No date stated. Asks whether Nvidia will rehire Jensen (reinstatement was Monday Nov 23) and refers to \"the blood bath in the markets last week\", so likely the weekend of Nov 21-22; listing date kept. No short-term calls."
+}

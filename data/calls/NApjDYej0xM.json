@@ -1,0 +1,144 @@
+{
+ "video_id": "NApjDYej0xM",
+ "channel": "Meet Kevin",
+ "title": "The Stock Market & Morning After Election 2026.",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Election is a buy",
+   "view": "After a Democratic sweep, politicians deliver little; the S&P has risen 6 and 12 months after every midterm since 1950, so buy the dip."
+  },
+  {
+   "theme": "Democrats win, buy real estate",
+   "view": "Affordability programs and ballot measures (FL Prop 3, CA Props 1 and 37, NC/TN property tax limits) constrain supply and lift housing prices; homebuilders and mortgage names rallied."
+  },
+  {
+   "theme": "Data-center capex relocates, not slows",
+   "view": "State-level data-center fears are 'fake news'; capex will move states and is just starting globally, so hardware is a bargain."
+  },
+  {
+   "theme": "Solid economy",
+   "view": "ADP beat (86k), ISM/S&P services in expansion, Atlanta Fed GDPNow 3.7%, though prices paid keep rising and rate-hike odds edged up."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Post-midterm seasonality (S&P +13.9% avg after 6 months), strong ADP/PMI data, gridlock; bought the dip this morning.",
+   "conviction": "high",
+   "timestamp": "53:30",
+   "quote": "Okay, this morning I said I said yesterday we're going to buy the dip... I will say I'm very bullish.",
+   "clarity": "clear",
+   "clarity_reason": "\"very bullish\", bought the dip this morning",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SPACEX",
+   "instrument_quoted": "SpaceX shares",
+   "price_at_call": 132,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     132
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Just regained its 132 line premarket.",
+   "conviction": "low",
+   "timestamp": "10:00",
+   "quote": "You can see SpaceX's right above its uh 132 line. Actually just regained that here in the pre-market. I actually think that's a viable opportunity.",
+   "clarity": "vague",
+   "clarity_reason": "\"a viable opportunity\"; no direction stated for a time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If SpaceX acquires Tesla at a premium.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Overvalued alone but combined with SpaceX decently priced; SpaceX likely pays a premium, making TSLA the better buy.",
+   "conviction": "low",
+   "timestamp": "68:40",
+   "quote": "SpaceX is probably going to pay the premium for Tesla, which ironically makes Tesla a better buy than SpaceX right now"
+  }
+ ],
+ "notes": "'Stock market and morning after election', ISM report dated 11/4: Wednesday Nov 4, 2026. Paid Kalshi sponsorship. Lists many movers (LEN, ENPH, RKT, LDI, OPEN, ETSY, PTON, MRNA) as recaps; no specific calls on them."
+}

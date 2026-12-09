@@ -1,0 +1,103 @@
+{
+ "video_id": "79Vp2lfBpbI",
+ "channel": "tastylive",
+ "title": "Cem Karsan Says You're Trading With One Arm Tied Behind You",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Cem Karsan (Kai Volatility) with Chris Vecchio and Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Options flows and vol compression",
+   "view": "Record year-end open interest, structural vol selling and high skew make vol compression supportive into Thanksgiving, December OPEX and January re-leveraging."
+  },
+  {
+   "theme": "Macro overhang",
+   "view": "Cem says the macro is bad and will get worse (Strait-related costs, CPI, Fed action, credit rollover) even as flows support stocks for now."
+  },
+  {
+   "theme": "Thin holiday liquidity",
+   "view": "Ilya warns thin liquidity makes explosive moves either way easier; S&P still shows lower highs and lower lows, so it is unclear whether this is a bear-market retracement or a Santa rally."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / Nasdaq (index level, no prices)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Structural vol selling, record December open interest and high skew mean daily vol compression and delta buyback; with the midterm event passed and Friday's selloff not following through, flows into Nov OPEX, Thanksgiving and December OPEX should push stocks higher, though the macro will eventually bite.",
+   "conviction": "high",
+   "timestamp": "0:03",
+   "quote": "Those flows are coming, guys. Those flows are coming and they're going to keep pushing this thing higher.",
+   "clarity": "clear",
+   "clarity_reason": "flows 'going to keep pushing this thing higher' into OPEX/Thanksgiving",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 165,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "After a shock that kills momentum, trapped longs cap rallies; expect vol compression and a drag along the bottom for 3-6 months, then a screaming buy once people stop talking about it; would sell vol.",
+   "conviction": "medium",
+   "timestamp": "0:15",
+   "quote": "choppy net net means going nowhere.",
+   "clarity": "vague",
+   "clarity_reason": "choppy/going nowhere over months; no short-term direction",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from context: their \"typical Wednesday guest\", Nvidia earnings \"next week\", the election \"last week\" and CPI already out, so Wednesday Nov 11, 2026 (listing approx Nov 14). Ilya's view on indices is two-sided with no preference; the ES call reflects Cem. NVDA \"165\" is an illustrative level Cem mentions."
+}

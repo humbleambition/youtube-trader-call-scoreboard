@@ -1,0 +1,305 @@
+{
+ "video_id": "SvbLian-JC0",
+ "channel": "Verified Investing",
+ "title": "Investors In Panic Again As AI Stocks Collapse, Bitcoin Crashes And Gold, Silver Fall...TOP TRADES!",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "IPO liquidity drain",
+   "view": "Investors are selling Bitcoin, metals and AI stocks to raise cash for the ~$1.5T Anthropic IPO Thursday, mirroring the 28% BTC drop before SpaceX."
+  },
+  {
+   "theme": "Warsh and a December hike",
+   "view": "Fed chair Warsh speaks at noon; markets price a 25 bp December hike, 50 bp unlikely."
+  },
+  {
+   "theme": "Oil glut",
+   "view": "Goldman sees plenty of oil in 2027 as Gulf producers find workarounds to the strait disruption."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7490
+    ],
+    "resistance": [
+     7660
+    ],
+    "invalidation": null
+   },
+   "condition": "Watch for a confirmed break of the wedge: above ~7,660 or below ~7,490.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "S&P squeezed in a wedge; closed below the lower line once but never confirmed.",
+   "conviction": "medium",
+   "timestamp": "5:20",
+   "quote": "We're watching again the upside yellow white trend line around 7660. The downside trend line is around 7490. Which way do we break?"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     62000,
+     60000,
+     67000
+    ],
+    "resistance": [],
+    "invalidation": 62000
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "In the 60-67K technical support zone; same 28% pre-IPO drawdown as before SpaceX, after which it headed back up; DCA every $2K down from 67K.",
+   "conviction": "medium",
+   "timestamp": "10:40",
+   "quote": "I expect Bitcoin to bounce off of this level here.",
+   "clarity": "clear",
+   "clarity_reason": "'I expect Bitcoin to bounce off of this level'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 157,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Massive support ~150, forward P/E 10-11; earnings tomorrow, guidance key.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "until proven otherwise, I'm a buyer of Nvidia down here",
+   "clarity": "clear",
+   "clarity_reason": "'until proven otherwise, I'm a buyer'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     364
+    ],
+    "invalidation": null
+   },
+   "condition": "Short on a swing basis if it reaches the upper channel band ~364.",
+   "action": "short",
+   "entry": 364,
+   "stop": null,
+   "method": "technical",
+   "reason": "Parallel channel; each touch of the upper band brought a big sell-off.",
+   "conviction": "medium",
+   "timestamp": "13:50",
+   "quote": "I will be interested in a short on a swing trade basis on Apple if it gets to about 364.",
+   "clarity": "clear",
+   "clarity_reason": "swing short if it reaches ~364 upper band",
+   "trigger": {
+    "level": 364,
+    "side": "above"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 45,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     46,
+     45
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 45.5,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke below the zone; next target $45-46, where he will add physical.",
+   "conviction": "medium",
+   "timestamp": "14:50",
+   "quote": "It's broken now below this zone and it looks to be heading to my next target of around $45 to $46 per ounce.",
+   "clarity": "clear",
+   "clarity_reason": "broke the zone, heading to 45-46",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broke the wedge consolidation; Goldman sees a 2027 glut as workarounds to the strait grow.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "the chart is suggesting that, right? We broke the wedge, consolidation. It should head lower.",
+   "clarity": "clear",
+   "clarity_reason": "broke the wedge, 'it should head lower'",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "Natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Possible cup and handle; would buy on a ~50% retrace for a bigger breakout.",
+   "conviction": "low",
+   "timestamp": "16:30",
+   "quote": "If we can retrace to about 50% of this move, I will be a buyer again of natural gas"
+  }
+ ],
+ "notes": "\"Happy Monday\", Nvidia earnings \"tomorrow after the bell\", Anthropic IPO Thursday, Thanksgiving the following week: Monday 2026-11-16 premarket (listing approx 11-15). Gold held its descending trend line (no call)."
+}

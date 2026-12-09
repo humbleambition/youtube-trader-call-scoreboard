@@ -1,0 +1,107 @@
+{
+ "video_id": "823JkHQLcEQ",
+ "channel": "Meet Kevin",
+ "title": "The Fed Meeting",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Kevin Paffrath (Meet Kevin), live FOMC coverage",
+ "macro_themes": [
+  {
+   "theme": "FOMC hold buys time",
+   "view": "10-2 hold (Cook and Hammack dissent for a hike); 'accumulation of more information' language read as buying time, which he calls bullish."
+  },
+  {
+   "theme": "Iran deal",
+   "view": "Believes the Fed and White House are coordinating ahead of an Iran deal before the next Fed meeting; a deal would drop oil and rates."
+  },
+  {
+   "theme": "Closet dovish Fed",
+   "view": "Warsh unwilling to call conditions tight, doesn't want to throw people out of work; market read it as dovish and breakevens rose."
+  },
+  {
+   "theme": "Credit default swaps peaked",
+   "view": "CDS on CoreWeave, Meta, Oracle peaked two days ago and are coming down, a bullish inflection."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 720,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     715,
+     700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bought the dip at 700; Fed holding to buy time, CDS peaking and a likely Iran deal set up a big win; would buy more on a dip to 715 if the presser is hawkish.",
+   "conviction": "medium",
+   "timestamp": "36:05",
+   "quote": "We might revisit 715 today if we really get a hot two in about 8 minutes. And that's fine. I want to go buy the dip more, baby.",
+   "clarity": "clear",
+   "clarity_reason": "bullish, would buy more on any dip toward 715",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If an Iran deal is reached.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Expects an Iran deal that lets oil flow again, bringing oil and rates down.",
+   "conviction": "low",
+   "timestamp": "1:35:30",
+   "quote": "Because we get a deal, rates come down, oil comes down. It's all good."
+  }
+ ],
+ "notes": "Fed decision day Oct 28 (statement dated October 28th on screen). Long live stream mostly playing CNBC and the press conference; guest views (Stephanie Roth: 10y ~5% is fair; December hike near certain) recorded as context only."
+}

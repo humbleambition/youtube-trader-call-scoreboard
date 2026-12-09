@@ -1,7 +1,7 @@
 {
  "video_id": "GRq_0xj1YdI",
  "channel": "StockedUp",
- "title": "Wall Street Is Starting To Panic\u2026",
+ "title": "Wall Street Is Starting To Panic…",
  "video_date": "2026-10-22",
  "date_source": "transcript",
  "recorded_when": "after_close",
@@ -62,7 +62,10 @@
    "reason": "Short-term uptrend broke, double top at 774-775 resistance, forming lower highs.",
    "conviction": "medium",
    "timestamp": "6:06",
-   "quote": "if we start to break that low of last week, we could start to confirm a much larger sell off potentially down towards 756"
+   "quote": "if we start to break that low of last week, we could start to confirm a much larger sell off potentially down towards 756",
+   "clarity": "clear",
+   "clarity_reason": "Watching SPY to the downside into end of week; break of last week's low opens 756",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -99,7 +102,10 @@
    "reason": "Beaten-down value/consumer names bouncing in a rotation out of tech; LULU entering gap toward fill.",
    "conviction": "low",
    "timestamp": "10:10",
-   "quote": "look at Lululemon starting to maybe get into this gap to go for a gap fill possibly up to 115"
+   "quote": "look at Lululemon starting to maybe get into this gap to go for a gap fill possibly up to 115",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe' getting into the gap for a 'possible' fill to 115",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -134,7 +140,10 @@
    "reason": "Exploded over 4% as capital rotates into beaten-down value stocks bouncing off longer-term trend lines.",
    "conviction": "low",
    "timestamp": "10:10",
-   "quote": "I thought Home Depot was exceptionally strong today compared to the rest"
+   "quote": "I thought Home Depot was exceptionally strong today compared to the rest",
+   "clarity": "vague",
+   "clarity_reason": "Mostly a recap of today's strength; generic 'potential for continuation'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -171,7 +180,10 @@
    "reason": "Fell 11% on disappointing guidance and slowing China revenue amid panic rotation out of semis.",
    "conviction": "medium",
    "timestamp": "11:11",
-   "quote": "there's a big support down there around 195 from earlier this year and I honestly wouldn't be surprised if it got to that zone"
+   "quote": "there's a big support down there around 195 from earlier this year and I honestly wouldn't be surprised if it got to that zone",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't be surprised' if it reaches 195; no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -206,7 +218,10 @@
    "reason": "Healthcare in strong uptrend, resilient to slowdown and receiving rotation capital.",
    "conviction": "medium",
    "timestamp": "14:14",
-   "quote": "XLV is on the upside radar"
+   "quote": "XLV is on the upside radar",
+   "clarity": "vague",
+   "clarity_reason": "'On the upside radar'; watchlist only",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -243,7 +258,13 @@
    "reason": "Good earnings reaction breaking key short-term resistance.",
    "conviction": "low",
    "timestamp": "16:16",
-   "quote": "If it breaks $590, keep watching it to the upside tomorrow"
+   "quote": "If it breaks $590, keep watching it to the upside tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks 590, keep watching it up tomorrow",
+   "trigger": {
+    "level": 590,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -280,7 +301,13 @@
    "reason": "Momentum play with weak correlation to SPY.",
    "conviction": "low",
    "timestamp": "16:30",
-   "quote": "If it breaks out above 158, look for another good upside move"
+   "quote": "If it breaks out above 158, look for another good upside move",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 158, look for another upside move",
+   "trigger": {
+    "level": 158,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -317,7 +344,13 @@
    "reason": "Continued heavy selling, down over 10% on the day.",
    "conviction": "low",
    "timestamp": "16:45",
-   "quote": "If it breaks down under $54.50, look for another drop tomorrow"
+   "quote": "If it breaks down under $54.50, look for another drop tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 54.50, look for another drop tomorrow",
+   "trigger": {
+    "level": 54.5,
+    "side": "below"
+   }
   }
  ],
  "notes": "Date from transcript context (Trump 'said Wednesday night', AmEx reports 'tomorrow') = Thursday 2026-10-22; listing said 10-23. TOST $35 Dec-18 call 'big money trade' omitted (unusual-options mention with no host bias). Moderna: explicitly neutral, omitted."

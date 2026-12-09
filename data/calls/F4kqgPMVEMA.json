@@ -1,0 +1,104 @@
+{
+ "video_id": "F4kqgPMVEMA",
+ "channel": "Ricky Gutierrez",
+ "title": "LIVE NOW: FOMC RATE DECISION & PRESS CONFERENCE",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Fed hold, December hike risk",
+   "view": "Fed held at 3.75-4% as expected; the question is how open members are to a December hike, which would squeeze hyperscalers financing the AI build-out."
+  },
+  {
+   "theme": "Warsh's answers",
+   "view": "Warsh was articulate but avoided direct answers; markets were volatile but roughly flat into the close."
+  },
+  {
+   "theme": "AI spending and inflation",
+   "view": "Heavy AI spending by mega-caps may make their services pricier later, adding to inflation concerns."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     723,
+     720,
+     721.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Volatile Fed reaction; holding 720-723 support keeps bulls in control, a break opens a gap down.",
+   "conviction": "medium",
+   "timestamp": "1:15:40",
+   "quote": "if you're bullish, you're really hoping that Nasdaq holds above 720, right? If you're bearish or want to be bearish, I would really wait for the break of support."
+  },
+  {
+   "group": "stocks",
+   "ticker": "ORCL",
+   "instrument_quoted": "ORCL shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Up ~5.8% on a projected ~$54B free-cash-flow turnaround; he sees an overbought reversal and took a small 100-share short (later added 100).",
+   "conviction": "low",
+   "timestamp": "1:14:20",
+   "quote": "I did take a small short position on it. Do not short it. It's an overbought reversal that does have a significant catalyst. It might pull back a little bit.",
+   "clarity": "vague",
+   "clarity_reason": "Small short; says only it might pull back a little",
+   "trigger": null
+  }
+ ],
+ "notes": "Host: 'Wednesday... Today is October 28th' (FOMC day); live stream through the 2pm decision and the press conference. IREN, META and STX were read off Investing Pro's 'Warren AI' tool (strong sell / bearish continuation); those are the tool's outputs, not the host's own forecasts, so not recorded. Fed funds 3.75-4% stated in the statement."
+}

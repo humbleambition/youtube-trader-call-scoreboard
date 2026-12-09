@@ -53,7 +53,10 @@
    "reason": "Broken-out inverse head and shoulders with measured move to 116.21; rising parallel support at 88.02 should give a near-term bounce.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "as long as price remains above this declining trend line, that targeted measured move is still active"
+   "quote": "as long as price remains above this declining trend line, that targeted measured move is still active",
+   "clarity": "vague",
+   "clarity_reason": "Measured-move target 116 with no time frame",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -88,7 +91,10 @@
    "reason": "Sep 24 breakout lacked follow-through and price fell back; robust inventories and hedge funds trimming longs; repeated tests weaken support.",
    "conviction": "low",
    "timestamp": "0:02",
-   "quote": "likely lead to another push push to the next level lower ... Just a breach of $3 at $2.99"
+   "quote": "likely lead to another push push to the next level lower ... Just a breach of $3 at $2.99",
+   "clarity": "clear",
+   "clarity_reason": "Repeated tests 'likely lead to' a push lower to 2.99",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -127,7 +133,13 @@
    "reason": "Broke below declining support line under pressure from higher yields; 4104 is the line in the sand, near-term support 3943; also has a head-and-shoulders break.",
    "conviction": "low",
    "timestamp": "0:03",
-   "quote": "that is the line in the sand for further downside in the marketplace for gold with the near-term support down here at 3,943"
+   "quote": "that is the line in the sand for further downside in the marketplace for gold with the near-term support down here at 3,943",
+   "clarity": "clear",
+   "clarity_reason": "4104 is the line for further downside, next support 3943",
+   "trigger": {
+    "level": 4104.0,
+    "side": "below"
+   }
   },
   {
    "group": "metals",
@@ -167,7 +179,10 @@
    "reason": "Broken head and shoulders below 61.03 points to ~53.6; around $50 (trend line confluence) he would buy physical silver to hold.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "Anything around 50 bucks, I would be a happy buyer"
+   "quote": "Anything around 50 bucks, I would be a happy buyer",
+   "clarity": "vague",
+   "clarity_reason": "Pattern target ~53.6 'when and if'; framed as where he'd buy",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -206,7 +221,10 @@
    "reason": "Strong chart with higher lows at top of a parallel channel, but such consolidations usually fail first; expects a dip then a rocket back up as in June.",
    "conviction": "low",
    "timestamp": "0:05",
-   "quote": "I'm almost anticipating a similar move. Now, the near-term, it'll be very minor, $6.33"
+   "quote": "I'm almost anticipating a similar move. Now, the near-term, it'll be very minor, $6.33",
+   "clarity": "vague",
+   "clarity_reason": "'Almost anticipating' a minor dip; hedged",
+   "trigger": null
   }
  ],
  "notes": "No explicit date; listing used. Garbled prices: '8802'=88.02, '11621'=116.21, '6103'=61.03, '$536'=53.6 (silver), '633'/'559'=6.33/5.59 (copper). Silver 'buy' is for physical silver near $50, not at current price."

@@ -1,0 +1,255 @@
+{
+ "video_id": "AJEm7stUtg0",
+ "channel": "tastylive",
+ "title": "Earnings Tonight, Fed Tomorrow: $V $HOOD $STX $NXPI Take Center Stage | Tuesday Oct 27 Live Trading",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio with Errol Coleman and Ilya Feygin (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "AI trade back",
+   "view": "Tech and small caps led Tuesday; energy and refiners sold off; ES pinned near a 7,700 dealer wall."
+  },
+  {
+   "theme": "Fed-day pattern",
+   "view": "Only one of six 2026 Fed days closed flat/up, but five of six Fed weeks closed higher; Chris has 'zero faith' in pre-event price action."
+  },
+  {
+   "theme": "Bond short covering",
+   "view": "Treasury rally is short covering: spec net shorts fell from 200k+ to ~68k."
+  },
+  {
+   "theme": "Israeli election and oil",
+   "view": "A less hawkish new Israeli government could mean a significant crude sell-off; US elections next week may break the 'run it hot' path."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "HOOD",
+   "instrument_quoted": "HOOD",
+   "price_at_call": 94.56,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     90,
+     85
+    ],
+    "resistance": [
+     95,
+     104
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Range-bound all year around a 90-95 median line, IV rank ~52 into earnings; short iron condor 85/86-104/105 just outside the expected move.",
+   "conviction": "low",
+   "timestamp": "23:00",
+   "quote": "I'd probably lean something a little bit more uh maybe neutral since this again is a range that we've been trading in for the past 3 to four months.",
+   "clarity": "vague",
+   "clarity_reason": "'Probably ... maybe neutral' range view expressed via iron condor",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": 668,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Busted chart that cannot get back through 700; prefers a short call spread into earnings.",
+   "conviction": "low",
+   "timestamp": "25:05",
+   "quote": "This unfortunately looks like a busted chart to me... I'm so much more interested in selling a call spread up here",
+   "clarity": "vague",
+   "clarity_reason": "Busted chart and prefers a call spread, but no explicit direction and says he won't trade it",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 430,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Tesla breaking out; holding a 24-DTE 430 call butterfly on a ~$40 measured move; sees it as a sign Nasdaq may be turning the corner.",
+   "conviction": "low",
+   "timestamp": "54:30",
+   "quote": "Tesla's breaking out... I'm on board for it... see if we could pin the tail on a 430 call butterfly here"
+  },
+  {
+   "group": "stocks",
+   "ticker": "KWEB",
+   "instrument_quoted": "KWEB",
+   "price_at_call": 23,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 23,
+   "stop": null,
+   "method": "technical",
+   "reason": "Chinese names heavily beaten down and uncorrelated with the rest of the portfolio; zero-extrinsic back ratio for ~90 deltas.",
+   "conviction": "low",
+   "timestamp": "15:50",
+   "quote": "I love that it's extremely beaten down. Just looking to catch a little bit of a pop to the upside."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "CLZ6 crude futures",
+   "price_at_call": 100,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Ilya considering adding to an oil long beyond the election (38 days) on the dip, but also flags that a new Israeli government could mean a significant crude sell-off.",
+   "conviction": "low",
+   "timestamp": "36:20",
+   "quote": "I was going to add into my oil long. Maybe this is where I do it"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 17.5,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 20,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If VIX drops to ~16 on further retrenchment, buy an end-of-November call spread.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Wants to buy cheap VIX upside into event risk (elections) looking for 20-21.",
+   "conviction": "low",
+   "timestamp": "1:00:20",
+   "quote": "give me a 16 handle in the VIX. I could buy a a a call spread in the VIX that would expire at the end of November looking for like a 20 or 21 again."
+  }
+ ],
+ "notes": "Video stitches Tuesday Oct 27 Last Call/Overtime with the start of that morning show (\"It is Tuesday, October 27th\"). ES ~7,765 at the time; no directional ES call. TSLA price garbled (\"10749\"). STX price ~668 pre-earnings; HOOD closed 94.56 then fell after an earnings miss."
+}

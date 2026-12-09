@@ -1,0 +1,93 @@
+{
+ "video_id": "fCEY_9vg6Xk",
+ "channel": "Meet Kevin",
+ "title": "Jensen is OFFICIALLY BACK!!! Nvidia!!",
+ "video_date": "2026-11-23",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Jensen reinstated as Nvidia CEO",
+   "view": "Board brought Jensen back because the stock kept falling and no replacement could be found, with pressure from Trump; this marks a bottom."
+  },
+  {
+   "theme": "Falling market is an opportunity",
+   "view": "He sees the market sell-off as a buying opportunity; his bear-bull scale has stayed 7-9 (consistently bullish)."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Jensen's reinstatement removes the leadership overhang after a 14% drop on Friday; still a buying opportunity even after a ~30% jump.",
+   "conviction": "high",
+   "timestamp": "8:00",
+   "quote": "Even with Nvidia up 30% right now, let me be crystal clear, that is still a buying opportunity"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "stock market (general)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Views the falling market as an opportunity; bear-bull scale consistently 7-9.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "I see the falling stock market as an opportunity"
+  }
+ ],
+ "notes": "No date stated; listing date used (host refers to the stock tanking 'on Friday', consistent with a Monday recording). 'Up 30% right now' suggests intraday/after-hours. NVDA call has no explicit next-session framing, so short_term left none."
+}

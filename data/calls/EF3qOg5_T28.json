@@ -1,0 +1,61 @@
+{
+ "video_id": "EF3qOg5_T28",
+ "channel": "tastylive",
+ "title": "Mike Wilson Says We're in the Final Innings, the Options Agree",
+ "video_date": "2026-10-27",
+ "date_source": "listing",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive host citing Mike Wilson (Morgan Stanley)",
+ "macro_themes": [
+  {
+   "theme": "Breadth correction",
+   "view": "Average stock has been in a correction since June while the cap-weighted S&P held up; breadth improving since Oct 1."
+  },
+  {
+   "theme": "Final innings",
+   "view": "Wilson: two to three more rough weeks through the Fed and midterms, then a strong finish to the year."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7670,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 8500,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Wilson sees the breadth correction in its final innings but still expects 2-3 rough weeks through the Fed and midterms, then 8,500 by mid-2027.",
+   "conviction": "low",
+   "timestamp": "0:15",
+   "quote": "I think we're in the final innings of this, but we still got to get through the next probably 2 to 3 weeks.",
+   "clarity": "vague",
+   "clarity_reason": "'Still got to get through 2-3 weeks' implies chop, no committed direction",
+   "trigger": null
+  }
+ ],
+ "notes": "Host only prices the 8,500 target (about 50% probability of touch by June 2027); host gives no personal direction. No date stated; listing date kept."
+}

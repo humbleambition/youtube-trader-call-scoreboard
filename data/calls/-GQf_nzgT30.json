@@ -1,0 +1,68 @@
+{
+ "video_id": "-GQf_nzgT30",
+ "channel": "Figuring Out Money",
+ "title": "The Market Is Pricing Something Big...Again",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Capitulation signals",
+   "view": "Sentiment, breadth, McClellan, VIX and put/call readings are at extremes last seen at major bottoms, so a bounce or rip-your-face-off rally is likely even if a bear market follows."
+  },
+  {
+   "theme": "Cross-asset liquidation",
+   "view": "Gold, silver, copper and bitcoin fell with stocks, suggesting margin-call style forced selling."
+  },
+  {
+   "theme": "Bear strong regime",
+   "view": "S&P below the gamma flip (~7464) with a declining 10-day MA on the Nasdaq means volatility can keep expanding."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY (gamma flip quoted on SPX)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     671.97,
+     660
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Seven down days in a row with record-low sentiment, breadth, McClellan and put/call extremes that marked prior bottoms; expected move matches the April 2025 tariff bottom.",
+   "conviction": "medium",
+   "timestamp": "10:12",
+   "quote": "it's likely to start to find some sort of footing here, maybe even bounce and rally",
+   "clarity": "clear",
+   "clarity_reason": "says likely to find footing and bounce near term",
+   "trigger": null
+  }
+ ],
+ "notes": "Host says 'the week did close' (Friday) and gives levels for Monday's session; with Nvidia -14% on day 7 of a losing streak, Friday matches approx_date 2026-11-20, so date_source transcript. SPY Monday expected-move downside 671.97 (=last year's close), further downside ~660. Gamma flip for SPX ~7464. Medium-term bear market possibility raised but not committed ('perhaps')."
+}

@@ -1,0 +1,111 @@
+{
+ "video_id": "V9qpqbpHGZ0",
+ "channel": "tastylive",
+ "title": "October 25th First Call",
+ "video_date": "2026-10-25",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "tastylive First Call host and Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Sentiment reset",
+   "view": "Since early October the market is in a sentiment-driven reset; the 'short bonds, long AI' trade of the year is reversing, and neither the Fed nor earnings is likely to change that."
+  },
+  {
+   "theme": "Event risk mid-week",
+   "view": "Event risk starts Wednesday 2pm ET (Fed, GDP, mega-cap earnings); Monday-Tuesday may see relief positioning, the back half of the week could turn hairy."
+  },
+  {
+   "theme": "Fed path",
+   "view": "Market prices ~90% hold this week and ~80% odds of a December hike; a hike now would shock markets."
+  },
+  {
+   "theme": "Iran war trade",
+   "view": "No weekend US strike on Iran softened oil at the open; oil is trading Trump/Tehran headlines while bonds, gold and the dollar have moved on."
+  },
+  {
+   "theme": "Long-end yields",
+   "view": "Long-end pressure reflects competition for loanable funds between governments and hyperscalers, not oil."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX 500 CFD",
+   "price_at_call": 7650.58,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Relief only into Wednesday's Fed/earnings event risk; second half of the week could turn lower",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Ended last week on the back foot with event risk stacked from Wednesday, so Mon-Tue may bring repositioning and a relief bounce before a possible return to weakness.",
+   "conviction": "low",
+   "timestamp": "6:40",
+   "quote": "at the front of the week we might get a little bit of a repositioning and relief because we ended last week on the back foot",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'might get a little relief' early in the week",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil (CFD)",
+   "price_at_call": 102.24,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Took oil longs off Friday to go neutral into the weekend; oil clawing back the gap after no weekend strike, so considering re-establishing longs.",
+   "conviction": "low",
+   "timestamp": "27:50",
+   "quote": "maybe it's worth taking a look at getting those longs rolling again.",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe worth' re-establishing longs",
+   "trigger": null
+  }
+ ],
+ "notes": "Sunday-night futures-open show (title 'October 25th First Call'; host says 'this Sunday night' and 'over the weekend'). Transcript ends with a clip from the Thursday Oct 22 morning show, ignored."
+}

@@ -65,7 +65,13 @@
    "reason": "New all-time high, strong October/midterm seasonality.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "If we could see a clear breakout past that, I think the spy could start to push higher."
+   "quote": "If we could see a clear breakout past that, I think the spy could start to push higher.",
+   "clarity": "clear",
+   "clarity_reason": "A clear break past the 781.62 ATH should push SPY higher",
+   "trigger": {
+    "level": 781.62,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -103,7 +109,10 @@
    "reason": "Holding support, pushing toward recent highs, should follow a rising market.",
    "conviction": "medium",
    "timestamp": "0:07",
-   "quote": "I would not be surprised if Tesla continued to move higher and follow the market up in the immediate short term."
+   "quote": "I would not be surprised if Tesla continued to move higher and follow the market up in the immediate short term.",
+   "clarity": "vague",
+   "clarity_reason": "'Would not be surprised' if it kept following the market up; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -141,7 +150,10 @@
    "reason": "Strong three days, momentum high; intraday pullback to support.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "I still think that there could be a lot of potential going into this week and even next week as well."
+   "quote": "I still think that there could be a lot of potential going into this week and even next week as well.",
+   "clarity": "vague",
+   "clarity_reason": "'Could be a lot of potential' this week and next; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -181,7 +193,10 @@
    "reason": "Google $4.3B 20-year nuclear PPA; popped 12% and broke its downtrend; AI electricity demand.",
    "conviction": "medium",
    "timestamp": "0:08",
-   "quote": "I still like the riskreward playing this one in an upside sense especially in a broader sense."
+   "quote": "I still like the riskreward playing this one in an upside sense especially in a broader sense.",
+   "clarity": "vague",
+   "clarity_reason": "Likes the upside 'in a broader sense'; wait if selling continues",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -218,7 +233,13 @@
    "reason": "Recovering as oil eases and Hormuz exports improve; Silversea voyage news.",
    "conviction": "low",
    "timestamp": "0:10",
-   "quote": "if it's able to break above 290 tomorrow, watch for another good uptrend to take place"
+   "quote": "if it's able to break above 290 tomorrow, watch for another good uptrend to take place",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 290 tomorrow, watch for another uptrend",
+   "trigger": {
+    "level": 290,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -253,7 +274,10 @@
    "reason": "Refined-fuel (diesel/gasoline) shortage; refiners pushing to new highs even as crude dips.",
    "conviction": "medium",
    "timestamp": "0:11",
-   "quote": "these individual refining companies like VLOO continue to push up to new recent highs. I will be watching them closely"
+   "quote": "these individual refining companies like VLOO continue to push up to new recent highs. I will be watching them closely",
+   "clarity": "vague",
+   "clarity_reason": "'Watching closely'; no forward direction stated",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -290,7 +314,13 @@
    "reason": "Momentum play, nuclear sympathy with CEG.",
    "conviction": "low",
    "timestamp": "0:12",
-   "quote": "If Oak ends up breaking out about $39.30, watch it to the upside."
+   "quote": "If Oak ends up breaking out about $39.30, watch it to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 39.30, watch it to the upside",
+   "trigger": {
+    "level": 39.3,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -327,7 +357,13 @@
    "reason": "Momentum play; kept marching to new highs.",
    "conviction": "low",
    "timestamp": "0:13",
-   "quote": "AMD kept marching to new highs today. If it breaks out above $65,855, keep watching it up."
+   "quote": "AMD kept marching to new highs today. If it breaks out above $65,855, keep watching it up.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 658.55 (spoken '65,855'), keep watching it up",
+   "trigger": {
+    "level": 658.55,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -364,7 +400,13 @@
    "reason": "Momentum play; downtrend continuation.",
    "conviction": "low",
    "timestamp": "0:13",
-   "quote": "If CRM ends up breaking down under $22.80, watch for the downtrend to continue into tomorrow."
+   "quote": "If CRM ends up breaking down under $22.80, watch for the downtrend to continue into tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under ~228 (transcribed '22.80'), downtrend continues into tomorrow",
+   "trigger": {
+    "level": 228,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -406,7 +448,10 @@
    "reason": "$1M call debit spread; higher lows, sympathy with data-infrastructure/CEG move; fakeout risk in broader downtrend.",
    "conviction": "low",
    "timestamp": "0:13",
-   "quote": "we could see a pretty good push up to there if we do get past this $10.50 zone"
+   "quote": "we could see a pretty good push up to there if we do get past this $10.50 zone",
+   "clarity": "vague",
+   "clarity_reason": "'Could' push to 12.50 past 10.50, options-flow play with fakeout risk flagged",
+   "trigger": null
   }
  ],
  "notes": "Date: host says 'today is the fourth trading day of October' and FOMC minutes 'tomorrow' → Tuesday 2026-10-06 (listing said 10-07). Garbled prices: SPY '$78162' = 781.62; AMD '$65,855' read as 658.55; CRM '$22.80' and OKLO '$39.30' recorded as spoken but may be mis-transcribed (CRM likely ~228). 'SpaceX' treated as a listed stock in this 2026 context; ticker SPACEX is a placeholder."

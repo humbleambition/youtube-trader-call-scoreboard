@@ -99,7 +99,13 @@
    "reason": "Higher inflation and rates pressure crypto; on a hot print would short a break back below ~80,000 / reversal of the uptrend. Print came in hot.",
    "conviction": "low",
    "timestamp": "2:30",
-   "quote": "Bitcoin I'd be looking for a break back beneath like 80,000 ... Then I'd be looking to maybe sell into a potential reversal"
+   "quote": "Bitcoin I'd be looking for a break back beneath like 80,000 ... Then I'd be looking to maybe sell into a potential reversal",
+   "clarity": "clear",
+   "clarity_reason": "On the hot print, sell a break back below ~80,000",
+   "trigger": {
+    "level": 80000,
+    "side": "below"
+   }
   },
   {
    "group": "crypto",
@@ -136,7 +142,13 @@
    "reason": "Same hot-CPI crypto short thesis; clean level at 2,400.",
    "conviction": "low",
    "timestamp": "2:45",
-   "quote": "2400 on Ethereum, if this were to break to the downside, I may look for some short continuation plays"
+   "quote": "2400 on Ethereum, if this were to break to the downside, I may look for some short continuation plays",
+   "clarity": "clear",
+   "clarity_reason": "Short continuation if 2,400 breaks on a hot print",
+   "trigger": {
+    "level": 2400,
+    "side": "below"
+   }
   },
   {
    "group": "indices_futures",
@@ -174,7 +186,13 @@
    "reason": "Hot CPI puts Fed on hike watch; previous all-time high support fading. Breaking ~30,200 would backfill the inefficient 3-day run-up and could bring a 12-13% drop to the ~27,400 decision point.",
    "conviction": "low",
    "timestamp": "14:00",
-   "quote": "if we take out, looks like uh 30,200, if we take that out, I feel like we we back we backfill that entire run-up"
+   "quote": "if we take out, looks like uh 30,200, if we take that out, I feel like we we back we backfill that entire run-up",
+   "clarity": "clear",
+   "clarity_reason": "If 30,200 is taken out, backfills toward 27,400",
+   "trigger": {
+    "level": 30200,
+    "side": "below"
+   }
   },
   {
    "group": "indices_futures",
@@ -209,7 +227,10 @@
    "reason": "Hot CPI and rate-hike cycle that began in September typically means 3-5 months of rocky stocks; hopes for a pullback before year end, earnings growth slowing in 2027.",
    "conviction": "low",
    "timestamp": "10:30",
-   "quote": "we could have a rocky rocky road here until the end of the year"
+   "quote": "we could have a rocky rocky road here until the end of the year",
+   "clarity": "vague",
+   "clarity_reason": "\"Could have a rocky road\" until year end; longer horizon, hedged",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -244,7 +265,10 @@
    "reason": "Alan is short the Russell; small caps hate higher inflation and rates because of borrowing costs.",
    "conviction": "medium",
    "timestamp": "12:00",
-   "quote": "he's got shorts on the Russell which you couldn't be in a better spot right now given yield spiking"
+   "quote": "he's got shorts on the Russell which you couldn't be in a better spot right now given yield spiking",
+   "clarity": "vague",
+   "clarity_reason": "Shout-out to a co-host's short; no own forecast stated",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -279,7 +303,10 @@
    "reason": "Hot CPI puts the Fed on rate-hike watch; dollar jumping.",
    "conviction": "medium",
    "timestamp": "6:00",
-   "quote": "this is going to put the Fed on rate hike watch. Which boom, there's the there's the dollar going"
+   "quote": "this is going to put the Fed on rate hike watch. Which boom, there's the there's the dollar going",
+   "clarity": "unverifiable",
+   "clarity_reason": "Live reaction to the CPI print (\"there's the dollar going\"), no forecast",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",

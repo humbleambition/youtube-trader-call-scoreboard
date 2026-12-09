@@ -1,0 +1,320 @@
+{
+ "video_id": "UfNixE5mxfE",
+ "channel": "Verified Investing",
+ "title": "Inflation Calms, Bitcoin Crashes, Gold And Silver Attempt Recovery As Stocks Remain Nervous",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "PPI slightly cooler",
+   "view": "PPI at 6.5% y/y was slightly better than expected, but nervous investors are fading the pop into the weekend on Nvidia and Iran headlines."
+  },
+  {
+   "theme": "Rising yields and Fed hikes",
+   "view": "The 10-year back at 5.15% says the Fed has more work to do; a December 25bp hike is locked in and January/February hikes are possible if oil stays $85-90+."
+  },
+  {
+   "theme": "Teflon market",
+   "view": "The S&P is within a few percent of all-time highs despite war, the AI bubble collapse and Nvidia; it won't last forever but deserves near-term credit."
+  },
+  {
+   "theme": "Buy the fear",
+   "view": "Insiders knew about the Nvidia scandal for months; by the time retail panics the big money is buying."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / S&P futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7665
+    ],
+    "invalidation": null
+   },
+   "condition": "If the S&P clears ~7,665 (trendline from the all-time high), a near-term breakout back to the all-time high.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "The S&P never confirmed its breakdown below the ascending trendline and retested it on Tuesday; clearing the descending trendline at 7,665 targets the all-time high.",
+   "conviction": "medium",
+   "timestamp": "6:50",
+   "quote": "we will have a little bit of resistance around 7665 on the S&P, but if we can clear that, it becomes a near-term breakout that takes us back to our all-time high.",
+   "clarity": "clear",
+   "clarity_reason": "Clearing 7,665 gives near-term breakout to ATH",
+   "trigger": {
+    "level": 7665.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": 5.15,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.35
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "The 10-year spiked back to 5.15% despite better PPI as markets price more Fed hikes; watching a double top at 5.35% next week.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "We'll be watching this double top at 5.35 next week if we continue to rally.",
+   "clarity": "vague",
+   "clarity_reason": "Only watching a double top 'if we continue to rally'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 170,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     148.8
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Panic after the resignation was the buying opportunity; insiders sold earlier and big money is now buying.",
+   "conviction": "medium",
+   "timestamp": "14:10",
+   "quote": "by the time you're getting panicked on social media ... it's actually the beginning of Nvidia, meaning the buying opportunity."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CSCO",
+   "instrument_quoted": "CSCO",
+   "price_at_call": 99,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     93.5,
+     92.5,
+     88,
+     87
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Day-trade long at 92.50-93.50; swing long near 87-88 gap fill.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Cisco faded after earnings; an ascending trendline and low pivot merge at 92.50-93.50 for a day trade, with a former pivot and gap fill near 87-88 for a swing.",
+   "conviction": "low",
+   "timestamp": "10:40",
+   "quote": "that's my day trade level for a long today on Cisco if it gets there.",
+   "clarity": "clear",
+   "clarity_reason": "Day-trade long at 92.50-93.50 if price gets there",
+   "trigger": {
+    "level": 93.5,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "BABA",
+   "instrument_quoted": "BABA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Alibaba is at a double bottom amid China spy-fear selling; buying into fear, though repercussions are unknown.",
+   "conviction": "low",
+   "timestamp": "15:30",
+   "quote": "I'm nibbling down here today most likely on Alibaba down into this level, this double bottom chart level.",
+   "clarity": "clear",
+   "clarity_reason": "Nibbling at double bottom, buying the fear",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": 50,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 45.5,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50,
+     46,
+     45
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if it breaks through the recent lows",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver is slightly lower around $50; a break of the recent lows likely sends it to the 45-46 pivot low.",
+   "conviction": "low",
+   "timestamp": "16:20",
+   "quote": "if it breaks through the recent lows, it's likely going to this lower band right down here, this pivot low at around 46 to 45",
+   "clarity": "vague",
+   "clarity_reason": "Condition is 'recent lows' with no stated price level",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC/USD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 75500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     67600,
+     67000
+    ],
+    "resistance": [
+     75500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "BTC hit his 67k target after breaking 75.5k (low 67,600 overnight); he bought the lows and sees a rebound back to 75.5k.",
+   "conviction": "medium",
+   "timestamp": "17:10",
+   "quote": "This is now again an incredible drop, but starting to look very attractive for a rebound to 755.",
+   "clarity": "clear",
+   "clarity_reason": "Attractive for rebound to 75.5K, bought the lows",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from context: PPI 'just hit about 30 minutes ago' before the open (PPI was released Friday Nov 13), Jensen resigned 'yesterday', and the weekly wrap-up is 'today', so Friday Nov 13 premarket. '755' read as 75,500 for BTC; '38.50' on gold read as 3,850 (no view recorded). He also says the Nasdaq/S&P long-term breaking point will come eventually (long_term bearish on ES)."
+}

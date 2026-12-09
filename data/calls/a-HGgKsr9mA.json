@@ -55,7 +55,10 @@
    "reason": "Nasdaq testing all-time highs with bullish patterns; semis and MAGS ETFs breaking out with ~7% upside to highs; positioned long equities.",
    "conviction": "high",
    "timestamp": "0:02",
-   "quote": "We're long equities anticipating a higher move."
+   "quote": "We're long equities anticipating a higher move.",
+   "clarity": "clear",
+   "clarity_reason": "'long equities anticipating a higher move'; 'I think we're going to see stocks... move higher'",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -90,7 +93,10 @@
    "reason": "S&P grinding higher despite bearish sentiment; contrarian setup for a very big leg up; all moving averages in uptrend.",
    "conviction": "high",
    "timestamp": "0:01",
-   "quote": "We're going to see a very big leg to the upside, which is what we've been talking about"
+   "quote": "We're going to see a very big leg to the upside, which is what we've been talking about",
+   "clarity": "clear",
+   "clarity_reason": "'markets are primed and ready to go higher'; expects stocks to move higher",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -125,7 +131,10 @@
    "reason": "Yields had a reversal day and are at resistance/short-term exhaustion, expected to pause and pull back.",
    "conviction": "medium",
    "timestamp": "0:01",
-   "quote": "probably going to see yields pull back and pause and uh have a little bit of a correction"
+   "quote": "probably going to see yields pull back and pause and uh have a little bit of a correction",
+   "clarity": "clear",
+   "clarity_reason": "Yields 'at resistance and ready to pause and pull back'",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -160,7 +169,10 @@
    "reason": "Big-volume exhaustion gap down yesterday signals a short-term turning point; looking for a bounce. Not trading it.",
    "conviction": "medium",
    "timestamp": "0:02",
-   "quote": "It had a big exhaustion gap down yesterday... a turning point shortterm and we're looking for that bounce."
+   "quote": "It had a big exhaustion gap down yesterday... a turning point shortterm and we're looking for that bounce.",
+   "clarity": "clear",
+   "clarity_reason": "'turning point short term and we're looking for that bounce'",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -195,7 +207,10 @@
    "reason": "Dollar at resistance and short-term exhaustion; a pullback would help metals and stocks.",
    "conviction": "medium",
    "timestamp": "0:02",
-   "quote": "we're probably going to see the dollar pull back."
+   "quote": "we're probably going to see the dollar pull back.",
+   "clarity": "clear",
+   "clarity_reason": "Dollar 'at resistance and ready to pause and pull back'",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -230,7 +245,10 @@
    "reason": "Counter-trend bounce within a downtrend; all moving averages still sloping down, so not long metals yet.",
    "conviction": "low",
    "timestamp": "0:02",
-   "quote": "gold is having a counter trend rally meaning it's a bounce within a downtrend and that is... we don't want to bet our money on …"
+   "quote": "gold is having a counter trend rally meaning it's a bounce within a downtrend and that is... we don't want to bet our money on …",
+   "clarity": "vague",
+   "clarity_reason": "Calls it a counter-trend bounce he won't bet on; only a general 'metals move higher'",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -265,7 +283,10 @@
    "reason": "Up 1.6% on the bounce but all moving averages sloping down.",
    "conviction": "low",
    "timestamp": "0:03",
-   "quote": "silver real quick up 1.6% again all the moving averages are sloping down."
+   "quote": "silver real quick up 1.6% again all the moving averages are sloping down.",
+   "clarity": "vague",
+   "clarity_reason": "Quote is a recap (up 1.6%) plus downtrend note; bullish direction inferred",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -302,7 +323,10 @@
    "reason": "Miners bouncing to ~88.65, right at the 150-day and 50-day moving averages; a bounce within an overall downtrend.",
    "conviction": "low",
    "timestamp": "0:03",
-   "quote": "a bounce more or less within a overall downtrend. All the moving averages are sloping downward."
+   "quote": "a bounce more or less within a overall downtrend. All the moving averages are sloping downward.",
+   "clarity": "vague",
+   "clarity_reason": "Describes bounce within downtrend; no explicit forecast",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -337,7 +361,10 @@
    "reason": "Moving averages flipped above the long-term average; forming successive bull flags and picking up speed.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "they have formed a large bull flag... It's forming another bull flag and it's starting to pick up speed to the upside"
+   "quote": "they have formed a large bull flag... It's forming another bull flag and it's starting to pick up speed to the upside",
+   "clarity": "vague",
+   "clarity_reason": "'we'll see if it pops'; pattern description, no committed call",
+   "trigger": null
   }
  ],
  "notes": "Host states 'Friday, October 2nd'. Speaker name assumed (channel's usual host, not said). TNX and TLT calls describe the same view (yields down / bonds bounce). Miners level '8865' read as 88.65 (also the moving-average level). 'Semiconductor ETF and MAGS' blend not recorded as its own ticker; oil segment cut off."

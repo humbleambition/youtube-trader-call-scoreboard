@@ -1,0 +1,146 @@
+{
+ "video_id": "3XJDOG7jed8",
+ "channel": "Arete Trading",
+ "title": "Stock Market Warning: The Bond Market Just Called the Bluff!",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Hot CPI and the bond market",
+   "view": "Core CPI 0.3% vs 0.2% consensus sent the 2-year up 21bp, the biggest move since April 2025; a December hike is a lock and two or three hikes are now being priced."
+  },
+  {
+   "theme": "Nvidia scandal",
+   "view": "The CEO story is getting worse (alleged $7.5B chip diversion to China) and weighs on semis into earnings; he puts it at a coin toss whether the CEO survives."
+  },
+  {
+   "theme": "No bottom yet",
+   "view": "Repeated rejections at the 200-day and long moving averages; good earnings like CoreWeave are being ignored, telling you sentiment is poor."
+  },
+  {
+   "theme": "Iran breathing room",
+   "view": "G7 secured about two weeks for diplomacy; if oil does not drop while yields rise, markets have problems."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     680
+    ],
+    "invalidation": null
+   },
+   "condition": "A close above the 200-day near 680 is the first sign of a possible bottom",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rejected the 200-day moving average three times (Monday, Tuesday, CPI day); hot CPI and exploding yields undercut his bottom thesis.",
+   "conviction": "medium",
+   "timestamp": "22:20",
+   "quote": "the minute that we rejected that today from a short-term trading perspective, that's a big no no.",
+   "clarity": "clear",
+   "clarity_reason": "third rejection at the 200-day is \"a big no no\" short term",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOX",
+   "instrument_quoted": "semiconductor index (SOX)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     160
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected the 38.2% fib and sits under the neckline at 50% of the move; cannot get above the 12-day MA.",
+   "conviction": "medium",
+   "timestamp": "11:50",
+   "quote": "we have to get through this, but we really have to get through that 160 as well."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Scandal widening into export-control violations ahead of earnings next week; a washout may be the catharsis semis need.",
+   "conviction": "medium",
+   "timestamp": "19:00",
+   "quote": "Right now I'm at a coin toss whether or not he makes it through this. And I think there's a lot more risk here.",
+   "clarity": "vague",
+   "clarity_reason": "\"coin toss\", \"we might rally a little more\"",
+   "trigger": null
+  }
+ ],
+ "notes": "CPI day; host refers to Waller \"Tuesday\" and the report \"on Tuesday\" = Tue Nov 10 after close. Intraday AMD, SOXL and INTC long trades are recaps."
+}

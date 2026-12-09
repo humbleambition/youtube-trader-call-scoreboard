@@ -1,0 +1,101 @@
+{
+ "video_id": "BUAYcp9FC3M",
+ "channel": "Gareth Soloway",
+ "title": "Insider Trading? Oil Late Day Friday Sell Saved S&P As Potential Deal With Iran Takes Shape",
+ "video_date": "2026-11-02",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Oil and Iran",
+   "view": "Late-Friday oil selling just before Iran deal news looked like insiders knew; a deal right before the midterms could drop oil $20-30, but he won't pretend to know."
+  },
+  {
+   "theme": "Rotation",
+   "view": "Tech has broken key levels while capital rotates into more defensive S&P names."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8050,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7480
+    ],
+    "resistance": [
+     8040,
+     8050
+    ],
+    "invalidation": 7480
+   },
+   "condition": "Bullish as long as the rising yellow trendline (~7,480) holds",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "S&P still in a shallow uptrend between two rising trendlines; Friday's late oil selloff saved a key trendline close, and the VIX spike shows bearish sentiment.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "It actually saved the S&P from another key trend line breakdown, which actually made me even more bullish in the near term.",
+   "clarity": "clear",
+   "clarity_reason": "'even more bullish in the near term'; trendline is invalidation only",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / tech",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Tech has broken major technical levels but can still produce big bounces.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "We've broken some major technical levels there, but it doesn't mean you won't get big bounces in tech."
+  }
+ ],
+ "notes": "Recorded after the weekend Iran news and before the midterms ('levels I'll be watching this week'); no explicit date or weekday, listing date kept. Oil: no directional forecast given."
+}

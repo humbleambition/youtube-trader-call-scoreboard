@@ -1,0 +1,284 @@
+{
+ "video_id": "2zmW5Cw1cT8",
+ "channel": "StockedUp",
+ "title": "Tomorrow Will Be Crazy: $500 Billion Investor Orders",
+ "video_date": "2026-11-18",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Tom and Mike)",
+ "macro_themes": [
+  {
+   "theme": "Fed hawkishness",
+   "view": "Waller floated a possible half-point hike at the December FOMC on inflation worries."
+  },
+  {
+   "theme": "Anthropic IPO froth",
+   "view": "Record ~$500B in orders for the ANT IPO, while most large 2026 IPOs trade below their first-day close."
+  },
+  {
+   "theme": "Bond market stress",
+   "view": "The bond market fear gauge is rising, a signal seen before 2008, 2020 and 2022."
+  },
+  {
+   "theme": "Outage/prepper spending",
+   "view": "Tech outages are driving emergency purchases, a tailwind for Costco, Target and Walmart."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 727.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": 740,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     727,
+     725,
+     720
+    ],
+    "resistance": [
+     737.5,
+     740,
+     745,
+     755
+    ],
+    "invalidation": null
+   },
+   "condition": "If the 727-728 double bottom holds into tomorrow, relief rally toward 737.50-740, possibly 744-755; if support gives out, 725 then 720",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Double bottom at the midterm-crash low 727-728 and a break of the short-term downtrend; expects only a 1-2 day relief rally.",
+   "conviction": "medium",
+   "timestamp": "9:00",
+   "quote": "I could see SPY actually having a good relief rally tomorrow, possibly even pushing through the high of day",
+   "clarity": "clear",
+   "clarity_reason": "Leans to a 1-2 day relief rally off the 727-728 double bottom",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TTWO",
+   "instrument_quoted": "TTWO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "GTA VI releases tomorrow with near-perfect reviews; stock up 6% and near the low end of its range.",
+   "conviction": "medium",
+   "timestamp": "13:10",
+   "quote": "So TTWO is on the upside radar.",
+   "clarity": "clear",
+   "clarity_reason": "TTWO stated on his upside radar into GTA VI release",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "DIS",
+   "instrument_quoted": "DIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     125
+    ],
+    "invalidation": null
+   },
+   "condition": "Breakout over $125 over the next few days",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Third test of multi-year resistance after a post-earnings recovery; uptrend since mid-2026.",
+   "conviction": "medium",
+   "timestamp": "14:50",
+   "quote": "I'll be watching for a breakout over the next few days of $125.",
+   "clarity": "clear",
+   "clarity_reason": "Watching for breakout over $125 in next few days",
+   "trigger": {
+    "level": 125.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AKAM",
+   "instrument_quoted": "AKAM",
+   "price_at_call": 91.5,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bouncing off ~$80 support with upbeat guidance, Microsoft collaboration and cyber/outage tailwinds.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "I wouldn't be surprised if a tech/cyber company like this one uh potentially had more to gain. We'll see.",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't be surprised... we'll see'; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TGT",
+   "instrument_quoted": "TGT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 180,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     82,
+     85
+    ],
+    "resistance": [
+     170,
+     180,
+     182
+    ],
+    "invalidation": null
+   },
+   "condition": "Break above the 168-170 resistance / today's high of day for continuation toward 180-182",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong earnings beat (sales +5.6%, EPS 2.65 vs 2.07) and outage-driven prepper spending.",
+   "conviction": "medium",
+   "timestamp": "17:20",
+   "quote": "if we do break the high of day from this morning, watch for a good continuation up",
+   "clarity": "clear",
+   "clarity_reason": "Break of day high ~170 for continuation to 180",
+   "trigger": {
+    "level": 170.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "SWKS",
+   "instrument_quoted": "SWKS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 97.5,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     95
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$1.82M of Jun 2027 97.50 calls bought on a pullback within the 2026 uptrend.",
+   "conviction": "medium",
+   "timestamp": "19:00",
+   "quote": "if we do end up breaking this recent high, I think that getting in the money at 97 50 would be very realistic"
+  }
+ ],
+ "notes": "Trilateral meeting \"scheduled for Thursday, November 19th\" is \"tomorrow\", and Nvidia \"reported earnings yesterday\", so today is Wed Nov 18 (one line also calls tomorrow Friday; treated as a slip). Recorded after the close."
+}

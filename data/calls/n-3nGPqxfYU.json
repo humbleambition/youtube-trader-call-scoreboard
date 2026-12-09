@@ -1,0 +1,67 @@
+{
+ "video_id": "n-3nGPqxfYU",
+ "channel": "ShadowTrader",
+ "title": "Three Put Walls, Three Failures.  What's Next for ES?",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Martin (ShadowTrader)",
+ "macro_themes": [
+  {
+   "theme": "Value migrating lower",
+   "view": "Put walls fell from 7,521 Monday to 7,321 to 7,121 with non-overlapping value areas: price is being accepted lower and rallies are short covering."
+  },
+  {
+   "theme": "OpEx volatility",
+   "view": "VIX near 30 into OpEx; size down and let big participants bid before going long."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7121,
+     7130
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if 7121 (put wall) is lost",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Put walls and value areas shifting lower all week; buyers defended put walls only briefly.",
+   "conviction": "medium",
+   "timestamp": "0:03",
+   "quote": "If we lose 7121 and downside is the way, I'll see you at 6,000.",
+   "clarity": "clear",
+   "clarity_reason": "lose 7121 and downside opens",
+   "trigger": {
+    "level": 7121,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Date stated: \"November 20th, 2026\". Mentions overnight low near 7,130, so recorded before the cash open. 6,000 called \"a little bit of a jest\", not stored as a target."
+}

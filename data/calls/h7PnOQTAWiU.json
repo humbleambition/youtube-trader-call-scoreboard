@@ -1,0 +1,345 @@
+{
+ "video_id": "h7PnOQTAWiU",
+ "channel": "David Lin",
+ "title": "80% Tech Crash Just Started: This Is When To Short | Gareth Soloway",
+ "video_date": "2026-11-21",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "macro_interview",
+ "speaker": "Gareth Soloway (interviewed by David Lin)",
+ "macro_themes": [
+  {
+   "theme": "AI bubble bursting",
+   "view": "The AI trade was holding up the market and has now burst; dot-com style 70-80% declines likely eventually but not in a straight line."
+  },
+  {
+   "theme": "Max fear / VIX 40",
+   "view": "VIX at 40 and Nvidia down 50% in six weeks signal max fear; he is heavily long for a technical bounce into Thanksgiving/Santa rally, then will flip short."
+  },
+  {
+   "theme": "Recession 2027 and peak inflation",
+   "view": "AI capex was propping up GDP; removing it points to a 2027 recession, lower inflation and oil toward $50."
+  },
+  {
+   "theme": "Fed",
+   "view": "Expects a December hike, maybe one more, then cuts in later 2027 if stocks fall ~20%."
+  },
+  {
+   "theme": "100-year cycle depression",
+   "view": "Debt spiral and loss of Depression-era lessons point to a depression-type event and currency debasement over the longer run."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 index",
+   "price_at_call": 6900,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Will flip to shorting once the market bounces ~10% into resistance",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "S&P pierced the 7,000 prior peak area at max fear (VIX 40) which should trigger a technical bounce; after ~10% bounce he plans to short as more downside comes later.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "for a technical bounce here, max fear on Friday, VIX 40, NVIDIA down this much, I'm playing for a bounce next week.",
+   "clarity": "clear",
+   "clarity_reason": "\"I'm playing for a bounce next week\" after max fear",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq is down into key levels and more oversold than the S&P, so he expects a bounce; longer term the AI bubble has burst.",
+   "conviction": "medium",
+   "timestamp": "24:00",
+   "quote": "the Nasdaq is down now into some key levels as well. Um so I would In fact, the Nasdaq is much more oversold and I'd expect that.",
+   "clarity": "clear",
+   "clarity_reason": "Nasdaq more oversold; he expects the bounce there too",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 125,
+   "short_term": {
+    "bias": "bullish",
+    "target": 160,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     125,
+     135,
+     145
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weekly 200 MA plus 50% Fib retrace from the 2022 low; SEC probe headline looks like a narrative to shake out retail; forward PE ~7. Sells at 160.",
+   "conviction": "high",
+   "timestamp": "23:00",
+   "quote": "nibble at Nvidia at 145, nibble a little more at 135. Now I hit 125 on Friday... we get back to 160, I'm out.",
+   "clarity": "clear",
+   "clarity_reason": "long into a reflex bounce he expects, selling at 160",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": 51,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 60% in six weeks; near $50 a short-term snap back is likely, but valuation is worse than Nvidia so he cautions against it.",
+   "conviction": "low",
+   "timestamp": "25:00",
+   "quote": "if you're a shorter-term investor, right around this $50 level, you should get a snap back. But again, I would caution against Intel.",
+   "clarity": "clear",
+   "clarity_reason": "\"right around this $50 level, you should get a snap back\"",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": 59000,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 50000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     57700,
+     50000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If BTC closes below ~57.7k the prior rally was a bull trap",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Close below the ~57.7k low would make the rally a bull trap; head and shoulders pattern; drawdown to ~15-20% below prior cycle high puts ~50k in play where he would buy. Long-term believer.",
+   "conviction": "medium",
+   "timestamp": "31:00",
+   "quote": "I think it takes us to about 50,000 give or take... I'll probably be a buyer there."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "physical silver",
+   "price_at_call": 41,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     41
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Silver fell from 120 to the 40s; bought physical below 50, 45 and 41 as a long-term holding though it could reach the 30s.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "I bought physical silver this week below 50, below 45, and down at 41 and change."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 3502,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Will buy physical gold on a pierce of 3,500",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Expected gold to pierce 3,500; got to ~3,502; will buy physical gold below it.",
+   "conviction": "low",
+   "timestamp": "33:00",
+   "quote": "I was expecting a pierce of 3,500. It got to like 3,502, but I will be buying physical gold on a pierce of that.",
+   "clarity": "vague",
+   "clarity_reason": "says he had expected a pierce of 3,500 and will buy there; downside view inferred, no horizon",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "USO / crude oil",
+   "price_at_call": 83,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 50,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 50,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil falling on recession and demand slowdown, not Iran resolution; headed toward $50, possibly late 2027.",
+   "conviction": "medium",
+   "timestamp": "20:00",
+   "quote": "I think we're headed down. Honestly, I think we're headed down towards 50."
+  }
+ ],
+ "notes": "Date: host says VIX hit 40 'yesterday' and the closes were 'on Friday'... 'going into the holiday week' (Thanksgiving Nov 26), so Friday = Nov 20 and recording is Saturday Nov 21. S&P quoted 'currently at 6900'. Micron/SanDisk bounce mentions skipped as passing."
+}

@@ -1,0 +1,140 @@
+{
+ "video_id": "lEmqKJgIXXQ",
+ "channel": "David Lin",
+ "title": "Tech Stocks Face 70% Crash: What Happens To Economy? | Steve Hanke",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Steve Hanke (interviewed by David Lin)",
+ "macro_themes": [
+  {
+   "theme": "AI bubble and recession",
+   "view": "AI investment drove 96% of Q3's 3.4% GDP growth; if AI pops the US goes into recession with no V-shaped recovery since fiscal and monetary levers are exhausted."
+  },
+  {
+   "theme": "Beginning of the end for AI capex",
+   "view": "Rising rates, higher default-insurance costs on AI debt and voter backlash against data centers will slow the build-out."
+  },
+  {
+   "theme": "Money supply and inflation",
+   "view": "Divisia M4 growing 7.4% vs ~5-6% consistent with 2% inflation; inflation stays hot and 10-year yields keep rising."
+  },
+  {
+   "theme": "Divided government",
+   "view": "Democratic Congress means no one controls the deficit; more issuance and a higher term premium."
+  },
+  {
+   "theme": "Oil",
+   "view": "Post-election oil drop is temporary; refilling war-depleted inventories takes two years so prices stay up; refined products rising."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield",
+   "price_at_call": 5.15,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Money supply too hot, deteriorating deficit under divided government and more Treasury issuance mean buyers demand a higher premium.",
+   "conviction": "high",
+   "timestamp": "42:00",
+   "quote": "That's that's why the bond yield the 10-year will keep going up"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "AI/tech stocks (Nasdaq)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "AI is a credit-fueled bubble with ~40% historical odds of a financial crisis; credit squeeze and political pushback mean the beginning of the end; AI stocks could fall 60-70%.",
+   "conviction": "medium",
+   "timestamp": "17:50",
+   "quote": "I think we're facing the beginning of the end"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Post-election drop is temporary; inventories drawn down in the Iran war take two years to refill.",
+   "conviction": "low",
+   "timestamp": "27:00",
+   "quote": "kind of a a temporary drop in the price ... these prices will stay up for quite a while"
+  }
+ ],
+ "notes": "Host says 'as we're speaking, the start of the week'; with CPI 'last week' (Nov 10) this resolves to Monday Nov 16. Mentions an 'IPO for NVIDIA later this week', likely a slip for the Anthropic IPO."
+}

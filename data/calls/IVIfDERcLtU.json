@@ -1,0 +1,61 @@
+{
+ "video_id": "IVIfDERcLtU",
+ "channel": "tastylive",
+ "title": "Nasdaq 100: Why Your Year-End Target Might Be Misleading",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "tastylive host relaying Todd \"Bubba\" Horowitz",
+ "macro_themes": [
+  {
+   "theme": "Fed half-point hike",
+   "view": "Horowitz expects a 50bp hike in December while futures price 25bp with a 1-in-10 chance of 50."
+  },
+  {
+   "theme": "Options-implied range",
+   "view": "About 2,200 NDX points either way by year end (24,600-29,000); 26K has a 78% touch probability."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NDX",
+   "price_at_call": 26827,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 26000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Horowitz expects one big pop off Nvidia earnings, then a selloff taking the Nasdaq-100 to 26,000 by year end.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "Bub sees one big pop off of Nvidia earnings, then a sell, then NASDAQ 100 at 26,000 by year end.",
+   "clarity": "vague",
+   "clarity_reason": "Host paraphrasing guest: pop then sell to 26,000 by year end; both directions, no clear short-term commitment",
+   "trigger": null
+  }
+ ],
+ "notes": "No calendar date stated; host says year end is \"only 44 days from now\" and Nvidia earnings are still ahead, which pins Tuesday Nov 17, 2026 (Nvidia reported that evening). NDX quoted near 26,827 during the session (also cites ~27,200 when interviewed)."
+}

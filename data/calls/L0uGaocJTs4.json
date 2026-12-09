@@ -1,0 +1,178 @@
+{
+ "video_id": "L0uGaocJTs4",
+ "channel": "Money Making Market",
+ "title": "yeah... i'm not shorting this signal...",
+ "video_date": "2026-11-19",
+ "date_source": "listing",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Money Making Market host",
+ "macro_themes": [
+  {
+   "theme": "Outside the monthly expected move",
+   "view": "SPY broke below its monthly expected move; shorting outside the weekly/monthly move is a losing habit, so he waits for a 2-hour bounce to roll over before shorting."
+  },
+  {
+   "theme": "VIX 10% close stat",
+   "view": "A VIX close up more than 10% has historically given an ~85% chance of an up move within two sessions, but bears remain in control."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     702.76
+    ],
+    "resistance": [
+     728.98
+    ],
+    "invalidation": null
+   },
+   "condition": "Short only after a 2-hour bounce that rolls over; a confirmed 30-minute divergence could give a 2-hour bounce that likely fails",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "2-hour chart never curled up and wiped out its divergences; VIX curled up positive. Daily expected move 702.76-728.98.",
+   "conviction": "medium",
+   "timestamp": "4:30",
+   "quote": "volatility would suggest, yeah, we can see some kind of tiny little bounce, but then we can see continuation. And that would be highly probable in the next session or two."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     627.66
+    ],
+    "resistance": [
+     662.42,
+     695
+    ],
+    "invalidation": null
+   },
+   "condition": "If the 30-minute divergence confirms and the 2-hour curls up, bulls attempt to retake ~695-696; otherwise continuation lower",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ at its monthly expected move with 30-minute and 2-hour divergences still intact, unlike SPY. Daily expected move 627.66-662.42.",
+   "conviction": "medium",
+   "timestamp": "9:55",
+   "quote": "if the two-hour chart curls up here, it still means that the bulls will attempt to take out this level up here of about 6.95 to 6.96"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     259.08
+    ],
+    "resistance": [
+     269.36
+    ],
+    "invalidation": null
+   },
+   "condition": "Any 2-hour bounce is likely to fail; would short after it, targeting the weekly expected move",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "IWM wiped out its signals and is deeply oversold, so no short at the lows. Daily expected move 259.08-269.36.",
+   "conviction": "medium",
+   "timestamp": "13:40",
+   "quote": "it would just be some kind of bounce that would be very likely to curl to the downside and maybe I'd have a nice short position over in this area"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     517
+    ],
+    "invalidation": null
+   },
+   "condition": "A confirmed 30-minute divergence and 2-hour curl-up means bulls attempt to retake 517; pushing lower makes continuation more probable",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "30-minute divergence intact near the weekly expected move.",
+   "conviction": "medium",
+   "timestamp": "17:30",
+   "quote": "If you confirm the two-hour chart from this area, it is saying that the bulls are going to attempt to take back that 517."
+  }
+ ],
+ "notes": "No date or weekday stated; '11-12 days' left in the month fits the listing approx 2026-11-19, kept. Host explicitly says he has no trade in any direction yet; all views are conditional scenarios, so biases are mixed."
+}

@@ -55,7 +55,10 @@
    "reason": "S&P in short-term downtrend, money flowing out, momentum stalled; system says do not hold stocks.",
    "conviction": "high",
    "timestamp": "0:01",
-   "quote": "the S&P 500 and the Nasdaq both are in a short-term downtrend. Our system says it's unfavorable. You should not be holding any stocks."
+   "quote": "the S&P 500 and the Nasdaq both are in a short-term downtrend. Our system says it's unfavorable. You should not be holding any stocks.",
+   "clarity": "clear",
+   "clarity_reason": "S&P in short-term downtrend, system unfavorable; expects stocks to go down.",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -90,7 +93,10 @@
    "reason": "Tech and semis breaking below recent lows; a topping formation could unwind quickly into a bear market.",
    "conviction": "high",
    "timestamp": "0:00",
-   "quote": "If this here is a top and it starts to break down, things could unwind very quickly to the next level"
+   "quote": "If this here is a top and it starts to break down, things could unwind very quickly to the next level",
+   "clarity": "vague",
+   "clarity_reason": "'If this is a top... could unwind'; condition with no price level.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -125,7 +131,10 @@
    "reason": "Short-term top in yields, pulling back to 50-day, then likely to strengthen higher unless a fast bear market forces Fed cuts.",
    "conviction": "medium",
    "timestamp": "0:02",
-   "quote": "This, I think, will strengthen and probably continue to go higher"
+   "quote": "This, I think, will strengthen and probably continue to go higher",
+   "clarity": "unverifiable",
+   "clarity_reason": "bias misread: quote says the 10-year 'will strengthen and probably continue to go higher'.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -160,7 +169,10 @@
    "reason": "Money flowing into oil; spiked to 110, within striking distance of 115-120 upside targets.",
    "conviction": "medium",
    "timestamp": "0:03",
-   "quote": "Oil spiked all the way up to 110. Moving up to our next upside targets, which is like the 115 and 120 area."
+   "quote": "Oil spiked all the way up to 110. Moving up to our next upside targets, which is like the 115 and 120 area.",
+   "clarity": "clear",
+   "clarity_reason": "Oil moving up toward the next 115-120 upside targets, 'in striking distance'.",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -195,7 +207,10 @@
    "reason": "VIX still elevated; may see another bout of AI selling and a VIX spike.",
    "conviction": "low",
    "timestamp": "0:05",
-   "quote": "we might actually still see another bout of selling here with the AI space and we might see a spike in the VIX"
+   "quote": "we might actually still see another bout of selling here with the AI space and we might see a spike in the VIX",
+   "clarity": "vague",
+   "clarity_reason": "'Might' see another bout of selling and 'might' see a VIX spike.",
+   "trigger": null
   }
  ],
  "notes": "Oil 110 is the spike high mentioned, not necessarily current price. Speaker name not said in transcript; channel host assumed."

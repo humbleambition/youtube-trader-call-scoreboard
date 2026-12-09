@@ -1,0 +1,279 @@
+{
+ "video_id": "rMpN3KdTzaA",
+ "channel": "The Traveling Trader",
+ "title": "What the HELL Just Happened to the Stock Market?",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "The Traveling Trader",
+ "macro_themes": [
+  {
+   "theme": "Worst mega-cap earnings season",
+   "view": "Google and Amazon missing on earnings and revenue with negative free cash flow is the worst mega-cap season in a long time, but creates long-term discounts."
+  },
+  {
+   "theme": "Untouched FOMC lows",
+   "view": "Two untouched FOMC-day lows on QQQ (July, September) should be taken out before any further rally."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Never had two FOMC lows left untouched in a row; bought QQQ puts before FOMC expecting at least one to be taken out, and three 10% Nasdaq corrections in one year usually mean a bear market.",
+   "conviction": "high",
+   "timestamp": "0:21",
+   "quote": "I think these puts are going to open up very green tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "Holds QQQ puts and expects them to 'open up very green tomorrow'. Next-session bearish.",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bought SPY puts alongside QQQ puts on the untouched FOMC lows thesis.",
+   "conviction": "medium",
+   "timestamp": "0:01",
+   "quote": "I bought puts on QQQ and SPY and so far those puts are up massively after hours.",
+   "clarity": "vague",
+   "clarity_reason": "Mostly a puts position report; the thesis that the FOMC lows get taken has no set horizon.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL shares",
+   "price_at_call": 278,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     270
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "C+ earnings: missed revenue on nearly every segment, free cash flow doubled negative, capex raised; cheap at 14 PE but momentum is not on its side.",
+   "conviction": "low",
+   "timestamp": "0:05",
+   "quote": "currently trading at 278, and it looks like it might even take out that low from March at 270.",
+   "clarity": "vague",
+   "clarity_reason": "'Looks like it might even take out' 270 is hedged; no time frame.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "VRT",
+   "instrument_quoted": "VRT shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Best AI earnings so far: raised sales guide, Q4 above street, margins up 290bp, orders doubled, PEG 0.44; not yet broken out and 35% off highs.",
+   "conviction": "high",
+   "timestamp": "0:10",
+   "quote": "So, I would add to this now. I would add to it on dips, and I certainly would add to it if it broke out."
+  },
+  {
+   "group": "stocks",
+   "ticker": "FTNT",
+   "instrument_quoted": "FTNT shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Solid print with raised revenue, billings and EPS; the selloff is a massive overreaction at ~36 forward PE.",
+   "conviction": "high",
+   "timestamp": "0:16",
+   "quote": "I think this is a discount, and I would add this to the portfolio in a heartbeat if I'm looking for cybersecurity exposure."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN shares (after hours)",
+   "price_at_call": 226,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "C grade earnings, but AWS up 39%; at the June-July lows it is a long-term buy for 5-10 years.",
+   "conviction": "medium",
+   "timestamp": "0:16",
+   "quote": "To me, this is a decent area for a buy on Amazon for the long term."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "A-minus quarter: clean double beat, Azure +48%, commercial RPO +73%, positive free cash flow at a 27 PE; would add on dips.",
+   "conviction": "medium",
+   "timestamp": "0:08",
+   "quote": "I'm not going to be adding to it here. I would add to it on dips."
+  }
+ ],
+ "notes": "Date from context: FOMC 'on Wednesday', Amazon/Intel/SanDisk 'reported tonight', next video Sunday -> Thursday Oct 29. Other gradings (META add after FOMC low taken, NOW hold, CRM, INTC ~69-71, SNDK add on dip) not recorded as separate calls."
+}

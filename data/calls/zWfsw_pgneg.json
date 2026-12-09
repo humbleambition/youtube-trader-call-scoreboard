@@ -1,0 +1,180 @@
+{
+ "video_id": "zWfsw_pgneg",
+ "channel": "Money Making Market",
+ "title": "it isn't fun to hear... but it is IMPORTANT! SPY QQQ. VIX.",
+ "video_date": "2026-11-12",
+ "date_source": "estimated",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Lucas (Money Making Market)",
+ "macro_themes": [
+  {
+   "theme": "Patience at decision zones",
+   "view": "Markets are sitting at the weekly expected move, a decision area, so waiting for confirmation beats forcing trades."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     749.96
+    ],
+    "resistance": [
+     764.28,
+     769.2
+    ],
+    "invalidation": null
+   },
+   "condition": "If the 2-hour MACD crosses down after the 30-minute double top; bull case if SPY crosses up through 769.20",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "30-minute double top at the weekly expected move with MACD and RSI rejections, plus a significant VIX divergence, make a 2-hour pullback toward the low more probable than a squeeze.",
+   "conviction": "low",
+   "timestamp": "7:30",
+   "quote": "It is highly probable to see a two hour pullback here way more probable than to squeeze through, right?",
+   "clarity": "clear",
+   "clarity_reason": "Highly probable 2-hour pullback from double top",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     676.64
+    ],
+    "resistance": [
+     699.7
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bought back above the weekly expected move with no reversal signal; 30-minute continuation if MACD crosses up, but a 2-hour curl down would test the low.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "I don't believe that the cues have the three to five reasons that the spy does for a trade"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     275
+    ],
+    "resistance": [
+     281.88,
+     282,
+     284
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Flat double top with MACD/RSI divergence suggests a 2-hour pullback, but IWM is more likely to dip into buyers and make a higher low.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "there's a lot of arguments here uh for IWM to make a higher low in my opinion."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "30-minute double bottom with a very significant MACD and RSI divergence points to a 2-hour cross up.",
+   "conviction": "medium",
+   "timestamp": "13:30",
+   "quote": "This is a very significant RSI divergence, and that means that we are about to see a 2-hour cross up. And with a divergence that is that significant, that thing could skyrocket.",
+   "clarity": "clear",
+   "clarity_reason": "About to see 2-hour cross up on significant divergence",
+   "trigger": null
+  }
+ ],
+ "notes": "No date or weekday stated; host says 'daily expected moves for tomorrow' and 'heading into the end of the week' but also 'have a wonderful weekend' - ambiguous between Thu and Fri, so listing date kept. SPY expected-move band 749.96-764.28 is consistent with Nov 12-13 price levels."
+}

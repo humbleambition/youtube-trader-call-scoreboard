@@ -1,0 +1,144 @@
+{
+ "video_id": "mi_O9v2wTpc",
+ "channel": "Arete Trading",
+ "title": "Blood in the Streets: The Stock Market Crash Nobody Was Ready For!",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Forced deleveraging",
+   "view": "CTA sell levels and margin calls at struggling funds made the selloff self-reinforcing; even defensives (XLF, XLV, XLP) reversed as funds cut gross exposure."
+  },
+  {
+   "theme": "Late innings",
+   "view": "VXN back at prior panic levels and value/growth extremes suggest the 6th-8th inning of the selloff, not the start."
+  },
+  {
+   "theme": "AI financing stress",
+   "view": "Data-center slowdown hurts private credit and debt issuance; Anthropic likely pushes its IPO to 2027."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / semis",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broke the 200-day MA (semis down ~12%, breadth at extreme 97/100) and closed at the lows with no buyers; a flush tomorrow and Monday follow-through may come before things settle.",
+   "conviction": "medium",
+   "timestamp": "4:30",
+   "quote": "So you know, maybe there's a flush tomorrow, Monday follow through and then maybe we start to settle down",
+   "clarity": "vague",
+   "clarity_reason": "\"maybe there's a flush tomorrow\"; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SanDisk",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 506,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     506
+    ],
+    "resistance": [
+     862,
+     865,
+     900
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Shorted ~1,000 premarket and added on failed rallies; retraced the whole rally since March; real support near 506; stops trailed to 862-865.",
+   "conviction": "medium",
+   "timestamp": "9:00",
+   "quote": "my thought was that you know, the real support on Sandisk cuz around 506, and I think you have a shot.",
+   "clarity": "clear",
+   "clarity_reason": "staying short, real support near 506 as target",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "OWL",
+   "instrument_quoted": "Blue Owl (private credit)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "If data centers slow, nobody will want or be able to issue the debt, so private credit gets smoked.",
+   "conviction": "low",
+   "timestamp": "17:20",
+   "quote": "all the private credit side is just going to get absolutely smoked because nobody's going to want the debt"
+  }
+ ],
+ "notes": "Date from context: \"the stock market crashed today\" with nonfarm payrolls \"tomorrow\" -> Thursday Nov 5 after close. \"BLU\" interpreted as Blue Owl (OWL). MU short and break of 750 happened intraday (recap, not recorded)."
+}

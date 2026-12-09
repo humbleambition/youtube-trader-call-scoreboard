@@ -1,0 +1,323 @@
+{
+ "video_id": "erbPAEhbMqI",
+ "channel": "tastylive",
+ "title": "CRASH DAY TRADES: Nasdaq -5% and Two Hosts Go Bullish | 1230pmCT Nov 5 Live Trading",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive hosts (Trades of the Day: several traders, Chris Vecchio, Ilya Spivak, Tom Preston with Pete Klink)",
+ "macro_themes": [
+  {
+   "theme": "Crash day",
+   "view": "Nasdaq down 5.8% and E-minis down ~300 points; VIX from 16 to 28 intraday; funds shutting equity books; correlations going to one."
+  },
+  {
+   "theme": "Nasdaq 13% correction study",
+   "view": "Vecchio: after a 13% drop in 22 sessions, 57% odds of another 5% drop and 40% odds of another 10% within a month; buyer beware, likely crisis-type episode."
+  },
+  {
+   "theme": "Recovery trades",
+   "view": "Several traders favor defined-risk index risk reversals and selling rich puts for a recovery into year-end rather than catching the knife."
+  },
+  {
+   "theme": "China AI",
+   "view": "If US regulation slows AI, Chinese AI (Alibaba) should outpace; used as a hedge against US tech exposure."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX / ES futures",
+   "price_at_call": 7400,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7405,
+     7400,
+     7000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Speakers split: one trader puts on SPX risk reversals for a recovery by year-end (risk below 7,000) and another sees V-shaped recoveries ahead, while Ilya Spivak is adding to SPY put verticals and expects the Nasdaq break to drag the S&P lower; Tom Preston buys a 0DTE put spread into the close.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "if we get any kind of rally or reversal in a big way tomorrow or even into next week or even into the next couple of weeks, we're going to be looking at a nice winner here"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Vecchio's study gives better-than-even odds of another 5% drop within a month after a 13% correction; Ilya is short via QQQ put verticals; others expect an eventual rebound but say not to buy today.",
+   "conviction": "medium",
+   "timestamp": "68:00",
+   "quote": "So takeaway here from today's study, uh the selling may not be done yet and you should not be surprised if we see more liquidations along the way."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 200,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Treats the 11% drop as an opportunity; triple calendar (sell Dec, buy Jan) at 200/210/220 for $688, playing for a slow recovery to ~200 and vol coming in by January.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "I'm playing for at least a bounce back um to not all-time highs, but just um levels, you know, below that. So And again, I'm going out to Jan."
+  },
+  {
+   "group": "stocks",
+   "ticker": "BABA",
+   "instrument_quoted": "BABA",
+   "price_at_call": 107,
+   "short_term": {
+    "bias": "bullish",
+    "target": 110,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     110.9
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "If US AI gets regulated, Chinese AI should pull ahead; sold the Nov 20 109/110 put spread (bullish) looking for Alibaba above 110 within 15 days, before Nov 24 earnings.",
+   "conviction": "medium",
+   "timestamp": "40:00",
+   "quote": "We're looking for Alibaba to get over 110 in the coming 15 days. This is the November 20th expiration cycle.",
+   "clarity": "vague",
+   "clarity_reason": "Bull put spread looking for above 110 over 15 days, longer than a week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": 53.5,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 53.5,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "After four to five down days, sold the 50/45 put spread for $1.57 to dabble in long delta, leaving room in case the bottom is not in.",
+   "conviction": "low",
+   "timestamp": "46:00",
+   "quote": "INTC trading at 53 54 flat right now, and I'm more convicted to get on a little bit more long delta"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "1OZ gold futures / GLD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ilya flipped to long gold overnight after a 4-hour break and retest and added more, looking for an extension; another trader also sold a GLD put spread after the metals capitulation.",
+   "conviction": "medium",
+   "timestamp": "82:00",
+   "quote": "I'm long. I got long overnight... So as the move started to take shape, added more in gold and looking for this to extend higher.",
+   "clarity": "clear",
+   "clarity_reason": "Long gold and adding, looking for it to extend higher",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "SIC silver futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver broke higher then faltered but the turn remains intact; staying long and would add on a more convincing break.",
+   "conviction": "low",
+   "timestamp": "83:00",
+   "quote": "So I'm going to sit on the long side of this, although this is a little bit lower than I'd like it to be."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Would buy if crude gets back above the broken level",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Crude getting shellacked, but the Iran war is unlikely to end quickly (analogy to Iraq after 2006), so a return above the level would be a buying opportunity.",
+   "conviction": "low",
+   "timestamp": "85:00",
+   "quote": "It seems like something similar might be going on here where this war is not going to end as quickly as people think."
+  }
+ ],
+ "notes": "Live show on the Nov 5, 2026 crash (\"let's go to the 12th\" as one week out; Alibaba earnings Nov 24 in 19 days). Multiple speakers with conflicting index views; merged into one call per ticker, so ES is mixed. ES price ~7,400 SPX at the time."
+}

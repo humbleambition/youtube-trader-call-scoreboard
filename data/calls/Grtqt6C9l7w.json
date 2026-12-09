@@ -1,0 +1,101 @@
+{
+ "video_id": "Grtqt6C9l7w",
+ "channel": "Tom Nash",
+ "title": "The UNTHINKABLE is About to Happen to Stocks",
+ "video_date": "2026-11-22",
+ "date_source": "listing",
+ "recorded_when": "weekend",
+ "video_type": "macro_interview",
+ "speaker": "Tom Nash",
+ "macro_themes": [
+  {
+   "theme": "Fundamentals vs prices",
+   "view": "S&P 500 Q3 earnings growth 32% and revenue 14.4% while the index trades at 16.4x forward earnings, the lowest since 2020; a disconnect that favors patient long-term investors."
+  },
+  {
+   "theme": "AI cycle intact",
+   "view": "Hyperscaler capex of ~$202B in Q3 is \"good capex\" backed by demand; the AI cycle has years of growth left and a Democratic Congress will not ban AI."
+  },
+  {
+   "theme": "Fed and liquidity",
+   "view": "A December 9 rate hike is likely, but cooler oil (-21% from October peak) should cool inflation; the record Anthropic IPO drained liquidity from other stocks."
+  },
+  {
+   "theme": "Stay invested",
+   "view": "Missing the best days destroys returns; his community doubles down on the S&P 500 at 10% below its high, now triggered at 11%."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "add",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Strong earnings with a low forward multiple; S&P 11% below highs crosses his double-down threshold; refuses to time the bottom.",
+   "conviction": "high",
+   "timestamp": "0:00",
+   "quote": "I am extremely optimistic about the long-term prospects of this stock market ... But does it mean that I think the market is going to recover tomorrow? No."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Revenue $116B (+103% y/y) and ~9x forward earnings; CUDA moat and supply chain survive Jensen's exit and the SEC probe.",
+   "conviction": "high",
+   "timestamp": "0:08",
+   "quote": "Nvidia would literally have to hire a Chinese spy to sabotage the company in order for it to lose 40% of its current intrinsic value"
+  }
+ ],
+ "notes": "Weekend video after Friday's 3.5% S&P drop; no explicit date, listing date used. No short-term calls (says nobody knows the next week)."
+}

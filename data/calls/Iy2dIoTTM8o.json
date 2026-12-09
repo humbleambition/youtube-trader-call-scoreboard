@@ -1,0 +1,288 @@
+{
+ "video_id": "Iy2dIoTTM8o",
+ "channel": "tastylive",
+ "title": "Tim Knight Is Carrying 37 Short Positions Right Now",
+ "video_date": "2026-11-18",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight",
+ "macro_themes": [
+  {
+   "theme": "Young bear market",
+   "view": "Markets failed to rally on Nvidia's strong results, a sign this is a bear market; counter-trend rallies will come along the way."
+  },
+  {
+   "theme": "Bear market cleansing",
+   "view": "Falling prices expose frauds and bring regulation; Nvidia's internal problems are surfacing."
+  },
+  {
+   "theme": "Metals collapse",
+   "view": "Gold and silver acting like biotech stocks; gold on the road to $3,500, silver more vulnerable."
+  },
+  {
+   "theme": "Global weakness",
+   "view": "EEM, EWJ, EWZ, EFA all sliding since the Oct 6 peak."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY / ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     727,
+     7241
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "SPY 727 support: could break or rally first; a crack below the ES Fibonacci level ~7241 opens a whole new chapter",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke a 17-year trend line; SPY red despite Nvidia's results, sitting on 727 support; ES at a Fibonacci level matching June lows.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "We could break it. We might break it. I don't know. Ultimately, we certainly will. We could still have a bit of a rally."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Trend line failure matters; rallies of thousands of points get given back; expects a breakdown in dribs and drabs, though not an easy place to get newly bearish.",
+   "conviction": "medium",
+   "timestamp": "0:22",
+   "quote": "on the whole, I think we'll continue to break down in in dribs and drabs"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     164,
+     170
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Failed to reach his 170 rally zone, topped near 164 overnight and is sinking toward the Nov 12 lows.",
+   "conviction": "medium",
+   "timestamp": "0:02",
+   "quote": "So, Nvidia is a sick dog",
+   "clarity": "clear",
+   "clarity_reason": "\"Nvidia is a sick dog\", sinking toward the Nov 12 lows",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOXX",
+   "instrument_quoted": "SOX semiconductor ETF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": 144.7,
+   "method": "technical",
+   "reason": "Bearish setup in semis, below the 144.70 level for three days; if something should go up and goes down, sell it.",
+   "conviction": "low",
+   "timestamp": "0:04",
+   "quote": "I've actually entered a a not a huge position, kind of a smallish position in this with a stop at 144.70",
+   "clarity": "clear",
+   "clarity_reason": "entered a short position with a stop at 144.70",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (GLD-type chart)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold peaked in January and keeps plunging; miners down ~6%.",
+   "conviction": "high",
+   "timestamp": "0:15",
+   "quote": "we are on the road to $3,500 per ounce. We are on the road there"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": 40,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down from ~110 to 40 since January; more vulnerable than gold; silver miners breaking support.",
+   "conviction": "medium",
+   "timestamp": "0:16",
+   "quote": "silver is more vulnerable than gold, and boy is it acting like it"
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLU",
+   "instrument_quoted": "XLU June puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Long-term bearish on utilities via June puts given time to work.",
+   "conviction": "medium",
+   "timestamp": "0:20",
+   "quote": "I am bearish on this long term. I've got June puts on this"
+  }
+ ],
+ "notes": "Day after Nvidia's results (\"results like we saw yesterday\"), Palo Alto earnings after the close, Anthropic IPO still ahead, back Monday: Wed Nov 18, 2026. Says he holds 36-37 shorts (ACN, MS, GS, Syntec, PLTR, RKLB, MU, SATS); listed as recap, not recorded."
+}

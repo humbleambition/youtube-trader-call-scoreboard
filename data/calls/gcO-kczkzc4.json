@@ -1,0 +1,254 @@
+{
+ "video_id": "gcO-kczkzc4",
+ "channel": "tastylive",
+ "title": "Brent Kochuba Says One Stock Keeps Killing the Tech Rebound",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Brent Kochuba (SpotGamma)",
+ "macro_themes": [
+  {
+   "theme": "Neo-cloud credit risk",
+   "view": "Oracle needing more debt faster than expected keeps AI credit worries front and center and caps tech."
+  },
+  {
+   "theme": "Rotation trade",
+   "view": "If equal-weight and rotation sectors keep getting bid the market is fine; rising correlations and those sectors rolling over would signal a nasty drawdown (no 2% S&P drop in 102 sessions)."
+  },
+  {
+   "theme": "Expensive options",
+   "view": "Vol surface lifted on Friday, so use spreads and flies rather than outright long options."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX / S&P 500 options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7600,
+     7400
+    ],
+    "resistance": [
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "if S&P loses 7,600, likely visits 7,400; short-term call play up into 7,700 for tomorrow",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Not out of the woods: losing 7,600 opens a 7,400 test (hedge with short-dated 7,400 put flies), but 0DTE vol sellers make 7,700 short-term resistance and he likes calls up into it; positioning is not Armageddon and the right tail into year end is underpriced.",
+   "conviction": "medium",
+   "timestamp": "5:15",
+   "quote": "I think if we lose 7,600 in the S&P, we're going to probably visit 7,400... in the short term, what I like is playing an S&P call up into the 7,700 area for tomorrow."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "S&P implied vol",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Apple earnings carry little risk and elections historically do not move vol much; vol usually contracts after such events, which helps lift stocks.",
+   "conviction": "medium",
+   "timestamp": "3:30",
+   "quote": "I would expect Vault to contract a bit there.",
+   "clarity": "clear",
+   "clarity_reason": "Expects implied vol to contract a bit after the events",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ORCL",
+   "instrument_quoted": "ORCL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Down 6% on another debt offering, needing capital faster than expected; threatening to take out the July low and weighing on tech.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "It's threatening to take out the the the July low.",
+   "clarity": "vague",
+   "clarity_reason": "'Threatening' the July low; description, not a forecast",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Oracle's debt raise reignites neo-cloud credit worries, so tech will struggle to rally while its weakest parts fall apart.",
+   "conviction": "low",
+   "timestamp": "1:45",
+   "quote": "it's going to be hard for tech to catch a bid when you know the the poorest or the worst elements of the of the tech rally here are are falling apart.",
+   "clarity": "clear",
+   "clarity_reason": "Says it will be hard for tech to catch a bid",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if we get through this week with some stability",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Trading very well; with Microsoft, Google and Amazon, could be well bid into year end as oil falls and markets rally out of midterms.",
+   "conviction": "low",
+   "timestamp": "13:00",
+   "quote": "these are names which could go pretty well bid in the end of the year if we can just get through this week with some stability."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin / IBIT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "The only thing not catching any bounce; after a $6B hack and selling programs, he sees no case for getting long crypto.",
+   "conviction": "low",
+   "timestamp": "15:30",
+   "quote": "the only stuff that looks pretty dire is Bitcoin... the case for getting long crypto here just I'm I'm lost on it at this point.",
+   "clarity": "vague",
+   "clarity_reason": "'Looks dire'; no case to be long, no committed forecast",
+   "trigger": null
+  }
+ ],
+ "notes": "\"Midterms tomorrow\" and Apple earnings after the close put this on Monday 2026-11-02 (election Nov 3); weekday implied, not said outright. Host Mike separately reported a 7500/7400/7300 S&P put butterfly. Google/Microsoft/Amazon named alongside Tesla for a year-end bid; merged into the TSLA note only."
+}

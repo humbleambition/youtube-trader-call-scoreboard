@@ -1,0 +1,175 @@
+{
+ "video_id": "lRVv84RbtZ0",
+ "channel": "Figuring Out Money",
+ "title": "Not Seen Since The Bottom Of The Financial Crisis",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Broadening trade extended",
+   "view": "RSP vs SPY 20-day rate of change (+7.48%) is the strongest since the GFC bottom; expect the broadening to pause and mean-revert, possibly rotating back to mega caps/growth."
+  },
+  {
+   "theme": "Post-midterm oil drop",
+   "view": "Oil fell 8.35% after the midterms, as they had anticipated."
+  },
+  {
+   "theme": "Patience",
+   "view": "Market is still sideways and the Nasdaq trend is down; wait for consolidation and confirmation before chasing."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY / SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     762
+    ],
+    "resistance": [
+     771.5,
+     772.3
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed outside the daily expected move after the midterm catalyst but within the weekly; expected move spans back to the declining 5-day MA (~762) up to ~772.",
+   "conviction": "low",
+   "timestamp": "14:20",
+   "quote": "The expected move can bring us right back down to that declining 5-day moving average, roughly at about 762."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100 / Composite",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weak 0.91% bounce off the 200-day; 10-day MA still declining, so a bigger Q4 rally needs the 10-day to turn up above the 20-day.",
+   "conviction": "low",
+   "timestamp": "5:20",
+   "quote": "Perhaps we can strengthen up a little bit and then go to close this gap"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "YM",
+   "instrument_quoted": "Dow Jones",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "1,500-point breakout on big volume, but outside the weekly expected move; wait for a retest of the anchored VWAP or consolidation.",
+   "conviction": "low",
+   "timestamp": "5:50",
+   "quote": "This is one that I'd say keep on the radar. It was a big breakout supported by big volume"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Yield pulling back calmly, not capitulating; could bounce in the near future.",
+   "conviction": "low",
+   "timestamp": "3:30",
+   "quote": "this looks like it has can potentially have a bounce in the near future, so just be aware of that",
+   "clarity": "vague",
+   "clarity_reason": "\"can potentially have a bounce in the near future\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from context: midterm elections were the catalyst \"today\" with the Dow up 1,500 -> Wednesday Nov 4 after the close."
+}

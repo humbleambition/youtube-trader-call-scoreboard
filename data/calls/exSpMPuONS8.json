@@ -62,7 +62,10 @@
    "reason": "Repeated rejection at the August 2026 high resistance; today a pullback, but still in the bullish zone and just below all-time highs.",
    "conviction": "medium",
    "timestamp": "0:06",
-   "quote": "are we still in the bullish zone? The answer is yes, we're still in the bullish zone, so I remain bullish on the markets."
+   "quote": "are we still in the bullish zone? The answer is yes, we're still in the bullish zone, so I remain bullish on the markets.",
+   "clarity": "unverifiable",
+   "clarity_reason": "bias misread: speaker says he remains bullish",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -99,7 +102,10 @@
    "reason": "Yield surged on CPI but has daily and weekly topping tails at resistance.",
    "conviction": "low",
    "timestamp": "0:03",
-   "quote": "As long as we stay underneath that for this weekly candle... then technically the bearish reversal signal stands."
+   "quote": "As long as we stay underneath that for this weekly candle... then technically the bearish reversal signal stands.",
+   "clarity": "unverifiable",
+   "clarity_reason": "bias misread: speaker says the bearish reversal signal stands",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -136,7 +142,10 @@
    "reason": "Dollar ripping on hot CPI toward next resistance at 103.35.",
    "conviction": "low",
    "timestamp": "0:04",
-   "quote": "103.35 is your next resistance on the DXY."
+   "quote": "103.35 is your next resistance on the DXY.",
+   "clarity": "vague",
+   "clarity_reason": "Only names next resistance after the rip; no forecast",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -245,7 +254,10 @@
    "reason": "Possible breakout closed above trend line; retesting it; likely move to 3.50-3.60 near term with more upside potential.",
    "conviction": "low",
    "timestamp": "0:15",
-   "quote": "the likely scenario is up in this range around 350 to 360 on that gas near term"
+   "quote": "the likely scenario is up in this range around 350 to 360 on that gas near term",
+   "clarity": "clear",
+   "clarity_reason": "Likely scenario is 3.50-3.60 near term while the trend line holds",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -285,7 +297,13 @@
    "reason": "Down move into major support then sideways consolidation without a bounce, a bearish pattern like gold.",
    "conviction": "medium",
    "timestamp": "0:15",
-   "quote": "If 81 gets a close below with confirmation, this goes down to 755."
+   "quote": "If 81 gets a close below with confirmation, this goes down to 755.",
+   "clarity": "clear",
+   "clarity_reason": "Close below 81 (thousands) with confirmation goes to 75.5",
+   "trigger": {
+    "level": 81,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -320,7 +338,10 @@
    "reason": "Great earnings but sold into; range-bound, no edge.",
    "conviction": "low",
    "timestamp": "0:08",
-   "quote": "Aside from that, it's trading in a range... I really don't have a great advantage."
+   "quote": "Aside from that, it's trading in a range... I really don't have a great advantage.",
+   "clarity": "vague",
+   "clarity_reason": "Range-bound; says he has no edge",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -358,7 +379,10 @@
    "reason": "Earnings miss and $1.2B fine knocked it below $50 into technical support; fine not a big deal for the business.",
    "conviction": "low",
    "timestamp": "0:09",
-   "quote": "There's in a phenomenal level coming up for a day trade at around 4950."
+   "quote": "There's in a phenomenal level coming up for a day trade at around 4950.",
+   "clarity": "vague",
+   "clarity_reason": "'Potential day trade' level at 49.50; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",

@@ -1,0 +1,309 @@
+{
+ "video_id": "PUgle5YTI-M",
+ "channel": "Gareth Soloway",
+ "title": "Silver Hits $45 As Gold Free Falls: Capitulation Or Collapse?",
+ "video_date": "2026-11-18",
+ "date_source": "listing",
+ "recorded_when": "intraday",
+ "video_type": "metals",
+ "speaker": "Gareth Soloway (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia sells the news",
+   "view": "Phenomenal quarter and guidance but CEO and investigation uncertainty keep investors sidelined; a 43% measured move points near 141."
+  },
+  {
+   "theme": "Silver capitulation",
+   "view": "Silver hit his $45 target on massive volume; he sees it as ridiculous to the downside and an accumulation zone."
+  },
+  {
+   "theme": "S&P breakdown confirmed",
+   "view": "Close below the ascending trend line raises odds of 7,000 over the coming weeks, by year-end or January."
+  },
+  {
+   "theme": "Oil demand worries",
+   "view": "Oil ignores Middle East escalation because the AI collapse signals weaker US demand."
+  },
+  {
+   "theme": "Anthropic IPO cash raising",
+   "view": "Early weakness may be institutions raising cash to buy Anthropic when it lists tomorrow."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 155,
+   "short_term": {
+    "bias": "bearish",
+    "target": 141,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     151,
+     149,
+     141
+    ],
+    "resistance": [
+     164
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down ~38% at 149-151 support; the prior 43% correction measured from the high and the 2023 ascending trend line both point to about 141, though a short-term bounce is possible.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "while we might get a bounce in Nvidia, the measured move and the ascending trend line are coordinating right at that 141-ish area and that's likely going to be where this goes down too.",
+   "clarity": "vague",
+   "clarity_reason": "lower target to 141 but repeatedly allows a short-term bounce first",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold down $109 in free fall and short-term very extended, so a bounce is likely before a possible continuation to 3,500.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "I do think you'll get some sort of bounce because we are short-term getting very extended on gold to the downside.",
+   "clarity": "clear",
+   "clarity_reason": "'likely we see some sort of bounce' - short-term extended",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver / SLV",
+   "price_at_call": 45.05,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     45,
+     42,
+     40
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Hit his $45 target at a pivot low and descending trend line on capitulation volume; below 1980/2011 levels in real terms. Bought $800K SLV and will add near 40-42.",
+   "conviction": "high",
+   "timestamp": "0:07",
+   "quote": "It's now ridiculous down to the downside and we should see a technical bounce in the coming days and weeks. So yes, I did buy.",
+   "clarity": "clear",
+   "clarity_reason": "'should see a technical bounce in the coming days'",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 7000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Confirmed close below the ascending trend line raises odds of 7,000 over the next few weeks, possibly after a retest.",
+   "conviction": "medium",
+   "timestamp": "0:09",
+   "quote": "It raises the probability that we're going to head down over the next few weeks to the 7,000 level on the S&P."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "WTI crude",
+   "price_at_call": 81.43,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil down almost 5% despite escalation because demand worries from the AI collapse and flows around the Strait dominate.",
+   "conviction": "medium",
+   "timestamp": "0:10",
+   "quote": "the bigger worry for oil is demand now."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Confirm the breakout above the trend line tomorrow",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Strongest close above the trend line yet; confirmation would complete an inverse head and shoulders targeting about $4.",
+   "conviction": "low",
+   "timestamp": "0:11",
+   "quote": "We watch tomorrow to see if we confirm... you're looking at a move potentially to about just around $4 on natural gas",
+   "clarity": "vague",
+   "clarity_reason": "conditional on confirming a trendline breakout, no price level",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     62000,
+     63000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding the weekend low near 62,000 and the 63,000 key level but trading one-for-one with the AI trade.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "it's still holding its weekend low of around 62,000... This is a key level right now."
+  }
+ ],
+ "notes": "Day after Nvidia earnings with Anthropic going public 'tomorrow'; implies Wed Nov 18, 2026, but no date/weekday stated; listing kept."
+}

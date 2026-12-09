@@ -141,7 +141,13 @@
    "reason": "Delivery beat (486k vs 463k expected) and strong Friday momentum.",
    "conviction": "medium",
    "timestamp": "8:00",
-   "quote": "if we're able to break that resistance tomorrow, keep watching Tesla to the upside"
+   "quote": "if we're able to break that resistance tomorrow, keep watching Tesla to the upside",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks the 375 double top tomorrow, keep watching it up",
+   "trigger": {
+    "level": 375,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -214,7 +220,13 @@
    "reason": "Bounced off long-term trendline and consolidating; prior post-bounce peak at 15.",
    "conviction": "medium",
    "timestamp": "10:00",
-   "quote": "we could see a bigger move at least up to around $15."
+   "quote": "we could see a bigger move at least up to around $15.",
+   "clarity": "clear",
+   "clarity_reason": "On a break of Friday's ~13.20 high, bigger move to at least ~15",
+   "trigger": {
+    "level": 13.2,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -293,7 +305,13 @@
    "reason": "Momentum play after new all-time high Friday.",
    "conviction": "low",
    "timestamp": "13:00",
-   "quote": "break past 636 tomorrow, go ahead and keep watching AMD for another upside move."
+   "quote": "break past 636 tomorrow, go ahead and keep watching AMD for another upside move.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks 636 tomorrow, watch for another upside move",
+   "trigger": {
+    "level": 636,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -330,7 +348,13 @@
    "reason": "Momentum play after a large Friday pullback.",
    "conviction": "low",
    "timestamp": "13:00",
-   "quote": "if it breaks down under $180, continue watching it lower"
+   "quote": "if it breaks down under $180, continue watching it lower",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 180, keep watching it lower",
+   "trigger": {
+    "level": 180,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -367,7 +391,13 @@
    "reason": "Down ~4% Friday, testing Thursday low.",
    "conviction": "low",
    "timestamp": "13:00",
-   "quote": "if that double bottom breaks at $18.50, watch for Draft DraftKings to continue its overall downside move."
+   "quote": "if that double bottom breaks at $18.50, watch for Draft DraftKings to continue its overall downside move.",
+   "clarity": "clear",
+   "clarity_reason": "If the 18.50 double bottom breaks, watch for continued downside",
+   "trigger": {
+    "level": 18.5,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",

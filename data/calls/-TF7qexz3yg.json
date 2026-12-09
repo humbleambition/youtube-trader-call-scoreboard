@@ -1,0 +1,97 @@
+{
+ "video_id": "-TF7qexz3yg",
+ "channel": "tastylive",
+ "title": "Why the Trades That Worked in January Are Failing Now",
+ "video_date": "2026-11-01",
+ "date_source": "estimated",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Andrew Raider (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "AI narrative re-acceleration",
+   "view": "Intel and Amazon misses are bleeding the AI-spend worry back into the market; he expects a deeper pullback over the next few weeks."
+  },
+  {
+   "theme": "Iran war",
+   "view": "An end to the Iran war is the only obvious catalyst to turn the market; a deal would make oil a big short."
+  },
+  {
+   "theme": "Trading environment",
+   "view": "Market resembles early 2022: intraday trades, buying dips/VWAP reclaims and selling strength work; multi-day swings fail."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / market generally",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Combative bull/bear narratives after Intel and Amazon misses, AI-spend worries, no thematic support while the Iran war continues.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "I actually think that this is kind of a sign of a deeper pullback coming um at least in the next few weeks until narratives improve."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "USO / oil (~104.99)",
+   "price_at_call": 104.99,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If an Iran conflict deal comes after November",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "A peace deal would unwind the war premium in oil.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "in that case, USO would probably be one of the biggest shorts uh, trades of the year for sure."
+  }
+ ],
+ "notes": "Host references FOMC on Wednesday and 'yesterday' range-bound until the close with follow-through down, implying recording on Friday Oct 30, 2026, but no explicit date/weekday for the recording day, so listing date kept. Reddit short was a recap of a trade already made."
+}

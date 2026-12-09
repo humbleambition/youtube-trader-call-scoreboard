@@ -1,0 +1,231 @@
+{
+ "video_id": "zi-2qKZl3Vo",
+ "channel": "ShadowTrader",
+ "title": "Anthropic Pop and Flop: How Low Can Stocks Go Now?",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Peter Reznicek (ShadowTrader)",
+ "macro_themes": [
+  {
+   "theme": "Anthropic pop and flop",
+   "view": "The first pure-play AI stock (ANT) opened near 115 and fell into the 80s, deflating the whole AI trade."
+  },
+  {
+   "theme": "Context now confirms the selling",
+   "view": "Thursday-Friday saw ES volume at 151% of average, 9 of 11 sectors dark red and weighted A/D at -1400 back to back, so the move should continue and bounces are shortable."
+  },
+  {
+   "theme": "Rates no longer the driver",
+   "view": "10-year yield eased to 4.91% but the market ignored it; VIX jumped ~80% to ~35.9."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (ES futures)",
+   "price_at_call": 6910,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 6400,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     6500,
+     6400
+    ],
+    "resistance": [
+     7037
+    ],
+    "invalidation": null
+   },
+   "condition": "Counter-trend bounces are shortable; a day-trade long only if Monday fails to make a new two-day low (low 6900s toward 7037)",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the April uptrend line on expanding ranges with confirming internals; little support to the left until the late-March low around 6,400-6,500.",
+   "conviction": "high",
+   "timestamp": "16:45",
+   "quote": "the context was confirming this week on Thursday and Friday. That leads me to believe we should go lower",
+   "clarity": "clear",
+   "clarity_reason": "Says internals confirm 'we should go lower'; would short bounces next week",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 22841.5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     22841.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Smashed through the April trend line after a one-sided advance with little support; next level ~22,841.5.",
+   "conviction": "high",
+   "timestamp": "11:45",
+   "quote": "Nasdaq 100, I think we're going to see just south of 23,000 at some point soon",
+   "clarity": "clear",
+   "clarity_reason": "'I think we're going to see just south of 23,000 at some point soon'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (GC futures)",
+   "price_at_call": 3500,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3200,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3200,
+     3100
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold fell 10% on the week; the monthly long-term trend line sits around 3,100-3,200.",
+   "conviction": "low",
+   "timestamp": "5:15",
+   "quote": "honestly we could be seeing 31 or 3200 because that is where the long-term trend line in GC resides on the monthly chart"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 40000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     60000,
+     40000,
+     30000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 15% on the week with a five handle; fourth test of ~60,000 monthly support, next congestion just over 40,000 then the 30s.",
+   "conviction": "low",
+   "timestamp": "24:45",
+   "quote": "Could easily be lower... realistically where you have this congestion area here at the bottom of it where there was support, you're looking at just over 40,000"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSTR",
+   "instrument_quoted": "MSTR",
+   "price_at_call": 77,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 50,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     50,
+     40,
+     13
+    ],
+    "resistance": [
+     80
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Number one draft pick: a 100% retracement of the bounce and a break below the consolidation/monthly support near 80; a higher-beta play on further Bitcoin weakness.",
+   "conviction": "high",
+   "timestamp": "24:00",
+   "quote": "I think the trade is actually just starting, and I do think it's a bit lower.",
+   "clarity": "clear",
+   "clarity_reason": "Week's top pick is an MSTR short; 'trade is just starting... a bit lower'",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from transcript: host says 'what was going on today, Friday the 20th' in this 'weekend edition'; listing (Nov 21) is one day later. Recorded Friday evening after the close. S&P ~6,800-6,900 here is far below SPY/SPX levels quoted in other videos the same week (SPX ~7300 on Nov 17); prices kept as stated."
+}

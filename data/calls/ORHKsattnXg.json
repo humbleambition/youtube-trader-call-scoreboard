@@ -1,0 +1,479 @@
+{
+ "video_id": "ORHKsattnXg",
+ "channel": "Verified Investing",
+ "title": "My Trading Game Plan | November 20, 2026",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Buy fear",
+   "view": "When valuation meets technical support amid panic he buys: tech, Nvidia and physical silver."
+  },
+  {
+   "theme": "Recession fear",
+   "view": "The 10-year yield is falling despite an expected December hike because markets now fear a recession; oil falling on demand destruction."
+  },
+  {
+   "theme": "Thanksgiving put",
+   "view": "Opex today, and the president does not want markets selling hard into Thanksgiving, pointing to a bounce Mon-Wed next week."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 7000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Confirmed close below the yellow trend line flipped odds to the downside; target about 7,000 sometime today, next week or December, though a bounce can come first.",
+   "conviction": "medium",
+   "timestamp": "2:20",
+   "quote": "I don't know if it's today, next week, or in December, but you have to assume we're going to about 7,000 on the S&P 500."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nasdaq has hit the daily trend line / early-2026 high support while the S&P has not; expects tech to lead the rebound and a pre-Thanksgiving bounce.",
+   "conviction": "high",
+   "timestamp": "15:00",
+   "quote": "starting to make me think that a bounce is on the horizon... I am heavily buying tech stocks down at these levels.",
+   "clarity": "clear",
+   "clarity_reason": "bounce on the horizon; heavily buying tech",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 143,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     140
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Touched its long-term trend line at 140 premarket, a 43% drawdown matching the 2024-25 correction; trades at bank valuations while growing revenue 100%.",
+   "conviction": "high",
+   "timestamp": "5:50",
+   "quote": "We'll see what happens on Nvidia today, but I'm a buyer down here.",
+   "clarity": "clear",
+   "clarity_reason": "'I'm a buyer down here' at the trend line",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold",
+   "price_at_call": 3567,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3500,
+     3440
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 3500,
+   "stop": null,
+   "method": "technical",
+   "reason": "Hit his downside target shelf at ~3,500 (low 3,514); will buy physical on a pierce of 3,500.",
+   "conviction": "medium",
+   "timestamp": "7:40",
+   "quote": "if it does it today, yes, I will be picking up physical gold as well on a pierce of 3,500."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver",
+   "price_at_call": 42,
+   "short_term": {
+    "bias": "bullish",
+    "target": 50,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     40
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 40,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bought physical at 49 and 44; will add below 40; expects a massive ~10% bounce once the low is in.",
+   "conviction": "medium",
+   "timestamp": "10:10",
+   "quote": "I think a bounce back to 50 bucks is very much in the cards just a matter of how low we go.",
+   "clarity": "vague",
+   "clarity_reason": "bounce to 50 'in the cards' but unsure how low first; no timing",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANTHROPIC",
+   "instrument_quoted": "Anthropic (ANT)",
+   "price_at_call": 89,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     83
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Institutions will defend the $83 IPO price in the first week or two; bounced from 83.50 to 89.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "I talked about Antropic and how the institutions would defend 83 and I would be a buyer.",
+   "clarity": "clear",
+   "clarity_reason": "institutions will defend 83 in the first week or two; buyer",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SanDisk (post 8-for-1 split)",
+   "price_at_call": 88,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "At the technical buy zone he highlighted weeks ago.",
+   "conviction": "medium",
+   "timestamp": "12:30",
+   "quote": "I am now a buyer of Sandisk. I love this play.",
+   "clarity": "clear",
+   "clarity_reason": "'I am now a buyer... I love this play' at the buy zone",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     261
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 261,
+   "stop": null,
+   "method": "technical",
+   "reason": "Would buy at the trend line near 261.",
+   "conviction": "low",
+   "timestamp": "12:45",
+   "quote": "if it gets down to this trend line around 261, I love that as well."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held up as the anti-AI play; a shortable candidate once AI stocks bounce.",
+   "conviction": "low",
+   "timestamp": "13:00",
+   "quote": "when we see a bounce in the AI trade, Apple's probably the one to short."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Drop reflects recession/demand-destruction narrative; small bounce possible but likely headed lower.",
+   "conviction": "low",
+   "timestamp": "13:40",
+   "quote": "I still think again we could be due for a little bit of a bounce in oil, but overall it's likely headed lower."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "Natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If natural gas confirms a breakout above the line, about $4 into winter.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Third close above the line in a month; seasonality aligns.",
+   "conviction": "low",
+   "timestamp": "14:10",
+   "quote": "If we do get a breakout, I do think you're probably headed up to about $4 on natural gas",
+   "clarity": "vague",
+   "clarity_reason": "breakout not confirmed, level not given; target 'into winter'",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     58000,
+     55000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "At a major parallel channel and key lows; a flush opens 58K and possibly 55K.",
+   "conviction": "low",
+   "timestamp": "16:20",
+   "quote": "if this level gets flushed, then this is not only going down to this 58,000 level, but it could be headed as low as 55,000."
+  }
+ ],
+ "notes": "Title \"November 20, 2026\", \"today is options X\" and Thanksgiving \"next Thursday\": Friday 2026-11-20, premarket. Recorded from a Miami conference hotel."
+}

@@ -1,0 +1,61 @@
+{
+ "video_id": "xiu5vwwX1WE",
+ "channel": "Verified Investing",
+ "title": "Why Your Option Loses Money Even When The Stock Doesn’t Move",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Jake Sweeney with Tabby Pierce (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Theta decay",
+   "view": "Option buyers fight time decay that accelerates into expiration; give swing trades roughly double the expected time, about 30-45 days."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "AMAT",
+   "instrument_quoted": "AMAT",
+   "price_at_call": 366.74,
+   "short_term": {
+    "bias": "bearish",
+    "target": 353.27,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     353.27,
+     350,
+     340
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke and confirmed below a down-sloping trend line with a rejection wick; RSI ~33 leaves room to fall to the 353 gap fill and a long-term trend line at 340-350, where he would buy calls.",
+   "conviction": "medium",
+   "timestamp": "4:45",
+   "quote": "I want price to continue falling... RSI... tells me that price could continue to code down before this gets into oversold territory",
+   "clarity": "vague",
+   "clarity_reason": "Wants and \"could\" see further fall before buying calls; hedged",
+   "trigger": null
+  }
+ ],
+ "notes": "Host closes \"have a happy Wednesday\"; resolves to Wed Nov 4, 2026 (show references the prior day's Lockheed put idea). LMT -6% mentioned only as a recap of yesterday's call."
+}

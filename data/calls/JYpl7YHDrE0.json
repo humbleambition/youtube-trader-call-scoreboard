@@ -1,0 +1,509 @@
+{
+ "video_id": "JYpl7YHDrE0",
+ "channel": "Verified Investing",
+ "title": "NVDA Continues To CRASH (AI Rally OVER?)",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway and Verified Investing team (Drew Dosick, Jake Sweeney, Nick Valdez, Lawton Ho)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia scandal fallout",
+   "view": "Second affair with a subordinate makes Jensen's exit likely; Gareth sees it as a buying opportunity at an 11 forward P/E, with money rotating to MRVL, INTC, AVGO meanwhile."
+  },
+  {
+   "theme": "Iran deal off the table",
+   "view": "Trump's post that the US doesn't need an Iran deal spiked oil and knocked S&P futures lower."
+  },
+  {
+   "theme": "Labor market holding",
+   "view": "Jobless claims 200k vs 195k forecast; only concerning above ~250k."
+  }
+ ],
+ "calls": [
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (quoted $/oz)",
+   "price_at_call": 3925.8,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3885,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If gold breaks the 3,885 pivot low it can still reach the 3,500 max downside target",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Firmer dollar and rising yields; gold back at the Oct 2025 pivot low and each retest weakens it.",
+   "conviction": "medium",
+   "timestamp": "3:50",
+   "quote": "my worry is the more we hit that level, the weaker it becomes. Do we break through and still go to my $3,500 max downside target",
+   "clarity": "vague",
+   "clarity_reason": "Posed as a worry/question about breaking support",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 160,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     150
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 166.5,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bought ~166-167 and added after hours: three converging trendlines, next support ~150, forward P/E 11 vs S&P 24, chips booked for three years; a Jensen advisor-role outcome could spark a 10% rally.",
+   "conviction": "high",
+   "timestamp": "5:20",
+   "quote": "I again am leaning into it and I'm a buyer of Nvidia down here.",
+   "clarity": "clear",
+   "clarity_reason": "Buyer of NVDA here, leaning in",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 530,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     530
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Retrace into the gap fill on the trendline from April 2025 lows is a buying opportunity; M pattern not complete.",
+   "conviction": "medium",
+   "timestamp": "9:40",
+   "quote": "I still see SMH having a potential bounce up that could push us up into this 530 range once we get out of this storm",
+   "clarity": "vague",
+   "clarity_reason": "'Potential bounce once we get out of this storm', no time frame",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "SLV",
+   "price_at_call": 45.61,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     45
+    ],
+    "resistance": [
+     48
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Put wall at 45 and call wall at 48; silver diverging from gold thanks to industrial demand.",
+   "conviction": "low",
+   "timestamp": "13:00",
+   "quote": "that's where I expect silver to to react going into this week.",
+   "clarity": "vague",
+   "clarity_reason": "Expects a 'reaction' between walls, no direction",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": 72360,
+   "short_term": {
+    "bias": "bearish",
+    "target": 67000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     67000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the descending trendline flips from support to resistance, $67k comes into play (buyer there)",
+   "action": "watch",
+   "entry": 67000,
+   "stop": null,
+   "method": "technical",
+   "reason": "Losing a strong trendline support on the 1-hour chart after the Trump Iran post.",
+   "conviction": "medium",
+   "timestamp": "14:20",
+   "quote": "What we don't want to see is this descending trend line flip from support to resistance cuz then we're going to be talking about a $67,000 Bitcoin",
+   "clarity": "vague",
+   "clarity_reason": "What he doesn't want to see; trendline condition with no price level",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "AAVE",
+   "instrument_quoted": "AAVE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     58
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the head and shoulders completes, measured move to ~58, where he would buy",
+   "action": "watch",
+   "entry": 58,
+   "stop": null,
+   "method": "technical",
+   "reason": "Potential head-and-shoulders top with 58 also strong support.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "if we do go down that low, that is the level I'm going to be a buyer for Aave."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRVL",
+   "instrument_quoted": "MRVL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     153
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Pullback to the gap fill just above 153 after a 20-30% pop off a trendline from 2021; beneficiary of Nvidia outflows.",
+   "conviction": "medium",
+   "timestamp": "16:20",
+   "quote": "That's where I'm anticipating price action to receive a bounce today on MRVL.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates a bounce today at the gap fill",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "US-based alternative likely to see inflows from Nvidia/China concerns; at support of two long-term rising trendlines.",
+   "conviction": "medium",
+   "timestamp": "16:40",
+   "quote": "we actually will have investors pointing back over here to Intel and getting back into that position.",
+   "clarity": "vague",
+   "clarity_reason": "Inflow thesis, no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CSCO",
+   "instrument_quoted": "CSCO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     91
+    ],
+    "resistance": [
+     113
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Earnings after the bell; would short near the 113 high pivot or buy near the 91 pre-May-earnings pivot.",
+   "conviction": "medium",
+   "timestamp": "17:50",
+   "quote": "That would be my potential short level."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CIEN",
+   "instrument_quoted": "CIEN",
+   "price_at_call": 283,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     250,
+     240
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 250,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down-sloping trendline; wants price to reach the 250 pivot or 240 trendline before going long.",
+   "conviction": "medium",
+   "timestamp": "19:50",
+   "quote": "should we get to this 250 level, I have this pivot level here that should act as a nice bounce"
+  },
+  {
+   "group": "stocks",
+   "ticker": "COST",
+   "instrument_quoted": "COST",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     1096,
+     1103
+    ],
+    "invalidation": null
+   },
+   "condition": "Short if price tests the 1,096-1,103 double top / long-term trendline today",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Straight vertical run into a double-top resistance meeting a long-term rising trendline.",
+   "conviction": "low",
+   "timestamp": "20:30",
+   "quote": "This is where I could expect a short play today.",
+   "clarity": "clear",
+   "clarity_reason": "Short play today if price tests 1,096-1,103 double top",
+   "trigger": {
+    "level": 1096.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "STLA",
+   "instrument_quoted": "STLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3.95
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy at 3.95 or just below at the long-term trendline",
+   "action": "buy",
+   "entry": 3.95,
+   "stop": null,
+   "method": "technical",
+   "reason": "Multi-decade lows, extremely oversold at a trendline that has produced repeated bounces; short-squeeze potential.",
+   "conviction": "medium",
+   "timestamp": "21:50",
+   "quote": "So I'm looking to buy this 3.95 or just below.",
+   "clarity": "clear",
+   "clarity_reason": "Buying at 3.95 or just below at trendline support",
+   "trigger": {
+    "level": 3.95,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "\"Today on Thursday\" with the bond market closed \"yesterday\" (Veterans Day) pins Thu Nov 12; premarket before jobless claims. Gold pivot said as \"38.85\" read as 3,885; Costco levels said as \"10.96 to 11.03\" read as 1,096-1,103. STLA price as spoken (3.95), units unverified."
+}

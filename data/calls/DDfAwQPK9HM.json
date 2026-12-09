@@ -1,0 +1,64 @@
+{
+ "video_id": "DDfAwQPK9HM",
+ "channel": "Verified Investing",
+ "title": "Bear Put Spread Explained: When the Chart Says Yes but IV Says No",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Jake Sweeney (with Tabby Pierce)",
+ "macro_themes": [
+  {
+   "theme": "Hedging before Nvidia earnings",
+   "view": "VIX ~23.5 and inflated implied vol as big money hedges ahead of Nvidia earnings after the bell; debit spreads are too expensive."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "MDB",
+   "instrument_quoted": "MDB",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 275.66,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     275.66,
+     265.26
+    ],
+    "resistance": [
+     300,
+     310,
+     320
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 6%, broke the trendline from Nov 2022 and the $300 pivot, making lower lows; bear put spread idea buying 300-320, selling 265-275, but passed because IV is too high.",
+   "conviction": "low",
+   "timestamp": "3:20",
+   "quote": "right now I'm thinking of a bearish thesis with this uh as MongoDB continues to fall.",
+   "clarity": "clear",
+   "clarity_reason": "States bearish thesis as MDB keeps falling; passed on trade only due to IV",
+   "trigger": null
+  }
+ ],
+ "notes": "\"Happy Tuesday\" and Nvidia earnings \"after the bell\" (reported Tue Nov 17) pin the date. Trade itself was passed on; thesis horizon \"a week or two\"."
+}

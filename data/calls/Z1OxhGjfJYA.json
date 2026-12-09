@@ -1,0 +1,64 @@
+{
+ "video_id": "Z1OxhGjfJYA",
+ "channel": "Verified Investing",
+ "title": "Options Vega Explained: Who Wins When Fear Rises?",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Jake Sweeney with Tabby Pearce (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Vega education",
+   "view": "Buyers are long vega and benefit when implied volatility rises; sellers want IV to contract; low IV percentile favours buying options."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": 357,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 342.37,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     342.37,
+     340
+    ],
+    "resistance": [
+     360,
+     370,
+     375
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at the top of a parallel channel from the Dec 2025 high and an ascending trend line from July 2024, with falling volume on the rise; target the 342.37 gap fill / dashed channel line ~340; buying Feb 19 2027 360 puts.",
+   "conviction": "medium",
+   "timestamp": "5:30",
+   "quote": "I think Apple has been kind slowly grinding up, but I think it's time for a pullback.",
+   "clarity": "clear",
+   "clarity_reason": "'I think it's time for a pullback'",
+   "trigger": null
+  }
+ ],
+ "notes": "\"See you for an episode tomorrow on Friday\" and Feb 19 expiry \"about 99 days\" out: Thursday 2026-11-12 (listing approx 11-15). The trade is long 360 puts (bearish), recorded action \"buy\" of puts."
+}

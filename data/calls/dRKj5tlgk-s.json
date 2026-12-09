@@ -1,0 +1,313 @@
+{
+ "video_id": "dRKj5tlgk-s",
+ "channel": "Verified Investing",
+ "title": "Inflation SHOCK: Bitcoin And Tech COLLAPSE",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway with Nick Valdez, Tabby Pierce, Drew, Lawton, Jake",
+ "macro_themes": [
+  {
+   "theme": "Inflation",
+   "view": "CPI shocked higher Tuesday; PPI came in slightly better than expected, offsetting some of the CPI negativity."
+  },
+  {
+   "theme": "Bond yields rising",
+   "view": "Hot inflation, hawkish Fed (rate hike bets for December), heavy Treasury supply and energy push the 10-year higher, pressuring equities and small caps."
+  },
+  {
+   "theme": "AI trade",
+   "view": "AI chip names need to crush earnings to move; the AI trade is showing life again after Nvidia's leadership shakeup."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury yield (%)",
+   "price_at_call": 5.14,
+   "short_term": {
+    "bias": "bullish",
+    "target": 5.3,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     5.021
+    ],
+    "resistance": [
+     5.3
+    ],
+    "invalidation": null
+   },
+   "condition": "if the rally continues / PPI comes in hot",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Yields broke above the 2023 pivot at 5.021% on hot inflation, hawkish Fed and heavy supply; next stop just under 5.3% at early-October pivots.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "Should that PPI come in hot that we're about to see in here in a few moments? I anticipate the 10-year yield to continue pressing higher.",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on PPI print, no price level",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 760,
+   "short_term": {
+    "bias": "bullish",
+    "target": 765,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     760,
+     748,
+     745
+    ],
+    "resistance": [
+     765
+    ],
+    "invalidation": null
+   },
+   "condition": "if SPY holds 760 as support after the PPI print it continues to 765; if the print is hot and it fades, 745",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX-implied ~$8 move; large call wall at 760, 765 upside level, put-heavy 745 below; better PPI lifted futures.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "retrace to the 760 as support and continue on up towards 765 for intraday action",
+   "clarity": "vague",
+   "clarity_reason": "Both scenarios given (760->765 or fade to 745) depending on print",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     570,
+     560
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weekly rising parallel channel since 2022; wants a bounce then a drop into the channel bottom ~570/560 for a swing long.",
+   "conviction": "medium",
+   "timestamp": "15:30",
+   "quote": "anticipating it crashing into the bottom of that parallel and generating a nice swing trade bounce opportunity"
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     600,
+     605
+    ],
+    "invalidation": null
+   },
+   "condition": "if AMD bounces up to ~605 (gap fill), short there",
+   "action": "short",
+   "entry": 605,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gap fill at 600-605 after the AI-trade unravel; plans to short into that resistance.",
+   "conviction": "medium",
+   "timestamp": "18:00",
+   "quote": "So if this can continue to bounce up to around $605, I will be looking to take a short there today.",
+   "clarity": "clear",
+   "clarity_reason": "Will short if AMD bounces to ~605 gap fill",
+   "trigger": {
+    "level": 605.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "IREN",
+   "instrument_quoted": "IREN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     19
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "only on a high-volume breakout of the downsloping wedge trend line",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Falling wedge with price on a $19 pivot shelf after seven weeks down.",
+   "conviction": "medium",
+   "timestamp": "20:00",
+   "quote": "I'm short-term bullish on IREN, but I need confirmation.",
+   "clarity": "vague",
+   "clarity_reason": "Needs confirmation of a wedge breakout, no level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "COST",
+   "instrument_quoted": "COST",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Classic double top at the all-time-high pivot after a defensive grind up; AI trade reviving and consumers struggling.",
+   "conviction": "medium",
+   "timestamp": "22:30",
+   "quote": "We should see a rejection pullback as a swing trade short. So that's my trade here, swing trade going into next week.",
+   "clarity": "clear",
+   "clarity_reason": "Swing short into next week on double-top rejection",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 170,
+   "short_term": {
+    "bias": "bullish",
+    "target": 180,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     148.8
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bought the panic around 148.80 at a former 2024 pivot; forward PE 10-11 vs S&P 24; holding remaining half to sell near 180.",
+   "conviction": "medium",
+   "timestamp": "23:30",
+   "quote": "I'm looking to unload the rest, but not until it gets back to about 180.",
+   "clarity": "vague",
+   "clarity_reason": "Holding to sell near 180; position plan, no time frame",
+   "trigger": null
+  }
+ ],
+ "notes": "Gareth says 'happy Friday' and PPI day, CPI was Tuesday: Friday Nov 13, 2026. Bitcoin, Zcash, gold and silver segments were recaps or levels without a forward view; Cisco/AMAT/Cerebras earnings were recaps."
+}

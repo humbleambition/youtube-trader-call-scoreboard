@@ -1,0 +1,69 @@
+{
+ "video_id": "JlU9vtsV_OA",
+ "channel": "tastylive",
+ "title": "Brent Kochuba Says Don't Be a Hero on a Friday",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Brent Kochuba (SpotGamma) with tastylive hosts",
+ "macro_themes": [
+  {
+   "theme": "Dead-cat bounce",
+   "view": "Friday's bounce is an oversold vol-driven rally that people will sell into; don't be a hero into a weekend."
+  },
+  {
+   "theme": "No risk-clearing event until mid-November",
+   "view": "Put rolls lower the gamma; the Anthropic IPO, NVDA earnings and Nov 18-20 VIX/OPEX expirations are what clear risk, after which a sharp Thanksgiving-week rally is likely."
+  },
+  {
+   "theme": "No flight to quality",
+   "view": "Long-end yields did not fall during the sell-off; correlations are spiking as money leaves equities for cash rather than bonds."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX / ES futures",
+   "price_at_call": 7452,
+   "short_term": {
+    "bias": "bearish",
+    "target": 7100,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7400,
+     7100,
+     7000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Would buy a full washout at 7,100-7,000 or around Nov 15-17 for a bounce into month-end OPEX/holidays.",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Rolled puts shift gamma lower, making further downside faster; nothing clears the risk until mid-November; selling into the rally and reloading puts, pitching SPX put flies at 7,100-7,000.",
+   "conviction": "medium",
+   "timestamp": "4:30",
+   "quote": "I think there's a good chance to come setting a new low into the next week or two.",
+   "clarity": "clear",
+   "clarity_reason": "Good chance of a new low in the next week or two",
+   "trigger": null
+  }
+ ],
+ "notes": "Friday (day after the Thursday crash, NFP released that morning): Nov 6, 2026. Host quotes ES at 7452, NQ 27270 at the end."
+}

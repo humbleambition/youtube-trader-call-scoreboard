@@ -1,0 +1,64 @@
+{
+ "video_id": "CcTUpvswOPQ",
+ "channel": "Verified Investing",
+ "title": "Anthropic Options Are Live, But Don't Trade Just Yet",
+ "video_date": "2026-11-23",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Drew Dosick with Jake Sweeney and Tabby Pearce (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Jensen back, Nvidia bounce",
+   "view": "Jensen Huang reinstated as CEO, lifting NVDA and the market on Green Monday."
+  },
+  {
+   "theme": "Fear still priced",
+   "view": "VIX hit its 2026 high on Friday; SPY IV percentile ~95% and put/call open interest ~1.5x, so premiums are expensive and sentiment bearish."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     730,
+     732.92
+    ],
+    "invalidation": null
+   },
+   "condition": "a close above the 200-day (732.92) would turn him more bullish near term",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rally is running into the broken April-2025 trend line and the 200-day SMA near 730-733, which should cap price; last month's monthly topping tail caps upside in the near to medium term.",
+   "conviction": "medium",
+   "timestamp": "0:13",
+   "quote": "That is going to be your resistance zone in the near term. Will likely hold up price for several days. Could chop sideways",
+   "clarity": "clear",
+   "clarity_reason": "says the 200-day zone will likely cap price for several days, chop sideways",
+   "trigger": null
+  }
+ ],
+ "notes": "\"Happy Green Monday\", Jensen reinstated, Anthropic options listed today: Mon Nov 23, 2026. Anthropic (ANT ~90.52) options shown for education only; no view given."
+}

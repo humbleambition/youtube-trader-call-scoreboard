@@ -111,7 +111,10 @@
    "reason": "Multi-month recovery from 2026 lows; double-bottomed in the middle of a gap, bullish continuation sign.",
    "conviction": "medium",
    "timestamp": "9:50",
-   "quote": "I will continue watching CRM to the upside for the next few trading days"
+   "quote": "I will continue watching CRM to the upside for the next few trading days",
+   "clarity": "clear",
+   "clarity_reason": "Will keep watching CRM to the upside for the next few trading days",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -146,7 +149,10 @@
    "reason": "LNG exporter moving higher with natural gas names amid global energy supply disruption.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "They're still on the upside radar"
+   "quote": "They're still on the upside radar",
+   "clarity": "vague",
+   "clarity_reason": "'Still on the upside radar'; watchlist only",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -181,7 +187,10 @@
    "reason": "Broke above a double top; energy (XLE, CRAK) keeps exploding on supply disruption.",
    "conviction": "medium",
    "timestamp": "12:10",
-   "quote": "all of which are moving to the upside in a great way"
+   "quote": "all of which are moving to the upside in a great way",
+   "clarity": "vague",
+   "clarity_reason": "Describes energy names already moving up; no forward call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -220,7 +229,13 @@
    "reason": "Clean break above recent high of 47.45 that held into the close; higher crude and shipping prices.",
    "conviction": "medium",
    "timestamp": "13:00",
-   "quote": "if it's able to break that tomorrow, look for another move higher"
+   "quote": "if it's able to break that tomorrow, look for another move higher",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks 48.10 tomorrow, look for another move higher",
+   "trigger": {
+    "level": 48.1,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -294,7 +309,13 @@
    "reason": "Momentum play; strong close.",
    "conviction": "low",
    "timestamp": "16:00",
-   "quote": "If it breaks out above 188 keep watching it up tomorrow"
+   "quote": "If it breaks out above 188 keep watching it up tomorrow",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 188, keep watching it up tomorrow",
+   "trigger": {
+    "level": 188,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -331,7 +352,13 @@
    "reason": "Momentum play; strong recovery, negative correlation to the market.",
    "conviction": "low",
    "timestamp": "16:10",
-   "quote": "If it breaks out above $37.10 keep watching it up"
+   "quote": "If it breaks out above $37.10 keep watching it up",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 37.10, keep watching it up",
+   "trigger": {
+    "level": 37.1,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -368,7 +395,13 @@
    "reason": "Momentum play; sold off on poor earnings.",
    "conviction": "low",
    "timestamp": "16:20",
-   "quote": "If it breaks under the low of day at 245 keep watching it down"
+   "quote": "If it breaks under the low of day at 245 keep watching it down",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 245, keep watching it down",
+   "trigger": {
+    "level": 245,
+    "side": "below"
+   }
   },
   {
    "group": "metals",

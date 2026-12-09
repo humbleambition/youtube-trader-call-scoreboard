@@ -61,7 +61,10 @@
    "reason": "Holding above 7575 with yields, dollar and oil all falling; expects new all-time highs then ~8000 before the next big correction.",
    "conviction": "high",
    "timestamp": "0:00",
-   "quote": "I think we're going above all-time highs and all the way to 8,000, maybe a little bit above on the S&P before our next big …"
+   "quote": "I think we're going above all-time highs and all the way to 8,000, maybe a little bit above on the S&P before our next big …",
+   "clarity": "clear",
+   "clarity_reason": "'I think we're going above all-time highs' toward 8,000",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -99,7 +102,10 @@
    "reason": "Yield struggling at major pivot high going back to 2007; overbought and economy weakening.",
    "conviction": "medium",
    "timestamp": "3:00",
-   "quote": "I'm personally bearish on yields. I think we are due for a pullback, a retrace back down to 5% or maybe just below."
+   "quote": "I'm personally bearish on yields. I think we are due for a pullback, a retrace back down to 5% or maybe just below.",
+   "clarity": "clear",
+   "clarity_reason": "'Personally bearish on yields', due for a pullback to ~5%",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -134,7 +140,10 @@
    "reason": "Breaking double support (horizontal + ascending trendline); administration talking oil down before midterms.",
    "conviction": "high",
    "timestamp": "6:00",
-   "quote": "that would be the signal to me to expect $78 a barrel on oil, likely buy early November into the midterms."
+   "quote": "that would be the signal to me to expect $78 a barrel on oil, likely buy early November into the midterms.",
+   "clarity": "vague",
+   "clarity_reason": "Condition has no price level; target by early November (weeks out)",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -169,7 +178,10 @@
    "reason": "Dollar overbought and pulling back, supportive of gold and stocks.",
    "conviction": "low",
    "timestamp": "13:00",
-   "quote": "both yields and dollar are overbought, so they're due for a pullback."
+   "quote": "both yields and dollar are overbought, so they're due for a pullback.",
+   "clarity": "clear",
+   "clarity_reason": "Dollar overbought and 'due for a pullback'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -242,7 +254,10 @@
    "reason": "Bounced off merged descending parallel and major support; forward P/E ~8; China stocks his top bullish group.",
    "conviction": "medium",
    "timestamp": "10:00",
-   "quote": "I'm expecting further upside on Baidu and Alibaba in the coming days."
+   "quote": "I'm expecting further upside on Baidu and Alibaba in the coming days.",
+   "clarity": "clear",
+   "clarity_reason": "'Expecting further upside on Baidu... in the coming days'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -277,7 +292,10 @@
    "reason": "Grouped with Baidu as cheap China stocks with good technical setups.",
    "conviction": "low",
    "timestamp": "10:00",
-   "quote": "I'm expecting further upside on Baidu and Alibaba in the coming days."
+   "quote": "I'm expecting further upside on Baidu and Alibaba in the coming days.",
+   "clarity": "clear",
+   "clarity_reason": "'Expecting further upside on... Alibaba in the coming days'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -312,7 +330,10 @@
    "reason": "Rare ~17% drawdown (64 to 53) into major technical support on a high-quality name; expects a technical bounce.",
    "conviction": "medium",
    "timestamp": "11:00",
-   "quote": "I am still long Bank of America... I would say minimum 56, maybe if we're lucky, 57 to 58"
+   "quote": "I am still long Bank of America... I would say minimum 56, maybe if we're lucky, 57 to 58",
+   "clarity": "clear",
+   "clarity_reason": "Long BAC, expects a technical bounce to at least 56",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -350,7 +371,10 @@
    "reason": "Up from 148 to 172 into a pivot high; parallel and gap fill give secondary resistance ~187; looking for pullback trading opportunities.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "we do have resistance on SpaceX right there. This would be where I start to really eye resistance."
+   "quote": "we do have resistance on SpaceX right there. This would be where I start to really eye resistance.",
+   "clarity": "vague",
+   "clarity_reason": "Just eyeing resistance; no direction committed",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -463,7 +487,10 @@
    "reason": "Failed breakdown reversed by a large engulfing candle, then two more green candles; expects retest and maybe breakout.",
    "conviction": "medium",
    "timestamp": "15:00",
-   "quote": "I remain long nat gas here. Um again, expecting it to go up and retest and maybe break out"
+   "quote": "I remain long nat gas here. Um again, expecting it to go up and retest and maybe break out",
+   "clarity": "clear",
+   "clarity_reason": "Long nat gas, expects a retest and maybe breakout",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -504,7 +531,13 @@
    "reason": "Bullish consolidation pattern; measured move target 97-98k.",
    "conviction": "medium",
    "timestamp": "17:00",
-   "quote": "We break, have a daily close above that, 97,000, 98,000 is likely the target... this generally looks to be a bullish consolidation pattern."
+   "quote": "We break, have a daily close above that, 97,000, 98,000 is likely the target... this generally looks to be a bullish consolidation pattern.",
+   "clarity": "clear",
+   "clarity_reason": "Bullish consolidation; daily close above 87,200-87,300 targets 97-98k",
+   "trigger": {
+    "level": 87300.0,
+    "side": "above"
+   }
   }
  ],
  "notes": "Date: oil trendline touches listed through October 5 and \"yesterday\" (Mon) close ~0.5% below ATH -> Tue 2026-10-06 premarket. SpaceX price path (\"Monday to 159, yesterday to 172\") is internally inconsistent; prices kept as quoted. Silver \"5950\" read as $59.50."

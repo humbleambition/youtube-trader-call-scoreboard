@@ -1,0 +1,134 @@
+{
+ "video_id": "jt9kvVqzo0M",
+ "channel": "Meet Kevin",
+ "title": "Anthropic JUST Crashed the Market: Explained.",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath",
+ "macro_themes": [
+  {
+   "theme": "Anthropic junk rating",
+   "view": "Blackstone saying Anthropic will likely get a high-junk rating raises financing costs for AI buildout and triggered the selloff, but its balance sheet and cash flow are solid."
+  },
+  {
+   "theme": "Extreme positioning",
+   "view": "Record de-grossing, 5:1 short sales and CTA de-risking set up for a big rally on any good catalyst."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 686,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Record de-grossing, short leverage in the 99th percentile and CTA length cut 67% set up an epic rally; he is a 9/10 on his bear-bull scale and buying the dip.",
+   "conviction": "high",
+   "timestamp": "0:16",
+   "quote": "I am now a nine out of 10 on the bear bull scale ... I kind of want to buy more cuz I think this stuff's about to skyrocket.",
+   "clarity": "clear",
+   "clarity_reason": "9/10 bullish, buying, thinks tech is about to skyrocket",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Opened a bullish options position after measuring historic volatility; got a pop at the open.",
+   "conviction": "low",
+   "timestamp": "0:15",
+   "quote": "This morning in our course member live stream, we actually opened a bullish ops option position on Amazon.",
+   "clarity": "vague",
+   "clarity_reason": "Reports opening a bullish options position; direction inferred from position",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA shares",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Answering a viewer: he thinks Nvidia is a buy as AI spending continues.",
+   "conviction": "medium",
+   "timestamp": "0:24",
+   "quote": "Is Nvidia a buy? Yes, not personalized financial advice."
+  }
+ ],
+ "notes": "Host says 'Today's Friday. It's bloodbath Friday' at ~12:30 PT. QQQ price approximate: 692 falling about six points."
+}

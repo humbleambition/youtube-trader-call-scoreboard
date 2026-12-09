@@ -1,0 +1,535 @@
+{
+ "video_id": "Oh3C-0Rxftw",
+ "channel": "Verified Investing",
+ "title": "Hot CPI Triggers Market Selloff",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dosick (Verified Investing, Trading the Close)",
+ "macro_themes": [
+  {
+   "theme": "CPI overreaction",
+   "view": "CPI was a touch above expectations but in line or lower than the prior print; the spike in yields and dollar was an overreaction."
+  },
+  {
+   "theme": "AI relief from CoreWeave",
+   "view": "CoreWeave rising after hours on earnings is the barometer for a risk-on bounce in AI and tech."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 760.4,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     750.77,
+     760.4
+    ],
+    "invalidation": null
+   },
+   "condition": "Through 750.77 (top of the long-term parallel channel) brings the 760.40 prior all-time-high pivot into play.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at the 2022 parallel channel top; Nov 5 big red candle still controls price.",
+   "conviction": "medium",
+   "timestamp": "1:40",
+   "quote": "Once and if we do get through that level, we're going to bring back in to play this previous all-time high pivot back from 2nd. The value there is $760 and 40 cents.",
+   "clarity": "clear",
+   "clarity_reason": "Through 750.77 brings 760.40 into play",
+   "trigger": {
+    "level": 750.77,
+    "side": "above"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     700
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "RSI was under 30 at a trendline from April 2025; bounce has more room, likely stalling at the ~700 Aug-Sep shelf.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "I anticipate if we should continue pushing up in the coming days, we likely will stall out at that $700 mark",
+   "clarity": "vague",
+   "clarity_reason": "Only if it keeps pushing; mainly where it stalls",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 503,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     489.26,
+     490.47,
+     503
+    ],
+    "invalidation": null
+   },
+   "condition": "Daily close above Monday's high 490.47 opens a push toward the 503 pivot.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at the declining trendline as he forecast; closed two days above the April 2025 trendline.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "Put in a daily close above that level and then that starts opening up the possibility for us to push up higher on the SMH.",
+   "clarity": "clear",
+   "clarity_reason": "Daily close above 490.47 opens push higher",
+   "trigger": {
+    "level": 490.47,
+    "side": "above"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 59.34,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     59.34
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding its consolidation range despite dollar strength; accumulation area for a longer bounce.",
+   "conviction": "low",
+   "timestamp": "8:40",
+   "quote": "this still is a nice accumulation area uh to wait for a longer technical bounce, one of which I think can see price push up into $59.34."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTCUSD",
+   "price_at_call": 73700,
+   "short_term": {
+    "bias": "bullish",
+    "target": 76170,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 80000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     72643,
+     69221,
+     66406
+    ],
+    "resistance": [
+     74911,
+     76170,
+     79000,
+     80000
+    ],
+    "invalidation": null
+   },
+   "condition": "Needs a daily close above 74,911; otherwise support zone 69,221-66,406.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Three daily candles with long wicks at support show buyers defending; weekly rising channel since 2021.",
+   "conviction": "medium",
+   "timestamp": "9:30",
+   "quote": "That's the key level to get above where I could see Bitcoin pushing up higher to 76,170 and then eventually up to the 79,000 and $80,000 threshold.",
+   "clarity": "clear",
+   "clarity_reason": "Above 74,911 could push to 76,170",
+   "trigger": {
+    "level": 74911,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil (WTI)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 91.35,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     86.9
+    ],
+    "resistance": [
+     91.35
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily doji after the CPI-time rally shows sellers exhausted; bullish hourly consolidation.",
+   "conviction": "medium",
+   "timestamp": "12:20",
+   "quote": "So I anticipate price tomorrow or in the coming days with this daily candle close to get up above 86.90 and likely start pressing towards the higher range of this consolidation at 91.35.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates move above 86.90 toward 91.35 in coming days",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": 3.64,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3.22,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3.22,
+     3.17
+    ],
+    "resistance": [
+     3.64
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": 3.22,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily RSI near 70 with negative divergence at the bottom of a rising parallel channel that has repeatedly rejected price.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "I'm anticipating a rejection here at 364.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates rejection at 3.64",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 165,
+   "short_term": {
+    "bias": "bullish",
+    "target": 190.01,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     165,
+     164.27,
+     154
+    ],
+    "resistance": [
+     190.01
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 30.6% from Oct 6 high, daily RSI 23.95, 50% Fib at 165 plus low pivot 164.27, weekly RSI oversold.",
+   "conviction": "medium",
+   "timestamp": "14:40",
+   "quote": "Guys, this is a strong support zone... If we don't bounce in this range, I would be extremely shocked.",
+   "clarity": "clear",
+   "clarity_reason": "Would be shocked if no bounce here",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 509.6,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     520,
+     509.6
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Quadruple top at all-time highs with repeated negative RSI divergence.",
+   "conviction": "low",
+   "timestamp": "15:50",
+   "quote": "telling me the likelihood is that we may need to come back down and test this 50960 236 fib level retrace again.",
+   "clarity": "clear",
+   "clarity_reason": "Likely retest of 509.60 near term",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 194,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     136.03
+    ],
+    "resistance": [
+     194
+    ],
+    "invalidation": null
+   },
+   "condition": "Stay above the 136.03 parallel level.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed back below the multi-year parallel after testing resistance; CoreWeave's after-hours gains could help; earnings Thursday.",
+   "conviction": "low",
+   "timestamp": "17:50",
+   "quote": "stay above that parallel uh level, and you got an opportunity to push higher in the charts, one that could push all the way up to 194",
+   "clarity": "vague",
+   "clarity_reason": "Could push higher if it holds; earnings pending",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GPN",
+   "instrument_quoted": "GPN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 122.15,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     98.84
+    ],
+    "resistance": [
+     122.15
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Double breakout over the declining trendline and the 0.236 Fib at 98.84; next target 0.382 Fib with a gap fill.",
+   "conviction": "medium",
+   "timestamp": "19:40",
+   "quote": "we've knocked on this door and now we've opened the door allowing us to start trading within this next level, making the next target this 382 fib retrace, $122.15.",
+   "clarity": "vague",
+   "clarity_reason": "Next target after breakout, no horizon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "QBTS",
+   "instrument_quoted": "QBTS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 13,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     9.7
+    ],
+    "resistance": [
+     13
+    ],
+    "invalidation": null
+   },
+   "condition": "Buy a pullback to the trendline near 9.70.",
+   "action": "watch",
+   "entry": 9.7,
+   "stop": null,
+   "method": "technical",
+   "reason": "Confirmed breakout from declining trendlines and a weekly 'sleeper hold' setup; oversold.",
+   "conviction": "low",
+   "timestamp": "20:50",
+   "quote": "Maybe we dip a little bit more tomorrow and then bounce off that declining trend line for that breakout retrace potential bounce play.",
+   "clarity": "vague",
+   "clarity_reason": "Maybe dips then potential bounce",
+   "trigger": null
+  }
+ ],
+ "notes": "CPI released 'at 8:30 this morning', reference to 'this Monday candle' and PPI on Friday: CPI day Tuesday Nov 10, 2026. BTC price_at_call approximated from 'got down to 72,643 before bouncing a little over $1,000'."
+}

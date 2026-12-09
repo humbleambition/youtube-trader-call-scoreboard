@@ -85,7 +85,10 @@
    "reason": "Series of breakouts and retests from the lows; aiming back into parallel channel.",
    "conviction": "medium",
    "timestamp": "0:02",
-   "quote": "I'm anticipating Nat Gas at least coming back up and testing this range at $3.60 in the near term."
+   "quote": "I'm anticipating Nat Gas at least coming back up and testing this range at $3.60 in the near term.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates nat gas retesting 3.60 in the near term",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -125,7 +128,13 @@
    "reason": "Bear flag on 4,100 support; next support ~3,950, then long-term trend line ~3,650-3,500 where he would buy physical.",
    "conviction": "medium",
    "timestamp": "0:03",
-   "quote": "be careful as I do see there could be further downside on gold."
+   "quote": "be careful as I do see there could be further downside on gold.",
+   "clarity": "clear",
+   "clarity_reason": "Bear flag breaking 4,100 targets ~3,950",
+   "trigger": {
+    "level": 4100,
+    "side": "below"
+   }
   },
   {
    "group": "metals",
@@ -202,7 +211,10 @@
    "reason": "Broke below Mar-Jun 2026 rising trend line (breakdown-retrace-fade); possible retest of $6 then bounce to 6.60; weekly bullish consolidation.",
    "conviction": "low",
    "timestamp": "0:06",
-   "quote": "Maybe we would get fortunate for a retest down here to six, in which case I then anticipate a bounce right back up to this consolidation range at the 660"
+   "quote": "Maybe we would get fortunate for a retest down here to six, in which case I then anticipate a bounce right back up to this consolidation range at the 660",
+   "clarity": "vague",
+   "clarity_reason": "\"Could have some cracks\", \"maybe\" a retest of $6; hedged",
+   "trigger": null
   }
  ],
  "notes": "Gold section says \"physical silver\" at 3,500 but context is gold (slip). Silver entry 53.26 is the start of his buy zone, not a filled trade."

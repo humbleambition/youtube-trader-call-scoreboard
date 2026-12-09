@@ -1,0 +1,192 @@
+{
+ "video_id": "jnqHRTbE2Ak",
+ "channel": "Verified Investing",
+ "title": "Binance Hack Fallout: Bitcoin Loses Key Support",
+ "video_date": "2026-11-04",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "crypto_daily",
+ "speaker": "Drew Dossey (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Binance hack",
+   "view": "A ~$6B North Korea-linked hack is ~90% backstopped by Binance, but lack of insurance still weighs on large investors."
+  }
+ ],
+ "calls": [
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 70000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     74911,
+     70000
+    ],
+    "resistance": [
+     80524
+    ],
+    "invalidation": null
+   },
+   "condition": "if BTC loses ~75,000 (74,911 support)",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke below the Nov 2025 pivot-low line on Oct 29 and is in bearish consolidation; next support 74,911, then ~70,000 at the bottom of the weekly channel.",
+   "conviction": "medium",
+   "timestamp": "2:30",
+   "quote": "If we do fall under 75, the the story's not over for Bitcoin. We'll be looking around 70,000 for the next support",
+   "clarity": "clear",
+   "clarity_reason": "Below 75k looks for 70k",
+   "trigger": {
+    "level": 75000,
+    "side": "below"
+   }
+  },
+  {
+   "group": "crypto",
+   "ticker": "ETH",
+   "instrument_quoted": "ETH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     2133,
+     2000,
+     1928
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bearish consolidation after Bitcoin's break; shelf at 2,133 and channel bottom near 2,000 could be a buying opportunity with a higher low.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "Um still could be a great buying opportunity."
+  },
+  {
+   "group": "crypto",
+   "ticker": "HYPE",
+   "instrument_quoted": "HYPE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 97.5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     77.14
+    ],
+    "resistance": [
+     97.5
+    ],
+    "invalidation": null
+   },
+   "condition": "if BTC/ETH bounce",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced from the bottom of its rising channel to the 50% line near prior all-time highs; ranging between 77.14 and 97.50.",
+   "conviction": "low",
+   "timestamp": "4:40",
+   "quote": "should we see a little bounce at all on Ethereum or Bitcoin, that will certainly help Hype start extending up towards the 50%area",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on BTC/ETH bounce",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "SOL",
+   "instrument_quoted": "SOL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 83.27,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     87.43,
+     83.27
+    ],
+    "resistance": [
+     100
+    ],
+    "invalidation": null
+   },
+   "condition": "daily close below 92.14 (low of the Oct 30 green candle)",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breaking bearish consolidation; a close below 92.14 raises odds of a drop to ~83.27, where rising trend line support offers a buy for a bounce.",
+   "conviction": "medium",
+   "timestamp": "5:10",
+   "quote": "If we put in a daily close today underneath that green candle at 9214, probabilities increase for a continued fall down here to 8347.",
+   "clarity": "clear",
+   "clarity_reason": "Close below 92.14 raises odds of drop to 83.27",
+   "trigger": {
+    "level": 92.14,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "No weekday/date stated (references \"last week Friday, October 30th\" and the Binance hack over the weekend), listing date kept. SOL target said as both 8327 and 8347; used 83.27 support."
+}

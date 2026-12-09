@@ -55,7 +55,10 @@
    "reason": "Futures below yesterday's low as oil rises; must recover above the daily trend line.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "it does set up unless we get oil to pull back to a potential another down day on Wall Street."
+   "quote": "it does set up unless we get oil to pull back to a potential another down day on Wall Street.",
+   "clarity": "clear",
+   "clarity_reason": "Futures rolling over; sets up for another down day unless oil pulls back",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -127,7 +130,10 @@
    "reason": "Oil keeps pushing on escalation rhetoric; descending trend line from ~120 March top gives resistance ~104.",
    "conviction": "low",
    "timestamp": "0:05",
-   "quote": "if we do move up, there is going to be resistance around 104 on spot crude here."
+   "quote": "if we do move up, there is going to be resistance around 104 on spot crude here.",
+   "clarity": "vague",
+   "clarity_reason": "'If we do move up', resistance at 104; no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -162,7 +168,10 @@
    "reason": "Earnings dip recovered; pre-set swing level at pivot, gap fill and 0.886 fib.",
    "conviction": "medium",
    "timestamp": "0:07",
-   "quote": "If we dump today into that level or early next week, I am a strong buyer of WDC at that level."
+   "quote": "If we dump today into that level or early next week, I am a strong buyer of WDC at that level.",
+   "clarity": "vague",
+   "clarity_reason": "Buyer only if it dumps to his level; no direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -197,7 +206,10 @@
    "reason": "High-quality AI chip maker approaching a major gap fill.",
    "conviction": "medium",
    "timestamp": "0:09",
-   "quote": "We get down there, I likely will be picking this up as a swing trade long."
+   "quote": "We get down there, I likely will be picking this up as a swing trade long.",
+   "clarity": "vague",
+   "clarity_reason": "Likely buys at a gap fill with an ambiguous level",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -234,7 +246,10 @@
    "reason": "Dipped below 4,000 then recovered; still below broken ascending trend line.",
    "conviction": "medium",
    "timestamp": "0:11",
-   "quote": "as long as we stay below this ascending trend line, I've got to be at least negative until we tag these lows at double bottom around 3940."
+   "quote": "as long as we stay below this ascending trend line, I've got to be at least negative until we tag these lows at double bottom around 3940.",
+   "clarity": "clear",
+   "clarity_reason": "Negative while below trend line until ~3,940 double bottom is tagged",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -271,7 +286,10 @@
    "reason": "Hit trend line support off pivot highs; still expects 50 or below before long-term loading.",
    "conviction": "medium",
    "timestamp": "0:11",
-   "quote": "I still think unfortunately, we're probably going down to 50 or below on silver"
+   "quote": "I still think unfortunately, we're probably going down to 50 or below on silver",
+   "clarity": "vague",
+   "clarity_reason": "Small swing long for a bounce but expects 50 or below; mixed",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -306,7 +324,10 @@
    "reason": "Long and underwater; oversold and will add at the next pivot low.",
    "conviction": "low",
    "timestamp": "0:12",
-   "quote": "I am in this on the long side down on this position. My next add will be right at this pivot low."
+   "quote": "I am in this on the long side down on this position. My next add will be right at this pivot low.",
+   "clarity": "vague",
+   "clarity_reason": "Position report: long and underwater, will add",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -344,7 +365,10 @@
    "reason": "Repeatedly holding 81,000; sitting on the sidelines waiting for direction.",
    "conviction": "medium",
    "timestamp": "0:13",
-   "quote": "If it breaks here and closes below this line, again, 75.5 is my next downside target."
+   "quote": "If it breaks here and closes below this line, again, 75.5 is my next downside target.",
+   "clarity": "vague",
+   "clarity_reason": "On the sidelines waiting for the break direction",
+   "trigger": null
   }
  ],
  "notes": "AVGO level stated as 'around 3:15' in transcript (likely 315 mis-transcribed), not used as a number. NG ticker outside the canonical list."

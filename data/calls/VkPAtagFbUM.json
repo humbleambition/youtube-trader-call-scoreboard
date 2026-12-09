@@ -1,0 +1,255 @@
+{
+ "video_id": "VkPAtagFbUM",
+ "channel": "tastylive",
+ "title": "Have Stock Markets Really Stopped Falling? Watch This Next",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Relief bounce",
+   "view": "Indices retesting levels broken last week; unclear whether this is a correction within a cascading sell-off or a lasting recovery."
+  },
+  {
+   "theme": "Inflation week",
+   "view": "CPI tomorrow and PPI Friday; softer wholesale vs firmer consumer prices would signal fading AI demand."
+  },
+  {
+   "theme": "One-pillar economy",
+   "view": "Q3 growth rested on AI capex as import costs erased consumption's contribution; consumers retrenching is the risk."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Rebound is retesting broken support with indecision candles; still short via SPY put verticals, looking for last week's trend to resume after the respite.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "still short S&P, short uh the Nasdaq through put verticals in the main indexes... looking for last week's trends to continue",
+   "clarity": "clear",
+   "clarity_reason": "Still short S&P, looking for last week's downtrend to resume",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nasdaq bounced to the underside of the broken range where he added shorts; holding put verticals.",
+   "conviction": "low",
+   "timestamp": "2:00",
+   "quote": "We're right at the underside of the range that we were looking at on the way down.",
+   "clarity": "clear",
+   "clarity_reason": "Added shorts at the underside of the broken range",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Long gold; falling yields leave precious metals with catch-up to do.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "I'm long gold, I'm long silver. Those are starting to work here today",
+   "clarity": "clear",
+   "clarity_reason": "Long gold, starting to work today",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Long silver alongside gold as yields fall.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "I'm long gold, I'm long silver. Those are starting to work here today",
+   "clarity": "clear",
+   "clarity_reason": "Long silver, starting to work today",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bonds continue to point toward lower rates; long TLT call verticals.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "long the bonds through call verticals in TLT, looking for last week's trends to continue there",
+   "clarity": "clear",
+   "clarity_reason": "Long TLT call verticals, looking for trend to continue",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "GBPUSD",
+   "instrument_quoted": "British pound",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Pound pushing to the topside on 4h and 8h charts, may have crossed back in favor of gains.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "it could be that we need to reinstitute this long position",
+   "clarity": "vague",
+   "clarity_reason": "'It could be' time to reinstate long; hedged",
+   "trigger": null
+  }
+ ],
+ "notes": "Weekly open Monday reprieve, CPI 'tomorrow', jobs report 'Friday', election 'last week' -> Monday 2026-11-09, near the close. Currency positions garbled ('long the Aussie um or uh short the Aussie, rather short the Canadian dollar, long the Euro'); AUD/CAD/EUR not recorded as calls. Oil: no exposure, might buy a call vertical on a bounce (no bias)."
+}

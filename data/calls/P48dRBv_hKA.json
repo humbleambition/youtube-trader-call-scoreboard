@@ -1,0 +1,65 @@
+{
+ "video_id": "P48dRBv_hKA",
+ "channel": "tastylive",
+ "title": "The Volatility Signal That Works, but Not the Way You'd Expect",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Chris Vecchio (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Volatility contango thrust",
+   "view": "A 1.55+ point one-day jump in the VIX3M-VIX spread has no 1-week edge, but since 2012 the S&P was higher three months later 87% of the time (avg +9.3%), outside of systemic crises like 2008."
+  },
+  {
+   "theme": "Not a crisis",
+   "view": "Credit (JNK/HYG) bouncing, Russell up 1.5% and oil collapsing argue this is a discrete event-driven shock, not 2008."
+  },
+  {
+   "theme": "Post-midterm seasonality",
+   "view": "Nov-Apr window has been positive 19 of 19 times; time to lay out shorter-term capital for a year-end rally."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": 7732,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7275,
+     7250
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Vol curve normalization signal, bullish engulfing key reversals, healthy credit, and post-midterm seasonality; holding ES iron condors with short puts near 7250-7275.",
+   "conviction": "medium",
+   "timestamp": "13:20",
+   "quote": "I have confidence that we have a move off the lows here... maybe it's time to lay out some shorter-term capital looking for a year-end rally"
+  }
+ ],
+ "notes": "Day of the post-midterm 'Democratic victory' reversal, referencing Monday's midterm-seasonality segment: Wednesday Nov 4, 2026. He explicitly says the signal says nothing about the next week, so no short-term bias."
+}

@@ -1,0 +1,144 @@
+{
+ "video_id": "0A9uTZ4Q27M",
+ "channel": "Meet Kevin",
+ "title": "Nvidia *JUST* FIRED Jensen. Elon Offers Jensen Job!!!!",
+ "video_date": "2026-11-12",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia CEO departure",
+   "view": "Losing Jensen Huang is unfortunate but Nvidia will probably go on fine, like Apple after Steve Jobs."
+  },
+  {
+   "theme": "Bond yields rising",
+   "view": "The 10-year at 5.07% is sneaking back up but still about 20bp below where he called the peak."
+  },
+  {
+   "theme": "Oil",
+   "view": "Oil is flowing and should stabilize in an $85-95 range."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Nvidia still looks inexpensive and the company should survive Jensen Huang's exit; the CEO-news selloff is a dip-buying opportunity.",
+   "conviction": "medium",
+   "timestamp": "5:40",
+   "quote": "Still think it's inexpensive. Uh you know, I think there's probably a dip opportunity here",
+   "clarity": "vague",
+   "clarity_reason": "Valuation-based 'probably a dip opportunity', no time frame",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": 5.07,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.27
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "He called the yield peak about 20bp above the current 5.07%, so he expects yields to top out below that level.",
+   "conviction": "low",
+   "timestamp": "10:20",
+   "quote": "10-year yield at 507, still 20 basis points below where I called peak. But sneaking back up"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     85
+    ],
+    "resistance": [
+     95
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Oil is flowing so price should stabilize in an $85-95 range.",
+   "conviction": "low",
+   "timestamp": "10:35",
+   "quote": "Oil is flowing though. It's just it's going to probably stabilize there between that $85 to $95 range.",
+   "clarity": "vague",
+   "clarity_reason": "'Probably stabilize' in a wide range, no time frame",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from context: the Nvidia board announced Huang's resignation before the open 'today' after saying 'yesterday' it was working to oust him; that resignation was Thursday Nov 12 (stated in other same-week transcripts), consistent with earnings 'in 5 days'. Recorded during the session (NVDA 'down about 7% right now'). TNX medium bearish = expects yield peak near 5.27%, inferred."
+}

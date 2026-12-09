@@ -1,0 +1,426 @@
+{
+ "video_id": "1HrKiL-6M4c",
+ "channel": "Verified Investing",
+ "title": "CPI Report Out Today; Latest on Oil Prices",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway, Drew Dosik, Jake, Lawton, Nick (Verified Investing Pro Trader Firepower)",
+ "macro_themes": [
+  {
+   "theme": "Hot CPI",
+   "view": "October CPI month-over-month came in a tenth hotter (0.4%, core too), which all but locks in a December Fed hike and raises the risk of more."
+  },
+  {
+   "theme": "Iran war over claim",
+   "view": "Trump saying the war is over is pushing oil down, which helps inflation, though Drew is wary of escalation."
+  },
+  {
+   "theme": "AI capex profitability",
+   "view": "SoftBank's loss on data center spending feeds doubts about whether AI spending pays off."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": 84.59,
+   "short_term": {
+    "bias": "bearish",
+    "target": 82.21,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     86.9,
+     82.21
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broke and closed under 86.90 support on Trump saying the war is over; next shelf is 82.21.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "breaking and closing underneath the support level yesterday at $86.90. That opens the door for the next shelf of support down here at $82.21.",
+   "clarity": "clear",
+   "clarity_reason": "Closed under 86.90 support, opening the next shelf at 82.21",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 753,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     745
+    ],
+    "resistance": [
+     760
+    ],
+    "invalidation": null
+   },
+   "condition": "Resistance 760 if it pushes up, 745 if it sells for the rest of the week",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Large open interest at 760 and 745 strikes; big money hedged with downside protection.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "Now if we flip the script say we do sell and go down for the rest of the the week I'm looking at the 745"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 20,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     13,
+     15
+    ],
+    "resistance": [
+     23.5
+    ],
+    "invalidation": null
+   },
+   "condition": "Hot CPI lifts VIX; soft CPI brings it to 13-15",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "VIX mid-range around 20 after last week's spike.",
+   "conviction": "medium",
+   "timestamp": "10:40",
+   "quote": "if the CPI print is hot I do expect this to come up. If it is soft I do expect the fear index to continue to come in"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": 74140,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     73200
+    ],
+    "resistance": [
+     75000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lost 75k and testing a descending trend line as CPI hit.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "Bitcoin were to come down this low, we're looking at a $73,200 level"
+  },
+  {
+   "group": "crypto",
+   "ticker": "AVAX",
+   "instrument_quoted": "AVAX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 10,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     10
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "NYSE tokenization partnership; holding the Nov 8 low with trend line support; 50% retrace near $10.",
+   "conviction": "medium",
+   "timestamp": "14:50",
+   "quote": "if we do continue to bounce, maybe not after that CPI number, uh 50% retrace is right near this psychological level of $10.",
+   "clarity": "vague",
+   "clarity_reason": "Only if the bounce continues, maybe not after CPI; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "QBTS",
+   "instrument_quoted": "QBTS",
+   "price_at_call": 10,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     9.7
+    ],
+    "resistance": [],
+    "invalidation": 9.7
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Confirmed breakout above long-term declining trend line plus weekly sleeper hold pattern after earnings.",
+   "conviction": "medium",
+   "timestamp": "16:20",
+   "quote": "That makes QBTS as a near-term breakout candidate as long as price holds above $9.70.",
+   "clarity": "vague",
+   "clarity_reason": "Breakout candidate only while it holds 9.70; asks whether it can hold",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     540
+    ],
+    "invalidation": null
+   },
+   "condition": "If it reverses up above 500 toward 540, look to short",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Support and up-sloping trend line, but CPI knocked it about $10 lower.",
+   "conviction": "medium",
+   "timestamp": "17:20",
+   "quote": "if we could somehow get a reversal push up closer above 500 closer to that 540 level, that's where I'd be likely looking to potentially short",
+   "clarity": "vague",
+   "clarity_reason": "Trade plan to short only after a rally to 500-540; not a direction call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": 48.98,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     40.83,
+     33.45
+    ],
+    "resistance": [
+     57.59
+    ],
+    "invalidation": null
+   },
+   "condition": "Options price an 18-19% move either way into earnings; below 40.83 no support, heads to April 2025 support",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Earnings tonight; already trending down after CPI; low pivot 40.83 is the key support.",
+   "conviction": "medium",
+   "timestamp": "19:10",
+   "quote": "If we break below this low pivot, we're not going to have much support for Core Weave. We're going to continue to go down",
+   "clarity": "clear",
+   "clarity_reason": "If 40.83 low pivot breaks, says it will continue down",
+   "trigger": {
+    "level": 40.83,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SNDK",
+   "price_at_call": 851,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     800
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Nibble if it flushes below 800",
+   "action": "buy",
+   "entry": 800,
+   "stop": null,
+   "method": "technical",
+   "reason": "Big level just under 800 not yet hit; he sold the swing yesterday and wants to rebuy about $50 lower.",
+   "conviction": "medium",
+   "timestamp": "21:50",
+   "quote": "if we can flush down basically below 800 here, I am going to start nibbling."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CSCO",
+   "instrument_quoted": "CSCO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     90
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "High-quality fiber optic AI name with two trend lines converging near $90.",
+   "conviction": "medium",
+   "timestamp": "22:30",
+   "quote": "Two trend lines converging right around this $90 level. I'm watching that as well."
+  }
+ ],
+ "notes": "\"Happy Tuesday\" and CPI release 14 minutes after start = Tue Nov 10 (approx_date Nov 9). Multi-host morning show; each host's call is attributed in reason/quote context. Gold/silver/ES post-CPI drops are recaps."
+}

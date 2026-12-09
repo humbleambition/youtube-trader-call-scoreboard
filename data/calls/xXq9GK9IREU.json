@@ -1,0 +1,135 @@
+{
+ "video_id": "xXq9GK9IREU",
+ "channel": "Figuring Out Money",
+ "title": "Trump’s Hidden Market Timeline",
+ "video_date": "2026-10-24",
+ "date_source": "listing",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Oil and midterms",
+   "view": "Trump said oil and gas won't fall until right after the midterms; so far right. If oil falls after the midterms, oil-sensitive sectors could rally."
+  },
+  {
+   "theme": "Volatility regime",
+   "view": "Bear-strong environment below the gamma flip with VIX futures in backwardation and vol-of-vol near 110: on the cusp of volatility opening up."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "Final months of the year are typically bullish."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "SOXX",
+   "instrument_quoted": "SOXX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If oil starts to fall after the midterm election (ideally after a capitulatory high-volume day).",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Semiconductors are the most negatively correlated industry to oil; seasonality plus a possible post-midterm oil drop could spark a melt-up.",
+   "conviction": "low",
+   "timestamp": "11:45",
+   "quote": "we need to at least be open-minded to the possibility that we can get our face ripping melt up type rally"
+  },
+  {
+   "group": "stocks",
+   "ticker": "JETS",
+   "instrument_quoted": "JETS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If oil falls after the midterms.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Airlines negatively correlated to oil and seasonally bullish at year-end after getting hammered.",
+   "conviction": "low",
+   "timestamp": "12:15",
+   "quote": "Jets, by the way, is also typically seasonally bullish at the end of the year"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Below the gamma flip line in negative gamma, VIX futures backwardated and vol-of-vol near 110.",
+   "conviction": "low",
+   "timestamp": "6:00",
+   "quote": "we're kind of on this cusp of volatility really opening the floodgates here. It doesn't guarantee",
+   "clarity": "vague",
+   "clarity_reason": "\"doesn't guarantee\", \"could see volatility take off\"",
+   "trigger": null
+  }
+ ],
+ "notes": "Week-in-review on the Mon/Wed/Fri show ('this week', 'today's trading session', 'next week' Fed and mega-cap earnings): context implies Friday 2026-10-23 but no date or weekday is spoken, so approx_date 2026-10-24 kept per spec. SPY weekly expected move $15.52, QQQ ~$23. Index view (bear strong) not recorded as a directional call."
+}

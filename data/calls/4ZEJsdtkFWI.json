@@ -1,0 +1,280 @@
+{
+ "video_id": "4ZEJsdtkFWI",
+ "channel": "Verified Investing",
+ "title": "Why Everything is Falling and Key Support Levels",
+ "video_date": "2026-11-20",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Lawton Ho (Verified Investing), filling in for Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Risk-off liquidation",
+   "view": "Investors are aggressively cutting risk across stocks, crypto and metals despite strong earnings; a bounce will come, the question is where."
+  },
+  {
+   "theme": "AI valuations",
+   "view": "Market now questions whether AI capex turns into profits fast enough; Anthropic fell back to its $83 IPO price."
+  },
+  {
+   "theme": "Restrictive Fed",
+   "view": "Possibility of rates staying restrictive (hikes) is weighing on valuations and gold."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700,
+     659,
+     630
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Support/bounce expected at the April 9 pivot low ~2-3% lower, then the 659 gap fill, then ~630",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY blew through $700 support amid AI unwind and restrictive-Fed worries; looks for support at the April pivot low, 659 gap fill and ~630 Iran-war low.",
+   "conviction": "low",
+   "timestamp": "0:02",
+   "quote": "Should this the S&P continue to fall about two to 3% lower... you should provide some support. Unfortunately... support hasn't been holding.",
+   "clarity": "vague",
+   "clarity_reason": "support map 2-3% lower with 'support hasn't been holding'; no committed direction",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 588,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     637,
+     588,
+     589,
+     555
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ down 5.67% on the week as AI positions unwind; the 588 gap fill is only ~1% away.",
+   "conviction": "low",
+   "timestamp": "0:04",
+   "quote": "that gap fill around $588. Unfortunately, on the Qs that's so close. That's only 1% away. So we could easily see that next week.",
+   "clarity": "clear",
+   "clarity_reason": "588 gap fill only ~1% away, expects it next week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 127,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     127,
+     117,
+     100
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If NVDA falls to the ~117 weekly gap fill, expect support",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed below the 50% retrace of the 2022-2026 move at ~127; next support at the May 2025 weekly gap fill ~117, then 100 and the Liberation Day lows.",
+   "conviction": "low",
+   "timestamp": "0:08",
+   "quote": "the weekly gap fill from 2025 in the 5th of May. Just around 117 should provide some support on the weekly level",
+   "clarity": "clear",
+   "clarity_reason": "weekly gap fill near 117 should provide support",
+   "trigger": {
+    "level": 117,
+    "side": "below"
+   }
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     52500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bitcoin down ~30% this month; first major support at the 52,500 pivot low, then 2024 lows.",
+   "conviction": "low",
+   "timestamp": "0:13",
+   "quote": "First off, pivot low, 52,500 will be the first major level of support."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3446
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If gold comes back to the ~3,446 gap fill, expect a bounce",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold down 15% in 10 days on tighter-policy fears and liquidation; Aug 29 gap fill at ~3,446 is support.",
+   "conviction": "low",
+   "timestamp": "0:15",
+   "quote": "If we come back to these levels around uh $3,446, you're likely to see a bounce.",
+   "clarity": "clear",
+   "clarity_reason": "back to ~3,446 gap fill, likely bounce",
+   "trigger": {
+    "level": 3446,
+    "side": "below"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     40
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If silver reaches ~$40, expect a decent bounce",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver down 42% from the Aug 28 high on policy, dollar and industrial-demand worries; $40 psychological level is support.",
+   "conviction": "low",
+   "timestamp": "0:17",
+   "quote": "my line in the sand for support level, first of all, the psychological level of around 40 bucks should provide a decent bounce",
+   "clarity": "clear",
+   "clarity_reason": "~$40 should provide a decent bounce",
+   "trigger": {
+    "level": 40,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Weekly wrap: \"Happy Friday\", Anthropic IPO \"yesterday\" (Thu Nov 19) and Green Monday \"this coming Monday\" pin Friday Nov 20, 2026. Mostly support levels; only level-tied bounce expectations labeled clear with triggers."
+}

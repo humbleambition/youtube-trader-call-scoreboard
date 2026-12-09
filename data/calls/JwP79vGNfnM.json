@@ -1,0 +1,401 @@
+{
+ "video_id": "JwP79vGNfnM",
+ "channel": "StockedUp",
+ "title": "This Week Will Change Everything…",
+ "video_date": "2026-10-25",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "StockedUp host (Mike absent)",
+ "macro_themes": [
+  {
+   "theme": "Fed and data",
+   "view": "Fed expected to pause Wednesday; Thursday's PCE/GDP data could decide a possible December hike (70% priced)."
+  },
+  {
+   "theme": "Iran escalation and oil",
+   "view": "Trump weighing renewed Iran strikes before the midterms; Brent near year highs at $117."
+  },
+  {
+   "theme": "2018 midterm analog",
+   "view": "2026 price path resembles 2018, when the S&P fell ~20% into Christmas as the Fed hiked."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "Late October is weak but the Halloween trade starting Monday's close has been positive 75% of the time since 1990."
+  },
+  {
+   "theme": "AI/chip weakness",
+   "view": "Selling pressure on chip stocks not expected to slow soon amid Chinese competition and AI-trade weakness."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 750,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     758,
+     756,
+     755,
+     752,
+     750
+    ],
+    "resistance": [
+     764,
+     765,
+     768,
+     770,
+     775,
+     777
+    ],
+    "invalidation": null
+   },
+   "condition": "If 758 (last week's low) truly breaks, SPY could continue to 756-755, 752 and 750; a break above 764-765 Monday would give intraday upside to 768/770",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the 4-hour uptrend from the March lows and confirmed it as resistance, with resistance at 775-777; expects more selling this week.",
+   "conviction": "medium",
+   "timestamp": "8:20",
+   "quote": "If we see 758 truly break to the downside, I think the spy could continue down a lot lower. Ultimately... 750.",
+   "clarity": "clear",
+   "clarity_reason": "a true break of 758 takes SPY toward 750",
+   "trigger": {
+    "level": 758.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Brent crude",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 125,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     119.5,
+     125,
+     138
+    ],
+    "invalidation": null
+   },
+   "condition": "If Brent breaks 119.50 it could retest 2022 peaks near 125, then 138",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Clear uptrend through mid-2026, pushing the year's high at 119.50.",
+   "conviction": "low",
+   "timestamp": "2:20",
+   "quote": "if it ends up breaking 119.50, we could end up retesting 2022 peaks, which came in around $125 per barrel",
+   "clarity": "clear",
+   "clarity_reason": "break of 119.50 could retest the 2022 peak near 125",
+   "trigger": {
+    "level": 119.5,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "CLF",
+   "instrument_quoted": "Cleveland-Cliffs",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 15,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 17,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     12.8,
+     13
+    ],
+    "resistance": [
+     14.6,
+     15
+    ],
+    "invalidation": null
+   },
+   "condition": "If the post-earnings high near 14.60 breaks, look for 15 and then ~17",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Held 12.80-13 support after earnings fade; pressing a multi-year downtrend line for a breakout.",
+   "conviction": "medium",
+   "timestamp": "10:58",
+   "quote": "if we see this breakout occur this week, I'm going to be watching for Cleveland Cliffs to run up to 15, if not even break it",
+   "clarity": "clear",
+   "clarity_reason": "breakout past 14.60 this week targets 15",
+   "trigger": {
+    "level": 14.6,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     500
+    ],
+    "resistance": [
+     528
+    ],
+    "invalidation": null
+   },
+   "condition": "If AMD confirms below 528 resistance and breaks last week's low near 500, it can continue lower",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lost its base and retested 528 as resistance; chip selling pressure and seasonal weakness.",
+   "conviction": "medium",
+   "timestamp": "12:20",
+   "quote": "if we see good confirmation off of this resistance and we see the low from last week start to break around $500 per share, I think that AMD has the chance to really continue lower",
+   "clarity": "clear",
+   "clarity_reason": "break of last week's low near 500 continues lower",
+   "trigger": {
+    "level": 500.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "Nvidia",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     210
+    ],
+    "resistance": [
+     214,
+     215
+    ],
+    "invalidation": null
+   },
+   "condition": "As long as it stays under 214-215 and breaks 210, watch for a downside move",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Confirming beneath a critical 214-215 level amid chip weakness.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "As long as it stays under that and breaks 210, I'll also be watching Nvidia for a downside move, too.",
+   "clarity": "clear",
+   "clarity_reason": "staying under 214-215 and breaking 210 for a downside move",
+   "trigger": {
+    "level": 210.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "LNG",
+   "instrument_quoted": "LNG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     300
+    ],
+    "invalidation": null
+   },
+   "condition": "Breakout past 300",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Momentum play after a 4%+ run on Friday.",
+   "conviction": "low",
+   "timestamp": "13:15",
+   "quote": "If we see a breakout past $300, look for LNG to make another good upside move this week.",
+   "clarity": "clear",
+   "clarity_reason": "breakout past 300 for another upside move this week",
+   "trigger": {
+    "level": 300.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "RDW",
+   "instrument_quoted": "Redwire",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     8.45
+    ],
+    "invalidation": null
+   },
+   "condition": "Breakout above 8.45",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounce-back day; momentum play.",
+   "conviction": "low",
+   "timestamp": "13:58",
+   "quote": "If it breaks out above $8.45, look for another upside move here.",
+   "clarity": "clear",
+   "clarity_reason": "breakout above 8.45 for another upside move",
+   "trigger": {
+    "level": 8.45,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "HIMS",
+   "instrument_quoted": "Hims & Hers",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     27.3
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Break below 27.30",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Double-bottomed at Friday's close, giving a clear breakdown level.",
+   "conviction": "low",
+   "timestamp": "14:05",
+   "quote": "If we see 2730 break to the downside, look for HIMS to continue lower.",
+   "clarity": "clear",
+   "clarity_reason": "break below 27.30 continues lower",
+   "trigger": {
+    "level": 27.3,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Date: host refers to Trump's remarks 'on Saturday'/'yesterday' and setups for 'Monday morning'/'tomorrow', so recorded Sunday Oct 25. LNG company name transcribed as 'Schnitzer'; ticker LNG stated. HIMS level '2730' read as 27.30. AMPL $1.13M call trade discussed as high-risk, no bias recorded."
+}

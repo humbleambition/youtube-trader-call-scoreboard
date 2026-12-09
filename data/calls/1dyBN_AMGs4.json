@@ -1,0 +1,64 @@
+{
+ "video_id": "1dyBN_AMGs4",
+ "channel": "tastylive",
+ "title": "How to Read Skew Before a Big Event",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "tastylive host (Options Math Check)",
+ "macro_themes": [
+  {
+   "theme": "Midterm event pricing",
+   "view": "Options price about an 83-point SPX move for the day after the election, a binary-event day, with put skew showing the market fears a downside velocity move."
+  },
+  {
+   "theme": "Post-midterm seasonality",
+   "view": "The year after a midterm has been higher 19 of 19 times, but that is a 12-month clock, not tomorrow."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7570,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7500,
+     7420
+    ],
+    "resistance": [
+     7650,
+     7720
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "One-day implied move of 83 points around 7,575; put skew makes downside tails pricier, but no direction is forecast.",
+   "conviction": "medium",
+   "timestamp": "3:30",
+   "quote": "Let me know in the YouTube comments below. Do you think we're going up 1%? Down 1%?"
+  }
+ ],
+ "notes": "Recorded near the end of the Tuesday session on election day (Nov 3), Nov 4 expiry is \"the first expiration after the results\". Educational options-pricing segment; no directional call."
+}

@@ -1,0 +1,174 @@
+{
+ "video_id": "4-FfokBjLJg",
+ "channel": "tastylive",
+ "title": "Tim Knight Says There’s No Trend at All and Every Day Is a New Movie",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (with tastylive host)",
+ "macro_themes": [
+  {
+   "theme": "Overhead supply",
+   "view": "Massive overhead supply on ES is the barrier to bulls; he doubts there's much gas left in the rally."
+  },
+  {
+   "theme": "Anthropic IPO",
+   "view": "The Anthropic IPO acts as a magnet keeping tech healthy for another week."
+  },
+  {
+   "theme": "Bonds",
+   "view": "Contrarian bullish on bonds/IEF via options while everyone chases AI and semis."
+  },
+  {
+   "theme": "Stock picker's market",
+   "view": "Choppy, trendless market where every day is a new movie but there are many good setups."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rally since Monday is running into a large overhead-supply zone; he doubts there is much gas left.",
+   "conviction": "low",
+   "timestamp": "0:00",
+   "quote": "I really don't think there's a lot of gas left in this tank on the ES.",
+   "clarity": "vague",
+   "clarity_reason": "'Not a lot of gas left' is limited upside, and he expects tech held up another week",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Chart is not a bullish setup near Thursday's high, but the Anthropic IPO magnet should keep tech supported for another week.",
+   "conviction": "low",
+   "timestamp": "0:01",
+   "quote": "looking at this chart too, this this is not a bullish setup you know at all."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Semis back up to old support turned resistance and stalled; he closed SMH puts at a loss and is wait-and-see.",
+   "conviction": "low",
+   "timestamp": "0:02",
+   "quote": "what was support in this instance has now become resistance, and we're back up to resistance now."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "IEF options / ZB",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Contrarian: nobody is watching bonds; holding IEF options with months left after ZB turned away from the line.",
+   "conviction": "medium",
+   "timestamp": "0:05",
+   "quote": "I think IEF is going to uh, and this is this is the contrarian in me speaking because everyone's talking about AI"
+  }
+ ],
+ "notes": "Veterans Day (bond market closed) and 'into Wednesday here' -> Wed Nov 11, 2026. Unnamed $84 homebuilder short (long-term bearish) skipped. Guest's AMD/Dell short calls are a position remark, skipped."
+}

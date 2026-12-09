@@ -1,0 +1,108 @@
+{
+ "video_id": "_YgHONDf_64",
+ "channel": "Figuring Out Money",
+ "title": "The Fed Is About To Make A Mistake",
+ "video_date": "2026-11-09",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Suck-in rally then trouble",
+   "view": "Systematic deleveraging and Q4 seasonality set up a possible multi-day or multi-week rally, before bigger problems in Q1-Q2 2027."
+  },
+  {
+   "theme": "Business cycle",
+   "view": "Energy/healthcare leadership, falling commodities, bonds bid and record-low consumer sentiment point to a late-cycle, near-contraction phase."
+  },
+  {
+   "theme": "Fed policy mistake",
+   "view": "The Fed hiked 25bp and markets price ~85% odds of another December hike into a slowdown."
+  },
+  {
+   "theme": "Housing divergence",
+   "view": "Negative housing/S&P correlation is an early warning that volatility is around the corner."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 759,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     746
+    ],
+    "resistance": [
+     759
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "CTAs and vol-control funds flushed, breadth divergences and Q4 seasonality could produce a suck-in rally; tomorrow's expected move is 746-759, may stall at the weekly expected move; bigger trouble expected in early 2027.",
+   "conviction": "medium",
+   "timestamp": "23:00",
+   "quote": "I think we could very well be setting up for one of those kind of like suck people in type of rallies. See this market move higher, make everyone feel good in the Q4.",
+   "clarity": "vague",
+   "clarity_reason": "\"could very well\" set up a Q4 rally; hedged, horizon is the quarter",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "cycles",
+   "reason": "If the Oct 5 closing high was the peak, the 10-year is now falling as bonds catch a bid, consistent with an early-recession phase.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "If that right there is its peak and now we're starting to fall off, it kind of falls within that peaking of early recession."
+  }
+ ],
+ "notes": "Host says \"It is November 9th, the start of a new trading week\". S&P +2.3%, Nasdaq 100 +3.4% on the day. NQ shares the same view (below gamma flip and declining 20-day) and is not recorded separately."
+}

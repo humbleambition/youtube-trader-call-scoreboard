@@ -1,0 +1,67 @@
+{
+ "video_id": "9ptdhKCiMQ0",
+ "channel": "BitcoinHyper",
+ "title": "BITCOIN: It’s FOMC Day! ($76,000 next?) - BTC Price Prediction Today",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "crypto_daily",
+ "speaker": "BitcoinHyper host",
+ "macro_themes": [
+  {
+   "theme": "FOMC volatility",
+   "view": "Expects bigger moves on FOMC, leaning toward the upside to grab liquidity above 82k."
+  }
+ ],
+ "calls": [
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTCUSDT",
+   "price_at_call": 80800,
+   "short_term": {
+    "bias": "bullish",
+    "target": 82000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80800,
+     80300,
+     80100,
+     77000,
+     76000
+    ],
+    "resistance": [
+     82000,
+     83800,
+     84000
+    ],
+    "invalidation": 80800
+   },
+   "condition": "Bullish while above the value area low ~80,800; acceptance below it turns bearish toward the 79k lows and then 77-76k.",
+   "action": "hold",
+   "entry": null,
+   "stop": 79000,
+   "method": "technical",
+   "reason": "Reclaimed value area low, anchored VWAP and range bottom; broke out of a symmetrical triangle; stochastic oversold on daily/3D/weekly.",
+   "conviction": "medium",
+   "timestamp": "4:05",
+   "quote": "it really does seem like, potentially in the upcoming hours, we are right here going to push slightly higher, at least towards our liquidations cluster",
+   "clarity": "clear",
+   "clarity_reason": "'in the upcoming hours we are going to push slightly higher'",
+   "trigger": null
+  }
+ ],
+ "notes": "\"17,900\" in the transcript is a mishearing of ~79,900 (recent lows). Second target 83,800-84,000 if no rejection at 82k. Host also long ETH and altcoins (position report, not recorded). Date: \"today is FOMC day\" (Oct 28)."
+}

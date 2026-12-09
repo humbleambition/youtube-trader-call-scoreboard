@@ -1,0 +1,643 @@
+{
+ "video_id": "-O2nAto7DD0",
+ "channel": "Verified Investing",
+ "title": "Tech Carnage Drops SanDisk and Western Digital; VanEck Semiconductor ETF Bounce?",
+ "video_date": "2026-11-06",
+ "date_source": "estimated",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dosik",
+ "macro_themes": [
+  {
+   "theme": "Midterm blue wave",
+   "view": "Gridlock limits government borrowing, pulling the 10-year yield down, but possible AI data center restrictions hit tech."
+  },
+  {
+   "theme": "Oversold tech",
+   "view": "Investors are selling too hard; discounted profitable tech is worth dipping a toe into."
+  },
+  {
+   "theme": "Falling oil",
+   "view": "Oil's decline is easing inflation worries and helping yields fall."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 731,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     729.46,
+     729.1,
+     723.43
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If SPY does not gap over 729 tomorrow, it looks at 723.43; RSI near oversold means a bounce back to the broken level",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke consolidation support; RSI 33.5 near oversold so a technical bounce could follow a test of the fib level.",
+   "conviction": "medium",
+   "timestamp": "2:02",
+   "quote": "If we don't gap over that tomorrow, we're going to be looking straight in this level's eyes at 723.43."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 656.09,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     636.6
+    ],
+    "resistance": [
+     656.09
+    ],
+    "invalidation": null
+   },
+   "condition": "Could tag 636.60 first, then bounce to the bottom of the broken trend line",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily RSI 26.86, third test of long-term trend line from April 2025 lows; M-pattern low pivot caps any bounce.",
+   "conviction": "medium",
+   "timestamp": "4:04",
+   "quote": "That could be an area where we could see some near-term relief considering this 26.86 daily RSI.",
+   "clarity": "vague",
+   "clarity_reason": "Could see near-term relief, could be due for a bounce; hedged and may tag lower first",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 484.15,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     427.94
+    ],
+    "resistance": [
+     484.15
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke the weekly 50 MA; RSI 26 means a technical bounce to retest broken trend lines could come at any moment.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "at any given moment we can see a technical bounce that could take us back up to retest",
+   "clarity": "vague",
+   "clarity_reason": "Says a bounce can come at any moment; no committed timing",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": 4.835,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4.835
+    ],
+    "resistance": [
+     4.962
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Yield falling on gridlock and lower oil; support at the January 2025 level, any bounce meets resistance at 4.962.",
+   "conviction": "medium",
+   "timestamp": "7:40",
+   "quote": "Any sort of bounce will find resistance back at this other horizontal trend line, 4.962%."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 4271,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4104
+    ],
+    "resistance": [
+     4104,
+     4271,
+     4500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at 4104 (old support now resistance); expects more consolidation before pushing to the next shelf at 4271, then 4500.",
+   "conviction": "medium",
+   "timestamp": "8:40",
+   "quote": "I anticipate more days of consolidating before we push up to the next shelf right here at 4271.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates more days of consolidation below resistance",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 5538,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5538
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding near highs; wants a bull flag to form before a push to 5538 resistance.",
+   "conviction": "medium",
+   "timestamp": "9:20",
+   "quote": "Let's see tomorrow if we can put in more consolidation days, build a little bull flag, and then we can push on up",
+   "clarity": "vague",
+   "clarity_reason": "Let's see if it consolidates and builds a flag; hopeful, not a forecast",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 80524,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     74911,
+     68726
+    ],
+    "resistance": [
+     80524
+    ],
+    "invalidation": null
+   },
+   "condition": "If 74,911 breaks, the 68,726-75,000 zone is a buying opportunity",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Risk-off reversal; bottom of rising channel under 75k could produce a bounce back above 80,524.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "If that breaks, I think it can be a great buying opportunity for anybody interested in Bitcoin"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     86.9
+    ],
+    "resistance": [
+     93.59,
+     94.79
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Support at 86.90 held; expects sideways consolidation above it unless Middle East escalation.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "I still anticipate a little bit more sideways consolidation on top of this level of support at 86.90.",
+   "clarity": "clear",
+   "clarity_reason": "Still anticipates sideways consolidation above 86.90 support",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SNDK",
+   "price_at_call": 806,
+   "short_term": {
+    "bias": "bullish",
+    "target": 998.19,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     777.6,
+     780.9
+    ],
+    "resistance": [
+     998.19
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 40% since Oct 28 with daily RSI 24 (oversold); bounce expected toward 1,000 resistance, 777.60 next support.",
+   "conviction": "medium",
+   "timestamp": "12:20",
+   "quote": "I see SanDisk horizon potential bounce is going to happen.",
+   "clarity": "clear",
+   "clarity_reason": "Says a SanDisk bounce is going to happen",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 145.61,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     121.73,
+     113.3
+    ],
+    "resistance": [
+     145.61
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "RSI 29.7, bounced off the 0.786 fib at 121.73; destination is the M-pattern low pivot.",
+   "conviction": "medium",
+   "timestamp": "14:14",
+   "quote": "Everything is just in oversold, beyond oversold territory, due for a bounce.",
+   "clarity": "clear",
+   "clarity_reason": "Oversold and due for a near-term bounce to 145.61",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "WDC",
+   "instrument_quoted": "WDC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 304,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     259.61
+    ],
+    "resistance": [
+     304
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke two trend lines, approaching 0.786 fib with RSI 28.8; bounce to the trend line near 304.",
+   "conviction": "medium",
+   "timestamp": "15:10",
+   "quote": "Should be due for a pending bounce.",
+   "clarity": "clear",
+   "clarity_reason": "Should be due for a pending bounce toward 304",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CPAY",
+   "instrument_quoted": "CPAY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 420,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     420
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weekly RSI 70 overbought into top of long-term channel after earnings; last time it pulled back to the 50 MA.",
+   "conviction": "medium",
+   "timestamp": "16:20",
+   "quote": "that's a little bit more likely for a little bit more selling pressure to occur",
+   "clarity": "vague",
+   "clarity_reason": "A bit more likely to see selling over a longer consolidation; mild and no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "KO",
+   "instrument_quoted": "KO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 237.42,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     215.29
+    ],
+    "invalidation": null
+   },
+   "condition": "Break above 215.29 targets 237.42",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Sixth test weakens the declining trend line; RSI flat after 70 building momentum for a breakout.",
+   "conviction": "medium",
+   "timestamp": "17:30",
+   "quote": "Breaking above 215.29 can take Coke up here to $237.42.",
+   "clarity": "clear",
+   "clarity_reason": "Break above 215.29 can take it to 237.42",
+   "trigger": {
+    "level": 215.29,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAOI",
+   "instrument_quoted": "AAOI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     38,
+     34.83
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "After earnings; if selling persists he waits for 34.83 trend line; aggressive bounce spot at 38.",
+   "conviction": "medium",
+   "timestamp": "18:30",
+   "quote": "if more selling pressure persists, I'm sitting back and waiting"
+  },
+  {
+   "group": "stocks",
+   "ticker": "LITE",
+   "instrument_quoted": "LITE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "RSI under 30, hit the 0.618 fib; expects a bounce to the low pivot, about 18% higher.",
+   "conviction": "medium",
+   "timestamp": "19:40",
+   "quote": "they should be due for a bounce that can put us right into that low pivot, about an 18% pop on LITE",
+   "clarity": "clear",
+   "clarity_reason": "Should be due for a bounce to the low pivot",
+   "trigger": null
+  }
+ ],
+ "notes": "No weekday or date stated; election week (blue wave), biggest down day since April 2025, QQQ said down 6.49%. Listing date kept. SPY price ~731 post-market."
+}

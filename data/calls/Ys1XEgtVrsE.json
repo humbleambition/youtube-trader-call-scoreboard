@@ -57,7 +57,10 @@
    "reason": "Still holding inverse H&S neckline after an 11:30 recovery; measured move 800.92 if 10-year pulls back; needs a confirming follow-through close.",
    "conviction": "medium",
    "timestamp": "1:40",
-   "quote": "It's still maintaining this pattern which does carry a measured move target all the way up here just above $800"
+   "quote": "It's still maintaining this pattern which does carry a measured move target all the way up here just above $800",
+   "clarity": "vague",
+   "clarity_reason": "Upside conditional on the 10-year pulling back (no level)",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -132,7 +135,10 @@
    "reason": "Pulled back 1.18% after piercing 78.6% fib; sleeper-hold pattern pulled it down; bouncing at probable support.",
    "conviction": "low",
    "timestamp": "3:50",
-   "quote": "now we find ourselves bouncing at probable spots."
+   "quote": "now we find ourselves bouncing at probable spots.",
+   "clarity": "vague",
+   "clarity_reason": "Bouncing at probable support; no committed direction",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -169,7 +175,13 @@
    "reason": "Daily topping tail plus sleeper-hold pattern; near a weekly topping tail.",
    "conviction": "medium",
    "timestamp": "6:00",
-   "quote": "high probabilities next week and the following are going to start pulling in ever so slightly on that 10-year yield."
+   "quote": "high probabilities next week and the following are going to start pulling in ever so slightly on that 10-year yield.",
+   "clarity": "clear",
+   "clarity_reason": "If weekly close is at/below 5.28%, yields should pull in next 1-2 weeks",
+   "trigger": {
+    "level": 5.28,
+    "side": "below"
+   }
   },
   {
    "group": "metals",
@@ -207,7 +219,10 @@
    "reason": "Long lower wick back above 4,104 support; easing yields support a bounce to retest the bottom of the parallel channel.",
    "conviction": "medium",
    "timestamp": "7:10",
-   "quote": "starting to scoop up some gold for a potential bounce up to retest the bottom of this parallel channel at $4,384."
+   "quote": "starting to scoop up some gold for a potential bounce up to retest the bottom of this parallel channel at $4,384.",
+   "clarity": "clear",
+   "clarity_reason": "Recovery wick; looks about to test the channel bottom at 4,384",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -281,7 +296,10 @@
    "reason": "Chopping since Sep 21 breakout near low of range; reclaiming 89,440 negates H&S.",
    "conviction": "low",
    "timestamp": "10:00",
-   "quote": "That's where I'm going to start angling to be more of a buyer"
+   "quote": "That's where I'm going to start angling to be more of a buyer",
+   "clarity": "vague",
+   "clarity_reason": "Buyer only above 89,440; no committed direction",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -359,7 +377,10 @@
    "reason": "Confirmed breakout; sold all BOIL into it; will rebuy on dip to ~3.22-3.25 for 3.60 then cup-and-handle 3.89.",
    "conviction": "medium",
    "timestamp": "12:50",
-   "quote": "I'll be looking to be a buyer on NAC gas with any sort of dips."
+   "quote": "I'll be looking to be a buyer on NAC gas with any sort of dips.",
+   "clarity": "vague",
+   "clarity_reason": "Buyer on dips; sold position; no committed near-term direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -396,7 +417,10 @@
    "reason": "Nine weeks straight down, daily RSI under 20; aggressive nibble here or conservative support at 170 (gap fill + 50% fib) for a bounce to the broken trendline ~194.",
    "conviction": "medium",
    "timestamp": "15:30",
-   "quote": "I certainly would be interested in picking up some RTX for a retrace uh back up to the broken trend line roughly right around $194."
+   "quote": "I certainly would be interested in picking up some RTX for a retrace uh back up to the broken trend line roughly right around $194.",
+   "clarity": "vague",
+   "clarity_reason": "Interested 'if we come down, bounce'; conditional, hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -435,7 +459,10 @@
    "reason": "Weekly RSI 28.5 oversold at prior pivot tops; a pierce of 500 could give a ~$100 technical bounce.",
    "conviction": "medium",
    "timestamp": "17:40",
-   "quote": "that very well may be a nice spot for a clean technical bounce"
+   "quote": "that very well may be a nice spot for a clean technical bounce",
+   "clarity": "clear",
+   "clarity_reason": "'Should be seeing a pending bounce basically at any given moment'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -473,7 +500,10 @@
    "reason": "Big blowout run now forming a bear flag; expect pullback to 690 then 668 channel bottom, which could be long entries.",
    "conviction": "medium",
    "timestamp": "19:30",
-   "quote": "So now we're forming a bare flag."
+   "quote": "So now we're forming a bare flag.",
+   "clarity": "clear",
+   "clarity_reason": "Forming a bear flag; expects pullback toward 690",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -510,7 +540,10 @@
    "reason": "Pierced top of a channel since 2024 but fell back inside; rising wedge; potential weekly topping tail.",
    "conviction": "low",
    "timestamp": "21:30",
-   "quote": "that likely tells me we should be coming down on Nvidia."
+   "quote": "that likely tells me we should be coming down on Nvidia.",
+   "clarity": "vague",
+   "clarity_reason": "Downside only if a weekly topping tail prints Friday; no level",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -547,7 +580,10 @@
    "reason": "Repeated hits on declining trendline with good consolidation suggest a pierce, next target the inclining channel.",
    "conviction": "low",
    "timestamp": "23:00",
-   "quote": "near-term potential breakout on AVGO with an overhead cap of resistance not that far away"
+   "quote": "near-term potential breakout on AVGO with an overhead cap of resistance not that far away",
+   "clarity": "clear",
+   "clarity_reason": "Likely getting ready to pierce the trend line; near-term breakout",
+   "trigger": null
   }
  ],
  "notes": "Date: host says 'today is Wednesday' => 2026-10-07 (listing approx 2026-10-08, 'streamed 18 hours ago'). Show airs 4:20 pm ET but oil commentary was '30 minutes left in trading'. Transcript number garbling fixed by context: SPY '$79,464' -> 794.64; gold '$4,10414' -> 4104.14, '$4,66' -> 4066 (low, uncertain); silver '5326' -> 53.26, '6650' -> 66.50; AVGO '$39,181' -> 391.81; CW '$5910' -> 591.10 price, bounce target '$68' garbled (implies ~600, ~$100 gain) so left null; Nasdaq 'down 22%' means ~0.22%. NG entry 3.24 is midpoint of his 3.24-3.25 rebuy zone."

@@ -1,0 +1,607 @@
+{
+ "video_id": "cdCv0sln3JY",
+ "channel": "Verified Investing",
+ "title": "GOOGL & Tech Earnings React: MRVL Slips on LITE Deal",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Drew Dostic (Verified Investing, Trading the Close)",
+ "macro_themes": [
+  {
+   "theme": "Earnings bloodbath",
+   "view": "Google, ServiceNow, Fortinet and Intel hit hard on earnings; investors trim ahead of reports to avoid 10-20% swings."
+  },
+  {
+   "theme": "December hike odds",
+   "view": "Better GDP and in-line PCE trimmed December hike odds from mid-80s% to ~79%; still likely a hike."
+  },
+  {
+   "theme": "Oil breakout risk",
+   "view": "An inverse head and shoulders in oil would target $148 on a daily close above ~103.45, though he hopes it fails."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY held above the inclining trend line in the session, but after-hours earnings are pulling it back below, so it could open under the line.",
+   "conviction": "low",
+   "timestamp": "1:30",
+   "quote": "after hours is painting a different picture in which we could open tomorrow underneath that inclining trend line",
+   "clarity": "vague",
+   "clarity_reason": "Could open below the trendline; after-hours reading",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100 index",
+   "price_at_call": 26184,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     26000
+    ],
+    "resistance": [
+     28000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at a declining trend line from June; 26,000 (blue parallel) is the pivot for tomorrow either way.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "26,000 points is really the number to pay attention to tomorrow on the NASDAQ. Any close above that would be a near-term positive"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "semiconductor chart (SMH-like levels)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     541.62,
+     534
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Pierced and closed back below the 50% line of the parallel channel, falling after hours; gap fill at 541.62 then 534 is the next support.",
+   "conviction": "low",
+   "timestamp": "4:00",
+   "quote": "You see price today declining after hours, continuing that rejection from that 50% area, which brings the next level of support",
+   "clarity": "vague",
+   "clarity_reason": "Describes after-hours decline and next support",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4.899
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Sideways price action over the past 5 days; GDP/PCE shifted hike odds only slightly.",
+   "conviction": "medium",
+   "timestamp": "5:55",
+   "quote": "I anticipate further consolidation to develop over the next several days.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates further consolidation over next several days",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3950,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3976,
+     3950
+    ],
+    "resistance": [
+     4104
+    ],
+    "invalidation": null
+   },
+   "condition": "if the 3976 low pivots break",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold fell 1% instead of consolidating under 4104; a break of 3976 opens 3950.",
+   "conviction": "low",
+   "timestamp": "6:20",
+   "quote": "you've got to pay attention to these low pivots 3976 to watch that floor potentially break and pull down to 3950",
+   "clarity": "clear",
+   "clarity_reason": "Break of 3976 pivots pulls to 3950",
+   "trigger": {
+    "level": 3976,
+    "side": "below"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     49.96
+    ],
+    "resistance": [
+     55.5
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bear-flag look with one close under the head-and-shoulders measured move, but daily RSI under 30 could bring a technical bounce.",
+   "conviction": "low",
+   "timestamp": "8:00",
+   "quote": "tomorrow, we very well could see silver move up on the charts. Secondly, if we do see further downside with this confirming, the next support's... $49.96"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC/USD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75000
+    ],
+    "resistance": [
+     80524
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fading back to the 80,524 trend line; the longer it hangs there, the more likely it breaks toward the 75k pivot.",
+   "conviction": "low",
+   "timestamp": "9:40",
+   "quote": "The more and more days that we've been here, the more and more likely and probabilities increase for a move down here to that pivot at $75,000.",
+   "clarity": "clear",
+   "clarity_reason": "Probabilities increase for move to 75k",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil (WTI)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 116,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": 148,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     103.45,
+     116,
+     148
+    ],
+    "invalidation": null
+   },
+   "condition": "daily close above the declining trend line ~103.45-103.63 triggers inverse H&S targets 116 and 148",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Four days of bullish consolidation against a declining trend line; a close above triggers dueling inverse head-and-shoulders patterns.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "Get a daily close above that level tomorrow, and then that triggers that inverse head and shoulders pattern... targeted measure move at $148",
+   "clarity": "clear",
+   "clarity_reason": "Daily close above 103.45 triggers inverse H&S higher",
+   "trigger": {
+    "level": 103.45,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 2.9,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     2.9
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke two support levels today; next support 2.90 if the break confirms, then likely a retest of the trend line.",
+   "conviction": "low",
+   "timestamp": "12:00",
+   "quote": "Next support it could be eyeing is down here at $2.90 and so be prepared for that.",
+   "clarity": "vague",
+   "clarity_reason": "Could be eyeing 2.90",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     274.57,
+     273.5,
+     242.94
+    ],
+    "resistance": [
+     303.77,
+     317
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 12% with RSI 22; a bounce back toward 317 is likely eventually, but further downside could reach the 50% retrace at 274.57.",
+   "conviction": "medium",
+   "timestamp": "14:20",
+   "quote": "It's going to have a bounce. This is one of the biggest companies in the stock market... It's not just going to go straight down"
+  },
+  {
+   "group": "stocks",
+   "ticker": "FTNT",
+   "instrument_quoted": "FTNT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     120.63,
+     114.54
+    ],
+    "resistance": [
+     143.79
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 20% but closed above the old parallel channel; wants to see it attack 143.79.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "if I'm a bull on this, I'm taking that near term as a win on where it closed... You want to see tomorrow price just go up and attack this minor level of resistance 143 79",
+   "clarity": "vague",
+   "clarity_reason": "What bulls want to see",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NOW",
+   "instrument_quoted": "NOW",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 103,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     103,
+     99,
+     100
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down ~27% on the SaaS selloff with RSI 28; heading to the trend line from the April low near 103 and the gap fill just above 99.",
+   "conviction": "medium",
+   "timestamp": "17:00",
+   "quote": "it looks like we're making a bee line straight to that level right around 103",
+   "clarity": "clear",
+   "clarity_reason": "Bee line to the 103 support",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRVL",
+   "instrument_quoted": "MRVL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 200,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     203.04,
+     200,
+     193.78
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 13% on the Lumentum acquisition talk (dilution risk), already down $6 after hours; expects a move to the 200 zone/50% retrace where a bounce could come.",
+   "conviction": "medium",
+   "timestamp": "19:00",
+   "quote": "Likelihood we're going to come down and see some further downside tomorrow with price action already dropping six bucks after hours. I see the next key level of support in this $200 zone.",
+   "clarity": "clear",
+   "clarity_reason": "Likely further downside tomorrow toward 200",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     217.87,
+     215
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced hard after hours off the channel bottom and 0.786 retrace; he doubts it can finish green tomorrow.",
+   "conviction": "low",
+   "timestamp": "22:40",
+   "quote": "I would be uh blown away if we actually recover and can finish green tomorrow, but man, you have to consider that",
+   "clarity": "clear",
+   "clarity_reason": "Would be blown away if it finishes green tomorrow",
+   "trigger": null
+  }
+ ],
+ "notes": "FOMC 'yesterday', GDP/PCE this morning, 'a fantastic day of trading to end out the week' tomorrow -> Thursday Oct 29 after close. CVNA (resistance ~70.15), INTC (support 68-69) and SNDK discussed without a direction; not recorded."
+}

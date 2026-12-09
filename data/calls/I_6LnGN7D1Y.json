@@ -1,0 +1,277 @@
+{
+ "video_id": "I_6LnGN7D1Y",
+ "channel": "Ricky Gutierrez",
+ "title": "TOP 5 STOCKS TO WATCH THIS WEEK | NOVEMBER 2026",
+ "video_date": "2026-11-01",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Event-heavy week",
+   "view": "Midterms Tuesday Nov 3 plus Apple, Palantir, AMD earnings; risk Trump attacks Iran after midterms if Republicans lose (he cites ~70% odds they lose)."
+  },
+  {
+   "theme": "Risk management",
+   "view": "Use dips to resize positions while calm; don't use margin or leverage; wait for confirmation before buying downtrends."
+  },
+  {
+   "theme": "AI capex",
+   "view": "Mega-caps' negative free cash flow from AI build-out is the real concern, but he accepts that risk for Google."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq/QQQ (overnight futures)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Markets recovering overnight after a rough week, but he expects caution ahead of Monday's after-close earnings and the midterms.",
+   "conviction": "low",
+   "timestamp": "2:30",
+   "quote": "I think slightly bearish on Monday until earnings come out, okay?",
+   "clarity": "clear",
+   "clarity_reason": "Says slightly bearish on Monday until earnings",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Consistent ascending uptrend and long-term holding, but 39x earnings is not a range where he would add; hopes earnings act as a positive catalyst.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "not something that I care to short at all, right? This one's part of my long-term portfolio"
+  },
+  {
+   "group": "stocks",
+   "ticker": "APP",
+   "instrument_quoted": "APP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Long descending channel with every technical indicator on sell and negative news (fraud class action, Wells Fargo pixel concerns), though fundamentals look cheap.",
+   "conviction": "low",
+   "timestamp": "13:00",
+   "quote": "I would need there to be confirmation of a reversal, and also I would need to understand a little bit more on why there's such a change of sentiment"
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If markets continue to draw lower, the most overvalued stocks drop hardest; prior pattern saw 30-50% retracements.",
+   "action": "watch",
+   "entry": 130,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Great company but ~146x earnings; technical setup resembles earlier peaks followed by 30-50% drawdowns; fair buy price ~130.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "PLTR is a great company, but the price to buy is close to 130 or so."
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRDO",
+   "instrument_quoted": "CRDO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Long-term ascending pattern but currently descending after a 50% drawdown from 308; customer concentration risk; wait for reversal confirmation.",
+   "conviction": "low",
+   "timestamp": "24:00",
+   "quote": "to play it safe, I would like to wait for confirmation of a reversal."
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "30% retracement to a 14.6 P/E; cash-printing business he believes wins the AI race; ~45% recovery potential, buying in tranches.",
+   "conviction": "medium",
+   "timestamp": "29:30",
+   "quote": "the cheap can get cheaper, right? Just like Alfred said, but it's cheap enough that I wanted to start buying some."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SNDK",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     1800
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Technically very oversold after a 56% drop in 34 days, ~8.4x earnings after a strong beat; memory cycle oversupply is the risk.",
+   "conviction": "low",
+   "timestamp": "36:30",
+   "quote": "I would feel comfortable and I have felt comfortable buying the dip since I see them to be so technically oversold."
+  }
+ ],
+ "notes": "Sunday stock talk; giveaway 'for November 1st' and daylight-saving change -> Sunday Nov 1, 2026. SNDK entry 1150 / stop 1000 / target 1800 was a calculator teaching example, not recorded as a trade plan."
+}

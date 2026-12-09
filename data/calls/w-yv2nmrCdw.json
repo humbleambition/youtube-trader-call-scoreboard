@@ -1,0 +1,178 @@
+{
+ "video_id": "w-yv2nmrCdw",
+ "channel": "tastylive",
+ "title": "Tim Knight Says the Whole Market Now Hinges on This One Line",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight with Mike (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Pre-election caution",
+   "view": "Tim is ~90% cash with no margin and Mike is raising cash above 50% before the midterms; the election may bring weeks of murk rather than clarity."
+  },
+  {
+   "theme": "Semis are the hinge",
+   "view": "SMH at its broken trendline is the key inflection; Nvidia flat since May despite all the noise."
+  },
+  {
+   "theme": "AI circular economy risk",
+   "view": "Mega-caps' huge stakes in the circular AI economy could become a liability."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "His bearish pattern would need ES below Friday's lows to complete; alternatively another 'chapter of the bullish novel' vault higher.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Modest series of lower highs after last week's bounce was undone, but the year's pattern has been teasing weakness followed by a vault higher.",
+   "conviction": "low",
+   "timestamp": "0:50",
+   "quote": "this particular pattern, which has not completed, and it would need to get below Friday's lows in order in order to be done."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Rejection at the broken Liberation-Day trendline vs. shaking it off again.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Semis are the linchpin; SMH is pressed right against the trendline it broke a couple of weeks ago.",
+   "conviction": "low",
+   "timestamp": "2:10",
+   "quote": "the question is, is that all she got or is it going to just shake this off yet again?"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SPACEX",
+   "instrument_quoted": "SpaceX shares",
+   "price_at_call": 142,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     141
+    ],
+    "resistance": [
+     144,
+     150
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Post-earnings pop reversed the next day into an island reversal (gains partly from revaluing the Boring Company stake); sickly in the low 140s below the $150 line.",
+   "conviction": "low",
+   "timestamp": "7:40",
+   "quote": "since then it's been really kind of sickly looking",
+   "clarity": "unverifiable",
+   "clarity_reason": "describes past price action (\"sickly looking\"), no forecast",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "unnamed interest-sensitive bond ETF (likely IEF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": 91.5,
+   "method": "technical",
+   "reason": "'My big short' via January puts on an interest-sensitive ETF that has been slowly bleeding lower; exits if it reaches 91.5.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "this is my big short right now. I've got a bunch of January puts on this.",
+   "clarity": "unverifiable",
+   "clarity_reason": "ETF not named; instrument guessed, January puts",
+   "trigger": null
+  }
+ ],
+ "notes": "Fed press conference 'today', MSFT/GOOGL report after the close and Israel's election 'yesterday': Wed Oct 28 morning. The 'big short' ETF is unnamed in the audio; recorded as IEF (inferred) and labeled unverifiable."
+}

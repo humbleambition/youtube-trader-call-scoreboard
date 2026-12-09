@@ -55,7 +55,10 @@
    "reason": "Gap down ~1% on oil fears, but the daily chart still points to 8,000.",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "If oil drops to 80 or $70 a barrel, you will see the stock market ripping up... towards that 8,000 level"
+   "quote": "If oil drops to 80 or $70 a barrel, you will see the stock market ripping up... towards that 8,000 level",
+   "clarity": "unverifiable",
+   "clarity_reason": "bias misread",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -90,7 +93,10 @@
    "reason": "E-minis down 1.7% back to Tuesday lows as AI names sell off after earnings.",
    "conviction": "low",
    "timestamp": "2:40",
-   "quote": "if we take out this low here, that becomes an issue for the market"
+   "quote": "if we take out this low here, that becomes an issue for the market",
+   "clarity": "vague",
+   "clarity_reason": "Conditional on taking out Tuesday's low, no number given",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -125,7 +131,10 @@
    "reason": "Bear flag / head-and-shoulders playing out; falling yields signal recession risk from $100 oil.",
    "conviction": "medium",
    "timestamp": "3:00",
-   "quote": "the lower that yield goes, the more it is starting to say, \"Recession on the horizon.\""
+   "quote": "the lower that yield goes, the more it is starting to say, \"Recession on the horizon.\"",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of yields falling today, no forward call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -238,7 +247,10 @@
    "reason": "Guidance below a very high bar; huge gap fill at 224.",
    "conviction": "medium",
    "timestamp": "7:00",
-   "quote": "If LRCS falls into 224, there's a huge gap fill right there. That looks amazing as a potential day trade long"
+   "quote": "If LRCS falls into 224, there's a huge gap fill right there. That looks amazing as a potential day trade long",
+   "clarity": "unverifiable",
+   "clarity_reason": "bias misread",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -314,7 +326,13 @@
    "reason": "Confirmed breakdown continuing; long-term gold bug but the chart is the chart.",
    "conviction": "medium",
    "timestamp": "11:50",
-   "quote": "If we close below these recent lows of around 4,066, 4,065, you will start to head towards 39.50"
+   "quote": "If we close below these recent lows of around 4,066, 4,065, you will start to head towards 39.50",
+   "clarity": "clear",
+   "clarity_reason": "Close below ~4,065 heads toward 3,950",
+   "trigger": {
+    "level": 4065.0,
+    "side": "below"
+   }
   },
   {
    "group": "metals",
@@ -351,7 +369,10 @@
    "reason": "Wedge breakdown confirmed and bear flag; buy orders near or on a pierce of $50.",
    "conviction": "medium",
    "timestamp": "12:20",
-   "quote": "when we get down to about $50 or a pierce of 50, I will start to inch in to silver"
+   "quote": "when we get down to about $50 or a pierce of 50, I will start to inch in to silver",
+   "clarity": "vague",
+   "clarity_reason": "Describes the breakdown; only states where he would buy",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -386,7 +407,10 @@
    "reason": "Bouncing off the major trend line he flagged after a big sell-off; inventories due.",
    "conviction": "low",
    "timestamp": "14:30",
-   "quote": "right to technical support, catching a little bit of a bounce"
+   "quote": "right to technical support, catching a little bit of a bounce",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of today's bounce; 'let's see' on inventories",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -425,7 +449,10 @@
    "reason": "Choppy range; no position until it breaks out or down.",
    "conviction": "medium",
    "timestamp": "15:00",
-   "quote": "Break of 81,000 on a daily closing basis with confirmation, it's going to 75,500"
+   "quote": "Break of 81,000 on a daily closing basis with confirmation, it's going to 75,500",
+   "clarity": "vague",
+   "clarity_reason": "Two-sided range levels, no position",
+   "trigger": null
   }
  ],
  "notes": "No date stated; listing 2026-10-22 used, but this is the morning after Meta/Tesla earnings, which other videos listed 10-22 report after the close, so the true date is likely 2026-10-23. Spotify prices spoken as \"5:25/5:63/5:76\" read as 525/563/576. LRCX spoken as \"LRCS\"."

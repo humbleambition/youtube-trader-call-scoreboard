@@ -1,0 +1,99 @@
+{
+ "video_id": "jAVFXJGDNnA",
+ "channel": "tastylive",
+ "title": "Helene Meisler: The Selloff Signal Nobody Is Talking About",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Helene Meisler",
+ "macro_themes": [
+  {
+   "theme": "Digestion or distribution",
+   "view": "Sideways market for months; until RSP/SPX makes a higher high it's the same either-or mag-vs-others market."
+  },
+  {
+   "theme": "Sentiment never washed out",
+   "view": "Oversold readings without bearish sentiment give short runways and more chop."
+  },
+  {
+   "theme": "Midterm consensus",
+   "view": "Full-on consensus that everything is fine after the midterms; she's watching the Russell downtrend line and SOXX 12,500."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If QQQ breaks below 700 it looks like the classic sentiment-cycle chart and panic could come fast; otherwise her data shows Nasdaq getting overbought around the election (next Tue/Wed).",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Oversold without bearish sentiment (II bulls 45%, corrections 38%, VIX DSI 21) leaves a short runway; Nasdaq volume only keeping pace, not leading.",
+   "conviction": "low",
+   "timestamp": "10:50",
+   "quote": "if you start to break down under that, it's going to look incredibly scary because it's going to look like that sentiment chart"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "Russell 2000",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A cross of the steep August downtrend line with oomph would change the 3-month trend; failure means more churning.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Relentless decline since August; seasonality turns positive soon; RSP/SPX ratio needs a higher high for real broadening.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "if you can cross over that downtrend line with any oomph, that's going to change the trend"
+  }
+ ],
+ "notes": "Fed meeting 'today' with MSFT/GOOGL/AMZN earnings over the next 36 hours: Wed Oct 28. No one-directional calls."
+}

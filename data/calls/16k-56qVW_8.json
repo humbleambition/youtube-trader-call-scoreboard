@@ -90,7 +90,10 @@
    "reason": "Tactical semiconductor breadth model triggered long; semi breadth improving; funds rotating from IGV into semis (semicap bottom-fishing) for the rebalance.",
    "conviction": "high",
    "timestamp": "12:10",
-   "quote": "We're going long semis. We want long semis here and it worked out exceptionally well. The breath of semiconductors is actually getting better."
+   "quote": "We're going long semis. We want long semis here and it worked out exceptionally well. The breath of semiconductors is actually getting better.",
+   "clarity": "clear",
+   "clarity_reason": "'We want long semis here'; breadth model long",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -125,7 +128,10 @@
    "reason": "IGV/SOX ratio double top and breaking down; funds selling software into the rebalance; IGV could not get over the prior Friday level.",
    "conviction": "medium",
    "timestamp": "16:15",
-   "quote": "So this tells me very clearly that they're favoring semis over IGV tomorrow."
+   "quote": "So this tells me very clearly that they're favoring semis over IGV tomorrow.",
+   "clarity": "vague",
+   "clarity_reason": "Relative call (semis over IGV); absolute direction inferred",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -160,7 +166,10 @@
    "reason": "Goldman and Wedbush raised numbers; funds likely buy semis on any dip after window-dressing constraints.",
    "conviction": "medium",
    "timestamp": "18:40",
-   "quote": "I think they buy semis on the dip if you come down on Thursday"
+   "quote": "I think they buy semis on the dip if you come down on Thursday",
+   "clarity": "vague",
+   "clarity_reason": "Buy-the-dip if it comes down, conditional on earnings",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -195,7 +204,10 @@
    "reason": "Utilities fell inversely to 10y yield but are now holding critical levels; bought names two days ago at a perceived bottom.",
    "conviction": "low",
    "timestamp": "6:58",
-   "quote": "we actually bought some of these names two days ago when we saw a bottom."
+   "quote": "we actually bought some of these names two days ago when we saw a bottom.",
+   "clarity": "vague",
+   "clarity_reason": "Position bought at a perceived bottom; no forward call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -230,7 +242,10 @@
    "reason": "Risk-on appetite: IBB and genomics being bought on pullbacks; Twist and Tempus new highs, Moderna breaking out (held in community).",
    "conviction": "medium",
    "timestamp": "20:58",
-   "quote": "You are seeing IBB bought left and right. You are seeing genomics bought left and right hitting new highs."
+   "quote": "You are seeing IBB bought left and right. You are seeing genomics bought left and right hitting new highs.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of buying in biotech/genomics",
+   "trigger": null
   }
  ],
  "notes": "Date inferred from \"Micron's earnings coming out tomorrow\" (Micron reported Wed 2026-09-30), so recorded Tuesday 2026-09-29 after the session; listing approx_date was 2026-09-30. Speaker not named in transcript. SOXX used as canonical for \"the socks\"/semis; he expresses long semis by shorting SOXS. Owned biotech names TWST, TEM, MRNA merged into IBB call. No price levels given."

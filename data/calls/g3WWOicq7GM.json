@@ -1,0 +1,181 @@
+{
+ "video_id": "g3WWOicq7GM",
+ "channel": "Meet Kevin",
+ "title": "what if I'm WRONG about Iran",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Iran deal odds",
+   "view": "Gives ~70% odds of some Iran deal by Nov 4, ~25% no deal, ~5% a big war; diplomacy, a peaking rial and Iranian rhetoric point to less aggression."
+  },
+  {
+   "theme": "No deal means more hikes",
+   "view": "Without a deal, inflation expectations force a December hike and possibly 2-3 more; rate-sensitive stocks (solar, mortgage, consumer) suffer."
+  },
+  {
+   "theme": "AI hardware indifferent to rates",
+   "view": "An extra 25-75bp doesn't matter to hyperscaler capex; the hardware boom continues deal or no deal, and collapsed AI valuations set up the next boom."
+  },
+  {
+   "theme": "Israel election",
+   "view": "Record turnout and likely Netanyahu loss could mean less regional aggression."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 721,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700,
+     715
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Hold 715 and it keeps going; deal = everything moons, no deal = AI hardware still moons.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "700 has been a durable bottom (only broken during a liquidation); AI valuations have collapsed, setting up the next boom regardless of Iran.",
+   "conviction": "medium",
+   "timestamp": "13:40",
+   "quote": "we thought 700 was a durable bottom... Durable bottom at 700, we hold 715, we keep going.",
+   "clarity": "clear",
+   "clarity_reason": "700 a durable bottom, holding 715 \"we keep going\"",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Alpha-report call-out; AI valuations collapsed, hardware boom continues after MSFT/AMZN earnings.",
+   "conviction": "medium",
+   "timestamp": "14:30",
+   "quote": "I think this is just the beginning of what these stocks can do and it happens regardless of whether or not we're right or wrong about Iran."
+  },
+  {
+   "group": "stocks",
+   "ticker": "LDI",
+   "instrument_quoted": "Loan Depot",
+   "price_at_call": 0.63,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     0.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Works if an Iran deal happens; no deal hurts it.",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Very risky penny mortgage play that bottomed near $0.50; a deal would ease rates and help it.",
+   "conviction": "low",
+   "timestamp": "11:20",
+   "quote": "This is a very ex-like very risky hot potato, but if we get a deal, this could do very, very well."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Brent crude",
+   "price_at_call": 113.5,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     117
+    ],
+    "invalidation": null
+   },
+   "condition": "Depends on an Iran deal, which he puts at 70% by Nov 4.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Brent appears to have peaked near $117 as diplomacy intensifies and the rial stops falling.",
+   "conviction": "low",
+   "timestamp": "1:10",
+   "quote": "Can the same thing be happening to oil? My hope is yes."
+  }
+ ],
+ "notes": "Recorded the day before the Fed ('I don't think they're going to hike tomorrow'), i.e. Tue Oct 27, on Israel's election day. Oil quoted in Brent."
+}

@@ -1,0 +1,395 @@
+{
+ "video_id": "5SUlp3tHXU0",
+ "channel": "Verified Investing",
+ "title": "Was THAT The Bottom For The Stock Market?",
+ "video_date": "2026-11-23",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway and Verified Investing team (Drew, Lawton, Jake, Nick)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia flush",
+   "view": "Friday's late SEC accounting headline was a deliberate flush; officials now openly float Jensen's return (Gareth puts it at 50/50)."
+  },
+  {
+   "theme": "Less dovish Fed",
+   "view": "Front-end yields rising with the 10-year at 4.95% ahead of Wednesday's PCE."
+  },
+  {
+   "theme": "Holiday seasonality",
+   "view": "Light Thanksgiving volume and the Santa rally favor a market float higher after the flush."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 136,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     125.53
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Friday's late SEC-probe headline was a liquidity flush to shake out retail; RSI lowest since 2008 and ~7 forward P/E, and the government won't let its crown jewel fail.",
+   "conviction": "high",
+   "timestamp": "0:05",
+   "quote": "Is that a bottom signal? So I think it was. And back up we go on Nvidia.",
+   "clarity": "clear",
+   "clarity_reason": "'back up we go on Nvidia'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": 424.86,
+   "short_term": {
+    "bias": "bullish",
+    "target": 450,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     420.97
+    ],
+    "resistance": [
+     427,
+     428,
+     450
+    ],
+    "invalidation": null
+   },
+   "condition": "A daily close above ~427-428 opens a push toward the 450 declining trend line",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Volume spike on Friday's 10% drop shows buyers stepping in; reclaiming the 50% fib at 420.97 and the 427 pivot sets up a holiday bounce.",
+   "conviction": "medium",
+   "timestamp": "0:08",
+   "quote": "If we get a daily close above 427... We likely then can start pushing up closer towards this declining trend line at $450",
+   "clarity": "clear",
+   "clarity_reason": "daily close above ~427 opens push toward 450",
+   "trigger": {
+    "level": 427,
+    "side": "above"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     670
+    ],
+    "resistance": [
+     725,
+     732
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY lost its 200-day SMA (732) and broke its up-sloping trend line; 725-732 is major resistance on any bounce, 670 pivot is support if selling resumes.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "Those are going to be the two key resistance levels I'm watching around 725 to 732."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Friday's panic flush hit the lower parallel channel line; light holiday volume and the Santa rally should let markets float higher, not in a straight line.",
+   "conviction": "medium",
+   "timestamp": "0:22",
+   "quote": "Basically, into Thanksgiving, along the markets... This is the perfect opportunity to have flushed it on Friday and let the markets generally float.",
+   "clarity": "clear",
+   "clarity_reason": "expects markets to float higher into Thanksgiving",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "IREN",
+   "instrument_quoted": "IREN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Hit prior chop/pivot support after the forced liquidation by the Situational Awareness fund; liquidations are buying opportunities.",
+   "conviction": "low",
+   "timestamp": "0:23",
+   "quote": "One of my favorite guys and I could be long this IREN.",
+   "clarity": "vague",
+   "clarity_reason": "'I could be long this', no committed call",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": 61203,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     52000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Former resistance trend line flipped to support with three touches; 20% below the prior ATH like the 2022 bottom, same day of the month; 230-week MA near 52k has never been broken.",
+   "conviction": "low",
+   "timestamp": "0:15",
+   "quote": "Bitcoin behaving as well as one would expect... maybe Bitcoin is just kind of repeating itself here.",
+   "clarity": "vague",
+   "clarity_reason": "'maybe Bitcoin is just repeating itself'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRDO",
+   "instrument_quoted": "CRDO",
+   "price_at_call": 107,
+   "short_term": {
+    "bias": "bullish",
+    "target": 125,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     125
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell out of its rising channel from March 2025; expects a recovery toward the 125 channel re-entry this holiday week.",
+   "conviction": "medium",
+   "timestamp": "0:18",
+   "quote": "that's where I see price coming and likely moving through the course of this week with the lighter holiday volume.",
+   "clarity": "clear",
+   "clarity_reason": "sees price moving to 125 this holiday week",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "SUI",
+   "instrument_quoted": "SUI",
+   "price_at_call": 0.7,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     0.7
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Head-and-shoulders neckline broken; price retesting it near $0.70, which should act as resistance today.",
+   "conviction": "low",
+   "timestamp": "0:18",
+   "quote": "while it may not be a lasting level of resistance, I anticipate at least some resistance for the day.",
+   "clarity": "clear",
+   "clarity_reason": "anticipates resistance near 0.70 for the day",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ZS",
+   "instrument_quoted": "ZS",
+   "price_at_call": 232.6,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     255,
+     292,
+     300
+    ],
+    "invalidation": null
+   },
+   "condition": "Day-trade short at the 255 gap; swing short at 292-300 trend line",
+   "action": "short",
+   "entry": 255,
+   "stop": null,
+   "method": "technical",
+   "reason": "CrowdStrike deal spike into a small gap at 255 and a descending trend line meeting a pivot top at 292-300.",
+   "conviction": "medium",
+   "timestamp": "0:20",
+   "quote": "So my day trades at 255 for a short and for a swing basis 292 to 300 for a short on Zscaler.",
+   "clarity": "clear",
+   "clarity_reason": "day-trade short at the 255 gap",
+   "trigger": {
+    "level": 255,
+    "side": "above"
+   }
+  }
+ ],
+ "notes": "Green Monday premarket show; Friday crash referenced, Thanksgiving this week and PCE \"Wednesday\", so Monday Nov 23, 2026 (listing approx Nov 21). Metals and oil figures are a premarket recap. ETH two-sided, not recorded."
+}

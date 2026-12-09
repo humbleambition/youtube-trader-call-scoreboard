@@ -61,7 +61,10 @@
    "reason": "Largest gamma at 7800, upside skew to 7900, call buying at 7850/7900; 8000 gamma magnet with price channelling toward it; short 7825 puts.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "a move up towards 8,000 before year end has a pretty decent probability"
+   "quote": "a move up towards 8,000 before year end has a pretty decent probability",
+   "clarity": "vague",
+   "clarity_reason": "Move toward 8,000 'before year end'; longer horizon",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -99,7 +102,10 @@
    "reason": "Negative gamma at 15/16 strikes caps volatility; downtrend since April.",
    "conviction": "medium",
    "timestamp": "2:00",
-   "quote": "it's really capping the volatility index out at these levels"
+   "quote": "it's really capping the volatility index out at these levels",
+   "clarity": "vague",
+   "clarity_reason": "Negative gamma capping VIX at these levels; describes a cap, not a move lower",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -138,7 +144,10 @@
    "reason": "Trading low 80,000s, pulled back into steeply rising 10/20/50-day MAs; gamma concentrations at 90k and 95k.",
    "conviction": "medium",
    "timestamp": "2:45",
-   "quote": "making its way towards these higher gamma exposure concentrations at the 90 and 95,000 strikes"
+   "quote": "making its way towards these higher gamma exposure concentrations at the 90 and 95,000 strikes",
+   "clarity": "vague",
+   "clarity_reason": "Describes upside momentum toward gamma strikes; no forecast or time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -215,7 +224,10 @@
    "reason": "Uptrend since July from 800, stacked rising MAs, most GEX at 1000 and above; short 1050/long 1040 put spread.",
    "conviction": "medium",
    "timestamp": "5:00",
-   "quote": "we're looking for a little bit of a bounce back above that 1050 level this week"
+   "quote": "we're looking for a little bit of a bounce back above that 1050 level this week",
+   "clarity": "clear",
+   "clarity_reason": "Looking for a bounce back above 1050 this week",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -256,7 +268,10 @@
    "reason": "Breaking out of six-week 130-140 consolidation; big gamma at 150 strike; short 135/133 put spread expiring Friday.",
    "conviction": "medium",
    "timestamp": "5:45",
-   "quote": "We think that 150 level is likely to get hit"
+   "quote": "We think that 150 level is likely to get hit",
+   "clarity": "clear",
+   "clarity_reason": "'150 level is likely to get hit' (spread expiring Friday)",
+   "trigger": null
   }
  ],
  "notes": "Recorded over the weekend after Fri Oct 9 close (S&P 7811.51, VIX 14.79); no explicit date stated, listing date Oct 12 used. Micron GEX range transcribed garbled ('1,00 and,00'), recorded only as 1000+. ServiceNow 'up 81%' is a transcription error (likely 0.81%). S&P 7825 refers to their short put strike."

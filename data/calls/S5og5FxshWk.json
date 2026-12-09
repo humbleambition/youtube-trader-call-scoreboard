@@ -1,0 +1,112 @@
+{
+ "video_id": "S5og5FxshWk",
+ "channel": "Meet Kevin",
+ "title": "The Bond Market *JUST* Broke: Major Fed Warning JUST Issued.",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Kevin Paffrath (Meet Kevin)",
+ "macro_themes": [
+  {
+   "theme": "Iran deal",
+   "view": "Quiet regional talks (Saudi, Turkey, Pakistan) and Hormuz flexibility suggest a deal is getting closer; hawkish US rhetoric is negotiation posture."
+  },
+  {
+   "theme": "Bond market / inflation expectations",
+   "view": "5-year inflation expectations are back at the level where the Fed last had to hike; only an Iran deal brings them down."
+  },
+  {
+   "theme": "AI fundraising suck",
+   "view": "Anthropic IPO, SpaceX $40B and Meta's $90B shelf drain liquidity and are inflationary near term; AI is disinflationary and bad for labor long term."
+  },
+  {
+   "theme": "Positioning",
+   "view": "Hedge fund net leverage at a 0th percentile on 5 years, so much of the deleveraging is done."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700,
+     702.87
+    ],
+    "resistance": [
+     715
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "QQQ rubber-banding around 702.87 and holding 700 after hedge-fund deleveraging; he rated 7/10 that this is a buy-the-dip week, though the bond market signal worries him.",
+   "conviction": "medium",
+   "timestamp": "7:10",
+   "quote": "I'm a seven out of 10 confidence that this is a buy the dip week and we're going to start slowly trending up",
+   "clarity": "clear",
+   "clarity_reason": "7/10 this is a buy-the-dip week, slowly trending up",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     607,
+     540
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "The $90B shelf dilution is already largely priced after a ~$100 drop from earnings, creating a dip opportunity; 540 is the back-up-the-truck support if the 200-day fails.",
+   "conviction": "low",
+   "timestamp": "9:40",
+   "quote": "that dilution is the reason there's now a dip opportunity in meta"
+  }
+ ],
+ "notes": "Host says a coupon expires 'in 4 days and 10 hours... Friday the 30th' and that Anthropic filed its IPO today: Monday 2026-10-26. Morning QQQ view quoted from his Alpha report; he still sees the bullish setup at recording but says the bond market 'doesn't really agree'. AMD mentioned in passing (not bought). Oil ~115."
+}

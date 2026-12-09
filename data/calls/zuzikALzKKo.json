@@ -1,0 +1,555 @@
+{
+ "video_id": "zuzikALzKKo",
+ "channel": "BitcoinHyper",
+ "title": "Bitcoin LIVE: The FOMC Move! (pump or dump?) - BTC, ETH, XRP Price Prediction",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "crypto_daily",
+ "speaker": "BitcoinHyper (host)",
+ "macro_themes": [
+  {
+   "theme": "FOMC as volatility event",
+   "view": "The Fed decision (rate at 4%, as forecast) and press conference were expected to jolt crypto but produced only a spike and dump around the release."
+  },
+  {
+   "theme": "Liquidity below the lows",
+   "view": "Liquidation heat maps show the largest clusters below ~79,000, and BTC is in a local downtrend on 1h/2h/4h, favoring a sweep lower before any bigger rally."
+  },
+  {
+   "theme": "Rate-hike risk",
+   "view": "Chat notes markets price ~80% odds of hikes; hikes would weigh on crypto."
+  }
+ ],
+ "calls": [
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTCUSDT",
+   "price_at_call": 81000,
+   "short_term": {
+    "bias": "bearish",
+    "target": 79000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 72500,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     81000,
+     79000,
+     77000,
+     76000,
+     72500
+    ],
+    "resistance": [
+     81600
+    ],
+    "invalidation": null
+   },
+   "condition": "A 4-hour close below the 81,000 value-area low opens 79,000 then 76-77k; a close well above 81,000 would look better",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected exactly at the 2h/4h HyperTrend near 81,600; local downtrend with the biggest liquidations below the ~79,000 low, though daily/3-day oversold and hidden bullish divergences. He holds a long from 80,172.5 and shorts from the high.",
+   "conviction": "low",
+   "timestamp": "1:04",
+   "quote": "which direction I think we do have a high probability of going to, I would say lower because liquidations right here bigger liquidations are lower",
+   "clarity": "clear",
+   "clarity_reason": "Asked direction, says high probability lower given liquidations and local downtrend",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "ETH",
+   "instrument_quoted": "ETHUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 2200,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     2200
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Bitcoin pushes lower",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "ETH follows Bitcoin; next target the anchored VWAP/golden ratio near 2,200 on a further BTC drop.",
+   "conviction": "low",
+   "timestamp": "21:30",
+   "quote": "if Ethereum does pull over, the next target I'm going to be watch watching for right here, it is going to be the anchored view up area of support uh coming in at approximately 2,200",
+   "clarity": "vague",
+   "clarity_reason": "Target only if Bitcoin pushes lower; condition without a price level",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BNB",
+   "instrument_quoted": "BNBUSDT",
+   "price_at_call": 684,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     684
+    ],
+    "invalidation": null
+   },
+   "condition": "Invalidation above the recent high",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Liquidity grab above the recent high, corrective structure and bearish divergences on 2h/4h; short targets a weekly level for ~4.5:1 reward.",
+   "conviction": "low",
+   "timestamp": "26:00",
+   "quote": "If you right now ask me long or short this one... looking for a short position, it might actually be a smarter idea",
+   "clarity": "vague",
+   "clarity_reason": "Short 'might be a smarter idea', 'slightly more sense'; hedged",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "XRP",
+   "instrument_quoted": "XRPUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 1.2,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     1.2
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Ideally finishes an ABC correction near 1.2; Fibonacci time 1.618 lands Nov 3.",
+   "conviction": "low",
+   "timestamp": "27:15",
+   "quote": "ideally looking for lower on this one. And the best target for this one... approximately 1.2 US dollars",
+   "clarity": "clear",
+   "clarity_reason": "Looking for lower toward 1.2, another push down in the next few days",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "SOL",
+   "instrument_quoted": "SOLUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 87,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     87
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Reacting at a weekly level but ideally sweeps the recent lows toward the anchored VWAP/golden ratio near 87.",
+   "conviction": "low",
+   "timestamp": "28:15",
+   "quote": "I would say ideally we go at least below our recent lows right here. And the biggest support level on Solana here, it is going to be much lower at approximately 87",
+   "clarity": "clear",
+   "clarity_reason": "Says ideally goes at least below recent lows toward 87; stated preference down",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "ZEC",
+   "instrument_quoted": "ZECUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 1037,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     1037,
+     1000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Especially if Bitcoin goes lower",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Took liquidity above the high; ideally pushes down to the golden ratio and liquidity near 1,037.",
+   "conviction": "low",
+   "timestamp": "29:00",
+   "quote": "ideally, I would like to get a push down on this one as well. Uh the main target for me is going to be the golden Fibonacci ratio and the liquidity level coming in at approximately 1,037",
+   "clarity": "vague",
+   "clarity_reason": "'I would like to get a push down', especially if BTC drops; wish, not firm call",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "HYPE",
+   "instrument_quoted": "HYPEUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 69,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     68,
+     69
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Bitcoin pushes lower",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "At the anchored VWAP and weekly, but a BTC drop likely sends it to the golden pocket, liquidity and 1.1 extension near 68-69 to finish a five-wave move.",
+   "conviction": "low",
+   "timestamp": "30:15",
+   "quote": "if Bitcoin does push lower, I do think this one is also going to probably go lower",
+   "clarity": "vague",
+   "clarity_reason": "Lower only if Bitcoin pushes lower; no price-level condition",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "DOGE",
+   "instrument_quoted": "DOGEUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 0.0696,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     0.0696
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Bitcoin goes lower",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Swept the recent low; no long setup yet, ideally lower toward the monthly level ~0.0696.",
+   "conviction": "low",
+   "timestamp": "31:45",
+   "quote": "Uh ideally looking for lower targets on this one",
+   "clarity": "vague",
+   "clarity_reason": "Lower if Bitcoin goes lower; says no trading setup yet",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "LINK",
+   "instrument_quoted": "LINKUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 10,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     10
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Completed a five-wave rise; conservative view is an ABC correction to the liquidity/golden pocket/anchored VWAP just above $10, where he may go long.",
+   "conviction": "low",
+   "timestamp": "34:30",
+   "quote": "for Chainlink, the best target we can be looking for here, it is going to be the liquidity level and the anchored view up",
+   "clarity": "vague",
+   "clarity_reason": "Two scenarios given; 'would like to see' a push down to buy; hedged",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "NEAR",
+   "instrument_quoted": "NEARUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 5,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3.85
+    ],
+    "resistance": [
+     5
+    ],
+    "invalidation": null
+   },
+   "condition": "If Bitcoin drops, next target 3.851 instead",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Looks stronger than Bitcoin, trying to reclaim the value-area low; he is long looking for a rotation to the POC/golden ratio near $5.",
+   "conviction": "low",
+   "timestamp": "41:45",
+   "quote": "I am in a long position on NEAR. I do looking for a bigger rotation back toward the upside",
+   "clarity": "clear",
+   "clarity_reason": "Long and looking for a bigger rotation up; names it stronger than Bitcoin",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "AAVE",
+   "instrument_quoted": "AAVEUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Bitcoin behaves properly",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Took liquidity below the recent low with a hidden bullish divergence; he plans to re-enter a long.",
+   "conviction": "low",
+   "timestamp": "1:02",
+   "quote": "I personally wouldn't be looking for any sells on this one... especially if Bitcoin behaves, we are probably looking for a push toward the upside",
+   "clarity": "vague",
+   "clarity_reason": "Up 'especially if Bitcoin behaves'; condition with no price level",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "TAO",
+   "instrument_quoted": "TAOUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Trading at the anchored VWAP with a significant hidden bullish divergence; golden pocket at the weekly below as backup.",
+   "conviction": "low",
+   "timestamp": "57:00",
+   "quote": "I do think TAO looks okay. I actually do think it looks very very nice actually",
+   "clarity": "vague",
+   "clarity_reason": "Only says chart 'looks very nice'; direction inferred",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "ENA",
+   "instrument_quoted": "ENAUSDT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 0.25,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     0.14
+    ],
+    "resistance": [
+     0.25
+    ],
+    "invalidation": null
+   },
+   "condition": "Losing the current area targets ~0.14",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bouncing at the anchored VWAP/golden ratio after a five-wave rise; a bigger push up targets the daily/liquidity/golden-ratio zone near $0.25.",
+   "conviction": "low",
+   "timestamp": "1:00",
+   "quote": "I do think it does make sense for this one to actually get right here a bigger push toward the upside to approximately 0.25 US dollars",
+   "clarity": "vague",
+   "clarity_reason": "Rotation up 'makes sense' but also allows ABC push down depending on BTC",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from transcript: live during the FOMC rate release (4%, as forecast) and press conference; the 2026 FOMC October meeting concludes Wednesday Oct 28 (listing Oct 29). Crypto stream recorded around the 2pm ET release. 'INA' in the transcript is ENA (Ethena). ADA, XLM, BCH, UNI, LTC, TRX given as support levels only; skipped."
+}

@@ -1,0 +1,140 @@
+{
+ "video_id": "dr3b4UVzkmI",
+ "channel": "Figuring Out Money",
+ "title": "The S&P 500 Is Rarely This Tight",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money (host)",
+ "macro_themes": [
+  {
+   "theme": "Fed hold, hike priced for year end",
+   "view": "Fed held; market prices ~85% odds of a 25bp hike by year end."
+  },
+  {
+   "theme": "Volatility contraction",
+   "view": "S&P Bollinger bandwidth is rarely this tight; an expansion move is likely soon, direction unknown, so have a plan both ways."
+  },
+  {
+   "theme": "Internals improving early",
+   "view": "Advance-decline lines and Nasdaq summation index are turning up into the seasonally bullish period, but moving averages still point down."
+  },
+  {
+   "theme": "2018 midterm yield analog",
+   "view": "10-year yields resemble 2018, when yields rallied into the midterm and peaked on election day."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY / SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     766.9
+    ],
+    "resistance": [
+     777
+    ],
+    "invalidation": null
+   },
+   "condition": "Daily expected move 766.90-777 for tomorrow; expansion from tight bands could go either way.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bands at rare tightness signal a coming expansion; SPY tagged its upper weekly expected move after hours; still above rising 5-day averages.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "we're probably going to see some expansion here in the very near future, so be prepared for a move"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / Nasdaq Composite",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Wants the 10-day above the 20-day and SPX above the gamma flip for a better trend.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ bounced from the lower monthly implied move to the upper weekly move, but is still going sideways and may be building a lower high; internals strengthening early.",
+   "conviction": "low",
+   "timestamp": "2:02",
+   "quote": "It doesn't mean we're going to new all-time highs and even if we were to push further from this point, we still may be building in a lower high."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Sell signal if the weekly BTC/gold relative strength closes below zero, triggered on a break of the prior week's low.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Consolidating with some weakness; relative strength vs gold sinking toward a sell signal that has not triggered.",
+   "conviction": "low",
+   "timestamp": "12:30",
+   "quote": "It has not happened yet, but it is on the radar, and I will bring it up if it does occur."
+  }
+ ],
+ "notes": "Date from 'Today was Fed day' (Oct 28). Mostly framework/expected-move content with no committed directional calls."
+}

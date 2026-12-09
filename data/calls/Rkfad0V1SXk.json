@@ -1,0 +1,102 @@
+{
+ "video_id": "Rkfad0V1SXk",
+ "channel": "Ricky Gutierrez",
+ "title": "NASDAQ Correction: Don't Panic! (Here's What To Do)",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Nasdaq correction",
+   "view": "QQQ down ~10% from Oct 6 high of 762 in 28 days; fear has a reason but it is not the end of the world."
+  },
+  {
+   "theme": "Midterm risk",
+   "view": "Democrats likely to win; gridlock expected; risk Trump escalates on Iran, lifting oil and inflation and affecting the Fed."
+  },
+  {
+   "theme": "AI capex borrowing",
+   "view": "Concern over Mag 7 borrowing for AI build-out may be behind the selloff."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     762
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "10% correction could be a dip opportunity for long-term investors, but no confirmed reversal and today is news-driven.",
+   "conviction": "low",
+   "timestamp": "6:00",
+   "quote": "Could this be a good dip opportunity? Yes. Is there confirmation of a reversal just yet? No. Does it make more sense to go long... long-term? Of course"
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSTR",
+   "instrument_quoted": "MSTR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if markets begin to sell off",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Overbought reversal short still open; sees more favorable downside if markets sell off.",
+   "conviction": "low",
+   "timestamp": "4:50",
+   "quote": "this is still an open short. So, I do see there to be a little bit more favorable downside once and if markets begin to sell off.",
+   "clarity": "vague",
+   "clarity_reason": "Open short; downside only if markets sell off, no level",
+   "trigger": null
+  }
+ ],
+ "notes": "'happy Tuesday', midterm results due tonight -> election day Tue Nov 3. Recorded after his live session but before AMD earnings after the bell. INTC short was closed (position recap, not recorded)."
+}

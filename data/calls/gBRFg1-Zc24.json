@@ -10,7 +10,7 @@
  "macro_themes": [
   {
    "theme": "Crypto policy turmoil",
-   "view": "White House crypto council lost its last staffer and a WSJ expos\u00e9 on Bo Hines/Tether helped push prices down; could become a major story if Democrats take the House."
+   "view": "White House crypto council lost its last staffer and a WSJ exposé on Bo Hines/Tether helped push prices down; could become a major story if Democrats take the House."
   }
  ],
  "calls": [
@@ -82,7 +82,10 @@
    "reason": "Closed long from 2400-2410 entries as price came within a hair of descending trend line resistance.",
    "conviction": "low",
    "timestamp": "5:10",
-   "quote": "we're out of the ETH trade, everybody. We're out of the ETH long"
+   "quote": "we're out of the ETH trade, everybody. We're out of the ETH long",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position report: closing the ETH long, no forward view",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -155,7 +158,13 @@
    "reason": "Limit order at 0.21: ascending trend line, psychological level and 0.5 fib retrace.",
    "conviction": "medium",
    "timestamp": "8:10",
-   "quote": "I got a limit order right here, 21 cents. So, I like this level, 21 cents"
+   "quote": "I got a limit order right here, 21 cents. So, I like this level, 21 cents",
+   "clarity": "clear",
+   "clarity_reason": "Limit buy at 0.21 he likes: long conditional on reaching 0.21",
+   "trigger": {
+    "level": 0.21,
+    "side": "below"
+   }
   },
   {
    "group": "crypto",
@@ -190,7 +199,10 @@
    "reason": "Bullish RSI divergence on the 1h chart near the lows.",
    "conviction": "low",
    "timestamp": "10:50",
-   "quote": "if anything, you should be looking for a long on Uniswap"
+   "quote": "if anything, you should be looking for a long on Uniswap",
+   "clarity": "vague",
+   "clarity_reason": "\"If anything\" look for a long; hedged, no horizon",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -260,7 +272,10 @@
    "reason": "Trading in a parallel channel; short near top, long lower; closed a liquidation-heat-map long early.",
    "conviction": "low",
    "timestamp": "16:00",
-   "quote": "If you're interested in a long, wait for it to come down a little bit lower"
+   "quote": "If you're interested in a long, wait for it to come down a little bit lower",
+   "clarity": "vague",
+   "clarity_reason": "Channel range: short the top or long the bottom, no preference",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -295,7 +310,10 @@
    "reason": "Up 15% in 4h into descending trend line with hidden bearish RSI divergence; at break even with tight stop.",
    "conviction": "medium",
    "timestamp": "13:50",
-   "quote": "that right there, it's a clean short"
+   "quote": "that right there, it's a clean short",
+   "clarity": "clear",
+   "clarity_reason": "Entered short, calls it a clean short at trend line resistance",
+   "trigger": null
   }
  ],
  "notes": "No date said on air; listing date used (could be 2026-10-15, same session as the $81K flush). Most levels shown on chart only, no numbers. DOGE long closed for +48% (no forward view) and STX/OP/XCN only commented in passing; skipped."

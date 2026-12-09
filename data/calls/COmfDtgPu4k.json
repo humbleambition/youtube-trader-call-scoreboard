@@ -1,0 +1,225 @@
+{
+ "video_id": "COmfDtgPu4k",
+ "channel": "tastylive",
+ "title": "Kathy Lien Reads Today's Fed by Watching What Other Central Banks Just Did",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Kathy Lien (guest, Prop Trader Edge)",
+ "macro_themes": [
+  {
+   "theme": "Inflation vs growth",
+   "view": "RBNZ put growth first and surprised by not hiking; Bank of Canada hiked despite weak jobs; the Fed's Warsh is an inflation fighter and will stay hawkish."
+  },
+  {
+   "theme": "No Fed surprise",
+   "view": "A December hike is ~90% priced and the Fed won't want to move markets before the midterms, so the statement should be largely unchanged."
+  },
+  {
+   "theme": "Post-midterm upside",
+   "view": "After the correction and with weeks until December, stocks have room to rise after the midterms."
+  },
+  {
+   "theme": "Dollar strength",
+   "view": "Problems in Europe and rising US yields make the dollar attractive into and out of the Fed."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100 E-mini futures",
+   "price_at_call": 29780,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Market wants to buy stocks ahead of the midterms with six weeks to the December meeting; any hawkish-Warsh pullback should not last.",
+   "conviction": "medium",
+   "timestamp": "4:20",
+   "quote": "while we may see a little bit of a pullback in the Nasdaq, I don't think it's going to last... So, I'll be looking to buy on dips in the Nasdaq.",
+   "clarity": "vague",
+   "clarity_reason": "Allows a near-term pullback first, then buy dips",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar (broad / vs majors)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "European problems and rising US yields; Fed will not change the rate-hike trajectory.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "I like dollars quite a bit going in going into and out of the Fed rate decision.",
+   "clarity": "clear",
+   "clarity_reason": "Likes the dollar into and out of the Fed decision",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "USDJPY",
+   "instrument_quoted": "USD/JPY spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell to the 38.2-50% fib of the Aug-Sep rally and is back above the 23.6/61.8% levels, inching higher all morning with US yields.",
+   "conviction": "medium",
+   "timestamp": "11:30",
+   "quote": "dollar-yen could end up moving even higher... we're looking at a move up here. And I think, you know, it will get there",
+   "clarity": "clear",
+   "clarity_reason": "Expects USD/JPY to move up ('it will get there')",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield",
+   "price_at_call": 5.0,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Yields rising; a December hike is near certain and the Fed will not change that.",
+   "conviction": "low",
+   "timestamp": "11:15",
+   "quote": "US yields are going up. I don't think that the anything that that the Fed is going to say is really going to change that trajectory",
+   "clarity": "clear",
+   "clarity_reason": "States US yields are going up",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold spot",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3950
+    ],
+    "resistance": [
+     4125
+    ],
+    "invalidation": null
+   },
+   "condition": "Need a break above 4125 to call a bottom; a recovering dollar could pull gold back.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong short-term downtrend; a bottom may be forming at 3950 support, but a dollar recovery could bring another pullback.",
+   "conviction": "medium",
+   "timestamp": "15:20",
+   "quote": "if we're talking about this week into the Fed rate decision, I do not like long gold.",
+   "clarity": "clear",
+   "clarity_reason": "Does not like long gold this week into the Fed",
+   "trigger": null
+  }
+ ],
+ "notes": "Fed decision 'today' with 2pm statement / 2:30 press conference: Wed Oct 28, 2026 (FOMC day), intraday before the decision. NZD drop after RBNZ hold and USD/CAD after BoC hike are recaps. Host's own comments (SPX zero-day implied move) have no direction."
+}

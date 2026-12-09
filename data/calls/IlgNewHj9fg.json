@@ -1,0 +1,261 @@
+{
+ "video_id": "IlgNewHj9fg",
+ "channel": "Geeks of Finance",
+ "title": "The Stock Market Is About To Go Crazy This Week",
+ "video_date": "2026-10-26",
+ "date_source": "listing",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Gamma exposure",
+   "view": "SPX sits at the low end of its 7600-7700 gamma range in negative gamma; past tests of 7600 produced mini gamma squeezes."
+  },
+  {
+   "theme": "Rising volatility",
+   "view": "VIX gamma has shifted to the 20-22 strikes, so the potential for higher volatility is increasing."
+  },
+  {
+   "theme": "Earnings week",
+   "view": "Big earnings week could be the catalyst at a key pivot level."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7623.64,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7600
+    ],
+    "resistance": [
+     7700,
+     8000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "7600 is the 2026 pivot and near the 50-day EMA where negative gamma has fuelled bounces; big 8000 gamma strike and channel trend toward it, but rising VIX is a concern.",
+   "conviction": "medium",
+   "timestamp": "0:58",
+   "quote": "The channel continuing to trend towards that 8000 level. However, I don't want to paint too rosy of a picture."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "QQQ at a major 700 pivot in extreme negative gamma (-1.5B), but net flows positive with bullish flows at higher strikes.",
+   "conviction": "low",
+   "timestamp": "2:58",
+   "quote": "The Q's also at a major pivot level right around this 700 strike... net flows... were actually positive on Friday"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": 275.72,
+   "short_term": {
+    "bias": "bullish",
+    "target": 283.23,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Still negative gamma but potential mean reversion back to the 50-day EMA at 283.23; sells 275 puts weekly.",
+   "conviction": "low",
+   "timestamp": "3:45",
+   "quote": "we're starting to see the potential for a mean reversion move back to the 50-day EMA, currently sitting at 283.23",
+   "clarity": "vague",
+   "clarity_reason": "Hedged 'starting to see the potential' for mean reversion",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "Micron",
+   "price_at_call": 877.11,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 1000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Stretched ~100 points below its 20/50-day MAs with positive flows at the 900 strike; sets up a mean reversion toward 1000.",
+   "conviction": "medium",
+   "timestamp": "5:58",
+   "quote": "we think this is starting to set up for a mean reversion move back to the upside into those major moving averages",
+   "clarity": "clear",
+   "clarity_reason": "Thinks Micron sets up to revert higher; short-term trade this week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PANW",
+   "instrument_quoted": "Palo Alto Networks",
+   "price_at_call": 380.7,
+   "short_term": {
+    "bias": "bullish",
+    "target": 400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     400
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Largest gamma at 400 and price keeps returning to it; in the position targeting 400 and will exit near it.",
+   "conviction": "medium",
+   "timestamp": "6:24",
+   "quote": "we're back at it again targeting that 400 strike... only 20 points away now from that 400 strike",
+   "clarity": "clear",
+   "clarity_reason": "In position targeting 400, 20 points away",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 19.73,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     20,
+     22
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Higher highs since September and VIX gamma shifting to 20-22 strikes.",
+   "conviction": "low",
+   "timestamp": "2:20",
+   "quote": "the potential for higher volatility is certainly increasing",
+   "clarity": "vague",
+   "clarity_reason": "'Potential for higher volatility' is not a committed direction",
+   "trigger": null
+  }
+ ],
+ "notes": "Reviews Friday (Oct 23) close for 'this coming week'; recording day not stated, so listing date used. Recorded over the weekend (inferred)."
+}

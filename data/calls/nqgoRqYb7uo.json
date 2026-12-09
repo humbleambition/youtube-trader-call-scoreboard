@@ -1,0 +1,181 @@
+{
+ "video_id": "nqgoRqYb7uo",
+ "channel": "HJTrades",
+ "title": "THE NASDAQ BOTTOMS TOMORROW BEFORE A 6-8% MOVE BACK TO THE 200DMA THE NEXT 2 WEEKS!",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "HJTrades host",
+ "macro_themes": [
+  {
+   "theme": "Capitulation",
+   "view": "Nasdaq -6.5% with VIX +70% and daily RSI ~26.9: in six of six past cases since 2018 the low came that day or the next."
+  },
+  {
+   "theme": "Midterm seasonality",
+   "view": "November-to-June after midterms has been positive 21 of 21 times since 1942, so he rules out a 2022-style bear market and expects new highs by June."
+  },
+  {
+   "theme": "Do not short the hole",
+   "view": "Shorting or buying puts with VIX up 70% pays inflated premium before an IV crush; short the bounce into the 200-day instead."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     637.01
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ ~4.8% below its 200-day after losing it; past losses of the 200-day bottomed 5.5-16.7% below it, so slight downside to ~637 (0.618 fib, prior ATH) tomorrow, then a 6-10% rebound into the 200-day within two weeks.",
+   "conviction": "high",
+   "timestamp": "33:30",
+   "quote": "inside that two-week period, I'm looking for the 7% move up into that 200-day moving average. That's the next move to play.",
+   "clarity": "clear",
+   "clarity_reason": "Looks for a 7% move up into the 200-day within two weeks",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "a test of the SPY 200-day tomorrow likely marks the bottom",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Midterm stat (21/21 positive Nov-June, min +2.5%) implies at least new all-time highs by June.",
+   "conviction": "medium",
+   "timestamp": "16:40",
+   "quote": "If you see us go lower tomorrow and spy test the 200-day moving average, we are likely going to see a bottom be put in."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "VIX closed up 70% at the highs with daily RSI above 67; it typically crushes 15-20% over the next two sessions and within two weeks.",
+   "conviction": "high",
+   "timestamp": "30:40",
+   "quote": "We'll see a uh 15 to 20% VIX crush over these next two sessions.",
+   "clarity": "clear",
+   "clarity_reason": "Expects a 15-20% VIX crush over the next two sessions",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOG",
+   "price_at_call": 278,
+   "short_term": {
+    "bias": "bullish",
+    "target": 310,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     305,
+     315
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding up notably during the selloff; still targeting 305-315 by next Friday.",
+   "conviction": "medium",
+   "timestamp": "34:50",
+   "quote": "I'm still looking for this move to 305 to 315 by next Friday.",
+   "clarity": "clear",
+   "clarity_reason": "Still looking for 305-315 by next Friday",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from context: Nasdaq \"closed down 6.5%\" today (Thursday Nov 5 crash), \"tomorrow\" expected low. GOOG target 305-315 recorded as 310 midpoint. The \"2686\" figure is the QQQ daily RSI (26.86), not a price."
+}

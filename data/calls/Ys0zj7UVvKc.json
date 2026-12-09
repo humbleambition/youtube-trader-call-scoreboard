@@ -136,7 +136,10 @@
    "reason": "Small caps sold despite lower 10y yield, gap left unfilled, grinding downtrend; sold his TNA/IWM pre-CPI; prefers lower-high shorts against declining averages.",
    "conviction": "medium",
    "timestamp": "17:00",
-   "quote": "This is a very bearish chart right now. I would not be uh overly thrilled to stick my neck out on the line and try to get long."
+   "quote": "This is a very bearish chart right now. I would not be uh overly thrilled to stick my neck out on the line and try to get long.",
+   "clarity": "clear",
+   "clarity_reason": "'Very bearish chart'; bears in control, prefers shorts",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -173,7 +176,13 @@
    "reason": "DRAM down over 10% on the week, stretched rubber band below overhead supply; oversold red-to-green bounce setup with tight risk.",
    "conviction": "medium",
    "timestamp": "26:00",
-   "quote": "I would love to get MU on a look below and fail of this left side low"
+   "quote": "I would love to get MU on a look below and fail of this left side low",
+   "clarity": "clear",
+   "clarity_reason": "Countertrend long on a look below and fail of ~906.50",
+   "trigger": {
+    "level": 906.5,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -210,7 +219,13 @@
    "reason": "Fine uptrend and resilient to OpenAI headlines; one of his top watches.",
    "conviction": "medium",
    "timestamp": "40:00",
-   "quote": "If you can go red to green off the daily eight and remount this area here around 535, that would look good to me"
+   "quote": "If you can go red to green off the daily eight and remount this area here around 535, that would look good to me",
+   "clarity": "clear",
+   "clarity_reason": "Red to green off the daily 8 and remount ~535 looks good",
+   "trigger": {
+    "level": 535,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -249,7 +264,13 @@
    "reason": "Gap-fill reversal setup back into recent highs.",
    "conviction": "medium",
    "timestamp": "42:00",
-   "quote": "Would love to see a red to green off of about 56825. If we could do that back into these highs at 601"
+   "quote": "Would love to see a red to green off of about 56825. If we could do that back into these highs at 601",
+   "clarity": "clear",
+   "clarity_reason": "Red to green off ~568.25 back into the 601 highs",
+   "trigger": {
+    "level": 568.25,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -323,7 +344,10 @@
    "reason": "Lost 100 (double-top neckline), unwound 100% of the move, lower high on the weekly; he exited his long.",
    "conviction": "medium",
    "timestamp": "43:00",
-   "quote": "This looks broken to me... It looks tired to me. This looks like a lower high in the weekly chart."
+   "quote": "This looks broken to me... It looks tired to me. This looks like a lower high in the weekly chart.",
+   "clarity": "clear",
+   "clarity_reason": "'Looks broken', 'tired', lower high on the weekly; exited long",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -360,7 +384,13 @@
    "reason": "Pullback after back-to-back inverted hammers at ATH; potential long like MSFT.",
    "conviction": "low",
    "timestamp": "43:30",
-   "quote": "something off of this 19565 does not look half bad uh for our good friend Palantir"
+   "quote": "something off of this 19565 does not look half bad uh for our good friend Palantir",
+   "clarity": "clear",
+   "clarity_reason": "Long off a retest of the 195.65 breakout",
+   "trigger": {
+    "level": 195.65,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -430,7 +460,10 @@
    "reason": "Below the inverse H&S neckline; a 'no-touch zone'; earnings ahead.",
    "conviction": "low",
    "timestamp": "40:30",
-   "quote": "I'm almost more inclined to say like bounce it one, two days and just wait for the short here and then lower on Amazon."
+   "quote": "I'm almost more inclined to say like bounce it one, two days and just wait for the short here and then lower on Amazon.",
+   "clarity": "vague",
+   "clarity_reason": "Bounce one or two days first, then the short",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -467,7 +500,10 @@
    "reason": "Inside inverted hammer suggests lower.",
    "conviction": "low",
    "timestamp": "40:00",
-   "quote": "you could see Apple pulling back to here and possibly setting a higher low near 335.75"
+   "quote": "you could see Apple pulling back to here and possibly setting a higher low near 335.75",
+   "clarity": "vague",
+   "clarity_reason": "'Could see Apple pulling back' if risk-on draws money out",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -504,7 +540,13 @@
    "reason": "Look above and fail of daily 50 SMA in weak industrials.",
    "conviction": "low",
    "timestamp": "44:00",
-   "quote": "Something over about 655... that then fails, becomes the short."
+   "quote": "Something over about 655... that then fails, becomes the short.",
+   "clarity": "clear",
+   "clarity_reason": "Short on a look above ~655 that fails",
+   "trigger": {
+    "level": 655,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -539,7 +581,10 @@
    "reason": "Rejected the 8 EMA and closed back inside prior range below the 50-day; thin structure down to the 200.",
    "conviction": "medium",
    "timestamp": "47:30",
-   "quote": "That just looks like a straight-up short to me. Underneath the 50-day."
+   "quote": "That just looks like a straight-up short to me. Underneath the 50-day.",
+   "clarity": "clear",
+   "clarity_reason": "'Straight-up short' under the 50-day toward the 200",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -576,7 +621,10 @@
    "reason": "Clean volume capitulation; oversold bounce candidate.",
    "conviction": "low",
    "timestamp": "47:00",
-   "quote": "red to green I would target the previous 52-week low, which is what I just mapped out here at 1170"
+   "quote": "red to green I would target the previous 52-week low, which is what I just mapped out here at 1170",
+   "clarity": "vague",
+   "clarity_reason": "Bounce only on a red-to-green move; no price level for the condition",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -613,7 +661,13 @@
    "reason": "Inside doji; peer Ulta broke out of a wedge.",
    "conviction": "low",
    "timestamp": "50:00",
-   "quote": "Can Elf follow suit and get up and through this left side peak inside bar break tomorrow over 110."
+   "quote": "Can Elf follow suit and get up and through this left side peak inside bar break tomorrow over 110.",
+   "clarity": "clear",
+   "clarity_reason": "Long on an inside-bar break over 110",
+   "trigger": {
+    "level": 110,
+    "side": "above"
+   }
   }
  ],
  "notes": "Date inferred from transcript: 'Midweek Show', CPI day, PPI and TSM 'tomorrow, Thursday morning' -> Wednesday 2026-10-14 (listing approx 2026-10-15). Index levels quoted on SPY/QQQ (values as stated, e.g. 774.85, 744.25). Mostly short-term countertrend trade plans; many additional names mentioned briefly (SK Hynix, CRWV, IONQ, DOCU, USAR, etc.) were skipped or not scored."

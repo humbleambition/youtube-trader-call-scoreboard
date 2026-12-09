@@ -1,0 +1,549 @@
+{
+ "video_id": "_rgUyJc5lqc",
+ "channel": "tastylive",
+ "title": "The 536 Line That Keeps Flipping on the Semis",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (guest, tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Wild eight days ahead",
+   "view": "Earnings galore, FOMC tomorrow and the election a week away should make the next eight days eye-popping, yet VIX is near nothing."
+  },
+  {
+   "theme": "Reducing risk into the election",
+   "view": "Cut short exposure from about 135% to 110%, not getting aggressive before the election."
+  },
+  {
+   "theme": "Bonds key",
+   "view": "Very focused on bonds; IEF should turn away from its price gap and sink; the press conference should inform direction."
+  },
+  {
+   "theme": "Iran pause ends after election",
+   "view": "The pause on action against Iran likely ends after the election, affecting energy prices."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Below the broken trend line with lower highs since the Oct 6 lifetime high; two big green bars have preceded plunges before, but he does not count on a drop tomorrow.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "I do not count on tomorrow dropping, but there is a lot of stuff coming up."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     536
+    ],
+    "resistance": [
+     563
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke its 18-month channel; rally approaching the underside of the channel and the ~563 price gap; 536 is support again; shorted today.",
+   "conviction": "medium",
+   "timestamp": "4:00",
+   "quote": "It would help the bears tremendously if we turned away from that level because that's a crucial sector.",
+   "clarity": "vague",
+   "clarity_reason": "'Would help the bears if' it turned; a wish, not a forecast",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "IEF (7-10y Treasury ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "13-month top pattern completed; rallied all month but should not violate the price gap and should turn down, ideally below the early-October low; holds many January 92 puts.",
+   "conviction": "high",
+   "timestamp": "19:00",
+   "quote": "my point of view is that it should not violate this price gap, but instead should turn away from that and start to start to sink",
+   "clarity": "clear",
+   "clarity_reason": "Says IEF should turn away from the gap and start to sink",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLU",
+   "instrument_quoted": "XLU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Long-term midline is the key resistance; short with a tight stop.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "I think this long long long term midline is the key resistance point.",
+   "clarity": "vague",
+   "clarity_reason": "Names resistance and a short position; no committed forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ACN",
+   "instrument_quoted": "ACN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Huge triple-digit rally starting to fall apart, down three days, about 5% today.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "this is starting to fall apart.",
+   "clarity": "vague",
+   "clarity_reason": "Describes it starting to fall apart; no forward horizon",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AZO",
+   "instrument_quoted": "AZO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Nice A-minus top; turned sharply away from the resistance anchored to the pattern low.",
+   "conviction": "low",
+   "timestamp": "15:00",
+   "quote": "Pretty nice little top there. Give it like an A- minus grade.",
+   "clarity": "vague",
+   "clarity_reason": "Grades the pattern; no forecast stated",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CHDN",
+   "instrument_quoted": "CHDN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Completed an enormous six-year top; likely to move slowly; could hold for months.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "It's a huge top. This is one of those ones that's probably going to move real slowly."
+  },
+  {
+   "group": "stocks",
+   "ticker": "COO",
+   "instrument_quoted": "COO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Very large eight-year top broken with a clean price gap; could hold for months.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "it also has broken down. And it this does have a very clean price gap."
+  },
+  {
+   "group": "stocks",
+   "ticker": "FICO",
+   "instrument_quoted": "FICO",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Follow-through after yesterday's drop; sloppier chart, more of a weeks-long hold.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "This one probably more like weeks and weeks."
+  },
+  {
+   "group": "stocks",
+   "ticker": "PINS",
+   "instrument_quoted": "PINS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Enormous overhead supply; turning away from the dashed red stop line.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "it's got a enormous overhead supply there in that little pink area. And we're turning away from that dashed red line.",
+   "clarity": "vague",
+   "clarity_reason": "Describes turning away from resistance; no forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SHOP",
+   "instrument_quoted": "SHOP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Third approach to the 2021/last-year peak area and turning away; triple-digit PE.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "We have evidently turned away from this peak.",
+   "clarity": "vague",
+   "clarity_reason": "Describes turning away from the peak; no forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": 716,
+   "method": "technical",
+   "reason": "Likes the pattern too much to ignore; re-entered a smaller short ahead of earnings with a stop just above 716; key read for AI/high tech.",
+   "conviction": "low",
+   "timestamp": "23:00",
+   "quote": "I like this pattern too much to completely ignore. I'm going to enter a new smaller position.",
+   "clarity": "vague",
+   "clarity_reason": "Position report (re-entered smaller short)",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "BA",
+   "instrument_quoted": "BA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Series of lower highs since the 2019 peak at 435, now about 169, and cracking below a long trend line.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "So, Boeing cracking below that quite long trend line."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Pushed above last Wednesday's gap; next test is whether the broken trend line holds as resistance; the island reversal above is the game changer.",
+   "conviction": "low",
+   "timestamp": "24:00",
+   "quote": "Can we hold that trend line's failure or not?"
+  }
+ ],
+ "notes": "FOMC \"tomorrow\", \"Monday yesterday\" and election \"one week from right this second\": Tuesday Oct 27, 2026. Other positions mentioned briefly: short FXI, GLW; TLT stop idea 82.20 and LQD resistance 104.73 without positions. Gold bounce noted, not called."
+}

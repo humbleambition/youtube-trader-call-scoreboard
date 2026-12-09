@@ -61,7 +61,10 @@
    "reason": "SOX broke its 500 put wall that had held repeatedly; Tesla capex cut, Lam's low-end guide and pushed-out robot demand weaken the memory bottleneck story.",
    "conviction": "high",
    "timestamp": "3:00",
-   "quote": "I think it's pretty much a foregone conclusion that you have to undercut this at some point."
+   "quote": "I think it's pretty much a foregone conclusion that you have to undercut this at some point.",
+   "clarity": "clear",
+   "clarity_reason": "'Foregone conclusion you have to undercut this'",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -96,7 +99,10 @@
    "reason": "S&P futures forming a high-probability bearish candlestick pattern amid risk-off.",
    "conviction": "medium",
    "timestamp": "0:00",
-   "quote": "S&P futures are forming a really nefarious pattern here. We have to be very careful of this."
+   "quote": "S&P futures are forming a really nefarious pattern here. We have to be very careful of this.",
+   "clarity": "clear",
+   "clarity_reason": "Bearish high-probability candlestick pattern forming",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -133,7 +139,13 @@
    "reason": "Nasdaq down 3%; bear flag broke; doesn't see the trade washing out in a day and needs a V-reversal.",
    "conviction": "medium",
    "timestamp": "18:00",
-   "quote": "if you break 700 tomorrow, this put wall is enormous and if we break that, then we're going to have an issue."
+   "quote": "if you break 700 tomorrow, this put wall is enormous and if we break that, then we're going to have an issue.",
+   "clarity": "clear",
+   "clarity_reason": "If the 700 put wall breaks tomorrow, downside accelerates",
+   "trigger": {
+    "level": 700.0,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -168,7 +180,10 @@
    "reason": "First company to cut capex, extended timelines; gravestone on chart; bought puts on RSI/EMA breakdown.",
    "conviction": "medium",
    "timestamp": "5:30",
-   "quote": "I think you have to come down to that 350 level."
+   "quote": "I think you have to come down to that 350 level.",
+   "clarity": "clear",
+   "clarity_reason": "'I think you have to come down to that 350 level'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -205,7 +220,10 @@
    "reason": "Breaking 850 put wall as NAND/memory names sell off after Lam guide.",
    "conviction": "medium",
    "timestamp": "18:20",
-   "quote": "850 put wall on MU... all these are breaking down and they're breaking down hard."
+   "quote": "850 put wall on MU... all these are breaking down and they're breaking down hard.",
+   "clarity": "vague",
+   "clarity_reason": "Describes the break of the 850 put wall; no forward call",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -242,7 +260,10 @@
    "reason": "Broke 1300 put wall, likely walks into 1250.",
    "conviction": "medium",
    "timestamp": "18:25",
-   "quote": "SanDisk was 1300. They're probably going to walk into 1250."
+   "quote": "SanDisk was 1300. They're probably going to walk into 1250.",
+   "clarity": "clear",
+   "clarity_reason": "'Probably going to walk into 1250'",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -312,7 +333,10 @@
    "reason": "Rotation from growth to value since ~Oct 8; Berkshire breaking out.",
    "conviction": "medium",
    "timestamp": "16:30",
-   "quote": "just disclosure I recently bought Berkshire... That's why Berkshire is breaking out like it is."
+   "quote": "just disclosure I recently bought Berkshire... That's why Berkshire is breaking out like it is.",
+   "clarity": "vague",
+   "clarity_reason": "Position disclosure and value rotation; no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -347,7 +371,10 @@
    "reason": "Homebuilders benefit as rates drop and money rotates to value/hard assets.",
    "conviction": "medium",
    "timestamp": "16:10",
-   "quote": "Lennar I own, it's doing exceptionally well. So they're going to start buying the home builders because rates are going to drop"
+   "quote": "Lennar I own, it's doing exceptionally well. So they're going to start buying the home builders because rates are going to drop",
+   "clarity": "clear",
+   "clarity_reason": "Expects homebuilder buying as rates drop",
+   "trigger": null
   }
  ],
  "notes": "Date inferred: host says 'tomorrow... on a Friday' and Meta/Tesla/Lam reported 'last night', giving Thursday 2026-10-22 (listing 10-23). '10-year broke 5%' read as falling below 5% given his bond-rally/rates-dropping commentary; ambiguous. QQQ 700 put wall instrument not named explicitly. SOX kept as its own ticker. 'EWW put wall 150' likely means EWY (South Korea); skipped."

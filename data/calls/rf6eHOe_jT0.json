@@ -1,0 +1,104 @@
+{
+ "video_id": "rf6eHOe_jT0",
+ "channel": "Meet Kevin",
+ "title": "OMG WHAT'S HAPPENING",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Meet Kevin (Kevin Paffrath)",
+ "macro_themes": [
+  {
+   "theme": "Post-midterm seasonality",
+   "view": "Since 1950 the S&P has been up 100% of the time 6 and 12 months after midterms; first 3 months can be volatile."
+  },
+  {
+   "theme": "Democratic sweep and housing",
+   "view": "Democrats winning means buy real estate: their policies constrain supply and raise prices; state propositions add a floor."
+  },
+  {
+   "theme": "Economy",
+   "view": "ADP beat (86K vs 67K), PMIs in expansion and GDPNow 3.7% show the economy and labor market doing well."
+  },
+  {
+   "theme": "Iran deal",
+   "view": "Democrats likely to force an Iran deal after January, but near-term odds are stuck; oil already pricing some of it in."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Post-midterm seasonality (up 100% of the time over 6-12 months), solid ADP/PMI data, and a consumer/real-estate boost from the Democratic sweep; buy the dip.",
+   "conviction": "high",
+   "timestamp": "7:30",
+   "quote": "I will say I'm very bullish. Okay, this morning I said I said yesterday, we're going to buy the dip.",
+   "clarity": "clear",
+   "clarity_reason": "\"very bullish\", buying the dip",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMCI",
+   "instrument_quoted": "SMCI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Data center capex will not slow, only relocate; global data center boom is just starting, so hardware is a bargain on the dip.",
+   "conviction": "medium",
+   "timestamp": "17:00",
+   "quote": "I completely agree, you buy the dip on this nonsense. Hardware is a bargain right now."
+  }
+ ],
+ "notes": "No date or weekday stated. Context (ADP report \"this morning\", Democratic sweep \"yesterday\") points to Wed Nov 4, 2026, not the Nov 6 listing estimate; listing date kept per spec. Date set from context (CPI/ADP/jobs/election references)."
+}

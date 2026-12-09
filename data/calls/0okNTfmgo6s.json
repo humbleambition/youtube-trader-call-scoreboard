@@ -1,0 +1,392 @@
+{
+ "video_id": "0okNTfmgo6s",
+ "channel": "Verified Investing",
+ "title": "Markets Sell Sharply On War Escalation And New NVDA Bombshells Concerns, Here Are The Trades",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway",
+ "macro_themes": [
+  {
+   "theme": "Sticky inflation",
+   "view": "PPI at 6.5% y/y is horrendous even if slightly better than expected; Fed likely has to hike in December and into early 2027."
+  },
+  {
+   "theme": "Nvidia turmoil",
+   "view": "Bessent's criticism of Nvidia and the Commerce Department dragged the AI trade lower; weekend headline risk kept buyers away."
+  },
+  {
+   "theme": "Strong dollar, rising 10-year",
+   "view": "Dollar breakout and 10-year back above 5% pressure gold, silver and equities."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX / S&P futures)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7500,
+     7000
+    ],
+    "resistance": [
+     7650
+    ],
+    "invalidation": null
+   },
+   "condition": "Daily close and confirmation below ~7,500 opens a move to 7,000; breakout and confirmation above ~7,650 targets all-time highs",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Price squeezed between a descending trend line (~7,650) and a rising trend line (~7,500); resolution expected within about a week.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "If we confirm to the downside, it opens the trap door to a move to 7,000."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "DXY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 104.7,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     102.95
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the dollar gets through the ascending trend line it is peeking above, it likely heads to ~104.70",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Four up days in a row and a breakout above the 102.95 pivot high; other fiat currencies weakening faster.",
+   "conviction": "medium",
+   "timestamp": "7:10",
+   "quote": "If the dollar gets through here, we likely head up to about 104.70 on the DXY.",
+   "clarity": "vague",
+   "clarity_reason": "condition on a trend line with no price level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "Sandisk",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7.75,
+     7.35
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy in the 7.75-7.35 zone (as transcribed)",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "AI names sold off; marked zone seen as a big buyable opportunity next week.",
+   "conviction": "medium",
+   "timestamp": "9:25",
+   "quote": "anywhere between 7.75 and 7.35. This zone right here, a huge buyable opportunity for me on Sandisk.",
+   "clarity": "unverifiable",
+   "clarity_reason": "buy zone 7.75-7.35 looks mistranscribed for Sandisk's price",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "Apple",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     363
+    ],
+    "invalidation": null
+   },
+   "condition": "If Apple tags ~363 at the top of its parallel channel next week, start inching into a short",
+   "action": "short",
+   "entry": 363,
+   "stop": null,
+   "method": "technical",
+   "reason": "Apple acting as the anti-Nvidia safe haven, now near the upper parallel trend line.",
+   "conviction": "medium",
+   "timestamp": "10:45",
+   "quote": "I am eyeing Apple as a shortable play next week if we tag the upper area of this parallel trend line... around 363.",
+   "clarity": "clear",
+   "clarity_reason": "will short if Apple tags ~363 next week",
+   "trigger": {
+    "level": 363,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "NFLX",
+   "instrument_quoted": "Netflix",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     61,
+     60
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If Netflix gets down to $60-61 (descending trend line pivot), it becomes attractive to buy",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Pivot point near the trend line; defensive cheap-entertainment play if a recession hits.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "You're basically looking at $61 to $60. If we get down there, I actually think that Netflix is becoming very very attractive.",
+   "clarity": "vague",
+   "clarity_reason": "'possibly buy', attractive at 60-61; valuation view",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "Gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 3500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If gold breaks its descending trend line, it flushes toward the 3,500 worst case",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Unbelievably weak week; holding the trend line for now. Would buy physical closer to 3,500.",
+   "conviction": "medium",
+   "timestamp": "11:55",
+   "quote": "If it breaks this line, you guys know where it's going. I still have this as my worst case scenario on gold, 3,500.",
+   "clarity": "vague",
+   "clarity_reason": "break of trend line with no level; 3,500 is worst case",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "Silver",
+   "price_at_call": 49,
+   "short_term": {
+    "bias": "bearish",
+    "target": 45,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     45
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 45,
+   "stop": null,
+   "method": "technical",
+   "reason": "Below $49 and a key support zone, but he expects the pivot low near $45 to be hit; accumulates every $5 down.",
+   "conviction": "high",
+   "timestamp": "12:10",
+   "quote": "that's around $45 per ounce. And again, we could be there as early as Monday or Tuesday on the charts.",
+   "clarity": "clear",
+   "clarity_reason": "still thinks it goes to ~$45, as early as Mon/Tue",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 97,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     97
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Oil not skyrocketing on Middle East risk; he would short a rally, possibly from ~$97, before the next leg down when the economy breaks.",
+   "conviction": "low",
+   "timestamp": "12:55",
+   "quote": "it very likely could trend back towards about $97 before it makes that next move down",
+   "clarity": "clear",
+   "clarity_reason": "very likely trends back toward $97 before next leg down",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": 67600,
+   "short_term": {
+    "bias": "bearish",
+    "target": 67000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     67000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "The 75.5k break played out toward 67k as he forecast; starting to nibble longs in the 67k area.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "The low today, 67,600 and change, and it's likely over the weekend we'll touch 67.",
+   "clarity": "clear",
+   "clarity_reason": "'likely over the weekend we'll touch 67'",
+   "trigger": null
+  }
+ ],
+ "notes": "Friday weekly wrap after the PPI release and the day after Jensen Huang's resignation news (Thursday Nov 12), so video_date 2026-11-13 from transcript context (listing approx 2026-11-14). Sandisk levels transcribed as 7.75-7.35, likely 775-735. Nvidia covered as a recap only."
+}

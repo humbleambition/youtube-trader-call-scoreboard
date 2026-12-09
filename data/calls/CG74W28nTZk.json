@@ -95,7 +95,13 @@
    "reason": "Pumping into a resistance range at ~2,537-2,540 defined by Oct 11-12 candle bodies; recent high ~2,700 next.",
    "conviction": "low",
    "timestamp": "7:10",
-   "quote": "I wouldn't hate a short at the top of that range... 2540, 2537"
+   "quote": "I wouldn't hate a short at the top of that range... 2540, 2537",
+   "clarity": "clear",
+   "clarity_reason": "Expects 2,537-2,540 to act as strong resistance; would short there",
+   "trigger": {
+    "level": 2540,
+    "side": "above"
+   }
   },
   {
    "group": "crypto",
@@ -132,7 +138,10 @@
    "reason": "Broke out of a down-sloping parallel channel; watching 113 for a slight rejection.",
    "conviction": "medium",
    "timestamp": "9:55",
-   "quote": "Solana broke out. We we were bullish on this... What's the level of resistance I'm watching for Solana? 113."
+   "quote": "Solana broke out. We we were bullish on this... What's the level of resistance I'm watching for Solana? 113.",
+   "clarity": "vague",
+   "clarity_reason": "Already broke out; only watching 113 for a slight rejection",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -169,7 +178,10 @@
    "reason": "Falling wedge breakout; next resistance around 26 cents.",
    "conviction": "low",
    "timestamp": "10:35",
-   "quote": "We're also bullish on Cardano, falling wedge... keep an eye out on 26 cents for ADA if it does rally."
+   "quote": "We're also bullish on Cardano, falling wedge... keep an eye out on 26 cents for ADA if it does rally.",
+   "clarity": "vague",
+   "clarity_reason": "'If it does rally'; resistance level only",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -207,7 +219,10 @@
    "reason": "Clean bull flag on the 1-minute with a 4-hour rejection level confluence giving a technical target near 1.41-1.42.",
    "conviction": "low",
    "timestamp": "11:50",
-   "quote": "this is a nice clean bull flag... 141 so our horizontal line"
+   "quote": "this is a nice clean bull flag... 141 so our horizontal line",
+   "clarity": "vague",
+   "clarity_reason": "Bull flag target but 'doesn't mean it has to play out'",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -281,7 +296,13 @@
    "reason": "Descending trendline from May 11 coincides with an Oct 6 gap fill where sellers may unload.",
    "conviction": "low",
    "timestamp": "16:00",
-   "quote": "So I'm looking at 164 short for MicroStrategy."
+   "quote": "So I'm looking at 164 short for MicroStrategy.",
+   "clarity": "clear",
+   "clarity_reason": "Short at 164 at trendline/gap-fill resistance",
+   "trigger": {
+    "level": 164,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -318,7 +339,13 @@
    "reason": "Prior pivot-low area and Oct 6 gap overhead.",
    "conviction": "low",
    "timestamp": "17:20",
-   "quote": "I'm looking to short that right around $26."
+   "quote": "I'm looking to short that right around $26.",
+   "clarity": "clear",
+   "clarity_reason": "Looking to short around $26",
+   "trigger": {
+    "level": 26,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -353,7 +380,10 @@
    "reason": "Coming into trendline resistance; 3-day bearish RSI divergences have played out repeatedly.",
    "conviction": "low",
    "timestamp": "18:20",
-   "quote": "I would maybe just watch that trend line for a potential short opportunity on Coin."
+   "quote": "I would maybe just watch that trend line for a potential short opportunity on Coin.",
+   "clarity": "vague",
+   "clarity_reason": "'Maybe just watch' for a potential short",
+   "trigger": null
   }
  ],
  "notes": "No current BTC price stated in this video. ZEC (short-term bear-div scalp, closed) and VVV (Venice token, caution) skipped as trade chatter. ETH levels: expects resistance at ~2,540 but also said 'we might be seeing a $2,700 Ethereum' - recorded as resistance, no target."

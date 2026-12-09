@@ -55,7 +55,10 @@
    "reason": "Green all day until the last 10-minute candle; tested the declining trendline and markets are getting through stress tests without selling off.",
    "conviction": "low",
    "timestamp": "2:00",
-   "quote": "I think a lot of investors, including myself, um were looking at this as somewhat of a positive uh picture for the near term"
+   "quote": "I think a lot of investors, including myself, um were looking at this as somewhat of a positive uh picture for the near term",
+   "clarity": "vague",
+   "clarity_reason": "'Somewhat of a positive picture for the near term'; hedged",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -166,7 +169,10 @@
    "reason": "Weekly sleeper-hold pattern (which called the semis top) plus overbought daily RSI; expects yields to come in and consolidate between 5.021% and 5.289%.",
    "conviction": "medium",
    "timestamp": "6:00",
-   "quote": "I fully anticipate with this pattern that has displayed itself, we likely should be coming in in the in the following days"
+   "quote": "I fully anticipate with this pattern that has displayed itself, we likely should be coming in in the in the following days",
+   "clarity": "clear",
+   "clarity_reason": "Fully anticipates yields coming in over the following days",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -243,7 +249,10 @@
    "reason": "Monday broke a head-and-shoulders neckline; measured move to 53.15 with support confluence at 50.14; would buy under 52.50.",
    "conviction": "medium",
    "timestamp": "8:00",
-   "quote": "silver has a high probability chance of going down to $53.15... under 5250, uh that makes me a buyer"
+   "quote": "silver has a high probability chance of going down to $53.15... under 5250, uh that makes me a buyer",
+   "clarity": "clear",
+   "clarity_reason": "High probability of going down to $53.15",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -281,7 +290,10 @@
    "reason": "Sideways consolidation holding above prior pivot highs (a higher shelf); a breach of 82,000 brings 80,500.",
    "conviction": "low",
    "timestamp": "9:00",
-   "quote": "Any sort of uh breach of 82,000 brings us back down to this level of support at 80,500"
+   "quote": "Any sort of uh breach of 82,000 brings us back down to this level of support at 80,500",
+   "clarity": "vague",
+   "clarity_reason": "Sideways; level-based scenario only",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -357,7 +369,10 @@
    "reason": "Breakout failed with no follow-through on higher inventories and milder weather; support 3.08 holding, 3.23 trendline is the line in the sand.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "at least in the near term we are not having a breakout"
+   "quote": "at least in the near term we are not having a breakout",
+   "clarity": "vague",
+   "clarity_reason": "Says no breakout near term; no committed direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -474,7 +489,10 @@
    "reason": "Beat but slipped below a long-term rising trendline; 281-284.51 support could bounce it to ~300 for a breakdown-retrace-fade; a lower close adds downside odds.",
    "conviction": "low",
    "timestamp": "16:00",
-   "quote": "a solid level of support, one capable of potentially pushing price right back up here to 300 bucks"
+   "quote": "a solid level of support, one capable of potentially pushing price right back up here to 300 bucks",
+   "clarity": "vague",
+   "clarity_reason": "Support 'capable of potentially' pushing back to 300",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -512,7 +530,13 @@
    "reason": "After-hours reaction muted; trendline support at 1,035.50; an open above it is bullish toward the 1,154 gap fill.",
    "conviction": "medium",
    "timestamp": "18:00",
-   "quote": "if we start and open above this trend line here at 1,035, I think that's bullish for the near term"
+   "quote": "if we start and open above this trend line here at 1,035, I think that's bullish for the near term",
+   "clarity": "clear",
+   "clarity_reason": "An open above 1,035.50 is bullish near term toward the 1,154 gap fill",
+   "trigger": {
+    "level": 1035.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",

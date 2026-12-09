@@ -1,0 +1,450 @@
+{
+ "video_id": "NlM__8yfr0M",
+ "channel": "Verified Investing",
+ "title": "AI Stocks Continue To CRASH (Gold RIPS Higher)",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway and Verified Investing team (Drew, Lawton, Jake, Nick)",
+ "macro_themes": [
+  {
+   "theme": "AI trade collapsing, rotation",
+   "view": "Capital rotating from AI names into safe havens and industrials; Texas going Democratic (27% of AI data centers) raises build-out fears."
+  },
+  {
+   "theme": "Gold as safe haven",
+   "view": "Gold rising despite a firmer dollar signals defensive flows; silver lags on recession fears."
+  },
+  {
+   "theme": "Buy the fear",
+   "view": "50% drawdowns in AI chip names are oversold opportunities for day and swing trades."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "MRVL",
+   "instrument_quoted": "MRVL",
+   "price_at_call": 152,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     152
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 152,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down ~50% in a month to a massive gap fill, extreme oversold; accumulating as day trades.",
+   "conviction": "medium",
+   "timestamp": "3:50",
+   "quote": "These levels are too good to pass up. So what I did was I started accumulating names like MRVL.",
+   "clarity": "clear",
+   "clarity_reason": "Accumulating as day trades at oversold gap fill",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buyer and accumulator below 500.",
+   "action": "buy",
+   "entry": 500,
+   "stop": null,
+   "method": "technical",
+   "reason": "Massive pivot level after the AI drawdown.",
+   "conviction": "medium",
+   "timestamp": "5:10",
+   "quote": "I'm going to be a buyer and accumulator down in this sub 500 level.",
+   "clarity": "clear",
+   "clarity_reason": "Buyer below 500",
+   "trigger": {
+    "level": 500,
+    "side": "below"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 4463,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4104.14,
+     4463
+    ],
+    "invalidation": null
+   },
+   "condition": "Once above 4,104.14 (prior support, now resistance), the next stop is 4,463 on trendline resistance; may take several days.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gold rising despite a rebounding dollar shows defensive demand; near-term bottom behind us.",
+   "conviction": "medium",
+   "timestamp": "6:50",
+   "quote": "Once we do get above, we'll be near 4,500 at 4,463 on this inclining trend line of resistance.",
+   "clarity": "clear",
+   "clarity_reason": "Above 4104.14 next stop 4463",
+   "trigger": {
+    "level": 4104.14,
+    "side": "above"
+   }
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver spot / SLV",
+   "price_at_call": 52.55,
+   "short_term": {
+    "bias": "bullish",
+    "target": 59.34,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     55,
+     59.34
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bounce off a horizontal trendline dating to 2011; SLV call-heavy flow on doubled volume, options premiums still cheap.",
+   "conviction": "medium",
+   "timestamp": "7:40",
+   "quote": "near term target for this bounce as we continue to have more folks attracted to these precious metals is at $59 and 34 cents.",
+   "clarity": "clear",
+   "clarity_reason": "Near-term bounce target 59.34",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTCUSD",
+   "price_at_call": 79534,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75500
+    ],
+    "resistance": [
+     81000
+    ],
+    "invalidation": null
+   },
+   "condition": "Not bearish unless it breaks below the 50-day moving-average cloud and rejects it as resistance.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Testing the 50-day SMA/EMA cloud after bouncing 75.5k to 81k.",
+   "conviction": "low",
+   "timestamp": "14:30",
+   "quote": "if we can hold above the cloud, bull market still on. I am not flipping bearish until we go below the cloud"
+  },
+  {
+   "group": "crypto",
+   "ticker": "HYPE",
+   "instrument_quoted": "HYPEUSD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 71,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     71
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rising parallel channel bottom converges with July resistance near 71; DEX tokens under regulatory worry.",
+   "conviction": "low",
+   "timestamp": "16:00",
+   "quote": "But now coming in for this target, $71.",
+   "clarity": "clear",
+   "clarity_reason": "Coming in for the $71 target",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMCI",
+   "instrument_quoted": "SMCI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     27.25,
+     28.15
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Bounce expected at the 27.25-28.15 support zone.",
+   "action": "watch",
+   "entry": 28.15,
+   "stop": null,
+   "method": "technical",
+   "reason": "Trendline from March and July pivot lows plus 0.786 Fibonacci at 28.15.",
+   "conviction": "medium",
+   "timestamp": "17:00",
+   "quote": "That's the support zone today for SMCI where I anticipate a bounce.",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates bounce at 27.25-28.15 today",
+   "trigger": {
+    "level": 28.15,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "APP",
+   "instrument_quoted": "APP",
+   "price_at_call": 327.5,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     350,
+     352
+    ],
+    "invalidation": null
+   },
+   "condition": "If it pushes up into 350-352, potential short.",
+   "action": "watch",
+   "entry": 350,
+   "stop": null,
+   "method": "technical",
+   "reason": "Double beat and +$50 gap; 350-352 is the high since the last earnings drop.",
+   "conviction": "low",
+   "timestamp": "18:10",
+   "quote": "Should we get a good push up into that level? I see an opportunity to potentially short.",
+   "clarity": "clear",
+   "clarity_reason": "Short on a push into 350-352",
+   "trigger": {
+    "level": 350,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRDO",
+   "instrument_quoted": "CRDO",
+   "price_at_call": 129,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     119,
+     120
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Wait for a drop to 119-120 to buy the bounce.",
+   "action": "watch",
+   "entry": 120,
+   "stop": null,
+   "method": "technical",
+   "reason": "Trendline from April 7, 2025 low stacked with a gap fill at 119-120.",
+   "conviction": "medium",
+   "timestamp": "19:30",
+   "quote": "That is where I think buyers should step up for a bounce on Credo Tech.",
+   "clarity": "clear",
+   "clarity_reason": "Buyers should step up at 119-120",
+   "trigger": {
+    "level": 120,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "KTOS",
+   "instrument_quoted": "KTOS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     34,
+     35
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Bounce expected around $34-35 support.",
+   "action": "buy",
+   "entry": 35,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Weekly trendline from 2023 meets a pivot top at 34-35; drone warfare is the future despite post-election defense selling.",
+   "conviction": "medium",
+   "timestamp": "21:50",
+   "quote": "this is a level coming up right around $35 $34 where we should see a rocket ship or a drone taking off in Kratos.",
+   "clarity": "clear",
+   "clarity_reason": "Bounce expected at 34-35 support",
+   "trigger": {
+    "level": 35,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "'Midterms now over', Democrats' win 'dropped oil yesterday', and jobs data 'tomorrow': Thursday Nov 5, 2026. QCOM/ARM earnings drops are recaps."
+}

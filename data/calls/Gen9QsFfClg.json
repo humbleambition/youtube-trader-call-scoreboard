@@ -69,7 +69,10 @@
    "reason": "Weak jobs report cuts hike odds; daily chart above neutral zone with ascending trend line toward ~8,000.",
    "conviction": "high",
    "timestamp": "0:04",
-   "quote": "I still have an upside target of about 8,000 on the S&P to this upper trend line right here."
+   "quote": "I still have an upside target of about 8,000 on the S&P to this upper trend line right here.",
+   "clarity": "clear",
+   "clarity_reason": "Maintains bullish bias with 8,000 upside target",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -106,7 +109,10 @@
    "reason": "Pierced but never confirmed above the 2006-07 highs; weekly topping tail at a major pivot high signals reversal lower.",
    "conviction": "high",
    "timestamp": "0:06",
-   "quote": "this to me, folks, is a signal we're likely seeing downside in yields coming and further upside in the charts."
+   "quote": "this to me, folks, is a signal we're likely seeing downside in yields coming and further upside in the charts.",
+   "clarity": "clear",
+   "clarity_reason": "Says downside in yields is likely coming",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -144,7 +150,10 @@
    "reason": "France may release 50M barrels from SPR; administration pushing oil down before midterms; trend-line break target.",
    "conviction": "medium",
    "timestamp": "0:09",
-   "quote": "I don't mind going out on a limb that I think oil will touch this 7877 a barrel level by the midterms."
+   "quote": "I don't mind going out on a limb that I think oil will touch this 7877 a barrel level by the midterms.",
+   "clarity": "vague",
+   "clarity_reason": "Break-below-88.80 target framed 'by the midterms' (~1 month)",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -179,7 +188,10 @@
    "reason": "Holding a major multi-touch trend line as yields fall.",
    "conviction": "low",
    "timestamp": "0:10",
-   "quote": "Right now, we're respecting this level, meaning that upside is potentially in order."
+   "quote": "Right now, we're respecting this level, meaning that upside is potentially in order.",
+   "clarity": "vague",
+   "clarity_reason": "'Upside is potentially in order'; hedged, watching for breakdown",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -249,7 +261,10 @@
    "reason": "Chart 'dead on short'; in the money on the short with members.",
    "conviction": "high",
    "timestamp": "0:11",
-   "quote": "And copper to me looks dead on short. I'm short with smart money commodity members on copper."
+   "quote": "And copper to me looks dead on short. I'm short with smart money commodity members on copper.",
+   "clarity": "clear",
+   "clarity_reason": "Short copper, 'got more downside to go'",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -323,7 +338,10 @@
    "reason": "Remains long and accumulating; wants recapture of 2.85 after trend-line break.",
    "conviction": "medium",
    "timestamp": "0:13",
-   "quote": "I remain long that gas here... I'm still in in accumulation mode."
+   "quote": "I remain long that gas here... I'm still in in accumulation mode.",
+   "clarity": "vague",
+   "clarity_reason": "Long and accumulating but 'let's see what happens'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -396,7 +414,10 @@
    "reason": "Financials and equal-weight S&P beaten down and due for a bounce; bought as a swing trade.",
    "conviction": "medium",
    "timestamp": "0:07",
-   "quote": "I bought Bank of America yesterday as a swing trade."
+   "quote": "I bought Bank of America yesterday as a swing trade.",
+   "clarity": "clear",
+   "clarity_reason": "Bought as a swing trade; beaten-down financials due for a bounce",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -433,7 +454,13 @@
    "reason": "Dropping on Toshiba ramping storage supply; gap fill and ascending trend line at ~800 for a day-trade bounce.",
    "conviction": "low",
    "timestamp": "0:19",
-   "quote": "I love this $800 level if it gets there today."
+   "quote": "I love this $800 level if it gets there today.",
+   "clarity": "clear",
+   "clarity_reason": "Loves the $800 gap-fill level for a bounce if hit today",
+   "trigger": {
+    "level": 800,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -470,7 +497,10 @@
    "reason": "Same storage-supply drop; gap fill around 411 as the level.",
    "conviction": "low",
    "timestamp": "0:19",
-   "quote": "WDC, same sort of drop ... probably gap fill around 411"
+   "quote": "WDC, same sort of drop ... probably gap fill around 411",
+   "clarity": "vague",
+   "clarity_reason": "'Probably gap fill around 411 potentially'; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",

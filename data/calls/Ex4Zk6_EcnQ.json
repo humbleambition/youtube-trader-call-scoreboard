@@ -1,0 +1,139 @@
+{
+ "video_id": "Ex4Zk6_EcnQ",
+ "channel": "tastylive",
+ "title": "The Spooky New Nasdaq Channel He Just Discovered",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "Election week",
+   "view": "Monday trades, Tuesday is election day with traders sitting on hands; by the end of next week a lot of smoke clears."
+  },
+  {
+   "theme": "Stock-bond correlation",
+   "view": "Stocks and bonds have been inversely correlated in October, but he thinks being short both could work."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 28000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     28000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A break of the ~28,000 channel line would be an important new price failure.",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New lower channel parallel to the 2023-2025 channel; NQ cutting below the dashed line, next major support about 3% away near 28,000.",
+   "conviction": "medium",
+   "timestamp": "2:02",
+   "quote": "That's it. Short the spider. Short the NQ if you want.",
+   "clarity": "clear",
+   "clarity_reason": "Says short the NQ; next support ~3% lower near 28,000",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 736,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Expects a fall to the 736 measured move, a rally back to the neckline after the election, then a bigger plunge.",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Small 4-5 week head and shoulders top breaking down; measured move ~736 on SPY aligns with a channel midline; shrinking bull-market phases.",
+   "conviction": "medium",
+   "timestamp": "5:00",
+   "quote": "So a interesting trade on this would be to be short the S&P with an eye toward that level um as a target.",
+   "clarity": "clear",
+   "clarity_reason": "Short the S&P with the 736 SPY measured move as target",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "IEF",
+   "instrument_quoted": "IEF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Strong rally since Oct 7 into heavy overhead supply, forming a right triangle he expects to roll over.",
+   "conviction": "low",
+   "timestamp": "6:06",
+   "quote": "The other thing, which is really speculative, is the notion that bonds could actually fall, too.",
+   "clarity": "vague",
+   "clarity_reason": "Self-described 'really speculative', bonds 'could' fall",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded Friday intraday before Monday and Tuesday election day (Nov 3) -> Oct 30, 2026. IEF kept as its own ticker (bond ETF, bearish bonds = yields up)."
+}

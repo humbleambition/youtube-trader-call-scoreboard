@@ -1,0 +1,68 @@
+{
+ "video_id": "53d2rlwDWyU",
+ "channel": "tastylive",
+ "title": "Noel Smith's Gut and His Math Completely Disagree Right Now",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Noel Smith (guest, Convex Asset Management)",
+ "macro_themes": [
+  {
+   "theme": "Correlation spike",
+   "view": "Implied correlation (COR1M) jumped ~140% in a day, signalling a risk-off posture as funds sell index exposure."
+  },
+  {
+   "theme": "Gut vs math",
+   "view": "His gut says a deleveraging bounce and a rally into year-end; his volatility-clustering signals say reduce risk."
+  },
+  {
+   "theme": "Cross-asset calm",
+   "view": "Gold, oil and bond volatility did not confirm the equity shock, so he does not see the end being nigh."
+  },
+  {
+   "theme": "Rates uncertainty",
+   "view": "December hike odds near 66% are close to a coin flip after a strong jobs report."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX / Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Forced liquidation by pods/hedge funds tends to be short-lived and a buying opportunity, but realized vol is in a rare percentile; Monday-Tuesday and CPI/Nvidia/VIX expiry are the tells.",
+   "conviction": "medium",
+   "timestamp": "3:40",
+   "quote": "My gut is we bounce. ... My mathematical signals say that realized volatility has increased into um you know a percentile that's pretty rare."
+  }
+ ],
+ "notes": "Recorded Friday the day after the Nasdaq's worst session since March 2020 (Thursday) with the jobs report out that morning = Fri Nov 6 (approx_date Nov 9). He holds one long and one flat strategy; reduced TLT call spreads."
+}

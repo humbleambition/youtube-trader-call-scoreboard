@@ -1,0 +1,399 @@
+{
+ "video_id": "hXW9nDNcng0",
+ "channel": "Verified Investing",
+ "title": "Election Day Triggers Fear Among Investors As Oil Bounces On New Iran Strikes, Key Trades & Data",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Pro Trader Firepower team: Gareth Soloway, Drew, Lawton, Jake, Nick (hosts Nick Valdez, Tabby Pierce)",
+ "macro_themes": [
+  {
+   "theme": "Election day",
+   "view": "Gareth expects deadlock, which markets historically accept and rise on; uncertainty is the main worry."
+  },
+  {
+   "theme": "Iran and oil",
+   "view": "New US strikes gave oil only a small bounce inside a wedge; a Qatar proposal and China's involvement in talks sent oil to $94 and S&P futures higher during the show."
+  },
+  {
+   "theme": "Data and the Fed",
+   "view": "Factory orders and JOLTS forecast slightly better, raising the question of a December Fed hike."
+  },
+  {
+   "theme": "Earnings reactions",
+   "view": "Apple and Palantir double-beat but sold off on guidance and valuation; AMD after the bell is the next big AI/semis catalyst."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / S&P futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Likely deadlock outcome is historically received well; selling was AI and election-uncertainty driven.",
+   "conviction": "low",
+   "timestamp": "2:55",
+   "quote": "anytime historically we have deadlock, which is likely the outcome, the markets have actually kind of said, \"Okay, that's fine.\" And we'll go up.",
+   "clarity": "clear",
+   "clarity_reason": "Expects deadlock outcome and markets going up",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil",
+   "price_at_call": 94,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     94
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "upside break targets north of $120; downside break on a deal targets $70s",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oil is holding inside a wedge; it bounced off the lower wedge line after dropping to $94 on deal headlines, and the break direction decides the move.",
+   "conviction": "low",
+   "timestamp": "3:30",
+   "quote": "we're watching to see which way oil will break out. Is it going to break out to the upside and go to some of Drew's targets of north of $120"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     504,
+     495
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if selling returns to the 504-495 zone, expect a bounce",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "504 July low pivot and the rising 50-week MA at 495 form solid support after five red weekly candles.",
+   "conviction": "medium",
+   "timestamp": "7:00",
+   "quote": "504 to 495 range is likely going to be some very solid support for an initial plunge down... We likely are going to be due for a near to medium-term bounce",
+   "clarity": "clear",
+   "clarity_reason": "Bounce expected if selling reaches 504-495",
+   "trigger": {
+    "level": 504,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": 325.06,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     317.21,
+     314.9
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if AAPL comes back to 317",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Post-earnings drop hit the 4% expected move; 317.21 is a resistance-turned-support pivot with a gap at 314.90 below.",
+   "conviction": "medium",
+   "timestamp": "12:40",
+   "quote": "Should we come back to this 317, I would expect price to bounce there.",
+   "clarity": "clear",
+   "clarity_reason": "Expects bounce at 317",
+   "trigger": {
+    "level": 317,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMAT",
+   "instrument_quoted": "AMAT",
+   "price_at_call": 392,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     356,
+     347
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if selling continues into 347-356",
+   "action": "buy",
+   "entry": 356,
+   "stop": null,
+   "method": "technical",
+   "reason": "Trend line from Jan 23 2025 near 347 and a large gap at 356 form a support zone where he would buy.",
+   "conviction": "medium",
+   "timestamp": "20:30",
+   "quote": "If we continue to sell, I'm looking at this support zone here as a buyer... I'd expect some ample support for AMAT to step in here.",
+   "clarity": "clear",
+   "clarity_reason": "Buyer if selling reaches 356-347 support",
+   "trigger": {
+    "level": 356,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMCI",
+   "instrument_quoted": "SMCI",
+   "price_at_call": 33.44,
+   "short_term": {
+    "bias": "bearish",
+    "target": 29.34,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     29.34,
+     29,
+     28.17
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "bounce expected if selling reaches the 29.34-28.17 support cradle",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Close at 33.44 signalled lower near-term after bearish consolidation; stacked gap fill, pivot, 78.6% fib and trend line near 28-29 should cradle a bounce.",
+   "conviction": "medium",
+   "timestamp": "17:40",
+   "quote": "That close was the signal that price action's likely going to go lower in the near term. Could that catalyst be earnings this afternoon? It very well could be.",
+   "clarity": "clear",
+   "clarity_reason": "Close signals lower near term",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     393.36,
+     355.25
+    ],
+    "resistance": [
+     566.42
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Levels into earnings after the bell: pre-sell-off level as resistance, May earnings gap fill and a pivot low as supports.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "Those are the levels that I'll be watching going into earnings on AMD."
+  },
+  {
+   "group": "stocks",
+   "ticker": "ORCL",
+   "instrument_quoted": "ORCL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     112,
+     113
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Long descending trend line from 2023 near $112-113 produced a bounce before; still slated for $8+ earnings power.",
+   "conviction": "medium",
+   "timestamp": "23:20",
+   "quote": "So, this one to me looks like a good as a swing trade.",
+   "clarity": "vague",
+   "clarity_reason": "Looks good as a swing trade; no short-term direction",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "ADA",
+   "instrument_quoted": "Cardano (ADA)",
+   "price_at_call": 0.19,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Falling wedge on the daily breaks up about 68% of the time.",
+   "conviction": "low",
+   "timestamp": "16:20",
+   "quote": "more often than not, you are going to be rewarded for taking this trade.",
+   "clarity": "vague",
+   "clarity_reason": "Pattern odds, no time frame",
+   "trigger": null
+  }
+ ],
+ "notes": "Election day today -> Tue Nov 3, pre-open show. Palantir support levels (164.64, 156.24; price 167.11) and BTC 75,000 support were given without a directional view, so not recorded. Gold/silver lower noted only in the briefing."
+}

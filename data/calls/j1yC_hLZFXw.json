@@ -1,0 +1,56 @@
+{
+ "video_id": "j1yC_hLZFXw",
+ "channel": "tastylive",
+ "title": "The CoreWeave Put Seller Willing to Catch the Falling Knife",
+ "video_date": "2026-10-26",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "tastylive Signal vs. Noise host",
+ "macro_themes": [
+  {
+   "theme": "Neo-cloud financing stress",
+   "view": "CoreWeave demand grows fast but interest costs, ~15% bond yields and high-50s% implied default risk keep the financing question unresolved."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV shares / Sep 2027 55 puts",
+   "price_at_call": 54.24,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     38.28
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Put sellers at the 55 strike profit if CRWV is at or above 55 next September; effective entry ~38.28 if assigned.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Bid-side selling of Sep 2027 55 puts with rising open interest suggests traders willing to own CoreWeave in the high 30s, but the host won't call it bullish given the financing problem.",
+   "conviction": "low",
+   "timestamp": "3:55",
+   "quote": "are we just reaching for a bullish conclusion here in a stock that's fallen so far when the actual underlying financing problem has yet to be resolved?"
+  }
+ ],
+ "notes": "Date from 'here on this Monday' (Oct 26); Friday close 54.24. Host presents the flow without committing to a direction."
+}

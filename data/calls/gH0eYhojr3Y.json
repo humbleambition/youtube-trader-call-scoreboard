@@ -1,0 +1,260 @@
+{
+ "video_id": "gH0eYhojr3Y",
+ "channel": "Arete Trading",
+ "title": "Tech Is Crashing. Here’s What’s Really Happening!",
+ "video_date": "2026-11-02",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "AI capex financing fears",
+   "view": "Anthropic's amended S-1 (slowing growth, rising compute costs, ~$1T capex commitments) and Oracle's bond plus equity raise raise doubts that AI spending can be financed at investment grade."
+  },
+  {
+   "theme": "Systematic selling",
+   "view": "SPX closing below its 100-day and the 7554 CTA trigger, and semis breaking the 200-day and a put wall, bring systematic sellers; breadth is not yet at an oversold extreme."
+  },
+  {
+   "theme": "Rotation to value",
+   "view": "Value names trading near book value (homebuilders, regionals) are working while mags and semis slide; use trailing stops because value vs growth is near past turning extremes."
+  },
+  {
+   "theme": "Catalysts",
+   "view": "Getting midterms behind us, an Iran deal with falling oil, or good AMD earnings could stop the slide."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7554,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7554
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPX reversed to close at the low below the 100-day MA and below the 7554 CTA sell trigger, so systematic sellers add pressure.",
+   "conviction": "medium",
+   "timestamp": "0:40",
+   "quote": "7554 on the SPX is a CTA sell trigger level and we did close below it which means that we also going to have pressure from this level",
+   "clarity": "clear",
+   "clarity_reason": "Close below 7554 CTA sell trigger means systematic selling pressure ahead",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nasdaq reversed off Friday's high; mags and semis are breaking down and he sees no turnaround soon, with macro and technicals a mess.",
+   "conviction": "medium",
+   "timestamp": "8:20",
+   "quote": "So, I don't know that there's a turnaround here anytime soon for that.",
+   "clarity": "vague",
+   "clarity_reason": "'I don't know that there's a turnaround' about the mags, not a direct Nasdaq call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "semiconductor ETF",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     460
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Semis broke below the 200-day MA and sliced through the new 460 put wall; he won't buy below the 200-day.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "semiconductors are below it and we have a new put wall at 460 and we went through that like butter today",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of semis slicing through 460 put wall today; no forecast",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 355,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "if AMD guides in line or down like Intel at earnings tomorrow night",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bought 450 and 500 puts into earnings; an unfilled gap below and a bad guide would mean a bloodbath to 350-360.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "if they guide in line or down similar to what Intel did, I think this thing's going to get absolutely destroyed. I think you're coming down to the 350 360 level",
+   "clarity": "vague",
+   "clarity_reason": "Downside conditional on the earnings guide, no price level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Beat on every metric and raised guidance 5%, which might help software, but after hours it isn't setting up and he holds a short.",
+   "conviction": "low",
+   "timestamp": "12:30",
+   "quote": "this might be something that helps software tomorrow... I currently have a a short position on because I don't really trust anything"
+  },
+  {
+   "group": "stocks",
+   "ticker": "NBIS",
+   "instrument_quoted": "NBIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Neoclouds are 'dumpster fires' blowing up on earnings and breaking key levels with no sign of a hold.",
+   "conviction": "medium",
+   "timestamp": "19:40",
+   "quote": "NBIS absolutely torched today, and they're breaking key levels... they're not showing signs yet of any kind of hold",
+   "clarity": "vague",
+   "clarity_reason": "Describes today's breakdown and no hold yet; no explicit forward call",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: host refers to 'the top of the Friday bar' as the prior session with midterms still ahead and AMD earnings 'tomorrow night' -> Mon Nov 2 (weekday implied, not said). Value longs (LEN, KBH, NVR, DPST) mentioned as working trades, not recorded as calls. Transcript ends mid-sentence."
+}

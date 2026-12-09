@@ -1,0 +1,220 @@
+{
+ "video_id": "VYg1Zy-EdJ8",
+ "channel": "The Traveling Trader",
+ "title": "🚨 FED Decision! Live Trading FOMC",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Z (The Traveling Trader)",
+ "macro_themes": [
+  {
+   "theme": "Fed holds, December hike live",
+   "view": "The Fed held at 3.75-4% in a 10-2 vote; he thinks hiking last time and holding now after hot CPI/PPI makes no sense."
+  },
+  {
+   "theme": "Warsh FOMC sell-offs",
+   "view": "The market has sold off hard on each of Warsh's three prior press conferences; fewer meetings from 2027 adds ambiguity markets dislike."
+  },
+  {
+   "theme": "Bullish after midterms",
+   "view": "Short term choppy and liquidity below, but bullish over the next 6-12 months after the midterms."
+  },
+  {
+   "theme": "Neocloud capitulation",
+   "view": "Record CoreWeave volume and a lower low on terrible news suggest neoclouds have bottomed."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "NQ futures / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If QQQ/SPY lose yesterday's close, likely down for the next couple of days",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Previous FOMC lows on QQQ/SPY untaken (liquidity below), bearish SMT divergence between NQ and ES, and Warsh pressers have sold off; shorted NQ after a 3-minute FVG retest targeting the 4-hour FVG.",
+   "conviction": "medium",
+   "timestamp": "0:18",
+   "quote": "there is still liquidity below, in my opinion. And we now also have bearish divergence at the top between NQ and ES. And I really think that we can give most of this up.",
+   "clarity": "clear",
+   "clarity_reason": "Short NQ; 'I really think' the market can give most of today's move up. Said for the session.",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "ES futures / SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Holding index puts as hedges; expects a drift toward yesterday's lows with equal lows on ES as a target.",
+   "conviction": "medium",
+   "timestamp": "0:12",
+   "quote": "But, for the day, I'm not bullish. I do think that yesterday's low is a possibility. I still have hedges open.",
+   "clarity": "vague",
+   "clarity_reason": "'Not bullish for the day', but yesterday's low is only 'a possibility'.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRNA",
+   "instrument_quoted": "MRNA",
+   "price_at_call": 222.5,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Price at the 2022 high with a daily fair value gap, little volume above and equal lows below; weak fundamentals (negative earnings, collapsing revenue).",
+   "conviction": "low",
+   "timestamp": "0:19",
+   "quote": "there is an interesting short set up that I'm eyeing here. And it's Moderna. Not for today, but a multi-day set up.",
+   "clarity": "vague",
+   "clarity_reason": "A short setup he is only 'eyeing', with no entry committed.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     64
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Wants a reclaim/close above the 64 level",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Record volume with a lower low on the worst possible neocloud news looks like capitulation; three gap-up soldiers; a close above the 64 post-IPO high and order block would shift structure.",
+   "conviction": "medium",
+   "timestamp": "1:39",
+   "quote": "So, to me Coreweave looks super bullish here.",
+   "clarity": "vague",
+   "clarity_reason": "'Super bullish' on a bottom call with no horizon given; tied to a close above 64.",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "HOOD",
+   "instrument_quoted": "HOOD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Adjusted EPS beat once a one-time venture loss is removed and prediction markets are now bigger than crypto, though the higher-timeframe chart is not bullish.",
+   "conviction": "low",
+   "timestamp": "0:21",
+   "quote": "No, Hood does not look bullish on the larger time frame. Do I think Hood is a long-term buy? Yeah"
+  }
+ ],
+ "notes": "FOMC day live stream; a panelist says the midterms are 'in 6 days' (Nov 3) and GDP is due tomorrow, so dated Wed Oct 28, 2026. Host booked ~$3,100 on an NQ short. Google/Microsoft earnings: expects beats but no trade."
+}

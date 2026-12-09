@@ -1,0 +1,532 @@
+{
+ "video_id": "dC_t-w2OW1I",
+ "channel": "Verified Investing",
+ "title": "Bear Flag On Yields Signals Recession Risk, Fed Decision, Major Trade Levels, Gold, Silver, Bitcoin",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Fed Oct 28 hold",
+   "view": "No change is ~90% priced; guidance at Warsh's press conference is key, he needs to sound hawkish, and a December hike is favored."
+  },
+  {
+   "theme": "Bond yields bear flag",
+   "view": "10-year yield shows a bear flag / possible head and shoulders; any Fed pop in yields should be short-lived, with yields lower over the next month as the economy feels the toll of inflation."
+  },
+  {
+   "theme": "Earnings carry the bull case",
+   "view": "Good earnings (SK Hynix) keep the S&P 8,000 bull case intact despite higher oil on Houthi strikes."
+  },
+  {
+   "theme": "Oil wedge",
+   "view": "Crude is coiling in a wedge; a big move is coming and he will follow the breakout direction."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P futures",
+   "price_at_call": 7722,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7756,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7756,
+     7820
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off major support Friday; futures up premarket on SK Hynix earnings, first target the 7756 gap fill, then 7820.",
+   "conviction": "medium",
+   "timestamp": "2:02",
+   "quote": "the markets are looking to open up just a little bit ahead of that rate decision with a key gap fill or test of the move at 7756",
+   "clarity": "clear",
+   "clarity_reason": "Expects open higher to test the 7756 gap fill today",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Yields may push up a little on a hawkish Warsh, but likely short-lived.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down move followed by sideways chop forms a bear flag / possible head and shoulders; economy feeling the toll of inflation.",
+   "conviction": "medium",
+   "timestamp": "5:05",
+   "quote": "my guess is it'll be short-lived, and ultimately the pattern formation is telling us we are likely headed lower"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Trade the wedge breakout direction, up or down.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Wedge nearing its apex; big move coming either way.",
+   "conviction": "low",
+   "timestamp": "6:58",
+   "quote": "we know a big move's coming here in oil. The question is, is it to the upside or the downside?"
+  },
+  {
+   "group": "stocks",
+   "ticker": "SK Hynix",
+   "instrument_quoted": "SK Hynix (quoted ~162/169, units unclear)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     162,
+     169
+    ],
+    "invalidation": null
+   },
+   "condition": "Day trade short if it touches 162, secondarily 169.",
+   "action": "short",
+   "entry": 162,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gap up of 7-8% on earnings after a sharp fall; fade into resistance intraday.",
+   "conviction": "low",
+   "timestamp": "8:40",
+   "quote": "We're now getting a gap up, which is the level that I will be looking for as a potential day trade short today. Maybe if it touches 162",
+   "clarity": "unverifiable",
+   "clarity_reason": "Quoted levels 162/169 in unclear units; cannot map to instrument",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ENPH",
+   "instrument_quoted": "ENPH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     22.5
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Day trade long if it flushes to ~22.50 (COVID low).",
+   "action": "buy",
+   "entry": 22.5,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 20% on earnings to multi-year lows; 22.50 COVID low on the weekly is support for an intraday bounce.",
+   "conviction": "low",
+   "timestamp": "10:40",
+   "quote": "right around 2250, this level looks to me to be a potential day trade... I like this as a day trade intraday if it flushes here",
+   "clarity": "clear",
+   "clarity_reason": "Day-trade long on a flush to ~22.50",
+   "trigger": {
+    "level": 22.5,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     579
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Swing long only if it falls to the ~579 gap fill.",
+   "action": "watch",
+   "entry": 579,
+   "stop": null,
+   "method": "technical",
+   "reason": "Unfilled gap below; swing-long level at 579.",
+   "conviction": "low",
+   "timestamp": "13:20",
+   "quote": "579 folks, I would think about a swing trade long on STX"
+  },
+  {
+   "group": "stocks",
+   "ticker": "VRT",
+   "instrument_quoted": "VRT",
+   "price_at_call": 245,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     258
+    ],
+    "invalidation": null
+   },
+   "condition": "Day trade short near 258 (former gap fill / pivot highs).",
+   "action": "short",
+   "entry": 258,
+   "stop": null,
+   "method": "technical",
+   "reason": "Huge pop from 210 to 245; 258 is former gap-fill pivot high resistance for an intraday fade only.",
+   "conviction": "low",
+   "timestamp": "14:05",
+   "quote": "There's an easy level here at around 258... That would be a level I would consider to short VRT today only as a day trade.",
+   "clarity": "clear",
+   "clarity_reason": "Day-trade short near 258",
+   "trigger": {
+    "level": 258,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "GEV",
+   "instrument_quoted": "GEV",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     720,
+     680,
+     670
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Swing buy only in the 720-670 zone.",
+   "action": "watch",
+   "entry": 700,
+   "stop": null,
+   "method": "technical",
+   "reason": "Stock pounded; big support zone 720-670 for a swing long.",
+   "conviction": "low",
+   "timestamp": "15:00",
+   "quote": "if we get down to 720 to 680 670, that would be my swing trade level"
+  },
+  {
+   "group": "stocks",
+   "ticker": "ORCL",
+   "instrument_quoted": "ORCL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 168,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 168,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     168
+    ],
+    "invalidation": null
+   },
+   "condition": "If the descending trendline breakout continues.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Closed above a descending trendline; possible breakout for a multi-day/week hold back to the 168 pivot high.",
+   "conviction": "medium",
+   "timestamp": "15:25",
+   "quote": "this could be a beautiful descending trendline breakout for a multi-day or week hold with potential upside maybe back to this high pivot at $168",
+   "clarity": "vague",
+   "clarity_reason": "Could be a breakout if it continues",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     305
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Buy as a swing only if it flushes on earnings to just below 305.",
+   "action": "watch",
+   "entry": 305,
+   "stop": null,
+   "method": "technical",
+   "reason": "Big gap fill and sideways consolidation near 305 on a high-quality name.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "if it does, I will look to buy this as a swing trade just below 305"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "V-shaped recovery (bullish) vs bear flag (bearish) undecided.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced off key pivot support; too few candles to tell V-recovery from bear flag.",
+   "conviction": "low",
+   "timestamp": "16:40",
+   "quote": "We don't know yet. We only have a couple candles here on the chart"
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": 50,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If a daily close below the bottoming-tail low negates it, straight down to $50 or lower.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Silver struggles but printed a short-term bottoming tail; losing it opens $50.",
+   "conviction": "medium",
+   "timestamp": "17:05",
+   "quote": "If that happens, I think you're going straight down to 50 bucks or lower."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 75500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     81000
+    ],
+    "invalidation": 81000
+   },
+   "condition": "Bulls need a daily close back above 81,000.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke below key 81,000 and is failing to reclaim it.",
+   "conviction": "medium",
+   "timestamp": "18:00",
+   "quote": "If that can't happen, my bias remains negative on Bitcoin down to 75,500.",
+   "clarity": "clear",
+   "clarity_reason": "Bias negative to 75,500 unless 81k reclaimed",
+   "trigger": null
+  }
+ ],
+ "notes": "Date from 'today is the big day, the FOMC rate decision' (Wed Oct 28). SK Hynix levels 162/169 in unclear units. Enphase level '2250' read as $22.50."
+}

@@ -1,0 +1,657 @@
+{
+ "video_id": "sX0yLQJqsAw",
+ "channel": "HJTrades",
+ "title": "THE MARKET WILL BE MAKING A BIG MOVE THIS WEEK!",
+ "video_date": "2026-11-08",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "HJTrades",
+ "macro_themes": [
+  {
+   "theme": "Capitulation week",
+   "view": "Thursday's -6.5% Nasdaq day with a ~70% VIX spike looks like forced-selling capitulation, typical near lows."
+  },
+  {
+   "theme": "Dead cat bounce",
+   "view": "Expect a 1-2 week bounce into QQQ's 200-day; risk-off until a weekly close back above it, possibly then a retest to new lows."
+  },
+  {
+   "theme": "Midterm seasonality",
+   "view": "21 of 21 midterm years since 1942 were positive afterward, arguing against a 2022-style bear market."
+  },
+  {
+   "theme": "Quantum and nuclear",
+   "view": "Beaten-down quantum and nuclear stocks (down 80-90%) are starting to see buyers."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 656,
+   "short_term": {
+    "bias": "bullish",
+    "target": 680,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     647.12,
+     637.01
+    ],
+    "resistance": [
+     661.14,
+     680
+    ],
+    "invalidation": null
+   },
+   "condition": "Dead cat bounce until a weekly close back above the 200-day; if it rejects at the 200-day, expects a new low around 570-590 over 2-4 weeks.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily RSI hit 26.86 and VIX spiked ~70%; six of six times in 10 years this marked a bottom that day or next before a 6-16% bounce; every 200-day loss retested it within ~2 weeks (by 11/20).",
+   "conviction": "high",
+   "timestamp": "0:45",
+   "quote": "if QQQ is going to get this rebound into the 200-day moving average... over these next 1 to 2 weeks, which I'm thinking is going to happen this week",
+   "clarity": "clear",
+   "clarity_reason": "Thinks the rebound into the 200-day happens this week",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     732.71,
+     729
+    ],
+    "resistance": [
+     742.21,
+     745.53,
+     750.36,
+     758.79
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY sitting just above its 200-day; may hold there or tag it while QQQ diverges.",
+   "conviction": "low",
+   "timestamp": "16:50",
+   "quote": "I really don't know what you're going to do. All right, but I I have a feeling we are going to bounce off these areas.",
+   "clarity": "vague",
+   "clarity_reason": "\"I really don't know\"; only \"a feeling\" of a bounce",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "IWM failed at the 200-day and weekly 21 EMA; last such failure led to a lower low and a month of selling.",
+   "conviction": "low",
+   "timestamp": "18:00",
+   "quote": "I wouldn't be too eager to be looking at longs on IWM until it can prove itself",
+   "clarity": "vague",
+   "clarity_reason": "Advice not to go long yet; no forecast stated",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "VIX weekly RSI ~67 after a ~70% intraday spike; since 1990 this has usually cooled off within the next week.",
+   "conviction": "medium",
+   "timestamp": "18:30",
+   "quote": "That has not cooled off yet. That's likely going to be happening this week.",
+   "clarity": "clear",
+   "clarity_reason": "VIX cool-off likely this week",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 365,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     355.38
+    ],
+    "invalidation": null
+   },
+   "condition": "If AAPL takes out 355.38, targets 365-375.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Doji sweeping highs after earnings; money may rotate out of the safety trade, but he expects new highs on a break.",
+   "conviction": "low",
+   "timestamp": "23:45",
+   "quote": "If you do take out 35538 target 365 through 75. That's what I think is coming next.",
+   "clarity": "clear",
+   "clarity_reason": "Take out 355.38 targets 365-375",
+   "trigger": {
+    "level": 355.38,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 555.45,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     517.78,
+     504.96,
+     486
+    ],
+    "resistance": [
+     541.29,
+     555.45,
+     568.03
+    ],
+    "invalidation": null
+   },
+   "condition": "If the rest of big tech pushes higher.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Still just under all-time highs; expected to make new highs if QQQ bounces.",
+   "conviction": "low",
+   "timestamp": "25:15",
+   "quote": "If everything else is going to be pushing, I'm assuming Microsoft is going to be making these new all-time highs.",
+   "clarity": "vague",
+   "clarity_reason": "New highs only \"if everything else is pushing\"; no level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 273.23,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     255.36,
+     244.3
+    ],
+    "resistance": [
+     265.34,
+     273.23,
+     287.2
+    ],
+    "invalidation": null
+   },
+   "condition": "If QQQ is pushing next week.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Back above daily 21 EMA and 200 EMA, holding up better than other Mag 7; dips to 244 likely bought.",
+   "conviction": "medium",
+   "timestamp": "25:45",
+   "quote": "I'm pretty sure it's going to keep showing that strength next week if QQQ is going to be pushing.",
+   "clarity": "vague",
+   "clarity_reason": "Strength next week only \"if QQQ is pushing\"; no level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 186.64,
+   "short_term": {
+    "bias": "bullish",
+    "target": 205,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     181
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If QQQ pushes into its 200-day.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Cheapest valuation since 2019, at the 0.786 fib, five red weeks; last time it rebounded 11.5% the next week.",
+   "conviction": "medium",
+   "timestamp": "28:45",
+   "quote": "if QQQ is going to push that 200 day, I'm assuming Nvidia is going to be getting that move... 205 215",
+   "clarity": "vague",
+   "clarity_reason": "Move to 205-215 only if QQQ pushes its 200-day; no NVDA level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "META",
+   "instrument_quoted": "META",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 691.52,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     643.09,
+     691.52
+    ],
+    "invalidation": null
+   },
+   "condition": "If META pushes above 643.09 while QQQ is pushing.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Basing at the 200-day with a bullish daily RSI divergence.",
+   "conviction": "medium",
+   "timestamp": "29:30",
+   "quote": "if you can push above 64309 and QQQ's pushing at that point, I'm assuming you get more of a pop and we are going to be revisiting this 690 area",
+   "clarity": "clear",
+   "clarity_reason": "Above 643.09 (with QQQ pushing) revisits 690",
+   "trigger": {
+    "level": 643.09,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOG",
+   "instrument_quoted": "GOOG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 305,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     294.4,
+     305,
+     315
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 294.40 targeting 305.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Weekly RSI oversold condition that since inception was followed by at least a 10.8% move within two weeks.",
+   "conviction": "medium",
+   "timestamp": "30:45",
+   "quote": "I'm looking for this really a 10 to 15 percent move back up into 305 to 315... by this next Friday",
+   "clarity": "clear",
+   "clarity_reason": "Looking for 305-315 by next Friday",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "JNJ",
+   "instrument_quoted": "JNJ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     281.07
+    ],
+    "invalidation": null
+   },
+   "condition": "Breakout over 281.07.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Basing at all-time highs after sweeping highs twice, similar to LLY before its breakout.",
+   "conviction": "low",
+   "timestamp": "32:00",
+   "quote": "I'm really liking what's going on... I'm looking for a breakout over 281 07",
+   "clarity": "vague",
+   "clarity_reason": "Looking for a breakout over 281.07; watch level, no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TGT",
+   "instrument_quoted": "TGT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 166.49,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     160.8,
+     166.49,
+     170.75,
+     181.86
+    ],
+    "invalidation": null
+   },
+   "condition": "Take out 160.80.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Trending higher all year regardless of market, basing near highs.",
+   "conviction": "low",
+   "timestamp": "33:00",
+   "quote": "I will not be surprised to see target start pushing up here.",
+   "clarity": "vague",
+   "clarity_reason": "\"Will not be surprised\" to see it push; hedged",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "DELL",
+   "instrument_quoted": "DELL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the bounce gets going.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 47%, basing at the 200-day with extreme daily RSI; may retest where it broke down.",
+   "conviction": "low",
+   "timestamp": "34:45",
+   "quote": "I won't be surprised to see that continue early next week and then maybe start pushing up by end of week.",
+   "clarity": "vague",
+   "clarity_reason": "\"Won't be surprised\", only if the bounce gets going",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "IONQ",
+   "instrument_quoted": "INQ (IonQ)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 41,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     25.89
+    ],
+    "resistance": [
+     33.31,
+     41
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 33.31, next stop the 200-day near 41.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Quantum basket waking up; post-earnings 23% day, bullish divergence, swept 25.89 low.",
+   "conviction": "medium",
+   "timestamp": "37:00",
+   "quote": "This honestly doesn't look bad above 3331. We're not going to have anything until this 200-day moving average up at 41 bucks."
+  },
+  {
+   "group": "stocks",
+   "ticker": "RGTI",
+   "instrument_quoted": "RGTI",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 14.41,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     12.53,
+     14.41,
+     17
+    ],
+    "invalidation": null
+   },
+   "condition": "Get over 12.53, next stop 14.41 then 200-day near 17.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Basing three weeks after breakdown, swept lows and recovered; possible failed breakdown.",
+   "conviction": "low",
+   "timestamp": "38:00",
+   "quote": "Get over 1253 next stop is going to be 1441 and then you have that 200 day moving average up near 17 bucks."
+  }
+ ],
+ "notes": "Host ends with \"have a lovely rest of your Sunday night\"; Sunday Nov 8, 2026. QQQ price at call estimated (~656) from his statement that 687 is ~31 points above current. CPI Tuesday, PPI Friday. \"INQ\" taken to be IonQ (IONQ). INFQ, QBTS, QUBT, OKLO and other nuclear names mentioned as weaker setups and not recorded."
+}

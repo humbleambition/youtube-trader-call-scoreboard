@@ -1,0 +1,234 @@
+{
+ "video_id": "1TWtHyyw2Jg",
+ "channel": "StockedUp",
+ "title": "Get Ready For Tomorrow: A Huge Week For Nvidia",
+ "video_date": "2026-11-15",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Mike and co-host)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia turmoil",
+   "view": "Petition to reinstate Jensen, Rubio/Bessent pressure and tighter China chip export rules loom ahead of Tuesday earnings."
+  },
+  {
+   "theme": "Inflation and bonds",
+   "view": "Middle East energy disruption keeps inflation sticky, pushing long-term yields up."
+  },
+  {
+   "theme": "Seasonality",
+   "view": "S&P has gained in 27 of 31 years across the 15 trading days around Black Friday."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 730,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     744,
+     730,
+     728
+    ],
+    "resistance": [
+     755,
+     755.5,
+     762.5,
+     763
+    ],
+    "invalidation": null
+   },
+   "condition": "If SPY breaks 744, expect a run to the 730-728 recent low; reclaiming 755-755.5 would flip it bullish",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Triple top at 762.50-763 Wed-Fri and Friday broke the post-midterm uptrend; 755 old support now resistance.",
+   "conviction": "medium",
+   "timestamp": "0:07",
+   "quote": "If we see 744 break to the downside I would not be surprised if spy tried to run back down to its recent low",
+   "clarity": "clear",
+   "clarity_reason": "SPY break of 744 opens run to 730-728",
+   "trigger": {
+    "level": 744,
+    "side": "below"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Sticky inflation from the Middle East energy disruption and the Dec 9 rate decision should keep long bonds selling off; broader downtrend supports it.",
+   "conviction": "medium",
+   "timestamp": "0:12",
+   "quote": "I would not be surprised if TLT continued down in the short term.",
+   "clarity": "clear",
+   "clarity_reason": "expects TLT to keep falling in the short term",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "PLTR",
+   "instrument_quoted": "PLTR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 140,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     180,
+     185
+    ],
+    "invalidation": 185
+   },
+   "condition": "Short a pop as long as PLTR stays under 180-185",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke under uptrend support; expect a further technical break to fill the gap down to 130-140.",
+   "conviction": "medium",
+   "timestamp": "0:13",
+   "quote": "as long as we see it stay under 180 to 185... for a gap fill down to around 130 to 140"
+  },
+  {
+   "group": "stocks",
+   "ticker": "VG",
+   "instrument_quoted": "VG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     11
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Middle East conflict benefits US LNG exporters; stock bouncing off ~$11 support after a stagnant few months.",
+   "conviction": "low",
+   "timestamp": "0:14",
+   "quote": "it is bouncing off that support area around $11 per share, too, which is great to see."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     520,
+     500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If AMD breaks below Friday's ~520 low, expect a run to 500 or lower",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Overextended recovery broke its clear uptrend with an 8% drop Friday.",
+   "conviction": "medium",
+   "timestamp": "0:16",
+   "quote": "AMD break below its lows from Friday around 520, I would not be surprised if we saw it run down to 500",
+   "clarity": "clear",
+   "clarity_reason": "break below 520 opens run to 500",
+   "trigger": {
+    "level": 520,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Host says \"Today on Sunday morning\", with Nvidia earnings Tuesday and the Anthropic IPO Thursday Nov 19, so Sunday Nov 15, 2026. PLTR target given as a 130-140 range (140 recorded). XLE mentioned only as on radar; UAL $910k call flow is a flow report, not recorded."
+}

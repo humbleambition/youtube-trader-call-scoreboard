@@ -1,0 +1,109 @@
+{
+ "video_id": "lx__ZuHIcKA",
+ "channel": "tastylive",
+ "title": "Yesterday Was the Most Negative Positioning on Record and He's Bullish",
+ "video_date": "2026-11-19",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Brent Kochuba (SpotGamma) with Jermal Chandler",
+ "macro_themes": [
+  {
+   "theme": "Record negative gamma",
+   "view": "Yesterday was the most negative SPX gamma ever; ~30% rolls off at tomorrow's OpEx, which with the holiday should crush vol and force a flows-driven rally."
+  },
+  {
+   "theme": "Expensive options",
+   "view": "IV ranks near 100 and 90th-percentile put skews mean put holders bleed decay into the holiday, adding fuel to upside."
+  },
+  {
+   "theme": "Headline risk",
+   "view": "An outage or Iran headline could break 7,300 and send the S&P to 7,000-7,100."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7400,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7300,
+     7000
+    ],
+    "resistance": [
+     7650,
+     7700
+    ],
+    "invalidation": null
+   },
+   "condition": "as long as no major outage or Iran headline; below 7,300 opens 7,000",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Most negative SPX gamma ever historically projects ~3% 10-day moves, lining up with 7,650-7,700 call resistance; vol crush into OpEx and Thanksgiving; would look to short after a rally into Thanksgiving/FOMC.",
+   "conviction": "high",
+   "timestamp": "0:12",
+   "quote": "I'm giving edge to that upside. I feel really confident... I think the stars are lining up for a big rally here.",
+   "clarity": "clear",
+   "clarity_reason": "'giving edge to that upside... stars lining up for a big rally'",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Tech is hated with rich put skew; a relief rally could be larger in the Nasdaq.",
+   "conviction": "medium",
+   "timestamp": "0:07",
+   "quote": "you could have easily a I I think a 3 4 5% rally in the S&P, maybe 5 to 10% in the Nasdaq over the next week",
+   "clarity": "clear",
+   "clarity_reason": "expects a relief rally, larger in Nasdaq, over the next week",
+   "trigger": null
+  }
+ ],
+ "notes": "Date: \"happy Anthropic day\" (IPO opens today, Nov 19), \"OPEX tomorrow\" (Fri Nov 20), \"Tuesday was a crazy day\" -> Thursday 2026-11-19. Price ~7,400 from \"current prices roughly 7,400\". Jermal holds a SanDisk iron condor (position, not recorded). Anthropic view (rally into Monday then options call-selling marks a short-term high) not recorded: no ticker yet."
+}

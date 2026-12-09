@@ -1,0 +1,293 @@
+{
+ "video_id": "wjFo43ay1_Q",
+ "channel": "David Lin",
+ "title": "Trader Called Tech Crash--Now Predicts ‘Black Christmas’ For Stocks | Todd Horwitz",
+ "video_date": "2026-11-03",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Todd \"Bubba\" Horwitz (bubbatrading.com), host David Lin",
+ "macro_themes": [
+  {
+   "theme": "Election is noise",
+   "view": "Any election jolt is a quick overreaction; markets are oversold and due a sellable rally."
+  },
+  {
+   "theme": "AI debt bubble",
+   "view": "AI firms carry trillions in off-balance-sheet debt and lack profits; expects a 40-60% haircut and possible Black Christmas."
+  },
+  {
+   "theme": "Hidden recession",
+   "view": "Says the US is already in a K-shaped recession; government data unreliable, trust ISM."
+  },
+  {
+   "theme": "Inflation and Fed",
+   "view": "Inflation keeps rising; the Fed should keep hiking to fight it."
+  },
+  {
+   "theme": "Oil glut",
+   "view": "Oil overpriced with weak demand; futures curve points to ~$77 in a year."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": 7620,
+   "stop": null,
+   "method": "macro",
+   "reason": "Markets are oversold and historically rally after midterms, so a sharp rally is due whatever the result, but it is a bear-market rally to sell: too much AI off-balance-sheet debt, weak jobs and consumer stress; possible \"Black Christmas\" like 2018. Long run still ~8%/yr.",
+   "conviction": "medium",
+   "timestamp": "3:45",
+   "quote": "whatever reaction we get, we're due a pretty sharp rally. Okay? But I think that's a rally that we're going to want to sell into.",
+   "clarity": "clear",
+   "clarity_reason": "Says 'we're due a pretty sharp rally' whatever the election result",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "AI bubble with trillions in off-balance-sheet debt and no real profits yet; a 40-60% haircut is coming to the sector; expects the Nasdaq to lose another 5-8% by year end.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "I certainly expect uh uh the Nasdaq to lose another 5 to 8% before the year is over."
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": 277.5,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Down 12% last week and not done falling; could drop another 30-40% in 4-5 months, though he bought more as a long-term investor.",
+   "conviction": "medium",
+   "timestamp": "8:15",
+   "quote": "I think you saw it with Google last week. I don't think Google is yet done going down.",
+   "clarity": "vague",
+   "clarity_reason": "Not done going down, framed over months; no short horizon",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 77,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     100,
+     105
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": 100,
+   "stop": null,
+   "method": "macro",
+   "reason": "Global glut, weak demand and a backwardated curve (one-year-out crude ~78.78) mean oil goes much lower; would not chase after a $10 drop but sells rallies, more at 100.",
+   "conviction": "high",
+   "timestamp": "25:45",
+   "quote": "I think oil is going much lower. I I wouldn't jump in today after it's down $10 in the last 2 days, but certainly I would sell into a rally"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "10-year Treasury futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Selling 10-year futures because he thinks yields go higher, but unsure: if yields stay down it signals deeper economic problems.",
+   "conviction": "low",
+   "timestamp": "22:45",
+   "quote": "I'm selling 10-year futures, okay, which means I think interest rates are still going higher."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 3930,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 5500,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3900,
+     3800,
+     3600
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 3900,
+   "stop": null,
+   "method": "macro",
+   "reason": "Margin-call selling hit gold; 3,600 is in play but it could hold here; scaling into physical at 3,900 and expects new highs and 5,500 eventually.",
+   "conviction": "medium",
+   "timestamp": "30:45",
+   "quote": "I think 3,600 is in probably in play, but I think we could hold here. It wouldn't surprise me."
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Down almost 70% from highs; with gold a great play for long-term investors.",
+   "conviction": "low",
+   "timestamp": "33:00",
+   "quote": "certainly, I think that gold and silver are great plays in here."
+  }
+ ],
+ "notes": "Host states \"It's Tuesday, November 3rd, election day.\" Kalshi sponsor segments ignored."
+}

@@ -1,0 +1,174 @@
+{
+ "video_id": "z1UfjMjvH-M",
+ "channel": "tastylive",
+ "title": "Everybody Sold Their Hedges Right Before This",
+ "video_date": "2026-11-13",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Kevin Muir (The Macro Tourist), interviewed by Ilya Spivak (tastylive)",
+ "macro_themes": [
+  {
+   "theme": "AI earnings bubble",
+   "view": "Capex spent today books as vendor revenue immediately while costs amortize over years, inflating earnings; Nvidia's vendor financing looks like Nortel/Lucent."
+  },
+  {
+   "theme": "Weak economy ex-AI",
+   "view": "Private construction categories are rolling over; the economy depends on AI investment just as midterm voters push back on it."
+  },
+  {
+   "theme": "Fed over-tightening",
+   "view": "A Fed hiking (Waller floated 50bp) into a slowdown with oil up repeats how expansions end; makes him a long-bond buyer."
+  },
+  {
+   "theme": "Downside distribution fattened",
+   "view": "Seasonals still favor a ~5% year-end rally at ~70% odds, but hedges are gone and dealers are short gamma, so a rollover could be shockingly bad."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Seasonals, vol-control re-levering and trend should lift stocks ~5% into year-end with ~70% odds, but the downside tail is now much fatter.",
+   "conviction": "low",
+   "timestamp": "22:30",
+   "quote": "I think that there's still like most likely we're going higher. Most likely seasonals will kick in",
+   "clarity": "vague",
+   "clarity_reason": "\"most likely\" higher into year end; horizon about six weeks",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "AI earnings bubble driven by capex accounting and circular vendor financing; this may be the end of the secular bull market.",
+   "conviction": "medium",
+   "timestamp": "17:50",
+   "quote": "while the AI trade is coming unwound, I suspect that this is just kind of the last little gasps"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "front-end rates (Dec 2027 SOFR futures, 2-year note calls)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Nearly four hikes priced into the SOFR curve is too much; a Fed tightening into a slowdown is bullish for bonds; bought Dec 2027 SOFR and long-dated 2-year calls.",
+   "conviction": "medium",
+   "timestamp": "20:10",
+   "quote": "for the first time I I've started the position ... I started buying some December 2027 sofas"
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "US dollar",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Dollar strength reflects funding stress, but a Fed tightening into a slowdown should ultimately weigh on it.",
+   "conviction": "low",
+   "timestamp": "17:55",
+   "quote": "in terms of the dollar, I'm using this strength to sell into it"
+  }
+ ],
+ "notes": "Host says 'on Friday afternoon'; Friday is ambiguous (Nov 13 or Nov 20) but CPI 'earlier this week' and the Waller 50bp remark place it on Nov 13. Rates call recorded on TNX with bias as yields (long bonds = bearish yields)."
+}

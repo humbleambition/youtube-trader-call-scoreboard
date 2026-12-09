@@ -1,0 +1,142 @@
+{
+ "video_id": "CvKRIVi51IM",
+ "channel": "David Lin",
+ "title": "Brutal 2027: How The Next Financial Crisis Starts",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "unknown",
+ "video_type": "macro_interview",
+ "speaker": "Jam Croissant and Noel Smith (KAI Asset Management), interviewed by David Lin",
+ "macro_themes": [
+  {
+   "theme": "Post-midterm incentives turn",
+   "view": "After the midterms the administration's incentive flips toward letting markets fall into 2027 to justify a bigger policy facility before 2028."
+  },
+  {
+   "theme": "Treasury supply crunch",
+   "view": "Refinancing wave, hyperscaler borrowing and weak foreign demand point to a looming Treasury crisis and an eventual long-end QE-style backstop."
+  },
+  {
+   "theme": "Structural inflation",
+   "view": "Hormuz disruption and a left-populist policy shift make inflation inelastic; stagflation risk."
+  },
+  {
+   "theme": "Fed hike talk is theater",
+   "view": "Waller's 50bp talk is credibility-building; a 25bp December hike is the expected outcome."
+  },
+  {
+   "theme": "AI model commoditization",
+   "view": "Pure AI-model companies like Anthropic face commoditization and an adversarial administration; SpaceX has stronger long-term support."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "US equities (S&P/Nasdaq)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Flows stay supportive with year-end vol compression for about two months (Noel sees last week's capitulation as more a buying opportunity), but macro and incentives point to a rollover by 2027.",
+   "conviction": "medium",
+   "timestamp": "42:50",
+   "quote": "I think you have probably two to three months of of two months or so of support after which you really would want to be incredibly careful."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield (%)",
+   "price_at_call": 4.99,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 6.0,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     5.35
+    ],
+    "invalidation": null
+   },
+   "condition": "If the equity market reflates into year end, yields re-accelerate past the 5.35% high toward 5.5-6% with a year-end cash squeeze",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Massive refinancing plus hyperscaler debt crowd each other out with few foreign buyers; the drop from 5.35% was a risk-off move.",
+   "conviction": "medium",
+   "timestamp": "22:00",
+   "quote": "We could see it close to six. I could see five and a half to 6%."
+  },
+  {
+   "group": "stocks",
+   "ticker": "ANT",
+   "instrument_quoted": "Anthropic (IPO, ticker ANT)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Expects a healthy debut around a $1.5-1.7T valuation, but AI models will commoditize and Anthropic is at odds with the administration; get out of exposure quickly.",
+   "conviction": "medium",
+   "timestamp": "38:50",
+   "quote": "my view would be you want to get out of that exposure relatively quickly given the risk that I see"
+  }
+ ],
+ "notes": "Host says \"Today we're speaking on the 10th of November\" (CPI day). Guests' views recorded as calls with method macro. SpaceX called \"an incredible opportunity\" long term but no ticker given, so not recorded."
+}

@@ -1,0 +1,278 @@
+{
+ "video_id": "9yVzMrwDwAU",
+ "channel": "StockedUp",
+ "title": "Nvidia CEO Jensen Huang Had Another Affair—Tomorrow Will Be Insane",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Tom and Mike)",
+ "macro_themes": [
+  {
+   "theme": "Hot inflation",
+   "view": "CPI came in hot; Goolsbee called it borderline disturbing and markets price ~12% odds of a 50bp December hike."
+  },
+  {
+   "theme": "Iran escalation",
+   "view": "Iran threatens US bases globally; no talks underway, Hormuz won't return to its pre-war state."
+  },
+  {
+   "theme": "Nvidia leadership",
+   "view": "Board reportedly preparing to fire Jensen Huang after a second affair; NVDA -10% after hours."
+  },
+  {
+   "theme": "Post-midterm seasonality",
+   "view": "With Democrats controlling both chambers, the S&P was higher six months later in all 11 prior cases."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 762,
+   "short_term": {
+    "bias": "bullish",
+    "target": 770,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     755,
+     745,
+     744
+    ],
+    "resistance": [
+     762.5,
+     770
+    ],
+    "invalidation": null
+   },
+   "condition": "Push through 762-762.50 tomorrow opens 769-770; a break back under 755 targets 744-745",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Recovery since the midterm drop broke above the 744-755 range and ran to 762 resistance with strong momentum.",
+   "conviction": "medium",
+   "timestamp": "6:30",
+   "quote": "if we're able to push through that tomorrow, I do think the Spy could continue higher and eventually test the high",
+   "clarity": "clear",
+   "clarity_reason": "Push through 762.50 tomorrow opens 769-770",
+   "trigger": {
+    "level": 762.5,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "VG",
+   "instrument_quoted": "VG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Qatar losing LNG customers amid the war benefits US LNG exporters; bouncing off the low end of its range.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "So VG is on the upside radar.",
+   "clarity": "clear",
+   "clarity_reason": "VG stated on his upside radar",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     340
+    ],
+    "resistance": [
+     395,
+     400
+    ],
+    "invalidation": null
+   },
+   "condition": "Breakout above 395 tomorrow for a short-term trade to 400 and possibly higher",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Bounced 17% off ~340 support, nearly filled the gap toward 400 in a clear short-term uptrend.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "I think that there could be a lot of potential waiting for a 395 breakout tomorrow and specifically trading a very short-term trade up towards $400",
+   "clarity": "clear",
+   "clarity_reason": "Short-term trade to 400 on a 395 breakout tomorrow",
+   "trigger": {
+    "level": 395.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TLT",
+   "instrument_quoted": "TLT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Hot CPI and hawkish Fed speak ahead of the Dec 9 decision could extend TLT's 2026 downtrend over the next few weeks.",
+   "conviction": "medium",
+   "timestamp": "14:20",
+   "quote": "So TLT is on the downside radar. This is more of a trade that can play out over like the next few weeks or so."
+  },
+  {
+   "group": "stocks",
+   "ticker": "DIS",
+   "instrument_quoted": "DIS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 124,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     120,
+     121,
+     124
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Consistent uptrend, consolidating near highs; looking for a run-up into earnings next Tuesday.",
+   "conviction": "medium",
+   "timestamp": "15:30",
+   "quote": "I'm looking for a pop up into those earnings before the earnings report happens.",
+   "clarity": "clear",
+   "clarity_reason": "Looking for a pop into earnings next Tuesday",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWY",
+   "instrument_quoted": "EWY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     115,
+     100
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$28.1M of Jan 2028 145 calls bet the AI/memory uptrend resumes, but the ETF broke and confirmed under its year-long uptrend.",
+   "conviction": "low",
+   "timestamp": "17:50",
+   "quote": "it's breaking under a major uptrend ... That's usually a pretty bearish sign."
+  }
+ ],
+ "notes": "\"CPI came in hotter than expected yesterday\", \"tomorrow\" jobless claims and Nebius premarket, PPI \"on Friday\", and the after-hours Jensen second-affair news (also in Meet Kevin's Wed Nov 11 video) pin today to Wed Nov 11, after close."
+}

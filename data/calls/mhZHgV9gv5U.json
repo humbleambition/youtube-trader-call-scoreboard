@@ -1,0 +1,132 @@
+{
+ "video_id": "mhZHgV9gv5U",
+ "channel": "tastylive",
+ "title": "Brent Kochuba Says This Market Is Clear as Mud, Here's How to Play It",
+ "video_date": "2026-10-29",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Brent Kochuba (SpotGamma)",
+ "macro_themes": [
+  {
+   "theme": "Rotation and dispersion",
+   "view": "Money rotates from tech into rate-sensitive financials, homebuilders and staples; dispersion is rising and correlation is shifty."
+  },
+  {
+   "theme": "Rates risk",
+   "view": "If yields rise (credit or oil), it kills the rotation trade, correlation spikes and markets could really sell off."
+  },
+  {
+   "theme": "Buy cheap tails",
+   "view": "Both tails are live into year-end; buy cheap December/January options."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "mixed",
+    "target": 8000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If a good Amazon report and Iran/Ukraine headlines bring rates down, S&P could move up into 8,000 by year end; if rates rise, markets could really sell off.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Market is 'clear as mud'; the right tail could be violent but rising yields would kill the rotation trade.",
+   "conviction": "low",
+   "timestamp": "0:05",
+   "quote": "you could easily see S&P moving up into 8,000 by year end, right? So it's just such a very, very tricky market."
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Google calls look cheap after the post-earnings drop; good fixed risk-reward if risk-on into year-end.",
+   "conviction": "medium",
+   "timestamp": "0:07",
+   "quote": "you look at Google calls, excuse me, you they're really quite cheap"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "IBIT puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If the market has downside, Bitcoin vol will be much higher.",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "IBIT put vol is cheap and is his preferred downside hedge.",
+   "conviction": "low",
+   "timestamp": "0:07",
+   "quote": "I like buying puts in IBIT just because I think if there is downside in the market, the vol on Bitcoin will be much higher."
+  }
+ ],
+ "notes": "Date from context: Google earnings reaction day with Amazon reporting 'today' and options expiring 'tomorrow' -> Thursday Oct 29 (listing said Oct 30). Host Google/CAT/AMZN spreads are position reports, not recorded as calls."
+}

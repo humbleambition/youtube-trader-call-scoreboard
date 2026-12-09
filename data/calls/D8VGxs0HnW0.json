@@ -72,7 +72,10 @@
    "reason": "End-of-day reversal off 762 support as October hike odds fell; but breadth-momentum stats are historically bearish over ~3 weeks while seasonality turns favourable.",
    "conviction": "low",
    "timestamp": "5:00",
-   "quote": "I would not be surprised if coming into tomorrow morning, the spy continued this positivity"
+   "quote": "I would not be surprised if coming into tomorrow morning, the spy continued this positivity",
+   "clarity": "vague",
+   "clarity_reason": "Both paths given (up to 768-772.5 or chop to 760), bearish breadth stats vs. upside lean",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -107,7 +110,10 @@
    "reason": "Surging yields, heavy data week (PCE, GDP, NFP) and an escalating Iran war pose downside risk; SPXS as a short-term way to play S&P weakness.",
    "conviction": "low",
    "timestamp": "9:00",
-   "quote": "if we do see weakness, I think a ticker like SPXS can be a good way to play the downside in a shorter term sense"
+   "quote": "if we do see weakness, I think a ticker like SPXS can be a good way to play the downside in a shorter term sense",
+   "clarity": "vague",
+   "clarity_reason": "Only if the S&P keeps selling off; no price level",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -146,7 +152,13 @@
    "reason": "+3.9% (≈8% intraday) on NetApp ONTAP integration into Oracle Cloud; recoveries off its support range have historically run for months.",
    "conviction": "medium",
    "timestamp": "11:00",
-   "quote": "if we can see a good break past 140 tomorrow, I think that we could start to play Oracle up to that high of day"
+   "quote": "if we can see a good break past 140 tomorrow, I think that we could start to play Oracle up to that high of day",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks past 140 tomorrow, play it up to today's high ~144",
+   "trigger": {
+    "level": 140,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -183,7 +195,10 @@
    "reason": "Biotech has been resilient, less overhyped than AI, consolidating near highs; consolidations have historically resolved upward.",
    "conviction": "medium",
    "timestamp": "12:00",
-   "quote": "Another ETF that's close on watch is XBI to the upside"
+   "quote": "Another ETF that's close on watch is XBI to the upside",
+   "clarity": "vague",
+   "clarity_reason": "On watch to the upside while support holds; watchlist, no committed move",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -223,7 +238,10 @@
    "reason": "TD Cowen initiated at Buy with a $200 PT on AI compute leasing; stock up ~41% off August lows with a base of support at 145-146.",
    "conviction": "medium",
    "timestamp": "13:00",
-   "quote": "if we break out of this downtrend, I think that we could see SpaceX over the next day or so very easily come up and …"
+   "quote": "if we break out of this downtrend, I think that we could see SpaceX over the next day or so very easily come up and …",
+   "clarity": "vague",
+   "clarity_reason": "'Could' reach 155 if it breaks the downtrend line; no price level for the break",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -260,7 +278,13 @@
    "reason": "Momentum continuation play off a double top.",
    "conviction": "low",
    "timestamp": "14:00",
-   "quote": "If TE can break out above $3.80 where it double topped today, watch TE to the upside."
+   "quote": "If TE can break out above $3.80 where it double topped today, watch TE to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 3.80, watch it to the upside",
+   "trigger": {
+    "level": 3.8,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -297,7 +321,13 @@
    "reason": "Up 3.7% and tested last Friday's high; momentum continuation.",
    "conviction": "low",
    "timestamp": "15:00",
-   "quote": "If it breaks that high of day from last Friday at 11.75, watch it to the upside."
+   "quote": "If it breaks that high of day from last Friday at 11.75, watch it to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks 11.75, watch it to the upside",
+   "trigger": {
+    "level": 11.75,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -334,7 +364,13 @@
    "reason": "Huge drop to new 2026 lows under $20; downside continuation.",
    "conviction": "low",
    "timestamp": "15:00",
-   "quote": "If it continues falling and breaks under $19.50, watch DraftKings to the downside."
+   "quote": "If it continues falling and breaks under $19.50, watch DraftKings to the downside.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 19.50, watch it to the downside",
+   "trigger": {
+    "level": 19.5,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
@@ -369,7 +405,10 @@
    "reason": "$2.65M of roughly at-the-money Dec-2026 15-strike calls after IOVA raised 2026 revenue guidance to $410-420M and jumped 30%+; past gap-ups continued for days to weeks, but risk is high.",
    "conviction": "low",
    "timestamp": "16:00",
-   "quote": "I think that IOVA could still make a overall bigger move from this point"
+   "quote": "I think that IOVA could still make a overall bigger move from this point",
+   "clarity": "vague",
+   "clarity_reason": "'Could' make a bigger move, Dec 2026 calls; no short horizon",
+   "trigger": null
   }
  ],
  "notes": "Date: hosts say 'we are now only one day from... September 30th' and PCE is 'tomorrow' (Ricky Gutierrez places PCE on Wed Sep 30), so recorded Tue 2026-09-29 after close; listing approx_date was 09-30. SPY closed -0.18% after testing ~762; exact close not given (price_at_call null). ORCL price_at_call 144 is the intraday high they cite, not the close. IOVA calls 'roughly at the money' implies ~$15 but no price stated. SPCX $200 PT is TD Cowen's, not the hosts'. MU earnings mentioned with no view (skipped). Yields (TNX/TYX) only reported, no forecast, so in macro_themes only. Timestamps are the transcript's minute markers (m:00), so accurate to the minute only."

@@ -1,0 +1,176 @@
+{
+ "video_id": "m-bM8Nbsw5Y",
+ "channel": "The Traveling Trader",
+ "title": "🔴 $NVDA Earnings Live! | First Nvidia Report without Jensen",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "deep_dive_stock",
+ "speaker": "The Traveling Trader (host)",
+ "macro_themes": [
+  {
+   "theme": "Nvidia without Jensen",
+   "view": "The interim CEO's call was deliberately vanilla with record numbers and raised guidance, the best outcome for NVDA holders; Jensen likely returns only after national-security issues are cleared, probably next year."
+  },
+  {
+   "theme": "Neoclouds must self-finance",
+   "view": "Nvidia will support neoclouds only once they secure their own financing, bad for CoreWeave/Nebius/IREN holders but good for Nvidia."
+  },
+  {
+   "theme": "Bifurcated market",
+   "view": "Defensives and staples at highs while high-beta AI build-out names take a thrashing."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 160,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Record revenue, EPS, net income, doubled free cash flow, raised FY28 guide to ~75% growth and a bigger buyback; called it a perfect earnings call.",
+   "conviction": "medium",
+   "timestamp": "55:45",
+   "quote": "They delivered amazing numbers. They increased their buyback program... What more could you want? And they raised guidance."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY swept the November 5th low and the July FOMC low, taking major liquidity; with Nvidia earnings out of the way he expects a relief retracement (futures +1.4% on open).",
+   "conviction": "medium",
+   "timestamp": "1:06",
+   "quote": "right here we swept that November 5th low on both SPY and QQQ... I think that we can see, you know, a nice retracement up and a little bit of a a relief.",
+   "clarity": "clear",
+   "clarity_reason": "After liquidity sweep and earnings, expects relief retracement up next session",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ swept the November 5th low; with earnings behind us he expects a relief retracement.",
+   "conviction": "medium",
+   "timestamp": "1:06",
+   "quote": "right here we swept that November 5th low on both SPY and QQQ... I think that we can see, you know, a nice retracement up and a little bit of a a relief.",
+   "clarity": "clear",
+   "clarity_reason": "Same statement covers QQQ: expects relief retracement up",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ARM",
+   "instrument_quoted": "ARM",
+   "price_at_call": 192,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     188,
+     189
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": 185,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Mobile-chip architecture monopoly and royalty cash cow; hit his buy level in the mid-180s and reclaimed the 188-189 low after hours, though expensive (P/E ~78) and high beta.",
+   "conviction": "low",
+   "timestamp": "1:02",
+   "quote": "I do like ARM... definitely hit our buy level in the one in the mid 180s"
+  }
+ ],
+ "notes": "Date from transcript: Nvidia call states 'as of today, November 17th, 2026'; live stream after the close. Index relief call worded 'I think that we can see', judged clear as a one-sided expectation."
+}

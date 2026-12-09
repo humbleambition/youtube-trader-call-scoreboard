@@ -1,0 +1,209 @@
+{
+ "video_id": "_Ko5w9tk1GE",
+ "channel": "Click Capital",
+ "title": "Don't Fall For It.",
+ "video_date": "2026-11-06",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "macro_interview",
+ "speaker": "Click Capital host",
+ "macro_themes": [
+  {
+   "theme": "Democratic sweep vs AI",
+   "view": "Democrats taking both chambers and Texas brings AI moratorium threats; mostly a political circus with gridlock since Trump can veto."
+  },
+  {
+   "theme": "Capitulation buying",
+   "view": "Liquidation of funds and VIX spike look like capitulation; buying deep fear usually pays, and 6-12 months after midterms the S&P has always been higher."
+  },
+  {
+   "theme": "Strong economy",
+   "view": "October jobs +165k vs 65k expected, unemployment 4.1%; earnings growth 31%."
+  },
+  {
+   "theme": "Fed",
+   "view": "Market prices ~77% chance of another hike next month; CPI on Tuesday."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Bounce came on a poor candle and he wants a proper bottoming formation, so lower prices next week are possible, but tech valuations are the best entry since late 2022.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "I think we very well could see lower prices next week. I would like to see a bit more of a bottoming formation here.",
+   "clarity": "vague",
+   "clarity_reason": "'Very well could see lower prices' is hedged; he is also bullish on valuations.",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "cycles",
+   "reason": "The 6-12 months after a midterm have been higher for the S&P 100% of the time, especially from deeply oversold conditions.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "the 6 to 12 months following a midterm have always been higher for the S&P 500, 100% of the time."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": 186,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 267,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Trading 31% below Gecko fair value of 267 at a 10-year-low forward PE ~12.6; expects blowout earnings in 11 days.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "Here we are at 186 after bouncing up off 181 yesterday. They report earnings in 11 days."
+  },
+  {
+   "group": "stocks",
+   "ticker": "INTC",
+   "instrument_quoted": "INTC",
+   "price_at_call": 56,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 87,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Cheapest AI-related stock: 35% below fair value of 87, strategic importance, CEO bought another $10M on the dip.",
+   "conviction": "high",
+   "timestamp": "17:00",
+   "quote": "I think Intel at $56 a share is very cheap. In my opinion a good play back to fair value."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Memory stock 47% undervalued on a forward PE of 4.9.",
+   "conviction": "low",
+   "timestamp": "17:00",
+   "quote": "The likes of Micron as well. Memory stock 47% undervalued. It's got a forward PE of 4.9."
+  }
+ ],
+ "notes": "Weekly wrap after the Nov 3 midterms; \"the jobs report just came in today\" (Oct payrolls, Fri Nov 6) and \"have a great weekend\" fix Friday Nov 6, matching the listing. Long political commentary omitted from themes."
+}

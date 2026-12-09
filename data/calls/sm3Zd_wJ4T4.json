@@ -1,0 +1,101 @@
+{
+ "video_id": "sm3Zd_wJ4T4",
+ "channel": "Sean Foo",
+ "title": "China Just Kicked Out US Payments; Iran Doomsday Warning; Trump Demands Canada Cheap Oil",
+ "video_date": "2026-11-03",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "macro_interview",
+ "speaker": "Sean Foo",
+ "macro_themes": [
+  {
+   "theme": "Yuan rising / de-dollarization",
+   "view": "JPMorgan sees the yuan up 10% vs the dollar; African banks joining CIPS and yuan loans accelerate de-dollarization."
+  },
+  {
+   "theme": "US borrowing",
+   "view": "Record weekly borrowing and refinancing at higher rates, plus war costs, mean a bond tsunami and higher yields."
+  },
+  {
+   "theme": "Iran escalation",
+   "view": "Rising Hormuz ship attacks and talk of a strike after the midterms threaten energy supply and shipping costs."
+  },
+  {
+   "theme": "Canada oil",
+   "view": "Trump's Keystone XL demand would lock Canada into selling cheap oil to the US."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "USDCNY",
+   "instrument_quoted": "USD/CNY (yuan)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Agrees with JPMorgan that the yuan rises ~10% against the dollar as trade and bonds shift into RMB.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "JPMorgan says the yuan will rise by 10%against the dollar."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US Treasury yields",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Especially if a bigger war with Iran adds to borrowing.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Old cheap debt must be rolled at higher prices and buyers are pickier; war spending would add a bond tsunami.",
+   "conviction": "low",
+   "timestamp": "0:02",
+   "quote": "that means a bigger bond tsunami that's going to trigger higher yields."
+  }
+ ],
+ "notes": "No date or weekday stated; listing date used. Macro commentary with no short-term market calls."
+}

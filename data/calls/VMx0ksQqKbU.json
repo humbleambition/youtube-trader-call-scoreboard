@@ -1,0 +1,347 @@
+{
+ "video_id": "VMx0ksQqKbU",
+ "channel": "Verified Investing",
+ "title": "Tech Surges As Coreweave (CRWV) Earnings Calm Nerves, Inflation Fear Persists, My Trades!",
+ "video_date": "2026-11-11",
+ "date_source": "transcript",
+ "recorded_when": "premarket",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "Bond market closed",
+   "view": "With bonds closed for Veterans Day, retail dominates and the bias is neutral to upside."
+  },
+  {
+   "theme": "CoreWeave calms AI debt fears",
+   "view": "CoreWeave earnings plus an NVDA bounce are lifting futures ~1%."
+  },
+  {
+   "theme": "Hot CPI, yields near 5%",
+   "view": "Hotter-than-expected monthly CPI firmed the dollar; if the 10-year spikes above 5% when bonds reopen, stocks face a headwind."
+  },
+  {
+   "theme": "Trendline hit count",
+   "view": "The third hit of the QQQ trendline almost never breaks; a fourth hit is 50/50, so the easy bounce money is made."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Failed breakdown never confirmed; held the trendline Tuesday; bond holiday favors upside float.",
+   "conviction": "medium",
+   "timestamp": "8:50",
+   "quote": "So, generally you would you would favor an update today.",
+   "clarity": "clear",
+   "clarity_reason": "Favors upside today",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 190,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     185,
+     190
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Pivot low/gap fill, descending trendline retest and parallel channel converge; forward P/E ~12, CEO unlikely to be ousted; swing long with profits around 185-190.",
+   "conviction": "high",
+   "timestamp": "14:00",
+   "quote": "So, we bounce back to let's say 190, you know, 185. I probably take profits at that point.",
+   "clarity": "clear",
+   "clarity_reason": "Swing long, profits at 185-190",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "CRWV",
+   "instrument_quoted": "CRWV",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     60.5
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Gapping back above support after earnings; heavily beaten down so squeezes can be intense; only a quick day-trade short near the 60.50 gap fill.",
+   "conviction": "medium",
+   "timestamp": "9:50",
+   "quote": "I will not swing trade short this. If anything, I'm buying pullbacks in the near term.",
+   "clarity": "clear",
+   "clarity_reason": "Buying pullbacks near term",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "JPM",
+   "instrument_quoted": "JPM",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     327
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A break of 327 sends it much lower.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Chopping near ascending trendline support after stalling.",
+   "conviction": "low",
+   "timestamp": "15:10",
+   "quote": "Right now, if you're watching JPM, watch 327. A break of that sends it much much much lower.",
+   "clarity": "clear",
+   "clarity_reason": "Break of 327 sends it much lower",
+   "trigger": {
+    "level": 327,
+    "side": "below"
+   }
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "crude oil",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     95,
+     96
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broken down; bounces can occur but should fail below 95-96.",
+   "conviction": "medium",
+   "timestamp": "15:40",
+   "quote": "I would be very surprised if we get back above this 95-96 level, and I do think ultimately we're going lower."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "NG",
+   "instrument_quoted": "natural gas / UNG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Seventh straight up day into resistance; took UNG profits.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "I actually think it looks for like a good short for a quick pullback, then I would position for a bigger breakout to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "Good short for a quick pullback",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Industrial AI hopes lifting silver over gold; possible bull flag.",
+   "conviction": "low",
+   "timestamp": "16:30",
+   "quote": "Silver may be forming a little bit of a bull flag here",
+   "clarity": "vague",
+   "clarity_reason": "May be forming a bull flag",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTCUSD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 71700,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     71700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Relative weakness versus the AI trade; possible money flow out of crypto into AI stocks.",
+   "conviction": "low",
+   "timestamp": "17:10",
+   "quote": "Bitcoin weak, guys, it still has not hit my next level around 71,700. But if it does, that will be your next key support.",
+   "clarity": "vague",
+   "clarity_reason": "Notes weakness; direction inferred",
+   "trigger": null
+  }
+ ],
+ "notes": "Bond market closed and thanks to veterans (Veterans Day), CPI 'yesterday', Monday rally and 'Tuesday, yesterday' pullback: Wednesday Nov 11, 2026. QQQ ~687 premarket held the trendline (3rd hit). FOSL gap-up level 11.15 skipped."
+}

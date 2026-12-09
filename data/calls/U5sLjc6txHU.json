@@ -1,0 +1,255 @@
+{
+ "video_id": "U5sLjc6txHU",
+ "channel": "A1 Trading",
+ "title": "The AI Stock Market Crash is Starting...",
+ "video_date": "2026-11-05",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Nick and Chris (A1 Trading)",
+ "macro_themes": [
+  {
+   "theme": "AI concentration unwinding",
+   "view": "Semis and Mag 7 carnage resets the whole AI trade; if summer lows break, watch March lows."
+  },
+  {
+   "theme": "Sector rotation",
+   "view": "Energy (XLE), healthcare (XLV), materials and utilities are at or near highs as money rotates out of tech."
+  },
+  {
+   "theme": "Correction sizing",
+   "view": "A standard correction could take the Nasdaq down 25-30% and the S&P ~20%; financing needs are crowding out everything and spreads are widening."
+  },
+  {
+   "theme": "Gold reset",
+   "view": "Gold near a 52-week low; it likely needs a money-printing phase to find footing."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Semis down 5%+, AI trade resetting, corporate spreads widening toward junk; ~9% off highs with room to a typical 25-30% correction.",
+   "conviction": "medium",
+   "timestamp": "15:50",
+   "quote": "Uh no, I think Naz will be 25 to 30."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Only ~2.5-3% off highs while tech, which held it up, is breaking; correlated broad selling could follow.",
+   "conviction": "low",
+   "timestamp": "15:55",
+   "quote": "I think I think S&P could be 20-ish."
+  },
+  {
+   "group": "stocks",
+   "ticker": "GOOGL",
+   "instrument_quoted": "GOOGL",
+   "price_at_call": 280,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     275
+    ],
+    "resistance": [
+     320
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Dropped from 320 to 280, taking out summer lows; sold 275 puts and would own shares lower.",
+   "conviction": "low",
+   "timestamp": "0:50",
+   "quote": "we just took out summer lows and now Google is potentially going to test the March lows.",
+   "clarity": "vague",
+   "clarity_reason": "Potentially tests March lows, but also allows a dip-buy bounce",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "May 2027 crude oil futures options",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": 135.5,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     110,
+     115,
+     120,
+     125
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Cheap 130/135.50 call spread as a hedge: depleted SPRs and possible Middle East escalation after midterms could squeeze oil to crisis highs.",
+   "conviction": "low",
+   "timestamp": "10:30",
+   "quote": "I don't know if oil has a potential squeeze to get back to these like crisis level highs like we saw back in '08."
+  },
+  {
+   "group": "stocks",
+   "ticker": "EWZ",
+   "instrument_quoted": "EWZ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 48,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     48
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Long shares from $22; range breakout measured move, target one at 48; also an energy diversifier.",
+   "conviction": "low",
+   "timestamp": "9:50",
+   "quote": "My target up here was 48... So I'm still hanging on to it."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Near 52-week low as 2026 flipped rates and inflation against it; no one defends gold.",
+   "conviction": "low",
+   "timestamp": "14:30",
+   "quote": "I think in order for gold to all of a sudden find its footing, we're probably going to have to see some type of, you know, money printing."
+  }
+ ],
+ "notes": "Speakers say 'this is all in the wake of midterms next week' and PCE was 'this week', which points to recording in the week before the Nov 3 midterms (around Oct 29-30), not the listing estimate of Nov 5; no date stated, so listing kept but likely off by about a week."
+}

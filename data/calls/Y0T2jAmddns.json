@@ -1,0 +1,143 @@
+{
+ "video_id": "Y0T2jAmddns",
+ "channel": "Ricky Gutierrez",
+ "title": "The Truth About This Week's Economic Data (Must Watch)",
+ "video_date": "2026-10-25",
+ "date_source": "transcript",
+ "recorded_when": "weekend",
+ "video_type": "daily_market",
+ "speaker": "Ricky Gutierrez",
+ "macro_themes": [
+  {
+   "theme": "Event-heavy week",
+   "view": "Mega-cap earnings, FOMC Wednesday, PCE/GDP Thursday and Japan data Friday ahead of the midterms; a hot inflation print with hawkish Fed signals could trigger a broad sell-off in stocks, metals and crypto."
+  },
+  {
+   "theme": "Neocloud crack",
+   "view": "Elon's comment that debt markets have shut off for neoclouds may be the first break in the AI bubble; it can get worse before it gets better."
+  },
+  {
+   "theme": "Risk management",
+   "view": "Market a bit oversold but don't celebrate a headline-driven bounce; avoid leverage until a reversal is confirmed."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     700
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If QQQ breaks below 700, expect another leg down and volatility",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "700 has been strong support since the rally; overnight bounce on Trump's no-strike comment is a 'pathetic reason' to rally though markets look somewhat oversold.",
+   "conviction": "medium",
+   "timestamp": "4:05",
+   "quote": "If we break that support, then again, we have another leg down... still watching that support on the Nasdaq market for QQQ to hold above 700."
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80000,
+     70000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If markets trade lower and 80,000 support breaks, BTC could sell off toward 70,000",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "BTC slipping below 80,000; he hopes the support breaks if markets weaken, with 70,000 below.",
+   "conviction": "low",
+   "timestamp": "2:58",
+   "quote": "if that support is broken and we begin to sell back off to 70,000, the harder BTC falls, the harder MSTR falls.",
+   "clarity": "vague",
+   "clarity_reason": "Hopes BTC breaks 80k if markets weaken; a wish tied to market conditions",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSTR",
+   "instrument_quoted": "MicroStrategy",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Falls harder if BTC breaks 80,000 toward 70,000",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "sentiment",
+   "reason": "Down ~70% from highs with dilution; leveraged to BTC weakness, which he welcomes.",
+   "conviction": "low",
+   "timestamp": "3:05",
+   "quote": "the harder BTC falls, the harder MSTR falls.",
+   "clarity": "vague",
+   "clarity_reason": "Falls harder only if BTC breaks down; conditional on another asset",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded Sunday night (misses the 'Sunday stock talk' live; futures/overnight just opened) on Oct 25. MU noted up 1.75% overnight, no view."
+}

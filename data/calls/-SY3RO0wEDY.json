@@ -1,0 +1,57 @@
+{
+ "video_id": "-SY3RO0wEDY",
+ "channel": "tastylive",
+ "title": "Someone Just Bet $14 Million Against the Last Chip Stock Standing",
+ "video_date": "2026-10-25",
+ "date_source": "estimated",
+ "recorded_when": "intraday",
+ "video_type": "deep_dive_stock",
+ "speaker": "tastylive host (Signal vs. Noise)",
+ "macro_themes": [
+  {
+   "theme": "Memory chip sell-off",
+   "view": "Memory makers have lost ~$1.09T in two weeks on fears today's shortage becomes tomorrow's oversupply (CXMT design, capacity additions by 2029), though Micron fundamentals and analyst targets remain strong."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU shares / Nov 27 850 puts",
+   "price_at_call": 862,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     850,
+     822.56
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "A $14.1M block of Nov 27 850 puts (break-even 822.56) bought at the close ahead of SK Hynix earnings Oct 28; host presents it either as a bearish sector bet or as portfolio insurance on a 221% YTD winner, without taking a side.",
+   "conviction": "low",
+   "timestamp": "0:01",
+   "quote": "Is 14.11 million bought in the final minute ... a clean bet that Micron's going to catch up to the rest of the sector or is this simply ... put protection"
+  }
+ ],
+ "notes": "Host reports the put buyer's bearish positioning but gives no view of his own; Wall Street consensus is strong buy (avg target ~1,560). No date or weekday stated; '36 days to expiration' to Nov 27 hints the trade was Oct 22 and the recording Oct 22-23, but approx_date kept per spec."
+}

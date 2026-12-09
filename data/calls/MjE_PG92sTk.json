@@ -1,0 +1,255 @@
+{
+ "video_id": "MjE_PG92sTk",
+ "channel": "tastylive",
+ "title": "Hot US Inflation Jolted Markets, But Key Levels Held. What's Next?",
+ "video_date": "2026-11-10",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Ilya Spivak (tastylive Macro Money)",
+ "macro_themes": [
+  {
+   "theme": "Hot October CPI",
+   "view": "Headline +0.4% m/m vs 0.3% expected, core +0.3%; 3-month annualized headline 5.7% with services inflation building as war costs filter through."
+  },
+  {
+   "theme": "Hikes priced",
+   "view": "A December hike fully priced plus about 50bp more next year, more than the Fed projects."
+  },
+  {
+   "theme": "Markets not buying the hot-economy story",
+   "view": "Gold, silver, bonds and FX held key levels after the data; growth relies on investment while consumption is squeezed, so a turn may be brewing."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     27500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nasdaq rejected former support turned resistance after the hot CPI; holds a large short and added yesterday looking for a pullback.",
+   "conviction": "medium",
+   "timestamp": "0:13",
+   "quote": "We've got still a large short position in the Nasdaq, which I added to yesterday looking for this pullback. So too in the S&P",
+   "clarity": "clear",
+   "clarity_reason": "Added to Nasdaq short looking for this pullback",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "S&P turned down from former support turned resistance on the CPI print; short alongside the Nasdaq.",
+   "conviction": "medium",
+   "timestamp": "0:13",
+   "quote": "looking for this pullback. So too in the S&P",
+   "clarity": "clear",
+   "clarity_reason": "Short the S&P too, looking for the pullback",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 4000,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Gold sold off on the data but held around 4,000, consistent with a bottom taking shape; stays long.",
+   "conviction": "medium",
+   "timestamp": "0:12",
+   "quote": "With that in mind, I'm still holding uh on the long side of gold.",
+   "clarity": "vague",
+   "clarity_reason": "Position report ('still holding long gold')",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver 100 oz futures",
+   "price_at_call": 51,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     51
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Silver held around $51 without breaking the four-day range; bottoming continues to take shape.",
+   "conviction": "medium",
+   "timestamp": "0:08",
+   "quote": "it's a sell-off to be sure, but not one that crosses any bounds that might dissuade us from thinking this is a bottoming that continues to take shape.",
+   "clarity": "vague",
+   "clarity_reason": "'Bottoming continues to take shape'; no committed move",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US Treasury bonds (long)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Bonds held key levels despite the hot print; long bonds expecting a larger turn lower in yields.",
+   "conviction": "medium",
+   "timestamp": "0:13",
+   "quote": "and still long the bonds, expecting that larger turn to continue to play out."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "EUR, GBP, AUD, CAD vs USD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Dollar firmed on hawkish repricing but ranges held with positive RSI divergences; long EUR and GBP, short AUD and CAD, and would cut long-dollar legs first if an anti-dollar turn develops.",
+   "conviction": "low",
+   "timestamp": "0:12",
+   "quote": "of the bunch, it seems like the long dollar positions are going to be the ones that that are going to come off the board uh before anything else"
+  }
+ ],
+ "notes": "CPI release day (Nov 10, 2026 per other sources), recorded near the close; no date/weekday stated by host, listing kept. Bitcoin options position described as a max-loss lottery ticket; not recorded. Date from review: Same-day review of the October CPI print (0.4% headline) with markets 'heading into the close': CPI day Tue Nov 10."
+}

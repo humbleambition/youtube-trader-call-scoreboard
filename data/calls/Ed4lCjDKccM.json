@@ -1,0 +1,186 @@
+{
+ "video_id": "Ed4lCjDKccM",
+ "channel": "David Lin",
+ "title": "Tech Bloodbath Now: Is Bubble Finally Popping? | Chris Vermeulen",
+ "video_date": "2026-10-30",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Chris Vermeulen (guest, TheTechnicalTraders.com)",
+ "macro_themes": [
+  {
+   "theme": "AI momentum unwinding",
+   "view": "Earnings downgrades and capex worries are stalling the AI momentum trade; this may be week one of a bear market, though the broad trend is still up."
+  },
+  {
+   "theme": "Rotation, not exit",
+   "view": "Money is rotating from tech to dividend stocks, utilities, staples, healthcare and real estate, so his panic indicator has not spiked."
+  },
+  {
+   "theme": "Margin calls",
+   "view": "Record margin and a ~10% Nasdaq drop are forcing liquidations, including in gold."
+  },
+  {
+   "theme": "Yields higher",
+   "view": "The 10-year is in a bull market; Middle East-driven oil and inflation keep yields up, a headwind for stocks and gold."
+  },
+  {
+   "theme": "Eventual financial crisis",
+   "view": "He expects a major financial crisis eventually, possibly sharper and faster than 2000."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq-100 / QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Out of QQQ; would only re-enter after a bottom and a new confirmed uptrend; if it turns, Nasdaq could run to ~35,000.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fear and forced liquidation look near a washout; expects a sharp gap down Monday, morning panic, then a possible rebound and short-term capitulation low.",
+   "conviction": "medium",
+   "timestamp": "19:55",
+   "quote": "I do feel like we are going to see Monday the market gap sharply lower... and then it potentially rebounds for the rest of the day or the rest of the week"
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (spot/futures)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 3150,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     4000
+    ],
+    "invalidation": null
+   },
+   "condition": "If gold cannot recover 4,000 right away, it probably goes to 3,100-3,200.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Clean break below the 4,000 level where many bought the \"bottom\"; stop-outs and margin calls; bear market since June.",
+   "conviction": "high",
+   "timestamp": "21:15",
+   "quote": "I think we're going to see gold and silver continue to sell off even more over the next few weeks here.",
+   "clarity": "clear",
+   "clarity_reason": "Own view: gold continues to sell off from here over coming weeks",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver (spot/futures)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Same bear market as gold; down over 60% from the peak and breaking down with margin-call unwinding.",
+   "conviction": "high",
+   "timestamp": "21:15",
+   "quote": "I think we're going to see gold and silver continue to sell off even more over the next few weeks here.",
+   "clarity": "clear",
+   "clarity_reason": "Own view: silver continues to sell off from here over coming weeks",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year yield",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Middle East chaos lifts oil and inflation concerns, so yields stay up or go higher.",
+   "conviction": "medium",
+   "timestamp": "27:30",
+   "quote": "I think the yields the rates I think are still going to work their way work their way higher. I think we're we're in a bull market when it comes to the 10-year yield.",
+   "clarity": "vague",
+   "clarity_reason": "Bull market in yields, no short-term horizon",
+   "trigger": null
+  }
+ ],
+ "notes": "Host: 'It's Friday, October 30th'; recorded during the session (Nasdaq -3.5%). Gold 3,150 is the midpoint of his 3,100-3,200 target. Semiconductors (SMH) shown with distribution and a 'kiss goodbye', but he also allows a 50% upside move if the trend resumes: no single direction, not recorded."
+}

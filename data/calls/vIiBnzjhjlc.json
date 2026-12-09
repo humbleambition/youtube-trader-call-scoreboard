@@ -1,0 +1,302 @@
+{
+ "video_id": "vIiBnzjhjlc",
+ "channel": "Gareth Soloway",
+ "title": "Stock Market Crash! AI Bubble Has Burst As Investors Panic, Buy Signals Emerge",
+ "video_date": "2026-11-05",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Gareth Soloway (Verified Investing)",
+ "macro_themes": [
+  {
+   "theme": "AI bubble burst",
+   "view": "AI and memory stocks down 50-70% from summer highs; pendulum swung from extreme greed to fear that no data center will be built after the Democratic sweep."
+  },
+  {
+   "theme": "Capitulation signals",
+   "view": "Retail was the most aggressive seller, VIX spiked ~70% to 28, RSIs below 25 and hedge fund liquidations; typical of an AI-trade bottom."
+  },
+  {
+   "theme": "S&P breakdown",
+   "view": "S&P closed below key pivot support; confirmation tomorrow would take the 8,000 target off the table and open 7,000."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 7000,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If tomorrow confirms the close below the pivot support, next leg down eventually to 7,000.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Record 4.36% drop broke a former high-pivot support zone; confirmation would start a new, weaker phase of the market.",
+   "conviction": "medium",
+   "timestamp": "3:45",
+   "quote": "If we see confirmation tomorrow, it'll signal that our next leg down will eventually take us to 7,000"
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Watch whether QQQ confirms below the 2025-2026 low-pivot trend line or bounces back above it.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 6.5% and closed just below the trend line; a test ~1.5% lower tomorrow could produce a bounce.",
+   "conviction": "low",
+   "timestamp": "8:15",
+   "quote": "So we might go down here and test this level tomorrow and then you look for a bounce."
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     178,
+     167
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down ~25% from highs, -9.25% today; gap fill near 178 and major support near 167.",
+   "conviction": "medium",
+   "timestamp": "11:15",
+   "quote": "where's where's Nvidia coming into massive support? There's a gap fill right here. I'm watching this level right around 178",
+   "clarity": "vague",
+   "clarity_reason": "watching support levels, bounce timing open",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "STX",
+   "instrument_quoted": "STX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     435,
+     430
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 36% in five days and 60% from June highs into pivot and gap-fill support with RSI below 25.",
+   "conviction": "medium",
+   "timestamp": "6:15",
+   "quote": "So could it go down to 435 tomorrow, 430? Sure. But you're now getting into insanity in terms of oversold.",
+   "clarity": "vague",
+   "clarity_reason": "'could go down to 435 tomorrow? Sure' - bounce inferred from oversold",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SanDisk",
+   "price_at_call": 800,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Down 66% from $2,400 to ~800 at a forward P/E of four, sitting on heavy support.",
+   "conviction": "medium",
+   "timestamp": "10:45",
+   "quote": "Little bit of downside is possible here, but look at all this support right here.",
+   "clarity": "vague",
+   "clarity_reason": "'little bit of downside is possible' - support, no direction committed",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMAT",
+   "instrument_quoted": "AMAT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     300
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 57% from $740 in June; tagged pivot support at the close with a small gap fill to ~300.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "A mat, another one of my favorites down here to start accumulating coming into some good pivot support.",
+   "clarity": "vague",
+   "clarity_reason": "accumulating at support - direction inferred",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": 75500,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     75500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If BTC breaks 75,500.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Back at the 75,500 support after bouncing to 81k yesterday.",
+   "conviction": "medium",
+   "timestamp": "12:45",
+   "quote": "It's got to hold this level, guys. If it breaks this level, you got a lot of potential downside on this.",
+   "clarity": "clear",
+   "clarity_reason": "'if it breaks this level, a lot of potential downside' (75,500)",
+   "trigger": {
+    "level": 75500,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "No date or weekday stated. S&P -4.36% and Nasdaq -6.5% \"today\" with the jobs report \"tomorrow\" points to Thu Nov 5, 2026, not the Nov 8 listing estimate; listing date kept per spec. MRVL, WDC, AMD, AVGO also named as at support for accumulation; not recorded separately. Date set from context (CPI/ADP/jobs/election references)."
+}

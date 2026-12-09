@@ -1,0 +1,264 @@
+{
+ "video_id": "k1SijwaM1-I",
+ "channel": "StockedUp",
+ "title": "The Stock Market Is About To Trap Everyone…",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "StockedUp hosts (Mike and Tom)",
+ "macro_themes": [
+  {
+   "theme": "Fed holds at 3.75%",
+   "view": "Two dissents for a hike; FedWatch 84% for a December hike; Warsh to cut rate meetings to six by 2028."
+  },
+  {
+   "theme": "Post-midterm Iran strikes",
+   "view": "US told Gulf states to prepare for a short, intense campaign after the midterms."
+  },
+  {
+   "theme": "Midterm seasonality",
+   "view": "S&P has never been down six months after a midterm (median +16.9%); 62% odds of a Democratic sweep."
+  },
+  {
+   "theme": "Margin debt slowing",
+   "view": "Annual margin-debt growth fell from 53.7% to 31.4%, a pattern seen near tops."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": 769.5,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     768,
+     770
+    ],
+    "resistance": [
+     776
+    ],
+    "invalidation": null
+   },
+   "condition": "Holding and confirming the 768-770 support gives a good shot higher into the end of the week; a break of 768 means adapting to the downside; above 776 he'd watch SPY back up.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY chopping in a tight range around 769-770 after the Fed, slipping under the multi-day uptrend after hours on Google's miss.",
+   "conviction": "low",
+   "timestamp": "9:00",
+   "quote": "if we do see this critical support at 768 start to break down, I think that there's no reason that we don't adapt to the downside here."
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": 400,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": 400
+   },
+   "condition": "Takes it off the radar if it trades under $400 tomorrow morning.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Breaking out of a long-term channel with multiple touches; today's dip was consolidation before continuation.",
+   "conviction": "medium",
+   "timestamp": "12:10",
+   "quote": "I do think that today was just a bit of a consolidation move before we can see a continuation higher.",
+   "clarity": "clear",
+   "clarity_reason": "Expects continuation higher after consolidation; invalidated under 400",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "VG",
+   "instrument_quoted": "VG",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 15,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Uptrend plus strong global LNG demand with Middle East supply constrained; uncontracted volume and raised EBITDA guidance.",
+   "conviction": "medium",
+   "timestamp": "14:20",
+   "quote": "I wouldn't be surprised if it pushed $15 in the short term, if not even higher over those next couple weeks and months",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't be surprised' at 15 over weeks to months",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ORCL",
+   "instrument_quoted": "ORCL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 170,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     148,
+     170
+    ],
+    "invalidation": null
+   },
+   "condition": "Watch for a breakout above $148 tomorrow.",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Explosive day after crushing guidance and strong free cash flow; down ~58% from highs, room for rotation buying.",
+   "conviction": "medium",
+   "timestamp": "15:20",
+   "quote": "if we see some good momentum continue tomorrow, watch for a breakout above $148. I love the momentum today",
+   "clarity": "clear",
+   "clarity_reason": "Watch for a breakout above 148 tomorrow on momentum",
+   "trigger": {
+    "level": 148,
+    "side": "above"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "IBB",
+   "instrument_quoted": "IBB",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Strong uptrend and short-term momentum, pushing toward the recent high; long-term biotech/AI growth story.",
+   "conviction": "medium",
+   "timestamp": "16:40",
+   "quote": "IBB is on my upside radar, not only in a shorter-term sense, but also in an ultra-long-term sense, as well.",
+   "clarity": "vague",
+   "clarity_reason": "On his 'upside radar' watchlist, no committed call",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "FLUT",
+   "instrument_quoted": "FLUT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "$1.88M buy of June 2027 95-strike calls; beaten down by prediction-market competition, possible short covering and Democratic action against prediction markets.",
+   "conviction": "low",
+   "timestamp": "17:40",
+   "quote": "It's so far off from where it's all-time highs where I would think the risk-reward is favorable in an upside sense from here."
+  }
+ ],
+ "notes": "Fed held 'today' with Google/Microsoft after-hours results: Wed Oct 28, after the close."
+}

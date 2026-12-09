@@ -70,7 +70,10 @@
    "reason": "Shooting-star candle after gapping to new highs; historical pattern of 2.7-4% pullbacks after breakouts from larger corrections, then continuation; expects at least ~7% rally over next two months.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "if we do get a 4% sell, just realize we're going to come down to 730 to 735"
+   "quote": "if we do get a 4% sell, just realize we're going to come down to 730 to 735",
+   "clarity": "vague",
+   "clarity_reason": "pullback only 'if' a 4% sell comes; unsure it happens this time",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -117,7 +120,10 @@
    "reason": "Shooting star, swept highs without a close over 779.37; just broke out of an inverse head and shoulders.",
    "conviction": "medium",
    "timestamp": "0:07",
-   "quote": "If you retest that, that's where we would expect buyers to start stepping in from."
+   "quote": "If you retest that, that's where we would expect buyers to start stepping in from.",
+   "clarity": "vague",
+   "clarity_reason": "'probably' a pullback but not sure; quote is about buyers on a retest",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -152,7 +158,10 @@
    "reason": "Rejected daily 21 EMA with bearish engulfing candle; weakness due to rising rates.",
    "conviction": "medium",
    "timestamp": "0:13",
-   "quote": "IWM rejected the daily 21 EMA today. We're in a bearish engulfing candlestick. Might be coming back down to a low."
+   "quote": "IWM rejected the daily 21 EMA today. We're in a bearish engulfing candlestick. Might be coming back down to a low.",
+   "clarity": "vague",
+   "clarity_reason": "'might be coming back down' hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -261,7 +270,13 @@
    "reason": "Poised for breakout, monthly reclaim of 21 EMA; but prefers easier names, only small-size weeklies.",
    "conviction": "low",
    "timestamp": "0:15",
-   "quote": "Tesla looking like 38404 break can happen in the short term above there."
+   "quote": "Tesla looking like 38404 break can happen in the short term above there.",
+   "clarity": "clear",
+   "clarity_reason": "expects 384.04 break and a test of 400",
+   "trigger": {
+    "level": 384.04,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -307,7 +322,13 @@
    "reason": "Basing at the 21 EMA; equal highs left behind at all-time high likely revisited.",
    "conviction": "medium",
    "timestamp": "0:17",
-   "quote": "above 345. I'm targeting 355. 360 in the short term."
+   "quote": "above 345. I'm targeting 355. 360 in the short term.",
+   "clarity": "clear",
+   "clarity_reason": "above 345 targets 355-360 short term",
+   "trigger": {
+    "level": 345,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -346,7 +367,13 @@
    "reason": "Basing under 258.60; tends to make quick 1-2 week pushes.",
    "conviction": "medium",
    "timestamp": "0:19",
-   "quote": "break above there. I'm pretty sure this is going to get a quick move. 270 275 in the short term."
+   "quote": "break above there. I'm pretty sure this is going to get a quick move. 270 275 in the short term.",
+   "clarity": "clear",
+   "clarity_reason": "break above 258.60 brings a quick move to 270-275",
+   "trigger": {
+    "level": 258.6,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -383,7 +410,10 @@
    "reason": "Five/six inside bars compressing.",
    "conviction": "low",
    "timestamp": "0:19",
-   "quote": "You need to break over 75058 for that consolidation to break. Wouldn't be surprised to see that over the next two sessions."
+   "quote": "You need to break over 75058 for that consolidation to break. Wouldn't be surprised to see that over the next two sessions.",
+   "clarity": "vague",
+   "clarity_reason": "'wouldn't be surprised' to see a break; hedged",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -461,7 +491,10 @@
    "reason": "Unchanged setup.",
    "conviction": "low",
    "timestamp": "0:21",
-   "quote": "It needs to break over 35015."
+   "quote": "It needs to break over 35015.",
+   "clarity": "unverifiable",
+   "clarity_reason": "only states the level it needs; no view",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -496,7 +529,10 @@
    "reason": "Broke up from consolidation; expects slow grind higher, trade pre-market-high breaks.",
    "conviction": "low",
    "timestamp": "0:21",
-   "quote": "It broke up from that consolidation. I'm pretty sure this is just going to keep grinding higher"
+   "quote": "It broke up from that consolidation. I'm pretty sure this is just going to keep grinding higher",
+   "clarity": "clear",
+   "clarity_reason": "pretty sure it keeps grinding higher",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -573,7 +609,10 @@
    "reason": "Broke out of falling wedge over 931.09; 200-day MA at 960 next; choppy name, small size only.",
    "conviction": "low",
    "timestamp": "0:26",
-   "quote": "960, 200 DMA. That's the next big spot. And it can also fail."
+   "quote": "960, 200 DMA. That's the next big spot. And it can also fail.",
+   "clarity": "vague",
+   "clarity_reason": "names 960 but says it can also fail",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -611,7 +650,10 @@
    "reason": "Breaking out of a ~2.5-month base after a weekly pennant into prior ATH.",
    "conviction": "medium",
    "timestamp": "0:29",
-   "quote": "I'm expecting you to trek towards all-time highs over the coming few weeks here."
+   "quote": "I'm expecting you to trek towards all-time highs over the coming few weeks here.",
+   "clarity": "vague",
+   "clarity_reason": "trek to highs over coming few weeks; longer horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -649,7 +691,10 @@
    "reason": "Held 200-day MA, broke base, retested, now new highs; buyers in control; choppy day to day.",
    "conviction": "medium",
    "timestamp": "0:31",
-   "quote": "Next stop is 88791 and then 93135."
+   "quote": "Next stop is 88791 and then 93135.",
+   "clarity": "clear",
+   "clarity_reason": "buyers in control; next stop 887.91",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -690,7 +735,10 @@
    "reason": "Cleanest range since the Nvidia endorsement; expects a 30-50% weekly candle this week or next.",
    "conviction": "high",
    "timestamp": "0:34",
-   "quote": "I think we're about to have a 30 to 50% move, like a 30 to 50% weekly candle either this week or next."
+   "quote": "I think we're about to have a 30 to 50% move, like a 30 to 50% weekly candle either this week or next.",
+   "clarity": "clear",
+   "clarity_reason": "expects a 30-50% weekly candle this week or next",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -765,7 +813,10 @@
    "reason": "New high; measured-move target from ~200-point range breakout.",
    "conviction": "medium",
    "timestamp": "0:38",
-   "quote": "light 1,200 bucks. That's your measure move target from the range it just broke out from."
+   "quote": "light 1,200 bucks. That's your measure move target from the range it just broke out from.",
+   "clarity": "vague",
+   "clarity_reason": "measured-move target with no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -802,7 +853,10 @@
    "reason": "Gapping and going; move just started, heading back to highs.",
    "conviction": "medium",
    "timestamp": "0:39",
-   "quote": "I'm thinking we get 140 plus going this week."
+   "quote": "I'm thinking we get 140 plus going this week.",
+   "clarity": "clear",
+   "clarity_reason": "thinks 140+ this week",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -840,7 +894,13 @@
    "reason": "Breaking out of consolidation though lagging other photonics names.",
    "conviction": "medium",
    "timestamp": "0:41",
-   "quote": "Over 8836 though, you got 9779. That's my target."
+   "quote": "Over 8836 though, you got 9779. That's my target.",
+   "clarity": "clear",
+   "clarity_reason": "over 88.36 targets 97.79",
+   "trigger": {
+    "level": 88.36,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -879,7 +939,10 @@
    "reason": "Broke over 573.80; expects push to ATH 595.51 and breakout for next leg.",
    "conviction": "medium",
    "timestamp": "0:42",
-   "quote": "You're probably going to be pushing up there over the coming sessions."
+   "quote": "You're probably going to be pushing up there over the coming sessions.",
+   "clarity": "clear",
+   "clarity_reason": "probably pushes up to 595.51 over coming sessions",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -914,7 +977,10 @@
    "reason": "Broke out of a 23-point base; has barely moved relative to base size.",
    "conviction": "medium",
    "timestamp": "0:43",
-   "quote": "I think it is likely to continue tracking higher there. I'm expecting that dips continue getting bought."
+   "quote": "I think it is likely to continue tracking higher there. I'm expecting that dips continue getting bought.",
+   "clarity": "clear",
+   "clarity_reason": "likely continues higher; dips bought",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -952,7 +1018,13 @@
    "reason": "Daily closes back above base; expects a fast 50-100 point move.",
    "conviction": "medium",
    "timestamp": "0:44",
-   "quote": "I'm pretty sure ARM has one of its larger moves... could be a nice 50 to 100 point move very quick."
+   "quote": "I'm pretty sure ARM has one of its larger moves... could be a nice 50 to 100 point move very quick.",
+   "clarity": "clear",
+   "clarity_reason": "pretty sure a fast move comes on the break over 318.36",
+   "trigger": {
+    "level": 318.36,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -987,7 +1059,10 @@
    "reason": "Very close to all-time highs after a strong day.",
    "conviction": "medium",
    "timestamp": "0:44",
-   "quote": "Expect that dips get bought. This is going to all-time highs."
+   "quote": "Expect that dips get bought. This is going to all-time highs.",
+   "clarity": "clear",
+   "clarity_reason": "near highs; says it is going to all-time highs",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -1067,7 +1142,13 @@
    "reason": "Failed breakdown then consolidation.",
    "conviction": "low",
    "timestamp": "0:45",
-   "quote": "Now guys, watch for the break over 14210... it would likely be pushing up from there."
+   "quote": "Now guys, watch for the break over 14210... it would likely be pushing up from there.",
+   "clarity": "clear",
+   "clarity_reason": "break over 142.10 likely pushes higher",
+   "trigger": {
+    "level": 142.1,
+    "side": "above"
+   }
   }
  ],
  "notes": "Date taken from the title '10/6/26' (host-stated); listing approx_date 2026-10-07. QQQ/SPY levels quoted in ETF units, transcript drops decimals (e.g. '76286' = 762.86); stock levels likewise normalised (e.g. 'MU 103550' = 1035.50, 'NOW 14210' = 142.10). QQQ short-term target 735 is the bottom of a 730-735 pullback zone he expects (66% odds), not a sell call; medium-term he expects at least ~7% rally over two months. MRNA: '160 to 175' read as a pullback zone; current price unclear ('swept 2890' garbled). Skipped: an unnamed stock called 'the beast' (~0:31, ticker lost in transcript); 'TLTR' break over 19.46 -> 19.88, 20.752 (~0:42, garbled ticker); SK Hynix, FTNT, RSP, TNX mentioned in passing (RSP/TNX in macro_themes). Ticker spellings 'light'=LITE, 'AOI'=AAOI, 'Marvel'=MRVL, 'now'=NOW are inferred."

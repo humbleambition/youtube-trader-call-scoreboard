@@ -1,0 +1,190 @@
+{
+ "video_id": "uHWs4lWpyT0",
+ "channel": "CPM Group",
+ "title": "Gold and Silver Prices Sell Off: Why Silver Faces The Bigger Risk",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "metals",
+ "speaker": "Jeffrey Christian (CPM Group)",
+ "macro_themes": [
+  {
+   "theme": "Gold positioning constructive",
+   "view": "COMEX gross shorts keep falling, gross longs rose and ETFs saw modest buying as gold fell below 4,000: modest buying and reduced selling."
+  },
+  {
+   "theme": "Silver positioning weaker",
+   "view": "Silver saw rising shorts and open interest with flat longs, so more caution toward silver than gold."
+  },
+  {
+   "theme": "Late-cycle PGM weakness",
+   "view": "Weaker auto and industrial demand weigh on platinum and palladium more than on gold and silver, which act as safe havens."
+  }
+ ],
+ "calls": [
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": 3880,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     3830,
+     3800,
+     3500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Gold is testing the January-2024 trend line near 3,830; positioning shows reduced shorts and ETF buying, so CPM expects stabilization around 3,800 then renewed buying.",
+   "conviction": "medium",
+   "timestamp": "3:15",
+   "quote": "Our expectation is that you will see the price stabilize around 3,800 or just above 3,800 and then you'll see buying coming back in in greater volumes.",
+   "clarity": "vague",
+   "clarity_reason": "Expects stabilization near 3,800 then buying; no time frame, implies two-phase move",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": 46,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 40,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     40,
+     38,
+     30,
+     28
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broke below the $50 base; January-2024 trend-line support is $38-40 and the 2019 line $28-30, with rising COMEX shorts.",
+   "conviction": "medium",
+   "timestamp": "7:30",
+   "quote": "Silver has a further way to go if you are technically inclined trader or investor."
+  },
+  {
+   "group": "metals",
+   "ticker": "PL",
+   "instrument_quoted": "platinum",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 1400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 1300,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     1400,
+     1300
+    ],
+    "resistance": [
+     1500,
+     1540,
+     1580,
+     1600
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Broke the 1,580-1,600 and 1,540 supports on weaker auto-catalyst and industrial demand; heading to test ~1,400 then 1,300.",
+   "conviction": "medium",
+   "timestamp": "10:45",
+   "quote": "we've broken below that that level around 1580 1600... and we are now going down to test around 1400",
+   "clarity": "clear",
+   "clarity_reason": "Says platinum broke 1,580-1,600 and is 'now going down to test around 1400'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "PA",
+   "instrument_quoted": "palladium",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Similar to platinum with even weaker price performance, though fundamentals slightly better.",
+   "conviction": "low",
+   "timestamp": "11:15",
+   "quote": "Very similar situation, but even weaker price performance in palladium."
+  }
+ ],
+ "notes": "Date from transcript: 'about 1:42 in the afternoon here in New York on Tuesday the 17th of November'. Recorded intraday."
+}

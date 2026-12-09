@@ -65,7 +65,10 @@
    "reason": "Grossly oversold breadth setting up to break out; an inverse head-and-shoulders style breakout measures to ~800 over ~85 trading days, with 704 as the 50% demarcation line.",
    "conviction": "medium",
    "timestamp": "18:00",
-   "quote": "that trend right now is telling you that you're grossly oversold and that you're setting up to break out."
+   "quote": "that trend right now is telling you that you're grossly oversold and that you're setting up to break out.",
+   "clarity": "vague",
+   "clarity_reason": "Breakout target measured over ~85 trading days; no short-term horizon",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -100,7 +103,10 @@
    "reason": "Stocks above the 50-day hit ~18%, which historically leaves the S&P higher 30 days later; low panic and apathy plus flows turning up.",
    "conviction": "medium",
    "timestamp": "10:00",
-   "quote": "every time we got to this 18% level and we get in here 30 days later, you're higher."
+   "quote": "every time we got to this 18% level and we get in here 30 days later, you're higher.",
+   "clarity": "vague",
+   "clarity_reason": "30-day breadth study; longer horizon",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -135,7 +141,10 @@
    "reason": "His proprietary semis indicator gave a buy signal Friday; he is short SOXS and adding as semis breadth improves.",
    "conviction": "high",
    "timestamp": "14:00",
-   "quote": "We got a buy signal on Friday."
+   "quote": "We got a buy signal on Friday.",
+   "clarity": "clear",
+   "clarity_reason": "Tactical buy signal on semis, acting on it (short SOXS)",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -174,7 +183,10 @@
    "reason": "Toshiba capacity scare is 12-24 months out and overblown; capitulation bar into the 800 put wall with improving RSI; sold 800 puts and bought at the put wall.",
    "conviction": "high",
    "timestamp": "28:00",
-   "quote": "It's down 15%. It's stupid. I sold the 800s for next week for 30 bucks."
+   "quote": "It's down 15%. It's stupid. I sold the 800s for next week for 30 bucks.",
+   "clarity": "clear",
+   "clarity_reason": "Sold next-week 800 puts, calls the drop overdone; expects support",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -209,7 +221,10 @@
    "reason": "Optical names breaking out; swing bought at 376, up $20-25 with follow-through.",
    "conviction": "medium",
    "timestamp": "17:00",
-   "quote": "this is a swing that we bought uh 376. And obviously, we're doing well with it."
+   "quote": "this is a swing that we bought uh 376. And obviously, we're doing well with it.",
+   "clarity": "unverifiable",
+   "clarity_reason": "Position recap of a swing already working, no forward view",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -244,7 +259,10 @@
    "reason": "Aggressive accumulation into the call wall; bought at 210, ~$20 move and still setting up to break out of its range.",
    "conviction": "medium",
    "timestamp": "40:00",
-   "quote": "this is something we bought at 210"
+   "quote": "this is something we bought at 210",
+   "clarity": "vague",
+   "clarity_reason": "Mostly recap of a past entry; 'setting up to break out' with no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -281,7 +299,10 @@
    "reason": "After ranging and a flush to ~600, the optical name is setting up to break out.",
    "conviction": "low",
    "timestamp": "39:00",
-   "quote": "you've been in a range on this name forever. And now you're setting up to break out."
+   "quote": "you've been in a range on this name forever. And now you're setting up to break out.",
+   "clarity": "vague",
+   "clarity_reason": "'Setting up to break out' with no time frame",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -316,7 +337,10 @@
    "reason": "Breaking out as swing-trade follow-through returns.",
    "conviction": "low",
    "timestamp": "41:00",
-   "quote": "here's HPE and that's breaking out"
+   "quote": "here's HPE and that's breaking out",
+   "clarity": "unverifiable",
+   "clarity_reason": "Observation that it is breaking out, not a forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -428,7 +452,10 @@
    "reason": "Range-bound between put/call walls; may be coming out of tight-range trading but no breakout yet.",
    "conviction": "low",
    "timestamp": "42:00",
-   "quote": "when you started to get back up into anything around 1,800 there was a a call wall"
+   "quote": "when you started to get back up into anything around 1,800 there was a a call wall",
+   "clarity": "unverifiable",
+   "clarity_reason": "Recap of past range trading levels",
+   "trigger": null
   },
   {
    "group": "stocks",

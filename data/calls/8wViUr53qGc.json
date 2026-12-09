@@ -1,0 +1,234 @@
+{
+ "video_id": "8wViUr53qGc",
+ "channel": "Geeks of Finance",
+ "title": "Anthropic's IPO + OpEx Could Change The Market Setup",
+ "video_date": "2026-11-18",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Anthony and Sean (Geeks of Finance)",
+ "macro_themes": [
+  {
+   "theme": "Negative gamma extreme",
+   "view": "S&P near-term GEX near -1B, total -1.5B; extremes like this often lead to mean reversion up toward the largest GEX strikes."
+  },
+  {
+   "theme": "Anthropic IPO and OpEx",
+   "view": "Market in a narrow 50-point range awaiting the Anthropic IPO tomorrow and November OpEx Friday."
+  },
+  {
+   "theme": "Small-cap divergence",
+   "view": "IWM has outperformed since mid-October, hinting at a sharp snap-back before year-end."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 (SPX)",
+   "price_at_call": 7323.52,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7400,
+     7500
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Price below the largest GEX concentrations (7400, 7500) with extreme negative GEX and bullish net flows at 7325/7400/7475 favors a mean-reversion bounce.",
+   "conviction": "medium",
+   "timestamp": "0:00",
+   "quote": "Price trading below the largest concentrations often times results in a mean reversion move back up into these levels. So we're looking for a potential bounce tomorrow and into Friday.",
+   "clarity": "clear",
+   "clarity_reason": "Looking for a bounce tomorrow and into Friday",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "VIX",
+   "instrument_quoted": "VIX",
+   "price_at_call": 25,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     21
+    ],
+    "resistance": [
+     25,
+     30
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 25 raises odds of 30; daily close below 21 could send VIX to 16-18",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Inside day closing below the 25 positive GEX cluster, but still a strongly positive GEX environment with clusters up to 30.",
+   "conviction": "low",
+   "timestamp": "0:02",
+   "quote": "the VIX moving above 25, increasing the odds of reaching 30, the VIX below 25 increasing the odds of a retest of 21 or 22."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": 390.83,
+   "short_term": {
+    "bias": "bullish",
+    "target": 400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     400,
+     450
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Rebounded 150 points since earnings, breaking its downtrend; diagonal spread targets the 400 GEX strike with upside tail to 450.",
+   "conviction": "medium",
+   "timestamp": "0:04",
+   "quote": "We've recently put on a diagonal spread on app... we actually are targeting this large gamma exposure at the 400 strike",
+   "clarity": "vague",
+   "clarity_reason": "Position targeting 400 with no stated time frame",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "RTY",
+   "instrument_quoted": "IWM",
+   "price_at_call": 270,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     265,
+     263
+    ],
+    "resistance": [
+     270,
+     285
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Extreme negative GEX; 265 is a possible dip-buy target into OpEx, and a move away from 270 could trigger an upside squeeze into year-end.",
+   "conviction": "medium",
+   "timestamp": "0:06",
+   "quote": "I'm not really interested in new short positions here. Even if we do see a little bit more downside, it really seems like the risk is starting to tilt more toward an upside squeeze"
+  },
+  {
+   "group": "stocks",
+   "ticker": "TSLA",
+   "instrument_quoted": "TSLA",
+   "price_at_call": 383.54,
+   "short_term": {
+    "bias": "bullish",
+    "target": 400,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     376.96
+    ],
+    "resistance": [
+     400,
+     420,
+     440
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Re-entered on the pullback to the 50-day EMA with a 380-400 call debit spread; positive GEX above 400 up to 450.",
+   "conviction": "medium",
+   "timestamp": "0:07",
+   "quote": "So we're still targeting another retest of this 400 level and potentially beyond.",
+   "clarity": "clear",
+   "clarity_reason": "Re-entered and targeting a retest of 400 in coming days",
+   "trigger": null
+  }
+ ],
+ "notes": "GEX data filtered for 'the next two trading sessions, Thursday and Friday' with the Anthropic IPO 'tomorrow' and OpEx Friday -> recorded Wed Nov 18, 2026 after the close."
+}

@@ -53,7 +53,10 @@
    "reason": "Closed well above the rising trend line that is the line in the sand; breaking it would lean bearish.",
    "conviction": "low",
    "timestamp": "0:01",
-   "quote": "this is actually a very good close for the S&P 500"
+   "quote": "this is actually a very good close for the S&P 500",
+   "clarity": "vague",
+   "clarity_reason": "Good close; 'we'll see' if earnings lift it; no commitment",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -129,7 +132,10 @@
    "reason": "Five days of sideways price is bearish consolidation forming a bear flag.",
    "conviction": "low",
    "timestamp": "0:02",
-   "quote": "that's going to be all bearish consolidation"
+   "quote": "that's going to be all bearish consolidation",
+   "clarity": "vague",
+   "clarity_reason": "Bear flag only if chop continues two more days; no level",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -169,7 +175,10 @@
    "reason": "Tight consolidation is a bear flag targeting 3,950; anticipates more downside to trend support 3,650 then 3,500 as a long-run buy zone.",
    "conviction": "medium",
    "timestamp": "0:04",
-   "quote": "I'm anticipating more downside for gold"
+   "quote": "I'm anticipating more downside for gold",
+   "clarity": "clear",
+   "clarity_reason": "'I'm anticipating more downside for gold'",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -282,7 +291,10 @@
    "reason": "Stalling after a run, but an active inverse head and shoulders targets 116 and war escalation risk into midterms supports it.",
    "conviction": "medium",
    "timestamp": "0:08",
-   "quote": "all points to a targeted move up here to $116"
+   "quote": "all points to a targeted move up here to $116",
+   "clarity": "vague",
+   "clarity_reason": "Inverse H&S target 116 tied to post-midterm escalation; no near-term direction",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -317,7 +329,10 @@
    "reason": "Retest of breakout at stacked support; inventories below 5-year average going into winter.",
    "conviction": "medium",
    "timestamp": "0:10",
-   "quote": "I'm still bullish even with this move down on nat gas. I see this as a potential buying opportunity"
+   "quote": "I'm still bullish even with this move down on nat gas. I see this as a potential buying opportunity",
+   "clarity": "clear",
+   "clarity_reason": "'Still bullish'; sees the dip into support as a buying opportunity",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -357,7 +372,10 @@
    "reason": "Stacked trend line, gap fill and pivot supports plus oversold weekly RSI and red-candle time count.",
    "conviction": "medium",
    "timestamp": "0:12",
-   "quote": "If we don't see a bounce in this general area, I will be very surprised"
+   "quote": "If we don't see a bounce in this general area, I will be very surprised",
+   "clarity": "clear",
+   "clarity_reason": "Would be very surprised without a bounce from this support area",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -395,7 +413,10 @@
    "reason": "Earnings pop broke the trend line from the June high; breakout at hand.",
    "conviction": "medium",
    "timestamp": "0:14",
-   "quote": "we're talking about a breakout at hand on the chart of IBM"
+   "quote": "we're talking about a breakout at hand on the chart of IBM",
+   "clarity": "clear",
+   "clarity_reason": "Breakout at hand after earnings pop",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -474,7 +495,10 @@
    "reason": "Breakout-retrace-bounce off the channel midline with buyers defending the lows.",
    "conviction": "medium",
    "timestamp": "0:17",
-   "quote": "saying buy this level and buy it now because you may have a move up like this"
+   "quote": "saying buy this level and buy it now because you may have a move up like this",
+   "clarity": "clear",
+   "clarity_reason": "Repeated defense of the level says buy now for a move up",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -513,7 +537,13 @@
    "reason": "Broke its rising channel and fell after earnings.",
    "conviction": "medium",
    "timestamp": "0:20",
-   "quote": "I'm anticipating price making a beeline straight down here to this gap fill"
+   "quote": "I'm anticipating price making a beeline straight down here to this gap fill",
+   "clarity": "clear",
+   "clarity_reason": "If it opens below 241.60, anticipates a beeline to 224.35",
+   "trigger": {
+    "level": 241.6,
+    "side": "below"
+   }
   }
  ],
  "notes": "No date stated; listing date used. S&P level 765.32 appears to be SPY units. IXIC (Composite) mapped to NQ. LRCX after-hours price not given."

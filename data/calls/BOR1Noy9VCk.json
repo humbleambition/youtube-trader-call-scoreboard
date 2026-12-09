@@ -1,0 +1,113 @@
+{
+ "video_id": "BOR1Noy9VCk",
+ "channel": "Figuring Out Money",
+ "title": "This Has Only Happened Five Times",
+ "video_date": "2026-11-23",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Figuring Out Money host",
+ "macro_themes": [
+  {
+   "theme": "Rare 5% gap up",
+   "view": "Only the fifth 5% S&P gap up since 2008; most earlier ones resolved lower, so don't chase, and OPEX lows are often retested."
+  },
+  {
+   "theme": "Bear-strong regime",
+   "view": "Declining 10-day MA on the Nasdaq, price under the gamma flip (~7469) and VIX backwardation keep expected moves large."
+  },
+  {
+   "theme": "Systematic flows",
+   "view": "CTA and vol-control exposure is near multi-year lows, so they could become buyers and fuel a Santa Claus rally."
+  },
+  {
+   "theme": "Follow-through day",
+   "view": "Day 4-7 of the attempted rally needs a +1.25% day on higher volume before adding exposure gradually."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 7550,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7250,
+     7100
+    ],
+    "resistance": [
+     7469,
+     7550,
+     7600
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 7250 (JPM collar) look for 7550-7600 into year end; below 7250 be cautious, back to 7100 or lower.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Price sits just below the JPM collar near 7250 at the upper weekly expected move; holding it plus systematic buying could drive a Santa Claus rally, losing it reopens 7100.",
+   "conviction": "low",
+   "timestamp": "15:00",
+   "quote": "So above 7250 I'm trying to look for up here into these ranges. Below 7250 cautious."
+  },
+  {
+   "group": "stocks",
+   "ticker": "RKT",
+   "instrument_quoted": "RKT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 15,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     13
+    ],
+    "resistance": [],
+    "invalidation": 13
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": 13,
+   "method": "technical",
+   "reason": "Tight consolidation after an earnings-driven move, holding short-term trends; a break under 13 means it needs more time.",
+   "conviction": "low",
+   "timestamp": "19:00",
+   "quote": "right now it's holding up overall, which can open the door for a retest of 15 and potentially higher",
+   "clarity": "vague",
+   "clarity_reason": "'can open the door for a retest of 15' is hedged; watchlist idea with no time frame",
+   "trigger": null
+  }
+ ],
+ "notes": "Host: \"It is Monday, November 23rd.\" Recorded after the close. Other tight-list names (AHR, HOG, GILD, BOBS, SKY, BHM, PENN, EXR, SARO, ETON, HAYW) only listed as consolidations to watch; not recorded as separate calls."
+}

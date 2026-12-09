@@ -1,0 +1,254 @@
+{
+ "video_id": "zNYPwLY8GfA",
+ "channel": "tastylive",
+ "title": "Markets Freaked Out About the US Election, Then Loved It. What's Next?",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Ilya Spivak (tastylive Macro Money)",
+ "macro_themes": [
+  {
+   "theme": "Election event risk removed",
+   "view": "Overnight blue-wave sell-off reversed as event risk cleared, but the S&P's lower-high, lower-low structure since early October is intact."
+  },
+  {
+   "theme": "Consumer squeeze",
+   "view": "ISM services slowed to 54.5 with weaker new orders and activity; Q3 GDP driven by AI investment while expensive imports swallowed consumption gains."
+  },
+  {
+   "theme": "Fed",
+   "view": "One hike by January and another by June still priced; 2027 hike expectations have slid since October and the election did not change them."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "Nasdaq 100 futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 27500,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     27500
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Nasdaq stalling at a forest of former support now resistance; path of least resistance favors a retest of late-July lows near 27,500; short via QQQ put verticals and added.",
+   "conviction": "medium",
+   "timestamp": "4:30",
+   "quote": "for now, the path of least resistance still favors downside and if anything... a decline back into 27,500 or so",
+   "clarity": "clear",
+   "clarity_reason": "path of least resistance favors downside toward 27,500; short and added",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500 / SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Lower highs and lows since October; if tech resolves lower the S&P follows because non-tech names are not strong enough; short via SPY put verticals.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "if the Nasdaq is going to be this defensive and if it's ultimately going to resolve lower, the S&P will probably follow suit",
+   "clarity": "vague",
+   "clarity_reason": "conditional on Nasdaq resolving lower, no price level",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold (December contract)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "A break above the critical range implies a larger upside turn; holding below keeps the downtrend intact.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Strong post-election rally into the underside of a critical range; already looking queasy on short-term charts.",
+   "conviction": "low",
+   "timestamp": "7:45",
+   "quote": "if this ends up being a break, then we'll know we'll have a larger turn ahead... But, if this ends up holding, the downtrend... probably stays intact"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Heroic bounce from familiar support into former support turned resistance; nursing a struggling long.",
+   "conviction": "low",
+   "timestamp": "8:45",
+   "quote": "Maybe we'll even get a bit of a respite on this long position we've been nursing that's been struggling recently.",
+   "clarity": "vague",
+   "clarity_reason": "\"maybe we'll get a bit of a respite\"",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "DXY",
+   "instrument_quoted": "EURUSD, GBPUSD, AUDUSD longs; short CAD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Long euro, pound and Aussie against the US dollar and added to them as continuation; flipped to a small short on the Canadian dollar.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "I'm still long the Aussie, the pound, the euro against the US dollar... I've added to all of them because it looks like what we see here is continuation",
+   "clarity": "clear",
+   "clarity_reason": "long EUR/GBP/AUD vs USD, added because it looks like continuation",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "TLT call verticals",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "hold",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Long bonds via TLT call verticals on a cyclical slowdown risk; added to the position.",
+   "conviction": "medium",
+   "timestamp": "16:15",
+   "quote": "Still long the bonds via call verticals in TLT. Those positions have gotten big. I've added to all of them",
+   "clarity": "clear",
+   "clarity_reason": "long bonds via TLT calls, added for continuation",
+   "trigger": null
+  }
+ ],
+ "notes": "No date or weekday stated; day-after-election reaction with ISM services just released points to Wed Nov 4, 2026, versus the Nov 6 listing; listing date kept per spec. Oil reversal and silver mentioned without a firm view. Date set from context (CPI/ADP/jobs/election references)."
+}

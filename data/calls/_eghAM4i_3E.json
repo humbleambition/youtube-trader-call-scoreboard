@@ -1,0 +1,289 @@
+{
+ "video_id": "_eghAM4i_3E",
+ "channel": "Verified Investing",
+ "title": "Oil, Gold, Silver: The Key Levels After The Iran Deal Headlines",
+ "video_date": "2026-10-27",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "metals",
+ "speaker": "Verified Investing commodities host",
+ "macro_themes": [
+  {
+   "theme": "Iran deal headlines",
+   "view": "Friday's war-escalation spike in oil and VIX reversed on talk of a potential deal, which the market seems to have priced in."
+  },
+  {
+   "theme": "Natural gas weakness",
+   "view": "El Nino warmth is keeping natural gas falling to new 52-week lows."
+  },
+  {
+   "theme": "Grains oversold",
+   "view": "Wheat and corn in steep declines with RSI near 22-23; both need a bounce."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "US oil (WTI)",
+   "price_at_call": 100,
+   "short_term": {
+    "bias": "bearish",
+    "target": 93.26,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     99.45,
+     93.26
+    ],
+    "resistance": [
+     101.1,
+     103.5,
+     108.5,
+     110
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Rejected at the 103.50 down-sloping trend line as he tweeted; sitting on the 0.618 at 99.45; wants a flush to 93.26, the bottom of the parallel channel, later today or this week.",
+   "conviction": "medium",
+   "timestamp": "1:00",
+   "quote": "What I want price to do, what I is to come down to this 93.26 level ... That'd be a huge flush, or into later this week.",
+   "clarity": "vague",
+   "clarity_reason": "What he wants price to do, not a forecast",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4023
+    ],
+    "resistance": [
+     4067,
+     4086,
+     4100
+    ],
+    "invalidation": null
+   },
+   "condition": "Should gold advance past 4,067, next resistance 4,086 then ~4,100.",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Head-and-shoulders measured move reached; bouncing as expected with three days of higher lows, but capped at 4,067; above that 4,086 and the down-sloping line near 4,100; 4,023 should hold on a daily close.",
+   "conviction": "low",
+   "timestamp": "3:00",
+   "quote": "we broke down from that head and shoulders pattern and got to our measured move and now we're trying to bounce as expect as expected.",
+   "clarity": "vague",
+   "clarity_reason": "Describes bounce under way and caps",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     52.41,
+     51
+    ],
+    "resistance": [
+     54.46,
+     55.62,
+     59,
+     60
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lower lows for three days but a strong intraday recovery; capped at 54.46; above it 55.62 then 59-60; below, 52.41 then major support at 51.",
+   "conviction": "low",
+   "timestamp": "5:00",
+   "quote": "If we can get past this level, next resistance is this shelf here, 5562."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "UNG",
+   "instrument_quoted": "UNG (natural gas ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     9.55,
+     9.17
+    ],
+    "resistance": [
+     9.51,
+     9.95,
+     10.8,
+     10.85
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 18% in a week to new 52-week lows on El Nino; needs to reclaim 9.55 on a daily close; support 9.17 on the down-sloping line; resistance 9.95 then 10.80-10.85.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "So we're now at a new 52-week low today. So this was the previous 52-week low at 955. Now we need to reclaim that on a daily close."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "WEAT",
+   "instrument_quoted": "wheat (likely WEAT ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     21.65,
+     19.89
+    ],
+    "resistance": [
+     23.07
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Daily time count of seven-plus red candles and RSI oversold at 22; sharp moves give sharp bounces.",
+   "conviction": "medium",
+   "timestamp": "10:00",
+   "quote": "what I'm looking at is wheat needs a bounce. It's on the daily in a time count.",
+   "clarity": "vague",
+   "clarity_reason": "Needs a bounce; not a committed forecast",
+   "trigger": null
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CORN",
+   "instrument_quoted": "corn (likely CORN ETF)",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     17.24,
+     17
+    ],
+    "resistance": [
+     18.8
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Oversold RSI at 23 but keeps breaking below trend lines and was rejected today; support 17.24 or 17, major resistance 18.80.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "but both wheat and corn need a bounce.",
+   "clarity": "vague",
+   "clarity_reason": "Needs a bounce while still breaking lower",
+   "trigger": null
+  }
+ ],
+ "notes": "\"Happy Tuesday\" with oil reacting to Friday war escalation and Monday/Tuesday deal talk: Tuesday Oct 27, 2026. Instruments for wheat/corn/nat gas not named; levels (e.g. \"1989\", \"2165\", \"955\") read as ETF prices 19.89, 21.65, 9.55. Oil price_at_call ~100 (traded 99.45-102 intraday)."
+}

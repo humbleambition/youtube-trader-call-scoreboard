@@ -1,0 +1,226 @@
+{
+ "video_id": "1vtSIcV15KY",
+ "channel": "Geeks of Finance",
+ "title": "Most Traders Weren't Expecting This",
+ "video_date": "2026-11-04",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Geeks of Finance host",
+ "macro_themes": [
+  {
+   "theme": "Post-election turnaround",
+   "view": "After overnight midterm chaos the S&P closed up 1.58% and back in positive gamma; fear left the market as VIX fell below 17."
+  },
+  {
+   "theme": "AI infrastructure drag",
+   "view": "Nasdaq still below 700 with bearishly stacked moving averages because AI infrastructure names are heavier there."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPX",
+   "price_at_call": 7688,
+   "short_term": {
+    "bias": "bullish",
+    "target": 7800,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     7700,
+     7800
+    ],
+    "invalidation": null
+   },
+   "condition": "A couple of closes at or above 7,700 bring bullish momentum back",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Largest GEX at 7,700 with skew toward 7,800; VIX collapse signalled the bottom could be in.",
+   "conviction": "medium",
+   "timestamp": "0:40",
+   "quote": "I think a couple of closes at or above 7700 will bring bullish momentum back into view.",
+   "clarity": "clear",
+   "clarity_reason": "Bullish momentum returns on closes at or above 7700",
+   "trigger": {
+    "level": 7700.0,
+    "side": "above"
+   }
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ",
+   "price_at_call": 691.85,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     700,
+     720
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Could not get back above 700; still negative gamma and inverse MA stack, though big positive call flows at 700/720 could be a catalyst.",
+   "conviction": "medium",
+   "timestamp": "2:40",
+   "quote": "the Qs have a lot of work to do technically to repair this damage"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "IBIT",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 50,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     45,
+     46
+    ],
+    "resistance": [
+     50
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Shallow pullback into the 50-day EMA within an uptrend; big GEX at the 50 strike (~$90k BTC).",
+   "conviction": "medium",
+   "timestamp": "4:30",
+   "quote": "we think that 50 strike is a target heading into the end of the year."
+  },
+  {
+   "group": "stocks",
+   "ticker": "AAPL",
+   "instrument_quoted": "AAPL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 360,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     350,
+     360,
+     375
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "buy",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Up 5.4%, positive gamma stair-step toward higher strikes into positive seasonality; added a diagonal.",
+   "conviction": "medium",
+   "timestamp": "5:20",
+   "quote": "As we enter positive seasonality, I think Apple's got a good shot of getting up to that 360 level and maybe even higher."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSFT",
+   "instrument_quoted": "MSFT",
+   "price_at_call": 555.99,
+   "short_term": {
+    "bias": "neutral",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": 575,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     575,
+     600,
+     625
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "take_profit",
+   "entry": null,
+   "stop": null,
+   "method": "options_flow",
+   "reason": "Up 6.76% off the 50-day EMA with large out-of-the-money GEX; he exited and wants to re-enter on a pullback.",
+   "conviction": "medium",
+   "timestamp": "6:20",
+   "quote": "I'm going to be looking for some consolidation ahead of another leg higher",
+   "clarity": "clear",
+   "clarity_reason": "Expects consolidation near term before another leg higher",
+   "trigger": null
+  }
+ ],
+ "notes": "Recorded the day after \"last night's US midterm elections\" = Wed Nov 4 close (approx_date Nov 5); no weekday said explicitly, date taken from election context."
+}

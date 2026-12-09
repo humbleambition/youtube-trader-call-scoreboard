@@ -116,7 +116,10 @@
    "reason": "Breakout from complex inverse head and shoulders and double inside bar; retested neckline 775.30 on the pullback.",
    "conviction": "high",
    "timestamp": "12:00",
-   "quote": "SPY is literally at all-time highs. You should not be bearish"
+   "quote": "SPY is literally at all-time highs. You should not be bearish",
+   "clarity": "vague",
+   "clarity_reason": "'should not be bearish' stance; no stated move for next sessions",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -194,7 +197,10 @@
    "reason": "Double-bottom base with daily cloud flipping green; breaking up from base.",
    "conviction": "medium",
    "timestamp": "14:30",
-   "quote": "I wouldn't be surprised to see a 1 to two week rip over to 270, 270 to 280"
+   "quote": "I wouldn't be surprised to see a 1 to two week rip over to 270, 270 to 280",
+   "clarity": "vague",
+   "clarity_reason": "'wouldn't be surprised' and calls the name 50/50",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -233,7 +239,13 @@
    "reason": "Two-to-three-month compression under prior ATH; 'from compression comes expansion'.",
    "conviction": "medium",
    "timestamp": "15:40",
-   "quote": "break above 35015. pretty sure this thing's going to get going"
+   "quote": "break above 35015. pretty sure this thing's going to get going",
+   "clarity": "clear",
+   "clarity_reason": "pretty sure it gets going on a break above 350.15",
+   "trigger": {
+    "level": 350.15,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -273,7 +285,13 @@
    "reason": "Pivoting up off daily 21 EMA toward the equal high; compression.",
    "conviction": "medium",
    "timestamp": "17:40",
-   "quote": "I'm targeting 355 360 in the short term"
+   "quote": "I'm targeting 355 360 in the short term",
+   "clarity": "clear",
+   "clarity_reason": "break over 339.50 targets 355-360 short term",
+   "trigger": {
+    "level": 339.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -313,7 +331,10 @@
    "reason": "Broke out of a two-month 30-point range after a 37% correction; retested 4h 9 EMA.",
    "conviction": "medium",
    "timestamp": "20:30",
-   "quote": "chances are, yeah, this is going to keep grinding to alltime highs"
+   "quote": "chances are, yeah, this is going to keep grinding to alltime highs",
+   "clarity": "clear",
+   "clarity_reason": "chances are it keeps grinding to all-time highs",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -351,7 +372,10 @@
    "reason": "Retested prior ATH and 4h 21 EMA after breaking to new highs.",
    "conviction": "medium",
    "timestamp": "21:10",
-   "quote": "Nothing wrong with this until proven otherwise"
+   "quote": "Nothing wrong with this until proven otherwise",
+   "clarity": "vague",
+   "clarity_reason": "'nothing wrong until proven otherwise'; no forecast",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -390,7 +414,10 @@
    "reason": "Approaching breakout level below the 200-day MA.",
    "conviction": "low",
    "timestamp": "22:10",
-   "quote": "watch for the breakover 38404"
+   "quote": "watch for the breakover 38404",
+   "clarity": "vague",
+   "clarity_reason": "only a level to watch; no expectation stated",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -427,7 +454,10 @@
    "reason": "Series of inside bars in a range near ATH, above 21 EMA; decent move coming in either direction.",
    "conviction": "low",
    "timestamp": "22:30",
-   "quote": "I was anticipating they actually bring you sideways for two to three weeks and then hit hit it with another leg up"
+   "quote": "I was anticipating they actually bring you sideways for two to three weeks and then hit hit it with another leg up",
+   "clarity": "vague",
+   "clarity_reason": "expects sideways but also a decent move in either direction",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -470,7 +500,13 @@
    "reason": "Gap down recovered to close at high of day above equal highs; 75-point range on top of 150-point range; 4h RSI not overbought.",
    "conviction": "high",
    "timestamp": "23:00",
-   "quote": "it's very likely going 116868 next"
+   "quote": "it's very likely going 116868 next",
+   "clarity": "clear",
+   "clarity_reason": "very likely goes to 1,168.68 on a break above 1,108.72",
+   "trigger": {
+    "level": 1108.72,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -511,7 +547,13 @@
    "reason": "Inside bar; expects push to new ATH into end of week.",
    "conviction": "medium",
    "timestamp": "25:50",
-   "quote": "once you see this breakout over 595 51 we're going to say 610 to 620"
+   "quote": "once you see this breakout over 595 51 we're going to say 610 to 620",
+   "clarity": "clear",
+   "clarity_reason": "break over 595.51 targets 610-620 into end of week",
+   "trigger": {
+    "level": 595.51,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -550,7 +592,10 @@
    "reason": "Pressed against top of a range on top of a base; ATH in the short term.",
    "conviction": "medium",
    "timestamp": "26:00",
-   "quote": "It's looking like this thing's about to shoot up to alltime highs in the short term"
+   "quote": "It's looking like this thing's about to shoot up to alltime highs in the short term",
+   "clarity": "clear",
+   "clarity_reason": "about to shoot up to all-time highs short term",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -589,7 +634,13 @@
    "reason": "Clean bullish consolidation range with repeated dip-buying at 230.30, suggesting accumulation.",
    "conviction": "medium",
    "timestamp": "27:00",
-   "quote": "Either this breaks down on 23030 or it's breaking up over 25474. Odds favor upside"
+   "quote": "Either this breaks down on 23030 or it's breaking up over 25474. Odds favor upside",
+   "clarity": "clear",
+   "clarity_reason": "odds favor a break up over 254.74 into end of week",
+   "trigger": {
+    "level": 254.74,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -664,7 +715,13 @@
    "reason": "Trending move only beginning; dips are buying opportunities.",
    "conviction": "medium",
    "timestamp": "29:15",
-   "quote": "take out 13115. You don't have anything till 16099"
+   "quote": "take out 13115. You don't have anything till 16099",
+   "clarity": "clear",
+   "clarity_reason": "take out 131.15 and nothing until 160.99",
+   "trigger": {
+    "level": 131.15,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -706,7 +763,13 @@
    "reason": "Swept 183.28 and popped back; 25-point sideways range.",
    "conviction": "low",
    "timestamp": "29:40",
-   "quote": "I'm going to target 220 at 230 on that breakout"
+   "quote": "I'm going to target 220 at 230 on that breakout",
+   "clarity": "clear",
+   "clarity_reason": "breakout over ~208.90 targets 220-230",
+   "trigger": {
+    "level": 208.9,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -778,7 +841,10 @@
    "reason": "Expected to push back to ATH.",
    "conviction": "low",
    "timestamp": "30:30",
-   "quote": "AMD guys probably will just be pushing back up to alltime highs"
+   "quote": "AMD guys probably will just be pushing back up to alltime highs",
+   "clarity": "clear",
+   "clarity_reason": "probably pushes back up to all-time highs",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -888,7 +954,10 @@
    "reason": "Red-to-green off the daily 21 EMA.",
    "conviction": "low",
    "timestamp": "32:40",
-   "quote": "You could risk today's low if you really want. It's right off the 21 EMA"
+   "quote": "You could risk today's low if you really want. It's right off the 21 EMA",
+   "clarity": "vague",
+   "clarity_reason": "trade entry suggestion; no stated forecast",
+   "trigger": null
   },
   {
    "group": "stocks",

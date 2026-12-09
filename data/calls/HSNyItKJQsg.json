@@ -61,7 +61,13 @@
    "reason": "Leading photonics name breaking out of a 'shallowing' consolidation above ~$1,000 resistance; one of his two favourite photonics charts; stop at the swing low.",
    "conviction": "high",
    "timestamp": "0:15",
-   "quote": "when it gets above a thousand, we now know that we have cleared a resistance... that's exactly where I want to buy"
+   "quote": "when it gets above a thousand, we now know that we have cleared a resistance... that's exactly where I want to buy",
+   "clarity": "clear",
+   "clarity_reason": "wants to buy once it clears ~1,000 resistance",
+   "trigger": {
+    "level": 1000,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -201,7 +207,10 @@
    "reason": "Bought Friday; big dip bought, consolidation at highs, pushing higher; pending order to sell half at highs (4x his risk).",
    "conviction": "medium",
    "timestamp": "1:23",
-   "quote": "Super Micro. I bought this one. I like it... looks clean. Pushing higher."
+   "quote": "Super Micro. I bought this one. I like it... looks clean. Pushing higher.",
+   "clarity": "clear",
+   "clarity_reason": "bought; 'looks clean, pushing higher'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -527,7 +536,10 @@
    "reason": "Admits his bearish unlock call was wrong; now breaking out above 160 with possible short squeeze, but final big unlock first week of November could pressure it into year-end.",
    "conviction": "low",
    "timestamp": "0:55",
-   "quote": "now we're starting to see that same breakout pattern. And here it is coming out the top side at 160."
+   "quote": "now we're starting to see that same breakout pattern. And here it is coming out the top side at 160.",
+   "clarity": "vague",
+   "clarity_reason": "breakout noted but warns an unlock could pressure it; mixed",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -562,7 +574,10 @@
    "reason": "Sold at the $22 trapped-supply target (+60% in 48 days); rolled over below the 50-day so he is out.",
    "conviction": "medium",
    "timestamp": "1:00",
-   "quote": "I sold it all... I was like, that's it. It's over, right? I'm out of this thing."
+   "quote": "I sold it all... I was like, that's it. It's over, right? I'm out of this thing.",
+   "clarity": "unverifiable",
+   "clarity_reason": "position exit after hitting target, no forward view",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -1170,7 +1185,10 @@
    "reason": "Gold hit by surging bond yields pulling money into Treasuries; sees it as a gift, buying physical; long-term bullish super cycle.",
    "conviction": "medium",
    "timestamp": "0:35",
-   "quote": "still bullish on gold long term... The chart, however, does not say we're about to go up."
+   "quote": "still bullish on gold long term... The chart, however, does not say we're about to go up.",
+   "clarity": "vague",
+   "clarity_reason": "'chart does not say we're about to go up'; buy zone and breakdown scenario, no committed direction",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",

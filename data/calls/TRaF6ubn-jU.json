@@ -59,7 +59,10 @@
    "reason": "Price stays above the neutral zone and resilient despite high yields; not bullish long term.",
    "conviction": "medium",
    "timestamp": "3:00",
-   "quote": "the pattern on the chart remains bullish... it doesn't mean I'm bullish long term. I certainly am not"
+   "quote": "the pattern on the chart remains bullish... it doesn't mean I'm bullish long term. I certainly am not",
+   "clarity": "clear",
+   "clarity_reason": "Chart pattern remains bullish shorter term",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -204,7 +207,10 @@
    "reason": "Down 4-5% on Tesla/Musk fab possibly using TSMC; gap fill plus pivot support 107-108.50 for a day-trade dip buy.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "A huge amount of support on Intel for today's day trading day."
+   "quote": "A huge amount of support on Intel for today's day trading day.",
+   "clarity": "vague",
+   "clarity_reason": "Support levels for a day-trade dip buy only",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -314,7 +320,13 @@
    "reason": "Repeated hammering weakens the trendline; political pressure to keep oil low into midterms.",
    "conviction": "medium",
    "timestamp": "14:00",
-   "quote": "if it breaks this 89 level we go all the way down to about the 79 9 to 78 range."
+   "quote": "if it breaks this 89 level we go all the way down to about the 79 9 to 78 range.",
+   "clarity": "clear",
+   "clarity_reason": "If 89 breaks, down to ~79-78; remains bearish on oil",
+   "trigger": {
+    "level": 89,
+    "side": "below"
+   }
   },
   {
    "group": "rates_fx_energy",
@@ -349,7 +361,10 @@
    "reason": "Great reversal Friday back above key short-term support.",
    "conviction": "low",
    "timestamp": "15:00",
-   "quote": "I remain bullish on this chart"
+   "quote": "I remain bullish on this chart",
+   "clarity": "clear",
+   "clarity_reason": "'I remain bullish on this chart'",
+   "trigger": null
   },
   {
    "group": "crypto",

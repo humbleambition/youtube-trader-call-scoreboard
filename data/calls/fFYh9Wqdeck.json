@@ -1,0 +1,255 @@
+{
+ "video_id": "fFYh9Wqdeck",
+ "channel": "tastylive",
+ "title": "Why This Looks Worse Than the 1999 Bubble",
+ "video_date": "2026-10-28",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "macro_interview",
+ "speaker": "Mike McGlone (Bloomberg Intelligence), interviewed by Ilya Spivak",
+ "macro_themes": [
+  {
+   "theme": "Treasury yields too high",
+   "view": "A 5-year note above 5% and 10-year at 5% are too high; bonds are the best risk-reward, especially if stocks fall."
+  },
+  {
+   "theme": "Stock market bubble",
+   "view": "IPO frenzy and market cap vs GDP at a 100-year extreme look worse than 1999; everything is a 'stock puppet' and a 20% S&P drawdown is the key risk."
+  },
+  {
+   "theme": "Post-inflation deflation",
+   "view": "Commodities that spiked (diesel, precious metals) are likely at an apex; collapsing natural gas signals where things go once the war is resolved."
+  },
+  {
+   "theme": "Hawkish Fed",
+   "view": "Fed and most central banks are hiking; don't fight the Fed in risk assets."
+  },
+  {
+   "theme": "Midterms and oil",
+   "view": "Oil tracks Democrat odds in prediction markets; high energy prices hurt the party in power, and an election pushback is lose-lose for energy, win-win for bonds."
+  }
+ ],
+ "calls": [
+  {
+   "group": "rates_fx_energy",
+   "ticker": "TNX",
+   "instrument_quoted": "US 10-year / 5-year Treasury yields",
+   "price_at_call": 5.0,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Yields near 5% are too high versus non-income assets; smart money is moving into 0-5 year Treasuries and stocks rolling over would pull yields down.",
+   "conviction": "high",
+   "timestamp": "9:50",
+   "quote": "I look at that's probably the best risk reward is bond markets in this environment because particularly if stock market goes down."
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "S&P 500",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Stock market vs GDP and public debt at historic extremes, IPO frenzy like 1999, Fed hiking; the rally will stop itself at an apex.",
+   "conviction": "medium",
+   "timestamp": "6:00",
+   "quote": "this is all just a matter of time that things whole going to roll over."
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold spot",
+   "price_at_call": 4000,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 3000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     4000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Gold at a decades-type apex after an 80% velocity rally, highest vs Treasuries since 1983, with 5% yields and three Fed hikes priced.",
+   "conviction": "medium",
+   "timestamp": "10:55",
+   "quote": "I remain defensive and bearish in gold... I was hoping it get back down to 3,000 before it goes back to 5,000"
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "Bitcoin",
+   "price_at_call": 80000,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": 10000,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     80000,
+     76000
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "sell",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Highly correlated risk asset in a bear market facing Fed hikes; the bounce above the 50-week average (~76,000) purged shorts and is a chance to sell.",
+   "conviction": "high",
+   "timestamp": "21:00",
+   "quote": "I look at this bounce as a chance to sell... I have no reason to resend the view it's going to 10,000",
+   "clarity": "vague",
+   "clarity_reason": "bounce is a chance to sell, long-run target 10,000; no short-term horizon",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "HG",
+   "instrument_quoted": "copper",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Copper is a stock puppet with record correlation to the S&P while central banks hike and China shows deflation.",
+   "conviction": "medium",
+   "timestamp": "13:00",
+   "quote": "I see it an accident waiting to happen in things like copper, potentially just following silver."
+  },
+  {
+   "group": "rates_fx_energy",
+   "ticker": "CL",
+   "instrument_quoted": "Brent crude",
+   "price_at_call": 116,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     111
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Brent above its 2012 record close of 111 is unlikely to hold into next year; energy spikes usually form an apex followed by post-inflation deflation.",
+   "conviction": "medium",
+   "timestamp": "3:10",
+   "quote": "Are we going to stay above that level until year end? And by next year, will we stay above that level? I look at it's very unlikely"
+  }
+ ],
+ "notes": "Date from context: recorded on Fed decision day with big tech earnings after the close and midterms 'in less than a week' -> Wed Oct 28 (weekday not said explicitly). Oil quoted as Brent but normalised to CL."
+}

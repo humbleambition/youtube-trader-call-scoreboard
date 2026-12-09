@@ -1,0 +1,490 @@
+{
+ "video_id": "q4uMkSfvFJ4",
+ "channel": "tastylive",
+ "title": "Tim Knight: The Nasdaq Is Sitting on a Line Drawn in 1999",
+ "video_date": "2026-11-17",
+ "date_source": "transcript",
+ "recorded_when": "intraday",
+ "video_type": "daily_market",
+ "speaker": "Tim Knight",
+ "macro_themes": [
+  {
+   "theme": "Bear market underway",
+   "view": "He believes a bear market has begun with vastly lower prices to come and household names falling 80-90%."
+  },
+  {
+   "theme": "Counter-trend rally into Anthropic IPO",
+   "view": "A short-term rally into the Anthropic IPO is likely and would give bears better prices to sell into."
+  },
+  {
+   "theme": "Mega-cap leadership faltering",
+   "view": "QQQ vs equal-weight and Nasdaq vs money supply ratios have broken down, signalling the big names are faltering."
+  },
+  {
+   "theme": "Precious vs equities",
+   "view": "Ratio charts still favour precious metals over equities at a B-plus confidence level, though metals themselves look vulnerable."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY / ES futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     7241
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY matched the prior wipeout low and May levels at multi-month range support, so a counter-trend rally into the Anthropic IPO makes sense; he still sees a bear market with much lower prices.",
+   "conviction": "medium",
+   "timestamp": "3:00",
+   "quote": "So uh what I'm trying to say is I'm guessing we're going to rally. It kind of makes sense to rally into the Anthropic IPO.",
+   "clarity": "clear",
+   "clarity_reason": "Guesses a rally into the Anthropic IPO, says it makes sense",
+   "trigger": null
+  },
+  {
+   "group": "indices_futures",
+   "ticker": "NQ",
+   "instrument_quoted": "QQQ / NQ futures",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "QQQ is resting exactly on a trend line from 1999, a reason to bounce; but NQ has broken its long-term ascending trend line and bears are in control long term.",
+   "conviction": "medium",
+   "timestamp": "6:50",
+   "quote": "what are the odds the market's going to rally tremendously tomorrow? Pretty good. What are the odds the market's going to be higher in I don't know, 3 months than it is now? Zero",
+   "clarity": "clear",
+   "clarity_reason": "Odds of a tremendous rally tomorrow 'pretty good'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "GC",
+   "instrument_quoted": "gold",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Right-triangle pattern leaves gold exceptionally vulnerable.",
+   "conviction": "low",
+   "timestamp": "10:50",
+   "quote": "gold is down a little bit. It's still exceptionally vulnerable to new weakness.",
+   "clarity": "vague",
+   "clarity_reason": "Only 'vulnerable to new weakness'",
+   "trigger": null
+  },
+  {
+   "group": "metals",
+   "ticker": "SI",
+   "instrument_quoted": "silver",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Large right-triangle pattern leaves silver vulnerable to continued weakness.",
+   "conviction": "low",
+   "timestamp": "11:00",
+   "quote": "Silver is up a little, but here again, quite vulnerable to continued price weakness based upon the size of that right triangle pattern.",
+   "clarity": "vague",
+   "clarity_reason": "Only 'vulnerable to continued weakness'",
+   "trigger": null
+  },
+  {
+   "group": "crypto",
+   "ticker": "BTC",
+   "instrument_quoted": "BTC",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 75000,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     75000
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "After plunging, a rally to about 75,000 would make sense and would be a shorting opportunity.",
+   "conviction": "low",
+   "timestamp": "14:00",
+   "quote": "what would make a lot of sense would be a big old rally to like around 75,000. But who knows whether that'll happen",
+   "clarity": "vague",
+   "clarity_reason": "'Would make sense... who knows whether that'll happen'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "MSTR",
+   "instrument_quoted": "MSTR",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 20,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Down 80%+ from ~500 peak with plenty of downside to go as Bitcoin crumbles.",
+   "conviction": "medium",
+   "timestamp": "14:50",
+   "quote": "80% plus down and plenty of downside to go. Th- this this could you know, as far as I know, this could go down to like um 20",
+   "clarity": "vague",
+   "clarity_reason": "'Could go down to 20', no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ACN",
+   "instrument_quoted": "ACN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Doubled in a few months and could unwind; part of his short list.",
+   "conviction": "low",
+   "timestamp": "16:20",
+   "quote": "it it doubled in price just over the past few months. There's nothing to say they wouldn't unwind that. So that looks quite vulnerable.",
+   "clarity": "vague",
+   "clarity_reason": "'Could unwind', looks vulnerable; no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "DKS",
+   "instrument_quoted": "DKS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Lost half its value, recovered part, and he expects more plunges; shorted it today.",
+   "conviction": "medium",
+   "timestamp": "16:40",
+   "quote": "I'm thinking there's more plunges to come. It could it could go down half again from these levels.",
+   "clarity": "clear",
+   "clarity_reason": "Expects more plunges; shorted it today",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "ORCL",
+   "instrument_quoted": "ORCL",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Imperfect head-and-shoulders top with Ellison's hyperscaling bet looking alarming; held in his short book.",
+   "conviction": "low",
+   "timestamp": "17:20",
+   "quote": "It is not a perfect head and shoulders pattern... But it's not a healthy looking chart.",
+   "clarity": "vague",
+   "clarity_reason": "'Not a healthy chart'; no committed direction or time",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "NVDA",
+   "instrument_quoted": "NVDA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bullish",
+    "target": 170,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [
+     170
+    ],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Beaten to smithereens into earnings in about an hour; guesses a bounce to 170 before it replunges.",
+   "conviction": "low",
+   "timestamp": "19:30",
+   "quote": "Stupid guess on my part. Rally to 170 I guess. Just just saying before it kind of replunges.",
+   "clarity": "vague",
+   "clarity_reason": "Self-described 'stupid guess'",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "SOXX",
+   "instrument_quoted": "SOXX",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Semiconductor ETF looks ill with plenty of downside to a lower level.",
+   "conviction": "low",
+   "timestamp": "19:50",
+   "quote": "Here's Sox itself, SOXX. Looks quite ill. It's got plenty of downside potential all the way down to this level.",
+   "clarity": "vague",
+   "clarity_reason": "'Plenty of downside potential', no time frame",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLU",
+   "instrument_quoted": "XLU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "New substantial short in utilities that he expects to take patience.",
+   "conviction": "medium",
+   "timestamp": "20:10",
+   "quote": "I shorted boring old XLU... this is a new position for me, a very substantial position for me, and one that'll probably take a lot of patience."
+  }
+ ],
+ "notes": "Date: Nvidia reports 'in about an hour' (NVDA earnings Tue Nov 17 per other videos), recorded intraday near the close, so 2026-11-17. ES level 7241 is in ES futures points. Other new shorts named in passing (Hesai, Syntec Optics, RDW, BE, ONDS, RKLB, SNOW) not recorded as separate calls. EFA/EEM/EWY: rally to resistance/gap would be a short spot - no directional call. COIN only a short candidate on a BTC rally."
+}

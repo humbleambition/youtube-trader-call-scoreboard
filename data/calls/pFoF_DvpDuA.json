@@ -57,7 +57,10 @@
    "reason": "Closed 764.20 inside its range without much selling despite the yield spike; support at the 760.40 pivot; the declining trendline is the line in the sand for upside momentum.",
    "conviction": "low",
    "timestamp": "2:00",
-   "quote": "That's telling them telling you the markets are being resilient, folks"
+   "quote": "That's telling them telling you the markets are being resilient, folks",
+   "clarity": "vague",
+   "clarity_reason": "Describes resilience; no forward commitment",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -167,7 +170,10 @@
    "reason": "In breakout mode above a horizontal trendline; expects a robust earnings report, with guidance the question.",
    "conviction": "medium",
    "timestamp": "4:00",
-   "quote": "If we have a a robust report which I anticipate to to occur, it's just how good is the guidance going to be"
+   "quote": "If we have a a robust report which I anticipate to to occur, it's just how good is the guidance going to be",
+   "clarity": "vague",
+   "clarity_reason": "Expects a robust report but guidance uncertain; price direction not committed",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -312,7 +318,10 @@
    "reason": "Narrow-body bar after piercing the June 2007 high (5.293% intraday) with RSI overbought; expects consolidation 5.021-5.289%.",
    "conviction": "medium",
    "timestamp": "6:00",
-   "quote": "I anticipate the 10-year yield to likely consolidate amongst this range, 5.021 up to 5.289"
+   "quote": "I anticipate the 10-year yield to likely consolidate amongst this range, 5.021 up to 5.289",
+   "clarity": "vague",
+   "clarity_reason": "Consolidation range \"if\" a pullback starts; hedged",
+   "trigger": null
   },
   {
    "group": "indices_futures",
@@ -350,7 +359,10 @@
    "reason": "Falling straight to the bottom of the channel from the April 2025 lows (274.52) with 50% Fib at 271.94 and RSI ~31; due for a bounce.",
    "conviction": "medium",
    "timestamp": "8:00",
-   "quote": "that tells me IWM likely is getting ready for a bounce"
+   "quote": "that tells me IWM likely is getting ready for a bounce",
+   "clarity": "clear",
+   "clarity_reason": "\"IWM likely is getting ready for a bounce\"",
+   "trigger": null
   },
   {
    "group": "metals",
@@ -426,7 +438,10 @@
    "reason": "Popped back above 61.30 support; expects a rally to ~63 to be rejected and a move toward $50, a buying opportunity.",
    "conviction": "medium",
    "timestamp": "10:00",
-   "quote": "I anticipate price to get up to 63 and get rejected. I'm anticipating price on silver coming down here near the $50 range"
+   "quote": "I anticipate price to get up to 63 and get rejected. I'm anticipating price on silver coming down here near the $50 range",
+   "clarity": "clear",
+   "clarity_reason": "Anticipates a rally to 63 (then rejection)",
+   "trigger": null
   },
   {
    "group": "crypto",
@@ -463,7 +478,10 @@
    "reason": "Chopping sideways; reclaiming the old head-and-shoulders neckline at 89,250 would flip it very bullish.",
    "conviction": "low",
    "timestamp": "11:00",
-   "quote": "We get price above that, man, that flips the switch uh to Bitcoin being very, very bullish"
+   "quote": "We get price above that, man, that flips the switch uh to Bitcoin being very, very bullish",
+   "clarity": "vague",
+   "clarity_reason": "Chopping sideways; bullish only above 89,250, no committed call",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -500,7 +518,10 @@
    "reason": "Down to test Sep 22-23 lows with channel-bottom support at 87.73 possibly tagged tomorrow; above the declining trendline the measured move target is $116.",
    "conviction": "low",
    "timestamp": "12:00",
-   "quote": "As long as price is still above this declining trend line, it does carry a measured move target off the charts... $116"
+   "quote": "As long as price is still above this declining trend line, it does carry a measured move target off the charts... $116",
+   "clarity": "vague",
+   "clarity_reason": "Channel bottom \"could very well\" get tagged, but measured move higher; mixed",
+   "trigger": null
   },
   {
    "group": "rates_fx_energy",
@@ -538,7 +559,10 @@
    "reason": "Sold off on mild weather and storage but stopped on top of breakout consolidation; would rather buy here at support, next support 2.99.",
    "conviction": "low",
    "timestamp": "13:00",
-   "quote": "I'd much rather be a buyer here"
+   "quote": "I'd much rather be a buyer here",
+   "clarity": "clear",
+   "clarity_reason": "Would rather buy here at support; does not think it rolls over yet",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -688,7 +712,10 @@
    "reason": "Down 7% on prediction-market share news into trendline support and the 78.6% Fib at 19.15 with daily RSI ~29; prime for a bounce though weekly not yet oversold.",
    "conviction": "low",
    "timestamp": "19:00",
-   "quote": "this is prime for a near-term potential bounce on the chart of DraftKings"
+   "quote": "this is prime for a near-term potential bounce on the chart of DraftKings",
+   "clarity": "vague",
+   "clarity_reason": "\"Potential\" bounce but says it could still head lower first",
+   "trigger": null
   }
  ],
  "notes": "JOLTS this morning, PCE and Micron tomorrow => Tue Sep 29 after close (listing Sep 30). Nasdaq levels quoted on the Nasdaq Composite (IXIC), not NQ."

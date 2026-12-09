@@ -1,0 +1,233 @@
+{
+ "video_id": "Bp-PTEBjh-g",
+ "channel": "Arete Trading",
+ "title": "Smart Money Bought Puts at the Top. Now What?",
+ "video_date": "2026-11-09",
+ "date_source": "estimated",
+ "recorded_when": "unknown",
+ "video_type": "daily_market",
+ "speaker": "Arete Trading host",
+ "macro_themes": [
+  {
+   "theme": "Semis breaking down",
+   "view": "The semiconductor sector is structurally breaking down after the midterm vote against data centers; institutions are still selling and puts are not at panic levels."
+  },
+  {
+   "theme": "Data center cycle elongation",
+   "view": "Midterm ballot results will slow (not stop) data center builds, widening bottlenecks and killing memory pricing power, especially NAND."
+  },
+  {
+   "theme": "Forced de-leveraging",
+   "view": "Funds are selling what they can (value names, banks, healthcare) not what they want, to cover margin on semis."
+  },
+  {
+   "theme": "Bottom-up longs",
+   "view": "Until panic or stability shows, look bottom-up for earnings blowouts and use trailing stops."
+  }
+ ],
+ "calls": [
+  {
+   "group": "stocks",
+   "ticker": "SMH",
+   "instrument_quoted": "SMH",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "mixed",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 426,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     426
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Same resistance levels keep rejecting, 200-day lost, put/call shows no panic; another ~5-10% risk to major support around 426 / a 17 forward P/E even though grossly oversold and a bounce is possible.",
+   "conviction": "medium",
+   "timestamp": "8:00",
+   "quote": "that's going to take you to this 426 level... Looks like another 5% before you're even at major support."
+  },
+  {
+   "group": "stocks",
+   "ticker": "SNDK",
+   "instrument_quoted": "SanDisk (SNDK) shares / Nov 13 800 puts",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 729,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 530,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     800,
+     729,
+     530
+    ],
+    "resistance": [
+     886,
+     900,
+     912
+    ],
+    "invalidation": null
+   },
+   "condition": "If SNDK loses the 800 support, it sets up 729 and then the 530s",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Neckline broken, NAND spot pricing falling as the bottleneck widens; put wall at 800. He holds next-week 800 puts.",
+   "conviction": "medium",
+   "timestamp": "16:00",
+   "quote": "now you're banging on this 800... and should we lose that... you're looking at getting back down here to the 729",
+   "clarity": "clear",
+   "clarity_reason": "losing 800 support opens 729; holds puts",
+   "trigger": {
+    "level": 800.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": 650,
+   "short_term": {
+    "bias": "bearish",
+    "target": 557,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": 450,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     650,
+     557,
+     455,
+     450
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If MU breaks 650, look for 557, then 455/450",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Worst move in Micron's history with extreme 4-hour RSI and ATR at highs, setting up for bigger moves; weekly support at 650 just reached.",
+   "conviction": "medium",
+   "timestamp": "44:30",
+   "quote": "if we break 650 from a technical standpoint, you're looking at 557",
+   "clarity": "clear",
+   "clarity_reason": "break of 650 targets 557",
+   "trigger": {
+    "level": 650.0,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "APP",
+   "instrument_quoted": "APP",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Blowout quarter with accelerating revenue growth, above-street guide, bigger buyback and a large short position that can unwind; first hurdle is the gap fill.",
+   "conviction": "medium",
+   "timestamp": "49:30",
+   "quote": "it was just an absolute unequivocal blowout."
+  },
+  {
+   "group": "stocks",
+   "ticker": "MRNA",
+   "instrument_quoted": "MRNA",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "watch",
+   "entry": null,
+   "stop": null,
+   "method": "fundamental",
+   "reason": "Surprise profit and huge revenue beat with raised revenue growth guide; a control bar after the data release.",
+   "conviction": "low",
+   "timestamp": "51:00",
+   "quote": "I think there's something here to look at as well."
+  }
+ ],
+ "notes": "Recorded after a Friday (references 'a great trade on Friday' and Friday closes); the SanDisk trade clips were live on a Friday opex. No explicit date for the video itself, listing date kept. SanDisk short-term call is conditional; he also says a bounce in semis would not be surprising."
+}

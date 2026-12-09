@@ -1,0 +1,275 @@
+{
+ "video_id": "za4Zkib4J7o",
+ "channel": "StockedUp",
+ "title": "Tomorrow Will Be Crazy…",
+ "video_date": "2026-11-16",
+ "date_source": "transcript",
+ "recorded_when": "after_close",
+ "video_type": "daily_market",
+ "speaker": "Mike and Tom (StockedUp)",
+ "macro_themes": [
+  {
+   "theme": "Busy catalyst week",
+   "view": "Nvidia's first earnings without Jensen Huang, the Anthropic IPO and a Trump-Putin-Xi summit (Thursday) headline the week; Warsh says the Fed is preparing for an AI-bubble pop, and a December hike is ~94% priced."
+  },
+  {
+   "theme": "Bearish short-term stats",
+   "view": "After back-to-back opening drops, QQQ historically saw a median 9.4% drawdown within five days and SPY fell in 7 of 9 cases; offset by strong Black Friday seasonality (27 of 31 years up)."
+  },
+  {
+   "theme": "Middle East",
+   "view": "Three US carriers near Iran and tanker attacks support the energy sector even as oil falls on surplus forecasts."
+  }
+ ],
+ "calls": [
+  {
+   "group": "indices_futures",
+   "ticker": "ES",
+   "instrument_quoted": "SPY",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     740,
+     738,
+     730,
+     728
+    ],
+    "resistance": [
+     744,
+     755
+    ],
+    "invalidation": null
+   },
+   "condition": "Above 744 could test 755; below 738-740 opens 728-730",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "SPY broke its uptrend Friday, rejected 755 and lost 744 support; it is in a downtrend with 738-740 support to watch for a break and 728-730 next; reclaiming 744 could test 755 but would take a lot of strength.",
+   "conviction": "low",
+   "timestamp": "7:00",
+   "quote": "I think it's going to take a lot of strength to get up there and break back to the upside, especially with the overall downtrend still in play.",
+   "clarity": "clear",
+   "clarity_reason": "Leans bearish in downtrend; a break of 738-740 opens 728-730",
+   "trigger": {
+    "level": 738,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMZN",
+   "instrument_quoted": "AMZN",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "mixed",
+   "reason": "Fell 3% and is still near the top of its range while the market is weak; hyperscaler AI pressure and an unexciting holiday season give good downside risk/reward over the next few weeks.",
+   "conviction": "medium",
+   "timestamp": "11:00",
+   "quote": "Amazon is on my bearish radar. Uh I wouldn't be surprised if it continued falling tomorrow... I'm really looking at this for the next few weeks.",
+   "clarity": "vague",
+   "clarity_reason": "'Wouldn't be surprised'; looking at next few weeks",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "AMD",
+   "instrument_quoted": "AMD",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": 465,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     500,
+     465,
+     460
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If AMD confirms below 500, target 460-465",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Broke a major uptrend on Friday's pullback after a big run; a confirmed break below 500 would bring a test of the 460-465 range.",
+   "conviction": "medium",
+   "timestamp": "12:00",
+   "quote": "if we see good confirmation underneath 500 tomorrow, I would not be surprised if AMD came down to test another specific range around 460 to 465.",
+   "clarity": "clear",
+   "clarity_reason": "Confirmed break under 500 brings test of 460-465",
+   "trigger": {
+    "level": 500,
+    "side": "below"
+   }
+  },
+  {
+   "group": "stocks",
+   "ticker": "MU",
+   "instrument_quoted": "MU",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "Short only if it keeps breaking lower at the open",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Uptrend breaking down and key supports lost on momentum; the expected dead-cat bounce looks to be playing out.",
+   "conviction": "low",
+   "timestamp": "13:00",
+   "quote": "Watch it at open tomorrow, and if it's continuing to break lower, I think there could be some great opportunities.",
+   "clarity": "vague",
+   "clarity_reason": "Opportunity 'if' it keeps breaking at open; no level",
+   "trigger": null
+  },
+  {
+   "group": "stocks",
+   "ticker": "XLE",
+   "instrument_quoted": "XLE",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "bullish",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "",
+   "action": "",
+   "entry": null,
+   "stop": null,
+   "method": "macro",
+   "reason": "Middle East conflict is not improving, which materially benefits energy; XLE in a clear uptrend since early 2026 despite the recent pullback.",
+   "conviction": "medium",
+   "timestamp": "14:00",
+   "quote": "I think the broader environment, the broader thesis has not changed, and I think these companies will continue to benefit. So they are still on the upside radar."
+  },
+  {
+   "group": "stocks",
+   "ticker": "QBTS",
+   "instrument_quoted": "QBTS",
+   "price_at_call": null,
+   "short_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "next session / 1-5 days"
+   },
+   "medium_term": {
+    "bias": "bearish",
+    "target": null,
+    "horizon": "weeks to ~3 months"
+   },
+   "long_term": {
+    "bias": "none",
+    "target": null,
+    "horizon": ">3 months"
+   },
+   "key_levels": {
+    "support": [
+     8.48
+    ],
+    "resistance": [],
+    "invalidation": null
+   },
+   "condition": "If QBTS breaks below 8.48 over the next couple of days, ride it lower",
+   "action": "short",
+   "entry": null,
+   "stop": null,
+   "method": "technical",
+   "reason": "Fell 9.3% and failed to base after earnings while the AI trade cools; a break under the 8.48 recent low would extend the downtrend, like post-COVID stocks.",
+   "conviction": "medium",
+   "timestamp": "15:00",
+   "quote": "if I see it break under that over the next couple of days, I think that there's a lot of opportunity in continuing to ride this wave lower.",
+   "clarity": "clear",
+   "clarity_reason": "Break under 8.48 rides the downtrend lower",
+   "trigger": {
+    "level": 8.48,
+    "side": "below"
+   }
+  }
+ ],
+ "notes": "Date: 'today on this Monday' with Nvidia reporting 'tomorrow in after hours' and Anthropic trading Thursday, so Monday Nov 16 after the close. SPY levels like '7:55' read as SPY 755. The FLEX $1.78M put trade is a flow observation, not their call."
+}

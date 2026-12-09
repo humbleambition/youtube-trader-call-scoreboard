@@ -68,7 +68,10 @@
    "reason": "Bounced off 768 support, broke the short-term downtrend within a daily uptrend; ATH 779.37 within reach.",
    "conviction": "medium",
    "timestamp": "5:00",
-   "quote": "if we pop up by 0.67% tomorrow, we'll be posting a new high. So, be ready."
+   "quote": "if we pop up by 0.67% tomorrow, we'll be posting a new high. So, be ready.",
+   "clarity": "clear",
+   "clarity_reason": "Two bullish signs in the short term; expects a push to a new high, 'be ready'",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -105,7 +108,13 @@
    "reason": "Continued up after delivery beat; broke above 380 intraday.",
    "conviction": "medium",
    "timestamp": "8:00",
-   "quote": "if it can break that high of day tomorrow at 38150, continue watching it higher."
+   "quote": "if it can break that high of day tomorrow at 38150, continue watching it higher.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks the 381.50 high of day tomorrow, keep watching it higher",
+   "trigger": {
+    "level": 381.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -142,7 +151,13 @@
    "reason": "Up 7.6% on the day; key resistance at the June 30 peak.",
    "conviction": "low",
    "timestamp": "9:00",
-   "quote": "there's key resistance at 17250 in the short term on SpaceX... if it breaks that tomorrow, continue watching SpaceX higher."
+   "quote": "there's key resistance at 17250 in the short term on SpaceX... if it breaks that tomorrow, continue watching SpaceX higher.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks 172.50 tomorrow, keep watching it higher",
+   "trigger": {
+    "level": 172.5,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -219,7 +234,10 @@
    "reason": "Reclaimed multi-year uptrend line; short-term wedge breakout setup.",
    "conviction": "low",
    "timestamp": "12:00",
-   "quote": "overall, keep watching WDC up."
+   "quote": "overall, keep watching WDC up.",
+   "clarity": "vague",
+   "clarity_reason": "Waiting for a break of a short-term downtrend over the next few days; no price level",
+   "trigger": null
   },
   {
    "group": "stocks",
@@ -291,7 +309,13 @@
    "reason": "Momentum play, strong close.",
    "conviction": "low",
    "timestamp": "14:00",
-   "quote": "If it breaks out above $75 even, continue watching AFRM to the upside."
+   "quote": "If it breaks out above $75 even, continue watching AFRM to the upside.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks above 75, keep watching it up",
+   "trigger": {
+    "level": 75,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -328,7 +352,13 @@
    "reason": "Momentum play, up over 9%.",
    "conviction": "low",
    "timestamp": "14:00",
-   "quote": "If it breaks $84 right where that wick extends to at the end of the trading day, watch Tempest to the upside tomorrow."
+   "quote": "If it breaks $84 right where that wick extends to at the end of the trading day, watch Tempest to the upside tomorrow.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks 84, watch it to the upside tomorrow",
+   "trigger": {
+    "level": 84,
+    "side": "above"
+   }
   },
   {
    "group": "stocks",
@@ -365,7 +395,13 @@
    "reason": "Momentum play, negative drop.",
    "conviction": "low",
    "timestamp": "14:00",
-   "quote": "if it breaks down under $10.20, continue watching it to the downside."
+   "quote": "if it breaks down under $10.20, continue watching it to the downside.",
+   "clarity": "clear",
+   "clarity_reason": "If it breaks under 10.20, keep watching it down",
+   "trigger": {
+    "level": 10.2,
+    "side": "below"
+   }
   },
   {
    "group": "stocks",
