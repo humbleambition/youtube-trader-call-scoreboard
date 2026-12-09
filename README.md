@@ -53,7 +53,55 @@ ytscore score && ytscore leaderboard && ytscore chart
 Prices are cached in `.cache/prices/`. `--asof YYYY-MM-DD` uses only bars before that date, so a snapshot can be
 re-created later (Yahoo occasionally revises past bars, so tiny differences are possible).
 
-## Leaderboard: one fixed month (calls made 24 Sep – 23 Oct 2026)
+## Leaderboard: two fixed months (calls made 24 Sep – 23 Nov 2026)
+
+Month 1 (24 Sep – 23 Oct) plus month 2 (24 Oct – 23 Nov): 7,815 calls from 1,458 videos across 31 channels, 4,273
+scored next-session calls, 48% right. Calls labelled **clear** under [docs/CALL_RUBRIC.md](docs/CALL_RUBRIC.md) hit
+50% (1,651 calls). Conditional calls count only when their trigger was reached in the scored session.
+
+**Result:** with two months, TheTechnicalTraders beats its random-day twins after the Holm correction on all calls
+(p 0.002) and on clear calls only (p 0.032). Ricky Gutierrez, Trade Brigade and tastylive pass on all calls but not
+on clear calls (Ricky made fewer than 15 clear calls). Crypto World passes on clear calls only. In month 1 alone,
+no channel passed.
+
+| # | Channel | Next-session hit rate | Scored calls | Clear calls only (n) | p vs coin flip | Twin test Holm p (all) | Twin test Holm p (clear) |
+|---|---|---|---|---|---|---|---|
+| 1 | Ricky Gutierrez | 64% | 95 | under 15 | 0.004 | 0.035 | – |
+| 2 | TheTechnicalTraders | 62% | 185 | 64% (64) | 0.001 | 0.002 | 0.032 |
+| 3 | Trade Brigade | 55% | 282 | 58% (138) | 0.054 | 0.035 | 0.071 |
+| 4 | Ross Givens | 54% | 50 | 56% (18) | 0.336 | 1.000 | 1.000 |
+| 5 | The Traveling Trader | 53% | 30 | under 15 | 0.428 | 1.000 | – |
+| 6 | Crypto World | 53% | 207 | 59% (138) | 0.244 | 0.168 | 0.002 |
+| 7 | CPM Group | 52% | 21 | under 15 | 0.500 | 1.000 | – |
+| 8 | tastylive | 52% | 736 | 52% (231) | 0.160 | 0.044 | 0.798 |
+| 9 | BitcoinHyper | 52% | 89 | 55% (40) | 0.416 | 1.000 | 1.000 |
+| 10 | Meet Kevin | 51% | 141 | 36% (47) | 0.433 | 1.000 | 1.000 |
+| 11 | Click Capital | 50% | 20 | under 15 | 0.588 | 1.000 | – |
+| 12 | HJTrades | 46% | 295 | 51% (146) | 0.935 | 1.000 | 1.000 |
+| 13 | Verified Investing | 45% | 1006 | 44% (395) | 0.998 | 1.000 | 1.000 |
+| 14 | Joseph James Trading With JJ | 45% | 42 | 41% (34) | 0.780 | 1.000 | 1.000 |
+| 15 | Money Making Market | 45% | 62 | 54% (26) | 0.813 | 1.000 | 1.000 |
+| 16 | Gareth Soloway | 44% | 99 | 48% (50) | 0.886 | 1.000 | 1.000 |
+| 17 | Slope of Hope | 42% | 132 | 42% (24) | 0.978 | 1.000 | 1.000 |
+| 18 | Geeks of Finance | 42% | 120 | 39% (56) | 0.973 | 1.000 | 1.000 |
+| 19 | StockedUp | 40% | 203 | 54% (83) | 0.998 | 1.000 | 1.000 |
+| 20 | David Lin | 40% | 58 | 50% (18) | 0.957 | 1.000 | 1.000 |
+| 21 | Arete Trading | 40% | 225 | 44% (70) | 0.999 | 1.000 | 1.000 |
+| 22 | Figuring Out Money | 40% | 43 | under 15 | 0.937 | 1.000 | – |
+| 23 | ShadowTrader | 37% | 52 | 36% (22) | 0.982 | 1.000 | 1.000 |
+| 24 | A1 Trading | 31% | 42 | 29% (17) | 0.996 | 1.000 | 1.000 |
+
+Files: `data/leaderboard.json` (both months), `data/leaderboard_{m1,m2,both}[_clear].json`,
+`data/twins_{m2,both,both_clear}.json`. Reproduce with
+`ytscore leaderboard --since 2026-09-24 --until 2026-11-23 [--clear-only]` and
+`ytscore twins --fetch --since 2026-09-24 --until 2026-11-24 [--clear-only]`.
+
+**Caveats.** Labels are model judgments; a separate label pass and the extractor agreed on 78–80% of labels, and
+month 2 came out clear more often (52%) than month 1 (36%), so compare clear-only hit rates, not counts. Month 2 dates
+come from the host's words, the title or the listing; 223 month-2 videos with no reliable date (`date_source:
+"estimated"`) are kept but not scored.
+
+## Month 1 as first published (calls made 24 Sep – 23 Oct 2026)
 
 Every video from every tracked channel in that window: 3,844 calls from 615 videos across 30 channels. Channels with at
 least 15 scored next-session calls are ranked. "Always-long" is the share of the same calls where the market simply

@@ -87,7 +87,7 @@ duplicate uploads, non-primary channels) are listed with reasons in [`exclusions
 
 ## 6. Limitations
 
-- **One fixed month.** Calls made **24 Sep – 23 Oct 2026**, every video from every tracked channel, scored with
+- **Two fixed months.** Month 2 (24 Oct – 23 Nov 2026) was added in Dec 2026 with prices to 8 Dec; videos with no reliable date are marked `estimated` and not scored. Month 1: calls made **24 Sep – 23 Oct 2026**, every video from every tracked channel, scored with
   bars available up to 30 Oct 2026 (`ytscore score --asof 2026-10-31`). One month is a short, single market regime.
 - **Dates.** When a host names the day, that date wins over the upload date; several Oct 13–23 videos were dated from
   clues in the video (e.g. "CPI this morning"), usually one day before the upload date.

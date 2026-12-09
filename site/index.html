@@ -38,9 +38,9 @@
         <section class="hero">
           <div class="hero__copy">
             <p class="hero__eyebrow">YouTube Trader Call Scoreboard</p>
-            <h1>YouTube market channels were right 47% of the time</h1>
-            <p class="hero__sub">Every short-term call in 615 videos from 30 channels, scored against real closing prices. Across 2,323 scored next-session calls, that's worse than a coin flip.</p>
-            <p class="hero__meta">Sep 24 to Oct 23, 2026 (one fixed month) · Indices, futures, metals, crypto, stocks</p>
+            <h1>One channel beat random days. Most did not.</h1>
+            <p class="hero__sub">Every short-term call in 1,458 videos from 31 channels, scored against real closing prices. Across 4,273 scored next-session calls they were right 48% of the time. Only TheTechnicalTraders beat the same calls placed on random days, both on all calls and on clearly stated calls alone.</p>
+            <p class="hero__meta">Sep 24 to Nov 23, 2026 (two fixed months) · Indices, futures, metals, crypto, stocks</p>
           </div>
           <aside class="callout" aria-label="Next step">
             <p class="callout__head"><span class="hark-mark" data-size="16"></span> Next step</p>
@@ -50,18 +50,19 @@
         </section>
 
         <section class="stats">
-          <div class="stat"><span class="stat__fig">47%</span><span class="stat__label">Overall next-session hit rate (1-week: 48% across 3,261 calls)</span></div>
-          <div class="stat"><span class="stat__fig">2,323</span><span class="stat__label">Next-session calls scored</span></div>
-          <div class="stat"><span class="stat__fig">3,844</span><span class="stat__label">Calls extracted</span></div>
-          <div class="stat"><span class="stat__fig">615</span><span class="stat__label">Videos</span></div>
-          <div class="stat"><span class="stat__fig">30</span><span class="stat__label">Channels</span></div>
+          <div class="stat"><span class="stat__fig">48%</span><span class="stat__label">Overall next-session hit rate (1-week: 47% across 5,893 calls)</span></div>
+          <div class="stat"><span class="stat__fig">50%</span><span class="stat__label">Hit rate on clearly stated calls only (1,651)</span></div>
+          <div class="stat"><span class="stat__fig">4,273</span><span class="stat__label">Next-session calls scored</span></div>
+          <div class="stat"><span class="stat__fig">7,815</span><span class="stat__label">Calls extracted</span></div>
+          <div class="stat"><span class="stat__fig">1,458</span><span class="stat__label">Videos</span></div>
+          <div class="stat"><span class="stat__fig">31</span><span class="stat__label">Channels</span></div>
         </section>
 
         <section class="section" id="leaderboard" data-nav="Leaderboard">
           <div class="head">
             <p class="head__eyebrow">Leaderboard</p>
-            <h2>No channel showed real skill.</h2>
-            <p class="head__sub">Channels with at least 15 scored next-session calls, ranked by next-session hit rate. Scored calls in brackets.</p>
+            <h2>Two months, ranked.</h2>
+            <p class="head__sub">Channels with at least 15 scored next-session calls over both months, ranked by next-session hit rate. Scored calls in brackets. "Clear calls" counts only calls stated plainly enough to check (see Trust labels).</p>
           </div>
           <div class="table-wrap">
             <table>
@@ -71,38 +72,41 @@
                   <th scope="col">Channel</th>
                   <th scope="col">Main market</th>
                   <th scope="col">Next-session hit rate (scored calls)</th>
+                  <th scope="col">Clear calls only (n)</th>
                   <th scope="col">1-week hit rate (n)</th>
-                  <th scope="col">Always-long baseline</th>
                   <th scope="col">p vs coin flip</th>
+                  <th scope="col">Random-day twin test (Holm p)</th>
                 </tr>
               </thead>
               <tbody>
-                <tr class="is-highlight"><th scope="row" class="rowhead">1</th><td>Ricky Gutierrez <span class="dot">p &lt; 0.05</span></td><td>stocks</td><td class="num">64% (64)</td><td>43% (92)</td><td>33%</td><td class="num">0.016</td></tr>
-                <tr><th scope="row" class="rowhead">2</th><td>BitcoinHyper</td><td>crypto</td><td class="num">61% (46)</td><td>47% (49)</td><td>46%</td><td class="num">0.092</td></tr>
-                <tr class="is-highlight"><th scope="row" class="rowhead">3</th><td>TheTechnicalTraders <span class="dot">p &lt; 0.05</span></td><td>rates, FX, energy</td><td class="num">60% (94)</td><td>54% (118)</td><td>41%</td><td class="num">0.040</td></tr>
-                <tr><th scope="row" class="rowhead">4</th><td>Money Making Market</td><td>index futures</td><td class="num">55% (31)</td><td>53% (45)</td><td>61%</td><td class="num">0.360</td></tr>
-                <tr><th scope="row" class="rowhead">5</th><td>Trade Brigade</td><td>stocks</td><td class="num">54% (139)</td><td>44% (151)</td><td>47%</td><td class="num">0.198</td></tr>
-                <tr><th scope="row" class="rowhead">6</th><td>tastylive</td><td>stocks</td><td class="num">54% (356)</td><td>55% (454)</td><td>42%</td><td class="num">0.092</td></tr>
-                <tr><th scope="row" class="rowhead">7</th><td>Ross Givens</td><td>stocks</td><td class="num">53% (30)</td><td>47% (83)</td><td>37%</td><td class="num">0.428</td></tr>
-                <tr><th scope="row" class="rowhead">8</th><td>Meet Kevin</td><td>stocks</td><td class="num">51% (101)</td><td>54% (213)</td><td>46%</td><td class="num">0.421</td></tr>
-                <tr><th scope="row" class="rowhead">9</th><td>Crypto World</td><td>crypto</td><td class="num">48% (106)</td><td>56% (118)</td><td>44%</td><td class="num">0.686</td></tr>
-                <tr><th scope="row" class="rowhead">10</th><td>Verified Investing</td><td>stocks</td><td class="num">46% (489)</td><td>49% (577)</td><td>43%</td><td class="num">0.977</td></tr>
-                <tr><th scope="row" class="rowhead">11</th><td>HJTrades</td><td>stocks</td><td class="num">43% (127)</td><td>42% (165)</td><td>43%</td><td class="num">0.945</td></tr>
-                <tr><th scope="row" class="rowhead">12</th><td>David Lin</td><td>stocks</td><td class="num">43% (35)</td><td>49% (133)</td><td>51%</td><td class="num">0.845</td></tr>
-                <tr><th scope="row" class="rowhead">13</th><td>Slope of Hope</td><td>stocks</td><td class="num">42% (130)</td><td>33% (207)</td><td>55%</td><td class="num">0.968</td></tr>
-                <tr><th scope="row" class="rowhead">14</th><td>Gareth Soloway</td><td>metals</td><td class="num">41% (49)</td><td>59% (56)</td><td>43%</td><td class="num">0.924</td></tr>
-                <tr><th scope="row" class="rowhead">15</th><td>Joseph James Trading With JJ</td><td>index futures</td><td class="num">39% (18)</td><td>44% (18)</td><td>56%</td><td class="num">0.881</td></tr>
-                <tr><th scope="row" class="rowhead">16</th><td>Geeks of Finance</td><td>stocks</td><td class="num">39% (67)</td><td>37% (83)</td><td>45%</td><td class="num">0.975</td></tr>
-                <tr><th scope="row" class="rowhead">17</th><td>StockedUp</td><td>stocks</td><td class="num">38% (110)</td><td>53% (135)</td><td>42%</td><td class="num">0.995</td></tr>
-                <tr><th scope="row" class="rowhead">18</th><td>Arete Trading</td><td>stocks</td><td class="num">38% (184)</td><td>49% (265)</td><td>39%</td><td class="num">1.000</td></tr>
-                <tr><th scope="row" class="rowhead">19</th><td>The Traveling Trader</td><td>stocks</td><td class="num">38% (16)</td><td>36% (45)</td><td>38%</td><td class="num">0.895</td></tr>
-                <tr><th scope="row" class="rowhead">20</th><td>ShadowTrader</td><td>index futures</td><td class="num">35% (34)</td><td>54% (37)</td><td>47%</td><td class="num">0.971</td></tr>
-                <tr><th scope="row" class="rowhead">21</th><td>A1 Trading</td><td>index futures</td><td class="num">30% (20)</td><td>46% (28)</td><td>50%</td><td class="num">0.979</td></tr>
-                <tr><th scope="row" class="rowhead">22</th><td>Figuring Out Money</td><td>stocks</td><td class="num">23% (26)</td><td>39% (33)</td><td>38%</td><td class="num">0.999</td></tr>
+                <tr class="is-highlight"><th scope="row" class="rowhead">1</th><td>Ricky Gutierrez <span class="dot">beats twins</span></td><td>stocks</td><td class="num">64% (95)</td><td><span class="muted">under 15</span></td><td>48% (131)</td><td class="num">0.004</td><td class="num">0.035</td></tr>
+                <tr class="is-highlight"><th scope="row" class="rowhead">2</th><td>TheTechnicalTraders <span class="dot">beats twins</span></td><td>rates, FX, energy</td><td class="num">62% (185)</td><td>64% (64)</td><td>55% (246)</td><td class="num">0.001</td><td class="num">0.002</td></tr>
+                <tr class="is-highlight"><th scope="row" class="rowhead">3</th><td>Trade Brigade <span class="dot">beats twins</span></td><td>stocks</td><td class="num">55% (282)</td><td>58% (138)</td><td>44% (308)</td><td class="num">0.054</td><td class="num">0.035</td></tr>
+                <tr><th scope="row" class="rowhead">4</th><td>Ross Givens</td><td>stocks</td><td class="num">54% (50)</td><td>56% (18)</td><td>41% (135)</td><td class="num">0.336</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">5</th><td>The Traveling Trader</td><td>stocks</td><td class="num">53% (30)</td><td><span class="muted">under 15</span></td><td>32% (74)</td><td class="num">0.428</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">6</th><td>Crypto World</td><td>crypto</td><td class="num">53% (207)</td><td>59% (138)</td><td>55% (227)</td><td class="num">0.244</td><td class="num">0.168</td></tr>
+                <tr><th scope="row" class="rowhead">7</th><td>CPM Group</td><td>metals</td><td class="num">52% (21)</td><td><span class="muted">under 15</span></td><td>45% (49)</td><td class="num">0.500</td><td class="num">1.000</td></tr>
+                <tr class="is-highlight"><th scope="row" class="rowhead">8</th><td>tastylive <span class="dot">beats twins</span></td><td>stocks</td><td class="num">52% (736)</td><td>52% (231)</td><td>54% (1017)</td><td class="num">0.160</td><td class="num">0.044</td></tr>
+                <tr><th scope="row" class="rowhead">9</th><td>BitcoinHyper</td><td>crypto</td><td class="num">52% (89)</td><td>55% (40)</td><td>40% (92)</td><td class="num">0.416</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">10</th><td>Meet Kevin</td><td>stocks</td><td class="num">51% (141)</td><td>36% (47)</td><td>48% (310)</td><td class="num">0.433</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">11</th><td>Click Capital</td><td>stocks</td><td class="num">50% (20)</td><td><span class="muted">under 15</span></td><td>50% (40)</td><td class="num">0.588</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">12</th><td>HJTrades</td><td>stocks</td><td class="num">46% (295)</td><td>51% (146)</td><td>42% (349)</td><td class="num">0.935</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">13</th><td>Verified Investing</td><td>stocks</td><td class="num">45% (1006)</td><td>44% (395)</td><td>45% (1192)</td><td class="num">0.998</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">14</th><td>Joseph James Trading With JJ</td><td>index futures</td><td class="num">45% (42)</td><td>41% (34)</td><td>30% (43)</td><td class="num">0.780</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">15</th><td>Money Making Market</td><td>index futures</td><td class="num">45% (62)</td><td>54% (26)</td><td>47% (79)</td><td class="num">0.813</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">16</th><td>Gareth Soloway</td><td>metals</td><td class="num">44% (99)</td><td>48% (50)</td><td>48% (116)</td><td class="num">0.886</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">17</th><td>Slope of Hope</td><td>stocks</td><td class="num">42% (132)</td><td>42% (24)</td><td>33% (209)</td><td class="num">0.978</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">18</th><td>Geeks of Finance</td><td>stocks</td><td class="num">42% (120)</td><td>39% (56)</td><td>35% (159)</td><td class="num">0.973</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">19</th><td>StockedUp</td><td>stocks</td><td class="num">40% (203)</td><td>54% (83)</td><td>49% (260)</td><td class="num">0.998</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">20</th><td>David Lin</td><td>stocks</td><td class="num">40% (58)</td><td>50% (18)</td><td>45% (216)</td><td class="num">0.957</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">21</th><td>Arete Trading</td><td>stocks</td><td class="num">40% (225)</td><td>44% (70)</td><td>50% (320)</td><td class="num">0.999</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">22</th><td>Figuring Out Money</td><td>stocks</td><td class="num">40% (43)</td><td><span class="muted">under 15</span></td><td>44% (57)</td><td class="num">0.937</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">23</th><td>ShadowTrader</td><td>index futures</td><td class="num">37% (52)</td><td>36% (22)</td><td>43% (60)</td><td class="num">0.982</td><td class="num">1.000</td></tr>
+                <tr><th scope="row" class="rowhead">24</th><td>A1 Trading</td><td>index futures</td><td class="num">31% (42)</td><td>29% (17)</td><td>54% (54)</td><td class="num">0.996</td><td class="num">1.000</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="fineprint">8 more channels had fewer than 15 scored calls and are not ranked. Only Ricky Gutierrez and TheTechnicalTraders beat a coin flip at p &lt; 0.05, and with 22 channels compared, none clears the strict bar for real skill.</p>
+          <p class="fineprint">7 more channels had fewer than 15 scored calls and are not ranked. Month 1 (Sep 24 to Oct 23) and month 2 (Oct 24 to Nov 23) boards are in the repo as data/leaderboard_m1.json and data/leaderboard_m2.json.</p>
         </section>
 
         <section class="section" id="checks" data-nav="Checks">
@@ -113,31 +117,33 @@
           </div>
           <h3 class="x-subhead">Random-day twin test</h3>
           <div class="prose">
-            <p>Each scored call gets a twin: same instrument, direction and threshold, scored on a random trading day from the previous ~6 months instead of the day it was made. 10,000 twin sets per channel. The twin p-value is the share of twin sets that did at least as well as the real calls; a Holm correction accounts for testing 22 channels at once.</p>
+            <p>Each scored call gets a twin: same instrument, direction and threshold, scored on a random trading day from the previous ~6 months instead of the day it was made. 10,000 twin sets per channel. The twin p-value is the share of twin sets that did at least as well as the real calls; a Holm correction accounts for testing every ranked channel at once.</p>
             <p>Calls placed on random days hit about 46%, below 50% because a call has to clear a threshold to count.</p>
           </div>
           <div class="table-wrap">
             <table>
-              <caption>Top four channels</caption>
+              <caption>Six channels closest to passing, both months</caption>
               <thead>
                 <tr>
                   <th scope="col">Channel</th>
-                  <th scope="col">Hit rate</th>
+                  <th scope="col">Hit rate (n)</th>
                   <th scope="col">Same calls on random days</th>
-                  <th scope="col">Twin p</th>
-                  <th scope="col">Holm-adjusted p</th>
+                  <th scope="col">Holm p, all calls</th>
+                  <th scope="col">Holm p, clear calls only</th>
                 </tr>
               </thead>
               <tbody>
-                <tr class="is-highlight"><th scope="row">TheTechnicalTraders <span class="dot">Closest</span></th><td class="num">60%</td><td>45%</td><td class="num">0.0025</td><td class="muted">0.055</td></tr>
-                <tr><th scope="row">Ricky Gutierrez</th><td class="num">64%</td><td>47%</td><td class="num">0.0044</td><td class="muted">0.092</td></tr>
-                <tr><th scope="row">tastylive</th><td class="num">54%</td><td>47%</td><td class="num">0.0046</td><td class="muted">0.092</td></tr>
-                <tr><th scope="row">BitcoinHyper</th><td class="num">61%</td><td>43%</td><td class="num">0.0118</td><td class="muted">0.224</td></tr>
+                <tr class="is-highlight"><th scope="row">TheTechnicalTraders</th><td class="num">62% (185)</td><td>45%</td><td class="num">0.002</td><td class="num">0.032</td></tr>
+                <tr><th scope="row">Ricky Gutierrez</th><td class="num">64% (95)</td><td>48%</td><td class="num">0.035</td><td class="num">–</td></tr>
+                <tr><th scope="row">Trade Brigade</th><td class="num">55% (282)</td><td>46%</td><td class="num">0.035</td><td class="num">0.071</td></tr>
+                <tr><th scope="row">tastylive</th><td class="num">52% (736)</td><td>47%</td><td class="num">0.044</td><td class="num">0.798</td></tr>
+                <tr><th scope="row">Crypto World</th><td class="num">53% (207)</td><td>44%</td><td class="num">0.168</td><td class="num">0.002</td></tr>
+                <tr><th scope="row">Meet Kevin</th><td class="num">51% (141)</td><td>45%</td><td class="num">1.000</td><td class="num">1.000</td></tr>
               </tbody>
             </table>
           </div>
           <div class="prose">
-            <p><strong>Three channels beat their random-day twins before correction, but after the Holm correction none reaches 5%.</strong> TheTechnicalTraders comes closest. One month is not enough to call it skill; it is enough to say these three are worth watching.</p>
+            <p><strong>With two months of data, TheTechnicalTraders beats its random-day twins after the Holm correction on all calls (p 0.002) and on clear calls only (p 0.032).</strong> Ricky Gutierrez, Trade Brigade and tastylive pass on all calls but not on clear calls; Ricky made fewer than 15 clear calls. Crypto World passes on clear calls only. In month 1 alone, no channel passed.</p>
           </div>
 
           <h3 class="x-subhead">Extraction agreement check</h3>
@@ -153,6 +159,13 @@
             <p>The second pass also picked up more borderline, hedged remarks (152 calls), so which remarks count as calls is the least stable step, not the direction called. Sample hit rate was 47% under both passes.</p>
           </div>
           <p class="fineprint">Both passes used the same family of model, so this measures consistency, not full independence. Commands for both checks are in the <a class="link" href="https://github.com/humbleambition/youtube-trader-call-scoreboard" target="_blank" rel="noopener">GitHub repo</a>: <code>ytscore twins</code> and <code>ytscore agree</code>.</p>
+          <h3 class="x-subhead">Trust labels</h3>
+          <div class="prose">
+            <p>Every scored call carries a label from the <a class="link" href="https://github.com/humbleambition/youtube-trader-call-scoreboard/blob/main/docs/CALL_RUBRIC.md" target="_blank" rel="noopener">call rubric</a>: <strong>clear</strong> (asset, direction and timing stated plainly), <strong>vague</strong> (a lean or hedge), or <strong>unverifiable</strong> (a position report with no forecast). A conditional call ("long above 6,850") counts only if the trigger was reached in the scored session.</p>
+            <p>A separate label pass and the extracting model agreed on 78 to 80% of labels. Month 2 calls came out clear more often (52%) than month 1 (36%), so compare clear-only hit rates, not clear-call counts.</p>
+            <p>Month 2 dates: YouTube does not show exact upload dates to this pipeline, so dates come from what the host says, the title or the listing. 223 month-2 videos with no reliable date are kept but not scored.</p>
+          </div>
+
         </section>
 
         <section class="section" id="calls" data-nav="Calls">
@@ -251,7 +264,7 @@
             <div class="aside">
               <h3>Limitations</h3>
               <ul>
-                <li>One fixed month (Sep 24 to Oct 23, 2026), a single market regime; several Oct 13–23 videos were dated from clues in the video, usually a day before upload.</li>
+                <li>Two fixed months (Sep 24 to Nov 23, 2026), still a short window; many videos were dated from clues in the video, and 223 month-2 videos with no reliable date are left unscored.</li>
                 <li>Small samples for many channels.</li>
                 <li>LLM extraction can misread sarcasm or hedged language.</li>
                 <li>Daily closes only, so no intraday stops or targets.</li>
@@ -276,7 +289,7 @@
         </section>
       </main>
       <footer class="foot">
-        <p>Not financial advice. Scores reflect only the short-term direction each creator stated, not their long-term views, education or entertainment value. Built by Jennifer Hsieh, PhD neuroscience, data scientist. Code: <a class="link" href="https://github.com/humbleambition/youtube-trader-call-scoreboard" target="_blank" rel="noopener">github.com/humbleambition/youtube-trader-call-scoreboard</a>. Data updated: Nov 2, 2026 (checks added). Calls made Sep 24 to Oct 23, 2026; prices through Oct 30, 2026.</p>
+        <p>Not financial advice. Scores reflect only the short-term direction each creator stated, not their long-term views, education or entertainment value. Built by Jennifer Hsieh, PhD neuroscience, data scientist. Code: <a class="link" href="https://github.com/humbleambition/youtube-trader-call-scoreboard" target="_blank" rel="noopener">github.com/humbleambition/youtube-trader-call-scoreboard</a>. Data updated: Dec 9, 2026 (month 2 and trust labels added). Calls made Sep 24 to Nov 23, 2026; prices through Dec 8, 2026.</p>
         <nav aria-label="Back to sections" data-auto></nav>
         <a class="link st-built" href="https://striatumos.consulting/">Built by StriatumOS Consulting</a>
         <a class="badge" href="https://hark.com/" target="_blank" rel="noopener"><span class="hark-mark"></span><span>built by hark</span></a>
